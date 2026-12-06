@@ -1,0 +1,219 @@
+{
+ "guide": {
+  "id": "attack-from-mars",
+  "vps": [
+   "9Paf7-CL"
+  ],
+  "title": "Attack from Mars",
+  "sub": "Bally · 1995",
+  "source": "Rédigée d’après le texte de règles rangé dans la table. Pas encore relue.",
+  "shots": {
+   "1": {
+    "name": "Orbite gauche",
+    "el": "sw74"
+   },
+   "2": {
+    "name": "Rampe gauche",
+    "el": "sw61"
+   },
+   "3": {
+    "name": "Rampe centrale",
+    "at": [
+     372,
+     650
+    ]
+   },
+   "4": {
+    "name": "Soucoupe",
+    "el": [
+     "sw45",
+     "sw46",
+     "sw47"
+    ]
+   },
+   "5": {
+    "name": "Trou droit",
+    "el": "sw37"
+   },
+   "6": {
+    "name": "Rampe droite",
+    "el": "sw63"
+   },
+   "7": {
+    "name": "Orbite droite",
+    "el": "sw72"
+   },
+   "8": {
+    "name": "Martiens",
+    "el": [
+     "sw56",
+     "sw57",
+     "sw58"
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {
+     "1": "Jackpot en multiball",
+     "2": "Jackpot, Total Annihilation",
+     "3": "Allume les verrous",
+     "4": "Détruire la soucoupe",
+     "5": "Prix surprise",
+     "6": "Jackpot, Total Annihilation",
+     "7": "Jackpot en multiball",
+     "8": "Martian Multiball"
+    },
+    "intro": "Les Martiens envahissent la Terre : repousse *cinq vagues d’attaque*, puis va détruire *Mars*.",
+    "note": [
+     "Commence par la soucoupe [4] et la rampe centrale [3].",
+     "À suivre : Vagues d’attaque → Multiball → Autres modes → Astuces."
+    ]
+   },
+   {
+    "title": "Vagues d’attaque",
+    "shots": {
+     "4": "Champ de force, puis cible",
+     "8": "Multiplient les dégâts"
+    },
+    "paths": [
+     [
+      "l",
+      4
+     ],
+     [
+      "r",
+      4,
+      2
+     ]
+    ],
+    "phases": [
+     "Ouvrir",
+     "Détruire"
+    ],
+    "steps": [
+     "Abats le champ de force devant la soucoupe [4] : une vague démarre pour défendre un pays.",
+     "Frappe la cible tombante jusqu’à vider la jauge de dégâts. Les cibles voisines multiplient les points.",
+     "La cible reste baissée : tire dans le trou central pour détruire la soucoupe."
+    ],
+    "final": "Après les cinq pays, *Attack Mars* : 10 tirs dans le trou central font exploser Mars, *2,5 milliards*."
+   },
+   {
+    "title": "Multiball",
+    "shots": {
+     "1": "Jackpot",
+     "2": "Jackpot",
+     "3": "Allume les verrous",
+     "6": "Jackpot",
+     "7": "Jackpot"
+    },
+    "paths": [
+     [
+      "r",
+      3
+     ],
+     [
+      "l",
+      6,
+      2
+     ]
+    ],
+    "phases": [
+     "Verrouiller",
+     "Jackpots"
+    ],
+    "steps": [
+     "La rampe centrale [3] allume les verrous.",
+     "Verrouille *3 billes* pour lancer le multiball.",
+     "Toutes les rampes et orbites donnent un jackpot : 60 M, puis 10 M de plus à chaque fois."
+    ],
+    "final": "Après cinq jackpots, un *Super Jackpot* qui se déplace vaut 250 M, puis 250 M de plus à chaque cycle, jusqu’à 1 milliard."
+   },
+   {
+    "title": "Autres modes",
+    "shots": {
+     "1": "Total Annihilation",
+     "2": "Total Annihilation",
+     "3": "Total Annihilation",
+     "5": "Lance l’attaque martienne",
+     "6": "Total Annihilation",
+     "7": "Total Annihilation",
+     "8": "Les 7 cibles des Martiens"
+    },
+    "paths": [
+     [
+      "l",
+      5
+     ],
+     [
+      "r",
+      8,
+      2
+     ]
+    ],
+    "phases": [
+     "Allumer",
+     "Lancer"
+    ],
+    "tips": [
+     [
+      "Martiens",
+      "Allume les 7 cibles, puis le trou droit [5] : 30 secondes pour toucher chaque groupe et lancer un multiball à 2 billes."
+     ],
+     [
+      "Total Annihilation",
+      "Termine toutes les rampes et orbites : multiball à 4 billes. La rampe centrale [3] donne le plus gros jackpot."
+     ],
+     [
+      "Super Jets",
+      "Chaque bumper décompte depuis 100. À zéro, ils valent 3 M le coup."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "shots": {
+     "2": "Combo",
+     "5": "Stroke of Luck",
+     "6": "Combo"
+    },
+    "paths": [
+     [
+      "l",
+      6
+     ],
+     [
+      "r",
+      2,
+      2
+     ]
+    ],
+    "phases": [
+     "Premier tir",
+     "Enchaîner"
+    ],
+    "tips": [
+     [
+      "Skill shot",
+      "Au lancement, la bille arrive au-dessus des bumpers : amène-la dans le couloir qui clignote, 10 M et plus ensuite."
+     ],
+     [
+      "Super skill shot",
+      "Tiens le flipper gauche en lançant, puis touche une rampe, une orbite ou la porte : 50 M."
+     ],
+     [
+      "Combos",
+      "Après une rampe, suis les flèches : 10 M, puis 10 M de plus à chaque tir."
+     ],
+     [
+      "Stroke of Luck",
+      "Prix au hasard au trou droit [5]. On le rallume avec les quatre couloirs du bas."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}
