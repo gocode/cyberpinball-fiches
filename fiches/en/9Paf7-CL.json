@@ -1,0 +1,219 @@
+{
+ "guide": {
+  "id": "attack-from-mars",
+  "vps": [
+   "9Paf7-CL"
+  ],
+  "title": "Attack from Mars",
+  "sub": "Bally · 1995",
+  "source": "Written from the rules text kept in the table.",
+  "shots": {
+   "1": {
+    "name": "Left orbit",
+    "el": "sw74"
+   },
+   "2": {
+    "name": "Left ramp",
+    "el": "sw61"
+   },
+   "3": {
+    "name": "Center ramp",
+    "at": [
+     372,
+     650
+    ]
+   },
+   "4": {
+    "name": "Saucer",
+    "el": [
+     "sw45",
+     "sw46",
+     "sw47"
+    ]
+   },
+   "5": {
+    "name": "Right hole",
+    "el": "sw37"
+   },
+   "6": {
+    "name": "Right ramp",
+    "el": "sw63"
+   },
+   "7": {
+    "name": "Right orbit",
+    "el": "sw72"
+   },
+   "8": {
+    "name": "Martians",
+    "el": [
+     "sw56",
+     "sw57",
+     "sw58"
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "The goal",
+    "all": true,
+    "shots": {
+     "1": "Jackpot in multiball",
+     "2": "Jackpot, Total Annihilation",
+     "3": "Light the locks",
+     "4": "Destroy the saucer",
+     "5": "Surprise prize",
+     "6": "Jackpot, Total Annihilation",
+     "7": "Jackpot in multiball",
+     "8": "Martian Multiball"
+    },
+    "intro": "The Martians are invading Earth: push back *five attack waves*, then go destroy *Mars*.",
+    "note": [
+     "Start with the saucer [4] and the center ramp [3].",
+     "Next: Attack waves → Multiball → Other modes → Tips."
+    ]
+   },
+   {
+    "title": "Attack waves",
+    "shots": {
+     "4": "Force field, then target",
+     "8": "Multiply the damage"
+    },
+    "paths": [
+     [
+      "l",
+      4
+     ],
+     [
+      "r",
+      4,
+      2
+     ]
+    ],
+    "phases": [
+     "Open",
+     "Destroy"
+    ],
+    "steps": [
+     "Knock down the force field in front of the saucer [4]: a wave starts to defend a country.",
+     "Hit the drop target until the damage gauge is empty. Neighboring targets multiply the points.",
+     "The target stays down: shoot into the center hole to destroy the saucer."
+    ],
+    "final": "After the five countries, *Attack Mars*: 10 shots into the center hole blow up Mars, *2.5 billion*."
+   },
+   {
+    "title": "Multiball",
+    "shots": {
+     "1": "Jackpot",
+     "2": "Jackpot",
+     "3": "Light the locks",
+     "6": "Jackpot",
+     "7": "Jackpot"
+    },
+    "paths": [
+     [
+      "r",
+      3
+     ],
+     [
+      "l",
+      6,
+      2
+     ]
+    ],
+    "phases": [
+     "Lock",
+     "Jackpots"
+    ],
+    "steps": [
+     "The center ramp [3] lights the locks.",
+     "Lock *3 balls* to start multiball.",
+     "All ramps and orbits give a jackpot: 60M, then 10M more each time."
+    ],
+    "final": "After five jackpots, a moving *Super Jackpot* is worth 250M, then 250M more each cycle, up to 1 billion."
+   },
+   {
+    "title": "Other modes",
+    "shots": {
+     "1": "Total Annihilation",
+     "2": "Total Annihilation",
+     "3": "Total Annihilation",
+     "5": "Starts the Martian attack",
+     "6": "Total Annihilation",
+     "7": "Total Annihilation",
+     "8": "The 7 Martian targets"
+    },
+    "paths": [
+     [
+      "l",
+      5
+     ],
+     [
+      "r",
+      8,
+      2
+     ]
+    ],
+    "phases": [
+     "Light",
+     "Start"
+    ],
+    "tips": [
+     [
+      "Martians",
+      "Light the 7 targets, then the right hole [5]: 30 seconds to hit each group and start a 2-ball multiball."
+     ],
+     [
+      "Total Annihilation",
+      "Finish all ramps and orbits: 4-ball multiball. The center ramp [3] gives the biggest jackpot."
+     ],
+     [
+      "Super Jets",
+      "Each bumper counts down from 100. At zero, they are worth 3M per hit."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "shots": {
+     "2": "Combo",
+     "5": "Stroke of Luck",
+     "6": "Combo"
+    },
+    "paths": [
+     [
+      "l",
+      6
+     ],
+     [
+      "r",
+      2,
+      2
+     ]
+    ],
+    "phases": [
+     "First shot",
+     "Chain"
+    ],
+    "tips": [
+     [
+      "Skill shot",
+      "On launch, the ball reaches above the bumpers: guide it into the flashing lane for 10M, and more after that."
+     ],
+     [
+      "Super skill shot",
+      "Hold the left flipper while launching, then hit a ramp, an orbit, or the gate: 50M."
+     ],
+     [
+      "Combos",
+      "After a ramp, follow the arrows: 10M, then 10M more with each shot."
+     ],
+     [
+      "Stroke of Luck",
+      "Random prize at the right hole [5]. Relight it with the four lanes at the bottom."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

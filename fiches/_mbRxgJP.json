@@ -1,0 +1,99 @@
+{
+ "guide": {
+  "id": "world-poker-tour",
+  "vps": [
+   "_mbRxgJP"
+  ],
+  "title": "World Poker Tour",
+  "sub": "Stern · 2006",
+  "source": "Rédigée pour Cyber Pinball d’après la feuille libre de Pinball Rule Sheets (CC0).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Termine des mains de Hold ’Em pour *gagner des tournois*. Les rampes font avancer Flop, Turn puis River. Au 6e tournoi gagné, le WPT World Championship démarre.",
+    "note": "Commence par les rampes. Chaque main terminée allume Poker Corner au scoop."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Ace in the Hole : ouvre la prison du mini-plateau et bloques-y une bille. Frappe 3 fois la bille captive. Jackpots à la prison et aux rampes.",
+     "All-In : fais tourner les spinners des orbites pour remplir le Main Pot. Départ à 750K, puis 250K de plus à chaque fois. Jackpots sur les tirs principaux, sauf les orbites.",
+     "No Limit : touche 3 fois la cible fixe de gauche. Bloque ensuite les billes à la remontée verticale ou au scoop.",
+     "En No Limit, vise la rampe gauche pour 1M. Rallume-la avec un banc de cibles tombantes : centre x1, droite x2, gauche x3.",
+     "Poker Hands : allume toutes les mains des cibles tombantes pour jouer à 4 billes. Après 9 jackpots, prends le Super Jackpot de 5M.",
+     "Pendant un multiball, tire les orbites pour les Side Pots. Au 10e, l’Extra Ball s’allume."
+    ]
+   },
+   {
+    "title": "Mode final",
+    "steps": [
+     "Poker Wizard : joue les 6 modes Poker Corner, puis tire au scoop. Plus tu as de trophées, plus les jackpots montent.",
+     "WPT World Championship : gagne 6 tournois. Enchaîne les rampes pour réunir 10M et décroche 10M à la fin. Les cibles tombantes augmentent la valeur des mains.",
+     "Keefer Invitational : gagne le Championship et marque 25M dans chacun : Ace in the Hole, No Limit, mains Hold ’Em, cibles tombantes, Hurry Ups, Poker Corner.",
+     "Tout est rempli ? Prends un Cut the Cards pour lancer le Keefer Invitational : 25M et 4 billes."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Steal the Blinds",
+      "Réussis 2 fois le tir Big Blind. Les bumpers le déplacent : suis les flèches."
+     ],
+     [
+      "Play the Button",
+      "Réussis 3 fois le tir clignotant. Après chaque tir, il repart du plus à gauche."
+     ],
+     [
+      "Know Your Outs",
+      "Abats 16 cibles tombantes."
+     ],
+     [
+      "A Chip and a Chair",
+      "Abats 20 cibles tombantes. Elles remontent aussitôt."
+     ],
+     [
+      "Spot the Tell",
+      "Repère sur l’écran le visage qui se trahit et fais son tir. Trouves-en 2."
+     ],
+     [
+      "Change Gears",
+      "Fais 8 tirs, entre les tirs principaux et les cibles blanches du mini-plateau."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Skill Flip",
+      "Après le lancer, touche vite le tir le plus à gauche du mini-plateau, sans rien toucher d’autre : 1M ou plus."
+     ],
+     [
+      "Triple Scoring",
+      "Termine une main aux cibles tombantes, puis prends l’inlane allumé : points triplés pendant 3 secondes. Les boutons de flipper le déplacent."
+     ],
+     [
+      "Hurry Up",
+      "Touche 3 fois les cibles blanches du mini-plateau. Encaisse par la sortie de droite vers les bumpers."
+     ],
+     [
+      "Cut the Cards",
+      "Prix mystère à la remontée verticale. En multiball, il ajoute une bille. En mode, il ajoute 15 secondes."
+     ],
+     [
+      "Super Trick",
+      "Réussis 5 Chip Tricks. Tu as ensuite 10 secondes pour chaque tir clignotant suivant."
+     ],
+     [
+      "Pile le mode",
+      "Lance un mode Poker Corner avant un multiball : on ne peut pas le démarrer pendant."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

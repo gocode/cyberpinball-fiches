@@ -1,0 +1,120 @@
+{
+ "guide": {
+  "id": "stargate",
+  "vps": [
+   "k8-hOYwg"
+  ],
+  "title": "Stargate",
+  "sub": "Gottlieb · 1995",
+  "source": "Rédigée pour Cyber Pinball d’après le texte de règles rangé dans la table.",
+  "shots": {
+   "1": {
+    "name": "Pyramid",
+    "at": [
+     439,
+     440
+    ]
+   },
+   "2": {
+    "name": "Couloir tout à droite (Sarcophagus)",
+    "el": "sw35",
+    "at": [
+     870,
+     722
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {
+     "1": "Modes",
+     "2": "Sarcophagus"
+    },
+    "intro": "Joue les *6 modes* pour atteindre Eye of Ra. Fais aussi grossir tôt le *Super Jackpot* : chaque avance lui ajoute 100 millions.",
+    "note": "Commence par la Pyramid [1] : hors mode et multiball, elle lance le mode qui clignote. Les slingshots changent le choix."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Abats la cible tombante du couloir [2], puis tire vite derrière elle pour un tir Sarcophagus. Le skill shot en donne un aussi.",
+     "Hors mode et multiball, un tir Sarcophagus sur deux lance Sarcophagus Multiball. L'autre donne 3 Quartz.",
+     "Vise les jackpots allumés. Au départ : les deux gardiens et la cible en bas à droite. Le premier jackpot ajoute une bille.",
+     "Marque un jackpot sur les deux rampes, les trois couloirs et la cible en bas à droite. Puis tire la Pyramid [1] : Super Jackpot.",
+     "Refais 6 jackpots, allumés un par un, puis la Pyramid [1] : Double Super Jackpot."
+    ]
+   },
+   {
+    "title": "Mode final",
+    "steps": [
+     "Eye of Ra : joue les 6 modes, puis tire la Pyramid [1] hors mode et multiball. Tu joues à 4 billes.",
+     "Phase 1 : touche 6 fois au total les cibles de chaque côté de la Pyramid. Phase 2 : atteins les deux trous derrière les gardiens.",
+     "Phase 3 : tire 3 fois la Pyramid [1] pour fabriquer la bombe. Chaque phase réussie donne un Super Jackpot.",
+     "Stargate Multiball : allume les 7 segments du portail. Réussis un Sarcophagus avec multiball, un combo double, le mot STARGATE et une offre d'échange de Quartz.",
+     "Pour les 3 autres segments : finis une séquence White Pyramid, encaisse un Hurry-Up et prends un prix Transporter.",
+     "Dans Stargate Multiball, réussis les 7 tirs White Pyramid allumés pour le Super Jackpot, puis recommence. Il ne se joue qu'une fois par partie."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Glidercraft",
+      "Touche les cibles autour de la Pyramid : elles marquent et peuvent ajouter 2 billes. La Pyramid marque aussi."
+     ],
+     [
+      "Save Sari",
+      "Une bille. Va au Sarcophagus par le couloir de droite avant la fin du décompte. La valeur suivante monte à 50 millions."
+     ],
+     [
+      "Battle",
+      "Le mode le plus payant. Tire les couloirs gauche et central des gardiens avant la fin du chrono. Chaque réussite monte la valeur et ajoute du temps."
+     ],
+     [
+      "Quartz",
+      "Tire la rampe latérale et la rampe droite : 1 Quartz à chaque fois. La première rampe ajoute une bille."
+     ],
+     [
+      "Ra's Temple",
+      "Touche 2 fois la cible Ra's Bracelet pour ajouter 2 billes. Ensuite la Pyramid vaut 50 millions."
+     ],
+     [
+      "Rebellion",
+      "Fais jouer les bumpers : 5 millions par coup. La cible du gardien gauche ajoute une bille, une seule fois."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Skill shot",
+      "Dose le lancer pour que la bille tombe sur le rail vers le Sarcophagus. Trop fort ? Frappe avec le flipper en haut à droite."
+     ],
+     [
+      "Super Jackpot",
+      "Fais-le monter avec Transporter, le mot STARGATE à la rampe droite, un combo de 5 ou un échange de 10 à 15 Quartz."
+     ],
+     [
+      "Quartz",
+      "Monte le gardien central et tire derrière lui pour échanger. À 23 Quartz ou plus : Super Jackpot."
+     ],
+     [
+      "Combos",
+      "Enchaîne rampe latérale, rampe droite, couloir gauche, couloir central, Pyramid. Tout autre contact casse la série."
+     ],
+     [
+      "3x Scoring",
+      "Ce prix Transporter triple tout pendant 30 s. Le chrono s'arrête pendant Sarcophagus, Eye of Ra et Stargate Multiball : prends-le juste avant."
+     ],
+     [
+      "Modes",
+      "Aucune bille sauvée pendant les 6 modes : assure tes premiers tirs."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

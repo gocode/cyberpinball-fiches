@@ -1,0 +1,99 @@
+{
+ "guide": {
+  "id": "world-poker-tour",
+  "vps": [
+   "_mbRxgJP"
+  ],
+  "title": "World Poker Tour",
+  "sub": "Stern · 2006",
+  "source": "Written for Cyber Pinball from the open Pinball Rule Sheets sheet (CC0).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Finish Hold 'Em hands to *win tournaments*. The ramps advance Flop, Turn and River. Win the 6th tournament and the WPT World Championship starts.",
+    "note": "Start with the ramps. Each finished hand lights Poker Corner on the scoop."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Ace in the Hole: open the mini-playfield prison and lock a ball in it. Hit the locked ball 3 times. Jackpots at the prison and the ramps.",
+     "All-In: spin the orbit spinners to fill the Main Pot. Starts at 750K, then 250K more each time. Jackpots on the main shots, except the orbits.",
+     "No Limit: hit the left fixed target 3 times. Then lock balls at the vertical upkicker or the scoop.",
+     "In No Limit, aim for the left ramp for 1M. Relight it with a bank of drop targets: center x1, right x2, left x3.",
+     "Poker Hands: light all the hands on the drop targets to play with 4 balls. After 9 jackpots, take the 5M Super Jackpot.",
+     "During a multiball, shoot the orbits for Side Pots. At the 10th, Extra Ball lights."
+    ]
+   },
+   {
+    "title": "Final Mode",
+    "steps": [
+     "Poker Wizard: play the 6 Poker Corner modes, then shoot the scoop. The more trophies you have, the higher the jackpots go.",
+     "WPT World Championship: win 6 tournaments. Chain the ramps to gather 10M and collect 10M at the end. The drop targets raise the value of hands.",
+     "Keefer Invitational: win the Championship and score 25M in each of: Ace in the Hole, No Limit, Hold 'Em hands, drop targets, Hurry Ups, Poker Corner.",
+     "Everything filled? Take a Cut the Cards to start the Keefer Invitational: 25M and 4 balls."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Steal the Blinds",
+      "Hit the Big Blind shot 2 times. The bumpers move it: follow the arrows."
+     ],
+     [
+      "Play the Button",
+      "Hit the flashing shot 3 times. After each shot, it restarts from the leftmost one."
+     ],
+     [
+      "Know Your Outs",
+      "Knock down 16 drop targets."
+     ],
+     [
+      "A Chip and a Chair",
+      "Knock down 20 drop targets. They rise back up right away."
+     ],
+     [
+      "Spot the Tell",
+      "Find the face giving itself away on screen and make its shot. Find 2 of them."
+     ],
+     [
+      "Change Gears",
+      "Make 8 shots, between the main shots and the white targets on the mini-playfield."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Skill Flip",
+      "After the launch, quickly hit the leftmost shot on the mini-playfield, without touching anything else: 1M or more."
+     ],
+     [
+      "Triple Scoring",
+      "Finish a hand on the drop targets, then take the lit inlane: points tripled for 3 seconds. The flipper buttons move it."
+     ],
+     [
+      "Hurry Up",
+      "Hit the mini-playfield white targets 3 times. Collect through the right outlane toward the bumpers."
+     ],
+     [
+      "Cut the Cards",
+      "Mystery award at the vertical upkicker. In multiball, it adds a ball. In a mode, it adds 15 seconds."
+     ],
+     [
+      "Super Trick",
+      "Make 5 Chip Tricks. You then have 10 seconds for each following flashing shot."
+     ],
+     [
+      "Timing the Mode",
+      "Start a Poker Corner mode before a multiball: it cannot be started during one."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

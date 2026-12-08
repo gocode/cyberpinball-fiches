@@ -1,0 +1,100 @@
+{
+ "guide": {
+  "id": "spider-man-vault-edition",
+  "vps": [
+   "9cAcDFA8"
+  ],
+  "title": "Spider-Man (Vault Edition)",
+  "sub": "Stern · 2016",
+  "source": "Rédigée pour Cyber Pinball d’après la feuille libre de Pinball Rule Sheets (CC0).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Affronte *Sandman, Doc Ock, Green Goblin et Venom*. Bats les quatre une deuxième fois pour ouvrir *Battle Royale*. Les combats peuvent se cumuler.",
+    "note": "Commence par Doc Ock : vise le trou à droite. Son combat est un multiball."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Black Suit : touche la cible blanche Light Lock, entre l'orbite gauche et la rampe latérale, pour allumer le lock. Il faut une touche de plus à chaque multiball déjà joué.",
+     "Tire trois fois dans une orbite allumée en vert pour lancer Black Suit Multiball.",
+     "Prends les 12 jackpots : deux sur chaque tir majeur. Les pop bumpers font monter leur valeur.",
+     "Prends ensuite les Super Jackpots : deux à la rampe gauche (4x), deux à la rampe latérale (8x). Puis les jackpots reprennent.",
+     "Doc Ock : tire dans son trou jusqu'à faire descendre la figurine. Son multiball se cumule avec Black Suit.",
+     "Complète les cibles Spider Sense puis passe dans leur couloir : tu peux gagner un Add-A-Ball."
+    ]
+   },
+   {
+    "title": "Battle Royale",
+    "steps": [
+     "Bats deux fois chacun des quatre ennemis, puis tire dans une orbite pour lancer le multiball.",
+     "Tous les tirs marquent. Touche les quatre tirs des ennemis pour allumer le Royale Jackpot.",
+     "Pour Venom, la rampe gauche ou latérale compte aux deux premiers tours. Ensuite, seule la rampe latérale compte.",
+     "Chaque tir grossit le Royale Jackpot. Encaisse-le à la rampe droite pour passer au tour suivant.",
+     "Les deux premiers Royale Jackpots ajoutent une bille. Spider Sense peut en donner une de plus, avec 500 000 points."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Les ennemis",
+      "Sandman : abaisse les 3 cibles du centre, frappe derrière, finis au trou. Goblin : complète les 5 cibles vertes, puis touches-en une. Venom : tire la rampe latérale."
+     ],
+     [
+      "Flèches blanches",
+      "Réussis les six tirs fléchés. Le tir suivant passe en 2x jusqu'à la fin de la bille, et les orbites lancent un mode chronométré."
+     ],
+     [
+      "Modes chronométrés",
+      "40 secondes. Réussis le mode pour passer le tir multiplié en 3x. Spider Sense ajoute du temps."
+     ],
+     [
+      "Jack O'Lantern / Electro",
+      "Jack O'Lantern : 6 tirs aux rampes gauche ou droite, alterne pour gagner plus. Electro : fais 100 contacts."
+     ],
+     [
+      "Daily Bugle / Rescue MJ",
+      "Daily Bugle : alterne cibles Spider Sense et tir majeur, trois fois. Rescue MJ : réussis 8 tirs allumés, qui se déplacent."
+     ],
+     [
+      "The Amazing Spider-Man",
+      "Réussis les six tirs majeurs."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Skill Shot",
+      "Lance la bille dans le couloir WEB qui clignote : 250 000 points, bonus multiplié et bumpers doublés pour la bille."
+     ],
+     [
+      "Super Skill Shot",
+      "Lance doucement jusqu'au flipper haut droit, puis tire la rampe latérale : 500 000 points. La sauvegarde de bille devient très courte."
+     ],
+     [
+      "Troisième bille",
+      "Le Skill Shot y double le bonus de fin de bille. Le Super Skill Shot le triple."
+     ],
+     [
+      "Spider Sense",
+      "Pendant un mode, complète les 3 cibles à droite, puis passe dans le couloir, flipper haut droit levé."
+     ],
+     [
+      "Vagues d'ennemis",
+      "1re vague : Extra Ball à l'orbite gauche. 3e vague : Special à la cible Light Lock."
+     ],
+     [
+      "Spinner",
+      "Devant l'orbite gauche, il augmente la Venom Value, encaissée à la rampe latérale."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

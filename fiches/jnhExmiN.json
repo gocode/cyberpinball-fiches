@@ -1,0 +1,77 @@
+{
+ "guide": {
+  "id": "robocop",
+  "vps": [
+   "jnhExmiN"
+  ],
+  "title": "Robocop",
+  "sub": "Data East · 1989",
+  "source": "Rédigée pour Cyber Pinball d’après la feuille libre de Pinball Rule Sheets (CC0).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Complète les bancs de cibles fixes pour allumer les locks. Verrouille *3 billes à la rampe droite*, lance le multiball et encaisse le *jackpot*.",
+    "note": "Commence par le spinner et les couloirs du haut. Évite de viser les cibles fixes : elles font perdre la bille."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Complète un banc de cibles d’une couleur : un lock s’allume et le spinner vaut plus.",
+     "Quand des suspects sont allumés à la rampe droite, tire-la une fois par suspect. Verrouille 3 billes pour lancer le multiball.",
+     "Attends avant le jackpot. Passe au moins une fois dans le spinner et laisse la bille rebondir sur les cibles fixes.",
+     "Le jackpot part d’environ 500K et monte jusqu’à 1M. Prends-le alors à la rampe droite. Il n’y en a qu’un par multiball.",
+     "Ensuite, si le Special est réglé en points, touche 5 cibles pour l’allumer à la rampe droite. Il vaut 1M."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "ED209",
+      "Après un banc complet, un viseur allumé passe d’une cible à l’autre. Ne les vise pas. Assez de touches au rebond (4 par défaut) lancent le mode."
+     ],
+     [
+      "ED209 : le tir",
+      "Le temps est court. Tire vite la rampe droite pour 1M."
+     ],
+     [
+      "Double Playfield",
+      "Enchaîne deux rampes droites de suite pour le lancer."
+     ],
+     [
+      "Everything is Lit",
+      "Cumule les sauts de rampe réussis jusqu’à égaler le record Jumpmaster (14 par défaut, réglable jusqu’à 5). Le Special peut alors s’allumer."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Skill shot",
+      "Vise le couloir encadré par deux guides allumés. Déplace les voyants aux flippers pour passer dans un couloir éteint. Gain : 100K fois le numéro de la bille."
+     ],
+     [
+      "Dosage du lancer",
+      "La bille file souvent à droite. Si le couloir visé est au centre ou à gauche, lance fort et secoue la table avec mesure."
+     ],
+     [
+      "Couloirs du haut",
+      "Pousse la bille dans un couloir éteint de la couleur d’un banc inachevé : il te donne une cible de ce banc. Compléter les couloirs augmente le multiplicateur de bonus."
+     ],
+     [
+      "Spinner",
+      "Fais-le tourner pour les points. Ne tire pas trop tôt : si tu touches le poteau, la bille file droit entre les flippers."
+     ],
+     [
+      "Kickback",
+      "Rallume-le avec la bille captive tout à droite."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

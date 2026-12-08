@@ -1,0 +1,77 @@
+{
+ "guide": {
+  "id": "robocop",
+  "vps": [
+   "jnhExmiN"
+  ],
+  "title": "Robocop",
+  "sub": "Data East · 1989",
+  "source": "Written for Cyber Pinball based on the free sheet from Pinball Rule Sheets (CC0).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Complete the fixed target banks to light the locks. Lock *3 balls at the right ramp*, start the multiball, and collect the *jackpot*.",
+    "note": "Start with the spinner and the top lanes. Avoid aiming at the fixed targets: they make you lose the ball."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Complete a target bank of one color: a lock lights up and the spinner is worth more.",
+     "When suspects are lit at the right ramp, shoot it once per suspect. Lock 3 balls to start the multiball.",
+     "Wait before collecting the jackpot. Pass through the spinner at least once and let the ball bounce off the fixed targets.",
+     "The jackpot starts around 500K and rises to 1M. Then collect it at the right ramp. There is only one per multiball.",
+     "Then, if the Special is set to points, hit 5 targets to light it at the right ramp. It is worth 1M."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "ED209",
+      "After a full bank, a lit reticle moves from one target to the next. Don't aim for them. Enough rebound hits (4 by default) start the mode."
+     ],
+     [
+      "ED209: the shot",
+      "Time is short. Shoot the right ramp fast for 1M."
+     ],
+     [
+      "Double Playfield",
+      "Chain two right ramp shots in a row to start it."
+     ],
+     [
+      "Everything is Lit",
+      "Stack successful ramp jumps until you match the Jumpmaster record (14 by default, adjustable down to 5). The Special can then light up."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Skill shot",
+      "Aim for the lane framed by two lit guides. Use the flippers to shift the lights and get into an unlit lane. Reward: 100K times the ball number."
+     ],
+     [
+      "Plunger power",
+      "The ball often drifts right. If the target lane is center or left, plunge hard and nudge the table lightly."
+     ],
+     [
+      "Top lanes",
+      "Push the ball into an unlit lane matching an unfinished bank's color: it gives you a target from that bank. Completing the lanes raises the bonus multiplier."
+     ],
+     [
+      "Spinner",
+      "Spin it for points. Don't shoot too early: if you hit the post, the ball goes straight between the flippers."
+     ],
+     [
+      "Kickback",
+      "Relight it with the captive ball all the way to the right."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

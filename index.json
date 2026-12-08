@@ -1,6 +1,37 @@
 {
  "fiches": {
   "9Paf7-CL": {
+   "rev": 2,
+   "langues": {
+    "fr": 2,
+    "en": 1
+   }
+  },
+  "k8-hOYwg": {
+   "langues": {
+    "fr": 1,
+    "en": 1
+   },
+   "rev": 1
+  },
+  "_mbRxgJP": {
+   "langues": {
+    "fr": 1,
+    "en": 1
+   },
+   "rev": 1
+  },
+  "jnhExmiN": {
+   "langues": {
+    "fr": 1,
+    "en": 1
+   },
+   "rev": 1
+  },
+  "9cAcDFA8": {
+   "langues": {
+    "fr": 1
+   },
    "rev": 1
   }
  }
