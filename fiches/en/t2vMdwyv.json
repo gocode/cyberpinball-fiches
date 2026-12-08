@@ -1,0 +1,72 @@
+{
+ "guide": {
+  "id": "three-angels",
+  "vps": [
+   "t2vMdwyv"
+  ],
+  "title": "Three Angels",
+  "sub": "Original · 2018",
+  "source": "Written for Cyber Pinball based on the table script (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "shots": {},
+    "intro": "This table tells a story of angels and demons. *Score the highest points* or try to light all the lamps. Multiballs with 2, 3 and 5 balls await you.",
+    "note": "Start by making the skill shot to capture lost souls."
+   },
+   {
+    "title": "Final Mode",
+    "steps": [
+     "Aim for Wizard Mode, the grand finale of the game.",
+     "It starts with the Wishmaster. The table then gathers the balls.",
+     "During this mode, keep focused on your balls: the lower lanes lose their usual effects."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Possession",
+      "A free demon on the playfield may try to possess you, especially if you hit the SS5 target."
+     ],
+     [
+      "Deliverance",
+      "Possessed? Send the ball through the gates of the inner lanes to free your soul."
+     ],
+     [
+      "Power of God",
+      "This is a special ball save. The Shoot Again lamps flash in a particular way when it is active."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Skill shot",
+      "At launch, put the ball in the designated hole among the four. Avoid the SS5 target, which makes the shot fail."
+     ],
+     [
+      "Lost souls",
+      "Hole 1 of the skill shot captures 1 soul, hole 2 captures 2, hole 3 captures 3. Your soul total has its own record."
+     ],
+     [
+      "Bonus",
+      "The bonus multiplier goes up to 6."
+     ],
+     [
+      "Replay",
+      "The replay score is set to 1,000,000 points."
+     ],
+     [
+      "Tilt",
+      "Nudge with care: a tilt costs you the bonus for the ball."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

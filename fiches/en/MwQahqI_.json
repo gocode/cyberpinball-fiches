@@ -1,0 +1,72 @@
+{
+ "guide": {
+  "id": "big-star",
+  "vps": [
+   "MwQahqI_"
+  ],
+  "title": "Big Star",
+  "sub": "Williams · 1972",
+  "source": "Written for Cyber Pinball based on the table script (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "shots": {},
+    "intro": "Score as many points as you can. *Build your bonus*, then send the ball into the hole to collect it. Light the Specials to win extra balls and big points.",
+    "note": "Start with the three lanes at the top and the blue targets."
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Bonus",
+      "Hit the blue targets or pass over a lit bonus contact. The bonus goes up to 25."
+     ],
+     [
+      "Collect",
+      "Put the ball in the hole: each bonus level is worth 1,000 points."
+     ],
+     [
+      "Lane Special",
+      "Light the three top lanes. You score 5,000 points and a Special lights up."
+     ],
+     [
+      "Collect a Special",
+      "Special lit, aim for the hole: 100,000 points and an extra ball."
+     ],
+     [
+      "Double Special",
+      "With both Specials lit, the hole gives 500,000 points and two extra balls."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Bumpers",
+      "The top lanes light three bumpers: 100 points instead of 10. A fourth is always worth 100."
+     ],
+     [
+      "Center Target",
+      "The drop target in the center is worth 1,000 points."
+     ],
+     [
+      "Posts",
+      "Two targets each raise a post, on the left or the right."
+     ],
+     [
+      "Free Games",
+      "Aim for 100,000, 200,000 and 300,000 points. At the end of a game, the lottery can also award a credit."
+     ],
+     [
+      "Tilt",
+      "Nudge gently: a tilt takes away your remaining balls."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

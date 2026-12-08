@@ -1,0 +1,89 @@
+{
+ "guide": {
+  "id": "gemini",
+  "vps": [
+   "gXbXSM2U"
+  ],
+  "title": "Gemini",
+  "sub": "Gottlieb · 1978",
+  "source": "Written for Cyber Pinball from the table script (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "shots": {},
+    "intro": "Light the *colored stars*, then knock down the *8 drop targets*. The stars raise the value of the targets. Completing the full set improves your bonus.",
+    "note": "Start with the red, white, green and yellow contacts. Then move on to the drop targets."
+   },
+   {
+    "title": "Stars and Targets",
+    "tips": [
+     [
+      "Stars",
+      "Hit a colored contact to light its star. It scores 500 points and advances the bonus."
+     ],
+     [
+      "Pairs in 3-ball play",
+      "In 3-ball play, red also lights the yellow star. Yellow also lights the red one."
+     ],
+     [
+      "Drop Targets",
+      "Each is worth 1,000 points, plus 1,000 per lit star. Aim for them with all 4 stars lit: 5,000 points each."
+     ],
+     [
+      "Bonus Advance",
+      "Light the star first: the drop target of the same color then also advances the bonus."
+     ],
+     [
+      "Each Ball",
+      "The stars go out and the targets reset. Start collecting again."
+     ]
+    ]
+   },
+   {
+    "title": "Rewards",
+    "tips": [
+     [
+      "Extra Ball",
+      "Light all 4 stars. Then pass through the left outlane to earn an extra ball."
+     ],
+     [
+      "Special",
+      "Knock down the 8 drop targets. Once lit, the right outlane awards a credit."
+     ],
+     [
+      "Bonus X2 and X3",
+      "The first set of 8 targets gives X2. Another on the same ball gives X3. The targets reset."
+     ],
+     [
+      "Last Ball",
+      "The bonus starts at X2. A full set of targets raises it to X3."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "End-of-Ball Bonus",
+      "Each step is worth 1,000 points, before the multiplier. You can climb up to 19 steps."
+     ],
+     [
+      "Outlanes",
+      "Even when unlit, they score 5,000 points and advance the bonus."
+     ],
+     [
+      "Tilt",
+      "Nudge with care. A Tilt disables the flippers and costs you the bonus."
+     ],
+     [
+      "Match",
+      "At the end of a game, outside free play, a score whose last two digits match the Match number awards a credit."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

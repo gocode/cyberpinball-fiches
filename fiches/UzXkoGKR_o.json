@@ -1,0 +1,85 @@
+{
+ "guide": {
+  "id": "running-horse",
+  "vps": [
+   "UzXkoGKR_o"
+  ],
+  "title": "Running Horse",
+  "sub": "Inder · 1976",
+  "source": "Rédigée pour Cyber Pinball d’après script de la table (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {},
+    "intro": "Marque un maximum de points et gagne des crédits avec les *Special*. Complète la série de *1 à 5* et fais grimper le *bonus* avant de l’encaisser.",
+    "note": "Commence par la série 1 à 5, tout en montant le bonus."
+   },
+   {
+    "title": "Série 1 à 5 et bonus",
+    "tips": [
+     [
+      "Série 1 à 5",
+      "Allume les cinq repères avec leurs passages et cibles. La série complète donne un Special et allume deux autres Special en bas du jeu."
+     ],
+     [
+      "Monter le bonus",
+      "Vise les passages et cibles de bonus, ou le bumper de bonus. Le bonus plafonne à 10 crans."
+     ],
+     [
+      "Encaisser",
+      "Envoie la bille dans le trou Bonus ou sur le passage d’encaissement. Chaque cran vaut 10 000 points, fois le multiplicateur."
+     ],
+     [
+      "Triple bonus",
+      "Touche la cible du multiplicateur quand elle est allumée : le bonus passe à x3 et les bumpers s’allument."
+     ],
+     [
+      "Après l’encaissement",
+      "Le bonus revient à 1 cran et le multiplicateur à x1. Les bumpers s’éteignent."
+     ]
+    ]
+   },
+   {
+    "title": "Trous et cibles",
+    "tips": [
+     [
+      "Trous latéraux",
+      "Chacun vaut 5 000 points et allume une cible à 50 000 au lieu de 5 000."
+     ],
+     [
+      "Trou central",
+      "Il vaut 50 000 points. Quand son Special est allumé, il donne un crédit à la place."
+     ],
+     [
+      "Bumpers",
+      "Deux bumpers valent 1 000 points, et 10 000 une fois allumés."
+     ],
+     [
+      "Passage à 50 000",
+      "Le repère de la série à 1 000 points fait aussi passer un autre passage de 5 000 à 50 000."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "x3 d’abord",
+      "Cherche le triple bonus avant d’encaisser : 10 crans rapportent alors 300 000 points."
+     ],
+     [
+      "Paliers de score",
+      "Atteins 570 000 puis 690 000 points : chaque palier donne un crédit."
+     ],
+     [
+      "Billes",
+      "La partie est réglée sur 5 billes dans cette version."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

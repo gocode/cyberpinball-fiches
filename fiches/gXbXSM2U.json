@@ -1,0 +1,89 @@
+{
+ "guide": {
+  "id": "gemini",
+  "vps": [
+   "gXbXSM2U"
+  ],
+  "title": "Gemini",
+  "sub": "Gottlieb · 1978",
+  "source": "Rédigée pour Cyber Pinball d’après script de la table (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {},
+    "intro": "Allume les *étoiles de couleur*, puis abats les *8 cibles tombantes*. Les étoiles font monter la valeur des cibles. La série complète améliore ton bonus.",
+    "note": "Commence par les contacts rouges, blancs, verts et jaunes. Passe ensuite aux cibles tombantes."
+   },
+   {
+    "title": "Étoiles et cibles",
+    "tips": [
+     [
+      "Étoiles",
+      "Touche un contact de couleur pour allumer son étoile. Il donne 500 points et avance le bonus."
+     ],
+     [
+      "Paires à 3 billes",
+      "En partie à 3 billes, le rouge allume aussi l’étoile jaune. Le jaune allume aussi la rouge."
+     ],
+     [
+      "Cibles tombantes",
+      "Chacune vaut 1 000 points, plus 1 000 par étoile allumée. Vise-les avec les 4 étoiles : 5 000 points chacune."
+     ],
+     [
+      "Avance du bonus",
+      "Allume d’abord l’étoile : la cible tombante de même couleur avance alors aussi le bonus."
+     ],
+     [
+      "À chaque bille",
+      "Les étoiles s’éteignent et les cibles se relèvent. Recommence ta collecte."
+     ]
+    ]
+   },
+   {
+    "title": "Récompenses",
+    "tips": [
+     [
+      "Extra Ball",
+      "Allume les 4 étoiles. Passe ensuite par le couloir de sortie gauche pour gagner une bille supplémentaire."
+     ],
+     [
+      "Special",
+      "Abats les 8 cibles tombantes. Le couloir de sortie droit, une fois allumé, donne un crédit."
+     ],
+     [
+      "Bonus X2 et X3",
+      "La première série de 8 cibles donne X2. Une autre sur la même bille donne X3. Les cibles se relèvent."
+     ],
+     [
+      "Dernière bille",
+      "Le bonus démarre en X2. Une série complète de cibles le passe en X3."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Bonus de fin de bille",
+      "Chaque cran vaut 1 000 points, avant multiplicateur. Tu peux monter jusqu’à 19 crans."
+     ],
+     [
+      "Couloirs de sortie",
+      "Même éteints, ils donnent 5 000 points et avancent le bonus."
+     ],
+     [
+      "Tilt",
+      "Secoue avec mesure. Un Tilt coupe les flippers et te fait perdre le bonus."
+     ],
+     [
+      "Match",
+      "En fin de partie, hors jeu gratuit, un score dont les deux derniers chiffres sortent au Match donne un crédit."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

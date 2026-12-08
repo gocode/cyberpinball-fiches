@@ -1,0 +1,72 @@
+{
+ "guide": {
+  "id": "big-star",
+  "vps": [
+   "MwQahqI_"
+  ],
+  "title": "Big Star",
+  "sub": "Williams · 1972",
+  "source": "Rédigée pour Cyber Pinball d’après script de la table (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {},
+    "intro": "Marque un maximum de points. *Monte ton bonus*, puis envoie la bille dans le trou pour l’encaisser. Allume les Special pour gagner des billes supplémentaires et de gros points.",
+    "note": "Commence par les trois couloirs du haut et les cibles bleues."
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Bonus",
+      "Touche les cibles bleues ou passe sur un contact de bonus allumé. Le bonus monte jusqu’à 25."
+     ],
+     [
+      "Encaisser",
+      "Mets la bille dans le trou : chaque cran de bonus rapporte 1 000 points."
+     ],
+     [
+      "Special des couloirs",
+      "Allume les trois couloirs du haut. Tu marques 5 000 points et un Special s’allume."
+     ],
+     [
+      "Récolter un Special",
+      "Special allumé, vise le trou : 100 000 points et une bille supplémentaire."
+     ],
+     [
+      "Double Special",
+      "Avec les deux Special allumés, le trou donne 500 000 points et deux billes supplémentaires."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Bumpers",
+      "Les couloirs du haut allument trois bumpers : 100 points au lieu de 10. Un quatrième vaut toujours 100."
+     ],
+     [
+      "Cible centrale",
+      "La cible tombante du centre rapporte 1 000 points."
+     ],
+     [
+      "Plots",
+      "Deux cibles relèvent chacune un plot, à gauche ou à droite."
+     ],
+     [
+      "Parties gratuites",
+      "Vise 100 000, 200 000 et 300 000 points. En fin de partie, la loterie peut aussi offrir un crédit."
+     ],
+     [
+      "Tilt",
+      "Secoue avec douceur : un tilt te retire tes billes restantes."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

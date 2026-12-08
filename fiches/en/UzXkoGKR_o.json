@@ -1,0 +1,85 @@
+{
+ "guide": {
+  "id": "running-horse",
+  "vps": [
+   "UzXkoGKR_o"
+  ],
+  "title": "Running Horse",
+  "sub": "Inder · 1976",
+  "source": "Written for Cyber Pinball from the table script (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "shots": {},
+    "intro": "Score as many points as you can and earn credits with the *Special*. Complete the *1 to 5* series and build up the *bonus* before collecting it.",
+    "note": "Start with the 1 to 5 series while raising the bonus."
+   },
+   {
+    "title": "1 to 5 Series and Bonus",
+    "tips": [
+     [
+      "1 to 5 Series",
+      "Light all five markers with their passages and targets. Completing the series gives a Special and lights two more Specials at the bottom of the playfield."
+     ],
+     [
+      "Raising the Bonus",
+      "Aim for the bonus passages and targets, or the bonus bumper. The bonus caps at 10 levels."
+     ],
+     [
+      "Collecting",
+      "Send the ball into the Bonus hole or onto the collect passage. Each level is worth 10,000 points, times the multiplier."
+     ],
+     [
+      "Triple Bonus",
+      "Hit the multiplier target when it is lit: the bonus goes to x3 and the bumpers light up."
+     ],
+     [
+      "After Collecting",
+      "The bonus drops back to 1 level and the multiplier to x1. The bumpers turn off."
+     ]
+    ]
+   },
+   {
+    "title": "Holes and Targets",
+    "tips": [
+     [
+      "Side Holes",
+      "Each is worth 5,000 points and lights a target for 50,000 instead of 5,000."
+     ],
+     [
+      "Center Hole",
+      "It is worth 50,000 points. When its Special is lit, it gives a credit instead."
+     ],
+     [
+      "Bumpers",
+      "Two bumpers are worth 1,000 points, and 10,000 once they are lit."
+     ],
+     [
+      "Passage to 50,000",
+      "The 1,000-point series marker also raises another passage from 5,000 to 50,000."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "x3 First",
+      "Look for the triple bonus before collecting: 10 levels are then worth 300,000 points."
+     ],
+     [
+      "Score Milestones",
+      "Reach 570,000, then 690,000 points: each milestone gives a credit."
+     ],
+     [
+      "Balls",
+      "The game is set to 5 balls in this version."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

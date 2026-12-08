@@ -1,0 +1,67 @@
+{
+ "guide": {
+  "id": "joker-poker-em",
+  "vps": [
+   "rr9uEEis-h"
+  ],
+  "title": "Joker Poker (EM)",
+  "sub": "Gottlieb · 1978",
+  "source": "Rédigée pour Cyber Pinball d’après script de la table (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Marque un maximum de points. *Abats les cibles tombantes* et vise les cibles A, B et C quand leur lettre est allumée.",
+    "note": "Commence par les lettres : A, B et C sont allumées à chaque nouvelle bille."
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Cibles A, B, C",
+      "Lettre allumée : 5 000 points, puis elle s’éteint. Lettre éteinte : 500 points. Plusieurs cibles partagent la même lettre."
+     ],
+     [
+      "Cibles tombantes",
+      "Abats-les pour marquer. Certaines valent 1 000 points. Une autre vaut 500 points et allume le premier palier de bonus."
+     ],
+     [
+      "Bonus de fin de bille",
+      "Les paliers allumés paient de 1 000 à 5 000 points chacun. Avec le Double Bonus allumé, chaque palier compte deux fois."
+     ],
+     [
+      "Extra Ball",
+      "La cible vaut 500 points. Si sa lampe est allumée, tu gagnes aussi une bille à rejouer."
+     ],
+     [
+      "Special",
+      "La cible vaut 500 points. Si sa lampe est allumée, elle donne aussi un crédit, hors jeu gratuit."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Bumpers",
+      "En partie à 3 billes, chaque coup vaut 1 000 points. Sinon, 100 points."
+     ],
+     [
+      "Tilt",
+      "Ne secoue pas la table à coups rapprochés. Un Tilt te fait perdre le bonus de la bille."
+     ],
+     [
+      "Replay",
+      "Trois paliers de score donnent chacun un crédit, hors jeu gratuit."
+     ],
+     [
+      "Match",
+      "En fin de partie, si tes deux derniers chiffres sortent au tirage, tu gagnes un crédit, hors jeu gratuit."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

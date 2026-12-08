@@ -1,0 +1,67 @@
+{
+ "guide": {
+  "id": "joker-poker-em",
+  "vps": [
+   "rr9uEEis-h"
+  ],
+  "title": "Joker Poker (EM)",
+  "sub": "Gottlieb · 1978",
+  "source": "Written for Cyber Pinball based on the table script (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Score as many points as you can. *Knock down the drop targets* and aim for targets A, B and C when their letter is lit.",
+    "note": "Start with the letters: A, B and C are lit at every new ball."
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Targets A, B, C",
+      "Letter lit: 5,000 points, then it goes out. Letter off: 500 points. Several targets share the same letter."
+     ],
+     [
+      "Drop targets",
+      "Knock them down to score. Some are worth 1,000 points. Another is worth 500 points and lights the first bonus level."
+     ],
+     [
+      "End-of-ball bonus",
+      "Each lit bonus level pays 1,000 to 5,000 points. With Double Bonus lit, each level counts twice."
+     ],
+     [
+      "Extra Ball",
+      "The target is worth 500 points. If its lamp is lit, you also win an extra ball."
+     ],
+     [
+      "Special",
+      "The target is worth 500 points. If its lamp is lit, it also gives you a credit (not a free game)."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Bumpers",
+      "In a 3-ball game, each hit is worth 1,000 points. Otherwise, 100 points."
+     ],
+     [
+      "Tilt",
+      "Don't shake the table with rapid nudges. A Tilt costs you the ball's bonus."
+     ],
+     [
+      "Replay",
+      "Three score levels each give you a credit (not a free game)."
+     ],
+     [
+      "Match",
+      "At the end of the game, if your last two digits come up in the draw, you win a credit (not a free game)."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

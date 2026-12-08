@@ -1,0 +1,72 @@
+{
+ "guide": {
+  "id": "three-angels",
+  "vps": [
+   "t2vMdwyv"
+  ],
+  "title": "Three Angels",
+  "sub": "Original · 2018",
+  "source": "Rédigée pour Cyber Pinball d’après script de la table (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {},
+    "intro": "Cette table raconte une histoire d’anges et de démons. *Marque le plus gros score* ou tente d’allumer toutes les lampes. Des multibilles à 2, 3 et 5 billes t’attendent.",
+    "note": "Commence par réussir le skill shot pour capturer des âmes perdues."
+   },
+   {
+    "title": "Mode final",
+    "steps": [
+     "Vise le Wizard Mode, le grand final de la partie.",
+     "Il se déclenche par le Wishmaster. La table rassemble alors les billes.",
+     "Pendant ce mode, reste concentré sur tes billes : les couloirs du bas perdent leurs effets habituels."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Possession",
+      "Un démon libre sur le plateau peut tenter de te posséder, notamment si tu touches la cible SS5."
+     ],
+     [
+      "Délivrance",
+      "Possédé ? Fais passer la bille par les portillons des couloirs intérieurs pour libérer ton âme."
+     ],
+     [
+      "Power of God",
+      "C’est une protection de bille spéciale. Les lampes Shoot Again clignotent d’une façon particulière quand elle est active."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Skill shot",
+      "Au lancement, mets la bille dans le trou désigné parmi les quatre. Évite la cible SS5, qui fait échouer le tir."
+     ],
+     [
+      "Âmes perdues",
+      "Le trou 1 du skill shot capture 1 âme, le 2 en capture 2, le 3 en capture 3. Ton total d’âmes a son propre record."
+     ],
+     [
+      "Bonus",
+      "Le multiplicateur de bonus monte jusqu’à 6."
+     ],
+     [
+      "Replay",
+      "Le score de replay est réglé à 1 000 000 points."
+     ],
+     [
+      "Tilt",
+      "Secoue avec mesure : un tilt te prive du bonus de la bille."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}
