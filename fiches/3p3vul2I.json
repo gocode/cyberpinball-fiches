@@ -1,0 +1,71 @@
+{
+ "guide": {
+  "id": "roller-coaster",
+  "vps": [
+   "3p3vul2I"
+  ],
+  "title": "Roller Coaster",
+  "sub": "Gottlieb · 1971",
+  "source": "Rédigée pour Cyber Pinball d’après script de la table (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {},
+    "intro": "*Marque un maximum de points* en 3 ou 5 billes, selon le réglage. Franchis les paliers de score pour gagner des crédits. Commence par allumer les valeurs à 100 points."
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Passage 2",
+      "Il donne 50 points et allume la cible basse gauche. Elle passe alors de 10 à 100 points."
+     ],
+     [
+      "Passage 3",
+      "Il donne 50 points et allume le deuxième bumper. Il passe alors de 10 à 100 points."
+     ],
+     [
+      "Partie en 3 billes",
+      "Un seul des passages 2 ou 3 suffit pour allumer à la fois la cible basse gauche et le deuxième bumper."
+     ],
+     [
+      "Trous",
+      "Chacun des deux trous te paie la valeur en cours du spinner."
+     ],
+     [
+      "Spinner allumé",
+      "Si sa valeur est 50 quand elle est payée, tu touches 500 points. Les numéros allumés sont alors réinitialisés."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Bumpers 1 et 3",
+      "Ils valent 1 point éteints et 10 points allumés."
+     ],
+     [
+      "Cibles basses",
+      "Chacune vaut 100 points quand sa lampe est allumée, sinon 10."
+     ],
+     [
+      "Crédit au score",
+      "Les paliers à atteindre dépendent du réglage de la table. Consulte la carte affichée."
+     ],
+     [
+      "Match",
+      "En fin de partie, un chiffre est tiré au hasard. S'il égale le dernier chiffre de ton score, tu gagnes un crédit."
+     ],
+     [
+      "Tilt",
+      "Secoue avec retenue. Trois secousses rapprochées coupent les flippers et bloquent les points."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

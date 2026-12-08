@@ -1,0 +1,85 @@
+{
+ "guide": {
+  "id": "stardust",
+  "vps": [
+   "IyGpzUVN"
+  ],
+  "title": "Stardust",
+  "sub": "Williams · 1971",
+  "source": "Written for Cyber Pinball from the table script (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "shots": {},
+    "intro": "Score as many points as you can. *Build your bonus*, then go collect it in one of the two holes. At 42,000, 63,000 and 87,000 points, you earn a credit.",
+    "note": "Start with the targets that advance the arrow and the bonus."
+   },
+   {
+    "title": "The Arrow and the Holes",
+    "tips": [
+     [
+      "Load",
+      "Two of the targets give 100 points, add one bonus step and advance the arrow. The bonus caps at 10."
+     ],
+     [
+      "Holes",
+      "The arrow's position decides what a hole gives: bonus, door or Extra Ball."
+     ],
+     [
+      "Bonus",
+      "Each step is worth 1,000 points. Depending on the arrow, it pays out single, double or triple, then resets to 1."
+     ],
+     [
+      "Doors",
+      "The arrow can also open the right door or the bottom door, and light the matching passage."
+     ],
+     [
+      "Extra Ball",
+      "On its positions, the arrow gives an extra ball only if the light is on."
+     ]
+    ]
+   },
+   {
+    "title": "Bumpers and Passages",
+    "tips": [
+     [
+      "Bumpers",
+      "Two other targets are worth 100 points each and light a pair of bumpers. One of these lit bumpers goes from 10 to 100 points."
+     ],
+     [
+      "Lit Passages",
+      "Some passages are worth 1,000 points, or 5,000 when lit. The passage then turns off its light and its door closes."
+     ],
+     [
+      "Post",
+      "The bonus targets lower a post. Two contacts at 10 points raise it back up."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Collect",
+      "Go to the hole before you lose the ball: the bonus is not counted when it drains."
+     ],
+     [
+      "Only One",
+      "Only one Extra Ball per ball. The next one is replaced by 5,000 points."
+     ],
+     [
+      "Tilt",
+      "Nudge with care. On tilt, the table shuts off and the bonus can no longer go up."
+     ],
+     [
+      "Match",
+      "At the end of a game, a match on the last two digits of the score can award a credit."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

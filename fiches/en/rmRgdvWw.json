@@ -1,0 +1,85 @@
+{
+ "guide": {
+  "id": "luck-smile",
+  "vps": [
+   "rmRgdvWw"
+  ],
+  "title": "Luck Smile",
+  "sub": "Inder · 1976",
+  "source": "Written for Cyber Pinball based on the table script (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "shots": {},
+    "intro": "Score as many points as you can in 3 balls. *Visit all three holes* to light the rewards, then go collect them. Also raise the bonus and cash it in.",
+    "note": "Start with the left hole: it gives the triple bonus."
+   },
+   {
+    "title": "The Three Holes",
+    "tips": [
+     [
+      "Left hole",
+      "Triple bonus. Each hole also scores 500 points."
+     ],
+     [
+      "Left + center",
+      "A post goes up."
+     ],
+     [
+      "Left + right",
+      "The Extra Ball lights up after two passes. Go through them."
+     ],
+     [
+      "Center + right",
+      "Two targets go from 5,000 to 50,000 points."
+     ],
+     [
+      "All three holes",
+      "The Special lights up on two targets. Hit them to win a credit."
+     ]
+    ]
+   },
+   {
+    "title": "Bonus and Bumpers",
+    "tips": [
+     [
+      "Raising the bonus",
+      "Some passes and buttons raise it, up to 10 levels."
+     ],
+     [
+      "Cashing in",
+      "Send the ball into the bonus hole. Each level is worth 10,000, or 30,000 with triple bonus."
+     ],
+     [
+      "Lighting the bumpers",
+      "Some passes light them. They then score 10,000 instead of 1,000."
+     ],
+     [
+      "To avoid",
+      "Two 10-point targets turn the bumpers off."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Extra Ball",
+      "Only one per ball. If you repeat it, you score points instead."
+     ],
+     [
+      "Score Levels",
+      "Reach 690,000 then 920,000: each level gives a credit."
+     ],
+     [
+      "Match",
+      "At the end of the game, the last two digits of your score can earn you a credit."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

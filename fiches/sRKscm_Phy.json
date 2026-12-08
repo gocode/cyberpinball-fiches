@@ -1,0 +1,75 @@
+{
+ "guide": {
+  "id": "pat-hand",
+  "vps": [
+   "sRKscm_Phy"
+  ],
+  "title": "Pat Hand",
+  "sub": "Williams · 1975",
+  "source": "Rédigée pour Cyber Pinball d’après script de la table (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Marque un maximum de points. *Éteins les cartes 10, Valet, Dame, Roi et As* pour faire monter les récompenses.",
+    "note": "Commence par les cinq cartes. Vise aussi les quatre cibles Joker pour l'Extra Ball."
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "1re série de cartes",
+      "Touche les cinq cartes. Elles se rallument. Les passages du haut passent à 1000 et les bumpers à 100."
+     ],
+     [
+      "2e série : Double Bonus",
+      "Refais les cinq cartes. Ton bonus compte double et les cartes se rallument."
+     ],
+     [
+      "3e série : Special",
+      "Refais encore les cinq cartes. Le Special s'allume sur les cibles et sur le passage de gauche."
+     ],
+     [
+      "Prendre le Special",
+      "Touche la cible allumée parmi les cinq, ou prends le passage de gauche. Chaque Special donne un crédit."
+     ],
+     [
+      "Joker",
+      "Touche les quatre cibles Joker : 1000 points chacune. Les quatre allumées donnent l'Extra Ball, si Shoot Again est éteint."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Bonus",
+      "Les cinq contacts de gauche font monter le bonus, jusqu'à 10 crans. Chaque cran vaut 1000 à la perte de la bille."
+     ],
+     [
+      "Bonus au maximum",
+      "À 10 crans, les contacts de gauche s'allument et rapportent 100 points."
+     ],
+     [
+      "Cible allumée",
+      "Parmi les cinq cibles, celle qui est allumée vaut 3000 au lieu de 50."
+     ],
+     [
+      "Passage de droite",
+      "Il rapporte 1000 points. Celui de gauche n'en donne que 10, hors Special."
+     ],
+     [
+      "Crédits au score",
+      "En 5 billes, vise 76000 puis 98000. En 3 billes : 55000, 72000 et 94000."
+     ],
+     [
+      "Match",
+      "En fin de partie, si tes deux derniers chiffres sortent au tirage, tu gagnes un crédit."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

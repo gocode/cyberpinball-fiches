@@ -1,0 +1,75 @@
+{
+ "guide": {
+  "id": "pat-hand",
+  "vps": [
+   "sRKscm_Phy"
+  ],
+  "title": "Pat Hand",
+  "sub": "Williams · 1975",
+  "source": "Written for Cyber Pinball based on the table script (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Score as many points as you can. *Light off the 10, Jack, Queen, King and Ace cards* to raise the rewards.",
+    "note": "Start with the five cards. Also aim for the four Joker targets for the Extra Ball."
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "1st card series",
+      "Hit all five cards. They relight. The top lanes go to 1000 and the bumpers to 100."
+     ],
+     [
+      "2nd series: Double Bonus",
+      "Hit the five cards again. Your bonus counts double and the cards relight."
+     ],
+     [
+      "3rd series: Special",
+      "Hit the five cards once more. Special lights on the targets and on the left lane."
+     ],
+     [
+      "Taking the Special",
+      "Hit the lit target among the five, or take the left lane. Each Special gives one credit."
+     ],
+     [
+      "Joker",
+      "Hit the four Joker targets: 1000 points each. When all four are lit, they give the Extra Ball, if Shoot Again is off."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Bonus",
+      "The five left-side switches raise the bonus, up to 10 notches. Each notch is worth 1000 when the ball drains."
+     ],
+     [
+      "Maximum Bonus",
+      "At 10 notches, the left-side switches light up and give 100 points."
+     ],
+     [
+      "Lit Target",
+      "Among the five targets, the lit one is worth 3000 instead of 50."
+     ],
+     [
+      "Right Lane",
+      "It gives 1000 points. The left lane gives only 10, except during Special."
+     ],
+     [
+      "Credits by Score",
+      "In 5-ball play, aim for 76000 then 98000. In 3-ball play: 55000, 72000 and 94000."
+     ],
+     [
+      "Match",
+      "At the end of the game, if your last two digits come up in the draw, you win a credit."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

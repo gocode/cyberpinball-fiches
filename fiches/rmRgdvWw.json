@@ -1,0 +1,85 @@
+{
+ "guide": {
+  "id": "luck-smile",
+  "vps": [
+   "rmRgdvWw"
+  ],
+  "title": "Luck Smile",
+  "sub": "Inder · 1976",
+  "source": "Rédigée pour Cyber Pinball d’après script de la table (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {},
+    "intro": "Marque un maximum de points en 3 billes. *Visite les trois trous* pour allumer les récompenses, puis va les chercher. Fais aussi monter le bonus et encaisse-le.",
+    "note": "Commence par le trou gauche : il donne le triple bonus."
+   },
+   {
+    "title": "Les trois trous",
+    "tips": [
+     [
+      "Trou gauche",
+      "Triple bonus. Chaque trou rapporte aussi 500 points."
+     ],
+     [
+      "Gauche + centre",
+      "Un plot se lève."
+     ],
+     [
+      "Gauche + droit",
+      "L’Extra Ball s’allume sur deux passages. Va les franchir."
+     ],
+     [
+      "Centre + droit",
+      "Deux cibles passent de 5 000 à 50 000 points."
+     ],
+     [
+      "Les trois trous",
+      "Le Special s’allume sur deux cibles. Touche-les pour gagner un crédit."
+     ]
+    ]
+   },
+   {
+    "title": "Bonus et bumpers",
+    "tips": [
+     [
+      "Monter le bonus",
+      "Certains passages et boutons l’augmentent, jusqu’à 10 crans."
+     ],
+     [
+      "Encaisser",
+      "Envoie la bille dans le trou à bonus. Chaque cran vaut 10 000, ou 30 000 en triple bonus."
+     ],
+     [
+      "Allumer les bumpers",
+      "Certains passages les allument. Ils valent alors 10 000 au lieu de 1 000."
+     ],
+     [
+      "À éviter",
+      "Deux cibles à 10 points éteignent les bumpers."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Extra Ball",
+      "Une seule par bille. Si tu la refais, tu marques des points à la place."
+     ],
+     [
+      "Paliers de score",
+      "Atteins 690 000 puis 920 000 : chaque palier donne un crédit."
+     ],
+     [
+      "Match",
+      "En fin de partie, les deux derniers chiffres de ton score peuvent te valoir un crédit."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

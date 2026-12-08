@@ -1,0 +1,80 @@
+{
+ "guide": {
+  "id": "rancho",
+  "vps": [
+   "T6wvXEr2Ys"
+  ],
+  "title": "Rancho",
+  "sub": "Williams · 1976",
+  "source": "Rédigée pour Cyber Pinball d’après script de la table (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {},
+    "intro": "Abats les cibles pour épeler *R-A-N* puis *C-H-O*. Monte aussi ton *bonus* : il est compté quand tu perds la bille.",
+    "note": "Commence par les trois cibles tombantes : R-A-N ouvre le Double Bonus."
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "R-A-N",
+      "Abats les trois cibles. Tu obtiens le Double Bonus et le spinner gauche passe de 100 à 1 000 points. Les cibles se relèvent."
+     ],
+     [
+      "C-H-O",
+      "Après R-A-N, abats-les encore. L’Extra Ball s’allume au trou du milieu gauche et le Special au passage gauche."
+     ],
+     [
+      "Bonus",
+      "Chaque cran vaut 10 000, ou 20 000 en Double Bonus. Tu peux monter jusqu’à 10 crans."
+     ],
+     [
+      "Trou droit",
+      "Il donne 1 000 et un cran de bonus. Les lampes verte et jaune de droite ajoutent chacune 1 000 et un cran."
+     ],
+     [
+      "Trous gauches",
+      "En haut : 3 000 ou 5 000 selon le réglage, dix fois plus si le vert est allumé. Au milieu : 3 000, ou 30 000 si le jaune est allumé."
+     ],
+     [
+      "Passage central",
+      "Il allume les lampes vertes ou jaunes selon la couleur active en haut. Il vaut 1 000, ou 10 000 quand sa lampe 10 000 est allumée."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "10 000 au centre",
+      "Monte le bonus à 100 000 avec les lampes verte et jaune de droite allumées."
+     ],
+     [
+      "Passages",
+      "Gauche et droit du trio : 1 000, plus un cran de bonus si leur lampe est allumée."
+     ],
+     [
+      "Special",
+      "Un passage Special allumé donne un crédit. Éteint, il vaut 10 000 et un cran de bonus."
+     ],
+     [
+      "Extra Ball",
+      "Une seule peut être gagnée par bille."
+     ],
+     [
+      "Paliers de score",
+      "À 5 billes : un crédit à 570 000 et 780 000. À 3 billes : à 390 000, 600 000 et 740 000."
+     ],
+     [
+      "Bumpers",
+      "Ils valent 100 points à 5 billes et 1 000 à 3 billes."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

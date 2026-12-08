@@ -1,0 +1,71 @@
+{
+ "guide": {
+  "id": "roller-coaster",
+  "vps": [
+   "3p3vul2I"
+  ],
+  "title": "Roller Coaster",
+  "sub": "Gottlieb · 1971",
+  "source": "Written for Cyber Pinball from the table script (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "shots": {},
+    "intro": "*Score as many points as you can* in 3 or 5 balls, depending on the setting. Reach the score milestones to earn credits. Start by lighting the 100-point values."
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Pass 2",
+      "It gives 50 points and lights the lower-left target. That target then changes from 10 to 100 points."
+     ],
+     [
+      "Pass 3",
+      "It gives 50 points and lights the second bumper. That bumper then changes from 10 to 100 points."
+     ],
+     [
+      "3-Ball Game",
+      "Only one of Pass 2 or Pass 3 is needed to light the lower-left target and the second bumper at the same time."
+     ],
+     [
+      "Holes",
+      "Each of the two holes pays you the current value of the spinner."
+     ],
+     [
+      "Lit Spinner",
+      "If its value is 50 when it is paid out, you score 500 points. The lit numbers are then reset."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Bumpers 1 and 3",
+      "They are worth 1 point when off and 10 points when lit."
+     ],
+     [
+      "Lower Targets",
+      "Each is worth 100 points when its lamp is lit, otherwise 10."
+     ],
+     [
+      "Score Credits",
+      "The milestones to reach depend on the table setting. Check the card displayed."
+     ],
+     [
+      "Match",
+      "At the end of the game, a number is drawn at random. If it matches the last digit of your score, you win a credit."
+     ],
+     [
+      "Tilt",
+      "Nudge with restraint. Three close nudges disable the flippers and block scoring."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

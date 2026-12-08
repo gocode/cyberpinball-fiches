@@ -1,0 +1,85 @@
+{
+ "guide": {
+  "id": "stardust",
+  "vps": [
+   "IyGpzUVN"
+  ],
+  "title": "Stardust",
+  "sub": "Williams · 1971",
+  "source": "Rédigée pour Cyber Pinball d’après script de la table (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {},
+    "intro": "Marque le plus de points possible. *Monte ton bonus*, puis va l’encaisser dans un des deux trous. À 42 000, 63 000 et 87 000 points, tu gagnes un crédit.",
+    "note": "Commence par les cibles qui font avancer la flèche et le bonus."
+   },
+   {
+    "title": "La flèche et les trous",
+    "tips": [
+     [
+      "Charger",
+      "Deux des cibles donnent 100 points, ajoutent un cran de bonus et font avancer la flèche. Le bonus plafonne à 10."
+     ],
+     [
+      "Trous",
+      "La position de la flèche décide de ce que donne un trou : bonus, porte ou Extra Ball."
+     ],
+     [
+      "Bonus",
+      "Chaque cran vaut 1 000 points. Selon la flèche, il est payé simple, double ou triple, puis revient à 1."
+     ],
+     [
+      "Portes",
+      "La flèche peut aussi ouvrir la porte droite ou celle du bas, et allumer le passage associé."
+     ],
+     [
+      "Extra Ball",
+      "Sur ses positions, la flèche donne une bille en plus seulement si le voyant est allumé."
+     ]
+    ]
+   },
+   {
+    "title": "Bumpers et passages",
+    "tips": [
+     [
+      "Bumpers",
+      "Deux autres cibles valent 100 points et allument chacune une paire de bumpers. Un de ces bumpers allumé passe de 10 à 100 points."
+     ],
+     [
+      "Passages allumés",
+      "Certains passages valent 1 000 points, ou 5 000 quand ils sont allumés. Le passage éteint alors son voyant et sa porte se referme."
+     ],
+     [
+      "Plot",
+      "Les cibles de bonus lèvent un plot. Deux contacts à 10 points le font redescendre."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Encaisse",
+      "Va au trou avant de perdre la bille : le bonus n’est pas compté quand elle tombe."
+     ],
+     [
+      "Une seule",
+      "Une seule Extra Ball par bille. La suivante est remplacée par 5 000 points."
+     ],
+     [
+      "Tilt",
+      "Secoue avec mesure. En cas de tilt, la table se coupe et le bonus ne peut plus monter."
+     ],
+     [
+      "Match",
+      "En fin de partie, un tirage sur les deux derniers chiffres du score peut offrir un crédit."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

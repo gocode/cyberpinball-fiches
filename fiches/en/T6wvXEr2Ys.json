@@ -1,0 +1,80 @@
+{
+ "guide": {
+  "id": "rancho",
+  "vps": [
+   "T6wvXEr2Ys"
+  ],
+  "title": "Rancho",
+  "sub": "Williams · 1976",
+  "source": "Written for Cyber Pinball from the table script (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "shots": {},
+    "intro": "Hit the targets to spell *R-A-N*, then *C-H-O*. Also build your *bonus*: it is counted when you lose the ball.",
+    "note": "Start with the three drop targets: R-A-N opens the Double Bonus."
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "R-A-N",
+      "Hit all three targets. You get the Double Bonus and the left spinner goes from 100 to 1,000 points. The targets rise back up."
+     ],
+     [
+      "C-H-O",
+      "After R-A-N, hit them again. The Extra Ball lights at the middle left hole and the Special at the left lane."
+     ],
+     [
+      "Bonus",
+      "Each step is worth 10,000, or 20,000 with Double Bonus. You can go up to 10 steps."
+     ],
+     [
+      "Right Hole",
+      "It gives 1,000 and one bonus step. The green and yellow lamps on the right each add 1,000 and one step."
+     ],
+     [
+      "Left Holes",
+      "Top: 3,000 or 5,000 depending on the setting, ten times more if green is lit. Middle: 3,000, or 30,000 if yellow is lit."
+     ],
+     [
+      "Center Lane",
+      "It lights the green or yellow lamps depending on the active color at the top. It is worth 1,000, or 10,000 when its 10,000 lamp is lit."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "10,000 at Center",
+      "Raise the bonus to 100,000 with the green and yellow lamps on the right lit."
+     ],
+     [
+      "Lanes",
+      "Left and right of the trio: 1,000, plus one bonus step if their lamp is lit."
+     ],
+     [
+      "Special",
+      "A lit Special lane gives a credit. Unlit, it is worth 10,000 and one bonus step."
+     ],
+     [
+      "Extra Ball",
+      "Only one can be won per ball."
+     ],
+     [
+      "Score Levels",
+      "With 5 balls: a credit at 570,000 and 780,000. With 3 balls: at 390,000, 600,000 and 740,000."
+     ],
+     [
+      "Bumpers",
+      "They are worth 100 points with 5 balls and 1,000 with 3 balls."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}
