@@ -1,0 +1,100 @@
+{
+ "guide": {
+  "id": "the-beatles",
+  "vps": [
+   "8p6whnul"
+  ],
+  "title": "The Beatles",
+  "sub": "Stern · 2018",
+  "source": "Rédigée pour Cyber Pinball d’après la feuille libre de Pinball Rule Sheets (CC0).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Fais monter les *cinq modes* de niveau. Ils ouvrent deux multiballs finaux, à lancer à l’*aimant du haut*.",
+    "note": "En début de bille, choisis ton mode avec les flippers."
+   },
+   {
+    "title": "Multiball All My Loving",
+    "steps": [
+     "Ce multiball à 2 billes entre dans la rotation à la bille 3, ou après les quatre autres modes.",
+     "Touche un maximum de contacts : le Jackpot part de 250k et grimpe.",
+     "Encaisse le Jackpot à l’aimant du haut.",
+     "Profite des points doublés, sans limite de temps.",
+     "Va chercher le Mystery : il ajoute une bille."
+    ]
+   },
+   {
+    "title": "Modes finaux",
+    "steps": [
+     "Hard Day’s Night : atteins le niveau 2 dans les cinq modes (3 en mode compétition), puis tire à l’aimant du haut.",
+     "Tu as d’abord 30 secondes à une bille. Chaque banque de cibles tombantes complétée ajoute 50k au Jackpot. Puis 4 billes arrivent.",
+     "Taxman : atteins le niveau 5 partout, puis tire à l’aimant. Joue à 4 billes avec les quatre modes chronométrés actifs.",
+     "Dans Taxman, complète les 4 cibles Beatles pour ajouter une bille.",
+     "Dans les deux, complète F-A-B et F-O-U-R, puis prends le Jackpot à l’aimant du haut.",
+     "Complète F-A-B, F-O-U-R et 1964 : le Super Jackpot s’allume derrière les cibles F-A-B."
+    ]
+   },
+   {
+    "title": "Les modes",
+    "tips": [
+     [
+      "Lancer le suivant",
+      "Après un mode, complète F-A-B et F-O-U-R, puis tire à l’aimant du haut. Les bumpers changent le mode proposé."
+     ],
+     [
+      "Drive My Car",
+      "60 s. Enchaîne les boucles autour de l’aimant du haut. Chaque boucle monte d’un niveau."
+     ],
+     [
+      "I Should Have Known Better",
+      "60 s. Abats les cibles tombantes. Chaque banque complétée monte d’un niveau."
+     ],
+     [
+      "Ticket to Ride",
+      "60 s. Fais tourner les spinners. 30 tours cumulés donnent un niveau."
+     ],
+     [
+      "It Won’t Be Long",
+      "60 s. Frappe les bumpers : 10 coups par niveau. Les orbites y envoient la bille."
+     ],
+     [
+      "Super Jackpot",
+      "Termine un mode, puis vise la cible derrière F-A-B avant de perdre la bille. Il vaut tout le mode, et grossit si tu cumules plusieurs modes."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Skill shot",
+      "Lance dans le trou sous l’aimant du haut et touche le bumper supérieur : 100k."
+     ],
+     [
+      "Extra Ball",
+      "Complète les trois banques sur une même bille. Prends-la au couloir intérieur allumé ; les slingshots la déplacent."
+     ],
+     [
+      "Mystery",
+      "Touche les deux cibles Light Mystery, en haut à gauche et à droite. Puis vise la cible sous F-A-B."
+     ],
+     [
+      "BEATLEMANIA",
+      "La boucle haute et l’orbite droite donnent une lettre. Mot complet : va chercher ton prix à l’aimant du haut."
+     ],
+     [
+      "Bonus X",
+      "Complète la banque dont le X est allumé : +1x, jusqu’à 7x, conservé entre les billes. À 7x, le Special s’allume."
+     ],
+     [
+      "Spinner droit",
+      "Chaque cible Beatles complétée allume une étoile et augmente sa valeur jusqu’à la fin de la bille."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

@@ -1,0 +1,100 @@
+{
+ "guide": {
+  "id": "the-beatles",
+  "vps": [
+   "8p6whnul"
+  ],
+  "title": "The Beatles",
+  "sub": "Stern · 2018",
+  "source": "Written for Cyber Pinball based on the free sheet from Pinball Rule Sheets (CC0).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The goal",
+    "all": true,
+    "intro": "Level up the *five modes*. They unlock two final multiballs, to be started with the *top magnet*.",
+    "note": "At the start of each ball, choose your mode with the flippers."
+   },
+   {
+    "title": "Multiball All My Loving",
+    "steps": [
+     "This 2-ball multiball enters the rotation on ball 3, or after the other four modes.",
+     "Hit as many targets as you can: the Jackpot starts at 250k and goes up.",
+     "Collect the Jackpot at the top magnet.",
+     "Enjoy doubled points, with no time limit.",
+     "Go for the Mystery: it adds a ball."
+    ]
+   },
+   {
+    "title": "Final modes",
+    "steps": [
+     "Hard Day's Night: reach level 2 in all five modes (level 3 in competition mode), then shoot the top magnet.",
+     "You first get 30 seconds with one ball. Each completed drop target bank adds 50k to the Jackpot. Then 4 balls arrive.",
+     "Taxman: reach level 5 everywhere, then shoot the magnet. Play with 4 balls while the four timed modes are active.",
+     "In Taxman, complete the 4 Beatles targets to add a ball.",
+     "In both, complete F-A-B and F-O-U-R, then collect the Jackpot at the top magnet.",
+     "Complete F-A-B, F-O-U-R and 1964: the Super Jackpot lights up behind the F-A-B targets."
+    ]
+   },
+   {
+    "title": "The modes",
+    "tips": [
+     [
+      "Start the next mode",
+      "After a mode, complete F-A-B and F-O-U-R, then shoot the top magnet. Bumpers change the proposed mode."
+     ],
+     [
+      "Drive My Car",
+      "60 s. Chain loops around the top magnet. Each loop raises one level."
+     ],
+     [
+      "I Should Have Known Better",
+      "60 s. Knock down the drop targets. Each completed bank raises one level."
+     ],
+     [
+      "Ticket to Ride",
+      "60 s. Spin the spinners. 30 cumulative spins earn one level."
+     ],
+     [
+      "It Won't Be Long",
+      "60 s. Hit the bumpers: 10 hits per level. The orbits send the ball there."
+     ],
+     [
+      "Super Jackpot",
+      "Finish a mode, then aim for the target behind F-A-B before you lose the ball. It is worth the whole mode and grows if you stack several modes."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Skill shot",
+      "Shoot into the hole under the top magnet and hit the upper bumper: 100k."
+     ],
+     [
+      "Extra Ball",
+      "Complete the three banks on the same ball. Take it through the lit inner lane; the slingshots move it."
+     ],
+     [
+      "Mystery",
+      "Hit both Light Mystery targets, top left and right. Then aim for the target under F-A-B."
+     ],
+     [
+      "BEATLEMANIA",
+      "The top loop and right orbit give one letter. Spell the full word, then claim your prize at the top magnet."
+     ],
+     [
+      "Bonus X",
+      "Complete the bank whose X is lit: +1x, up to 7x, kept between balls. At 7x, the Special lights up."
+     ],
+     [
+      "Right spinner",
+      "Each completed Beatles target lights a star and raises its value until the end of the ball."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

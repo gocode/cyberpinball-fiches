@@ -1,0 +1,83 @@
+{
+ "guide": {
+  "id": "shaq-attaq",
+  "vps": [
+   "JM17KM6F"
+  ],
+  "title": "Shaq Attaq",
+  "sub": "Gottlieb · 1995",
+  "source": "Written for Cyber Pinball from the free Pinball Rule Sheets sheet (CC0).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Set up the table: qualify the four modes and Multiball, then *start them all together*. Play all four modes to light the Finals.",
+    "note": "During your first two balls, qualify without starting. If everything is ready before the third, shoot the ramp. On the last ball, start what is waiting."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Qualify Multiball and the four modes before starting anything.",
+     "Shoot the ramp to start the waiting modes.",
+     "In regular multiball, relock all balls in play in the ramp: you take the Jackpot and light the Super Jackpot.",
+     "Aim for the Vari Target to win Game Balls.",
+     "When the mode timer drops, shoot the spinner (HORSE) to restart it and keep your modes active.",
+     "As soon as a ball reaches the upper flippers, go for the Drop Target."
+    ]
+   },
+   {
+    "title": "Final Mode",
+    "steps": [
+     "Play the four main modes to light the Finals.",
+     "Before starting them, collect at least 5 Game Balls.",
+     "At first, decline the risk to play 100M.",
+     "Or accept the risk: spend 5 Game Balls to play 300M, or 10 to play 500M."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Slammin Jammin",
+      "Spell SHAQUILLE, then go into the Tip Off hole. Three-ball multiball: each hit is worth 5M (3M on Hard setting, 10M on Easy)."
+     ],
+     [
+      "Alley Oop",
+      "Plunge a ball for Alley Oop when you want to save the mode start for later. Each Alley Oop shot gives 1 Game Ball."
+     ],
+     [
+      "HORSE",
+      "Its main use: restart the timer to extend the other modes."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Game Balls",
+      "Complete 1-2-3-4-5 to earn them. Decline the exchange unless you have exactly 14: that total enables Double Your Score."
+     ],
+     [
+      "Hidden Bonuses",
+      "At end of game, 1 to 5 secrets found are worth 10M, 30M, 100M, 300M or 1B."
+     ],
+     [
+      "Secrets 1 and 2",
+      "Take 5000 twice at the Tip Off (three times on Hard). Get 1 Rebound with the Drop Targets after 5X."
+     ],
+     [
+      "Secrets 3 to 5",
+      "Start the four modes and Multiball together. Relock all balls in the ramp during multiball. Put a ball in the hole during Drop Target MVP."
+     ],
+     [
+      "Tournament Mode",
+      "No more randomness. At the first Tip Off of each ball: 5000 on the left or 5 Basket Points on the right."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

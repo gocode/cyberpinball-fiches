@@ -1,0 +1,102 @@
+{
+ "guide": {
+  "id": "airborne",
+  "vps": [
+   "gNyJvD-k"
+  ],
+  "title": "Airborne",
+  "sub": "Capcom · 1996",
+  "source": "Rédigée pour Cyber Pinball d’après la feuille libre de Pinball Rule Sheets (CC0).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {},
+    "intro": "Pilote ton jet dans six meetings aériens : USA, France, Germany, Britain, Italy, Spain. *Réussis les figures demandées* avant la fin du chrono, monte de Sergeant à Ace, puis vise *World Frenzy*.",
+    "note": "Commence par les USA : envoie la bille autour de la tour par la rampe de la tour, puis abats les cibles AIR."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Dogfight Mayhem (2 billes) : bloque 2 billes dans le siège du pilote, tout en haut, grâce à l'Injector.",
+     "Là, tire les deux rampes centrales en cul-de-sac : Jackpot à 1,5 million. Après 3 tirs sur une rampe, son pilote est abattu et elle vaut 4 millions. Fin dès qu'une bille se perd.",
+     "Air Frenzy (3 billes) : bloque 3 billes dans les locks de la table.",
+     "Allume les locks : cibles SHOW pour la coupelle gauche, 2 cibles jaunes gauches pour l'outlane gauche, cibles AIR pour le lock arrière.",
+     "Jackpots dans l'ordre : orbite de la tour (4 M), rampe centrale droite (5 M), rampe centrale gauche (6 M), rampe droite (Super, 10 M).",
+     "Garde tes 3 billes : les Jackpots d'Air Frenzy sont alors doublés."
+    ]
+   },
+   {
+    "title": "World Frenzy",
+    "steps": [
+     "Avance dans les meetings jusqu'à Spain. Là, les figures se font dans l'ordre que tu veux.",
+     "Termine les figures de Spain, puis envoie une bille dans n'importe quel lock.",
+     "Encaisse les primes liées à tes rangs Ace (un palier toutes les 6 figures) : Extra Ball, Special ou points.",
+     "Joue le multiball à 4 billes : rampe de la tour, Jackpot à 5 millions.",
+     "Rampe droite : 15 millions si la bille fait tout le tour jusqu'au flipper gauche. 10 millions si un tir faible tombe dans une entrée jet.",
+     "Profite du long ball saver au départ. Le mode s'arrête quand il ne reste qu'une bille."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Night Flying",
+      "Abats les cibles AIR, puis les cibles SHOW. Pendant 30 secondes, le chrono du meeting s'arrête et tous les tirs valent 500 000."
+     ],
+     [
+      "Améliorations",
+      "Avec l'Injector (boutons de flippers), passe par les 3 entrées jet. Tu gagnes dans l'ordre : Copilot, Jet Refueling, Targeting Capabilities, Engine Upgrade."
+     ],
+     [
+      "Targeting",
+      "Tire le coup allumé avant la fin du temps : 7 millions, puis 1 million de plus à chaque fois. Le délai raccourcit."
+     ],
+     [
+      "Mystery",
+      "Frappe la cible verte, à droite de l'entrée de la rampe de la tour, en jeu à une bille. Épelle AIRBORNE pour un prix au hasard."
+     ],
+     [
+      "Mach Spinner",
+      "Fais tourner le spinner : 200 000, puis 350 000 à Mach 2 et 500 000 à Mach 3. Engine Upgrade triple ces valeurs."
+     ],
+     [
+      "Formation",
+      "Réussis les 5 tirs entre les rampes centrales et leurs 3 cibles, puis frappe la cible du milieu : 7 M, 13 M, 19 M et Extra Ball allumée, puis Special."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Skill shot",
+      "Lance, puis actionne un flipper au bon moment : l'Injector choisit l'entrée. Les côtés valent 1 ou 4 millions, le siège du pilote bloque la bille."
+     ],
+     [
+      "Fly-By",
+      "Enchaîne la rampe de la tour ou la rampe droite hors figure : de 3 à 6 millions."
+     ],
+     [
+      "Coupelle gauche",
+      "Les cibles SHOW font monter son prix : 1,5 M, 2,5 M, puis 5 M et Extra Ball allumée."
+     ],
+     [
+      "Chrono",
+      "Garde Night Flying pour une figure difficile. Le temps restant à la fin d'un meeting rapporte un bonus."
+     ],
+     [
+      "Bonus",
+      "Complète les couloirs JET, au-dessus des bumpers, pour monter le multiplicateur jusqu'à 10x."
+     ],
+     [
+      "Prudence",
+      "Vise Air Frenzy, plus payant. Les cibles de Formation sont risquées : elles sont près du drain central."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

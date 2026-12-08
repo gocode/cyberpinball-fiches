@@ -1,0 +1,83 @@
+{
+ "guide": {
+  "id": "shaq-attaq",
+  "vps": [
+   "JM17KM6F"
+  ],
+  "title": "Shaq Attaq",
+  "sub": "Gottlieb · 1995",
+  "source": "Rédigée pour Cyber Pinball d’après la feuille libre de Pinball Rule Sheets (CC0).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Prépare le terrain : qualifie les quatre modes et le Multiball, puis *lance-les tous ensemble*. Joue les quatre modes pour allumer les Finals.",
+    "note": "Pendant tes deux premières billes, qualifie sans démarrer. Si tout est prêt avant la troisième, tire la rampe. À la dernière bille, lance ce qui attend."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Qualifie le Multiball et les quatre modes avant de démarrer quoi que ce soit.",
+     "Tire la rampe pour lancer les modes en attente.",
+     "En multiball normal, rebloque toutes les billes en jeu dans la rampe : tu prends le Jackpot et allumes le Super Jackpot.",
+     "Vise la Vari Target pour gagner des Game Balls.",
+     "Quand le chrono des modes baisse, tire le spinner (HORSE) pour le relancer et garder tes modes actifs.",
+     "Dès qu’une bille arrive aux flippers du haut, tente la Drop Target."
+    ]
+   },
+   {
+    "title": "Mode final",
+    "steps": [
+     "Joue les quatre modes principaux pour allumer les Finals.",
+     "Avant de les lancer, réunis au moins 5 Game Balls.",
+     "Au départ, refuse le risque pour jouer 100M.",
+     "Ou accepte le risque : dépense 5 Game Balls pour jouer 300M, ou 10 pour jouer 500M."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Slammin Jammin",
+      "Épelle SHAQUILLE puis va dans le trou Tip Off. Multiball à trois billes : chaque contact vaut 5M (3M en réglage Hard, 10M en Easy)."
+     ],
+     [
+      "Alley Oop",
+      "Lance une bille au plunger pour Alley Oop quand tu veux garder le démarrage des modes pour plus tard. Chaque tir Alley Oop donne 1 Game Ball."
+     ],
+     [
+      "HORSE",
+      "Son principal intérêt : relancer le chrono pour prolonger les autres modes."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Game Balls",
+      "Complète 1-2-3-4-5 pour en gagner. Refuse l’échange tant que tu n’en as pas exactement 14 : ce total permet Double Your Score."
+     ],
+     [
+      "Bonus cachés",
+      "En fin de partie, 1 à 5 secrets trouvés rapportent 10M, 30M, 100M, 300M ou 1B."
+     ],
+     [
+      "Secrets 1 et 2",
+      "Prends 5000 deux fois au Tip Off (trois fois en Hard). Obtiens 1 Rebound avec les Drop Targets après 5X."
+     ],
+     [
+      "Secrets 3 à 5",
+      "Lance les quatre modes et le Multiball ensemble. Rebloque toutes les billes dans la rampe en multiball. Mets une bille dans le trou pendant Drop Target MVP."
+     ],
+     [
+      "Mode Tournament",
+      "Plus de hasard. Au premier Tip Off de chaque bille : 5000 à gauche ou 5 Basket Points à droite."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

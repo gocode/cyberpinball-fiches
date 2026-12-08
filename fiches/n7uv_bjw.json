@@ -1,0 +1,100 @@
+{
+ "guide": {
+  "id": "black-knight-sword-of-rage",
+  "vps": [
+   "n7uv_bjw"
+  ],
+  "title": "Black Knight Sword of Rage",
+  "sub": "Stern · 2019",
+  "source": "Rédigée pour Cyber Pinball d’après la feuille libre de Pinball Rule Sheets (CC0).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Gagne les cinq combats contre les monstres, puis *défie le Black Knight à Black Castle*.",
+    "note": "Commence par les trois tirs centraux : fléau, cible centrale, bouclier. Ils allument la rampe. Tire la rampe, puis derrière le bouclier pour lancer un combat."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Triple Knights Challenge : touche la cible « light lock », puis bloque la balle derrière le bouclier. Réussis 3 blocages.",
+     "Phase 1 : tire le couloir du spinner gauche, la rampe et le trou du bouclier. Puis prends le hurry-up à la rampe, d'un tir fort.",
+     "Phase 2 : prends le jackpot sur tous les tirs, puis le Super Jackpot à la rampe. Il vaut 3x et donne une lettre KNIGHT.",
+     "Premium/LE, Catapult Multiball : bloque 3 balles dans la catapulte en haut. Vise les tirs du bas, puis encaisse le Super Jackpot à la catapulte.",
+     "KNIGHT Multiball : complète KNIGHT, puis tire le couloir du spinner gauche. Les points du plateau sont multipliés par les balles en jeu, jusqu'à 3x.",
+     "Au 2e KNIGHT : The King's Ransom, une minute à 3 balles avec sauvegarde illimitée. Vise le fléau, les orbites et les couloirs WAR."
+    ]
+   },
+   {
+    "title": "Black Castle",
+    "steps": [
+     "Gagne les 5 combats, puis lance Black Castle comme un combat. Tu as 200 secondes.",
+     "Touche les trois tirs centraux pour allumer les boucles extérieures.",
+     "Réussis une boucle, puis recommence les tirs centraux. Il te faut 4 boucles. Le fléau et le bouclier deviennent plus violents.",
+     "Achève le Black Knight derrière le bouclier. Le temps restant rapporte un bonus.",
+     "Savoure Rage Multiball à 6 balles : martèle la cible centrale."
+    ]
+   },
+   {
+    "title": "Les combats",
+    "tips": [
+     [
+      "Mud Bog",
+      "Touche un tir allumé pour le verrouiller, puis retouche-le pour couper une tête. Coupe 4 têtes."
+     ],
+     [
+      "Molten Fire",
+      "Les tirs majeurs sont allumés. Enchaîne-les pour abattre le Magma Beast."
+     ],
+     [
+      "Burning Sands",
+      "Trois tirs se déplacent de gauche à droite. Touches-en un pour les figer un instant. Réussis 6 tirs."
+     ],
+     [
+      "Wicked Cavern",
+      "Alterne entre un tir allumé à gauche et un à droite. Réussis 8 tirs."
+     ],
+     [
+      "Deep Freeze",
+      "Tire un bleu pour geler un Lich, puis le rouge pour l'abattre. Élimine 4 Lich."
+     ],
+     [
+      "Sword of Rage",
+      "Charge l'épée, surtout aux cibles tombantes de droite. Prends POWER à la cible centrale en combat : score 2x et combat facilité."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Skill shot",
+      "Pro : lance dans le couloir du haut allumé. Premium/LE : touche la cible « light lock » sous la catapulte."
+     ],
+     [
+      "Magna-Save",
+      "Appuie sur le bouton d'action quand la balle file dans l'outlane droit. Les cibles tombantes le rallument."
+     ],
+     [
+      "Super Modes",
+      "Allume SUPER au spinner droit, lance à la cible centrale. Un Magna-Save réussi encaisse leur total et les arrête."
+     ],
+     [
+      "WAR",
+      "Complète les couloirs du haut : bonus multiplié et hurry-ups au centre. Prends les trois, puis la cible centrale pour une lettre KNIGHT."
+     ],
+     [
+      "RAGE",
+      "Complète les inlanes et outlanes pour allumer Mystery derrière le bouclier. Les flippers déplacent les lettres."
+     ],
+     [
+      "Survie",
+      "Complète les cibles « add time » : elles ajoutent du temps aux combats et allument la sauvegarde à l'outlane gauche."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

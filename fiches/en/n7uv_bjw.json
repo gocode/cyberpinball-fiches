@@ -1,0 +1,100 @@
+{
+ "guide": {
+  "id": "black-knight-sword-of-rage",
+  "vps": [
+   "n7uv_bjw"
+  ],
+  "title": "Black Knight Sword of Rage",
+  "sub": "Stern · 2019",
+  "source": "Written for Cyber Pinball from the free Pinball Rule Sheets sheet (CC0).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Win the five monster battles, then *challenge the Black Knight at Black Castle*.",
+    "note": "Start with the three center shots: flail, center target, shield. They light the ramp. Shoot the ramp, then behind the shield to start a battle."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Triple Knights Challenge: hit the \"light lock\" target, then trap the ball behind the shield. Make 3 locks.",
+     "Phase 1: shoot the left spinner lane, the ramp and the shield hole. Then take the hurry-up at the ramp, with a strong shot.",
+     "Phase 2: take the jackpot on all shots, then the Super Jackpot at the ramp. It is worth 3x and gives a KNIGHT letter.",
+     "Premium/LE, Catapult Multiball: lock 3 balls in the catapult at the top. Aim for the lower shots, then collect the Super Jackpot at the catapult.",
+     "KNIGHT Multiball: complete KNIGHT, then shoot the left spinner lane. Table points are multiplied by the balls in play, up to 3x.",
+     "At the 2nd KNIGHT: The King's Ransom, one minute with 3 balls and unlimited save. Aim for the flail, the orbits and the WAR lanes."
+    ]
+   },
+   {
+    "title": "Black Castle",
+    "steps": [
+     "Win the 5 battles, then start Black Castle as a battle. You have 200 seconds.",
+     "Hit the three center shots to light the outer loops.",
+     "Complete one loop, then redo the center shots. You need 4 loops. The flail and the shield become more violent.",
+     "Finish the Black Knight behind the shield. The remaining time is worth a bonus.",
+     "Enjoy Rage Multiball with 6 balls: hammer the center target."
+    ]
+   },
+   {
+    "title": "The Battles",
+    "tips": [
+     [
+      "Mud Bog",
+      "Hit a lit shot to lock it, then hit it again to cut off a head. Cut 4 heads."
+     ],
+     [
+      "Molten Fire",
+      "The major shots are lit. Chain them to bring down the Magma Beast."
+     ],
+     [
+      "Burning Sands",
+      "Three shots move from left to right. Hit one to freeze it briefly. Make 6 shots."
+     ],
+     [
+      "Wicked Cavern",
+      "Alternate between a lit shot on the left and one on the right. Make 8 shots."
+     ],
+     [
+      "Deep Freeze",
+      "Shoot a blue one to freeze a Lich, then the red one to destroy it. Eliminate 4 Liches."
+     ],
+     [
+      "Sword of Rage",
+      "Charge the sword, especially at the drop targets on the right. Take POWER at the center target during a battle: 2x score and an easier battle."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Skill shot",
+      "Pro: launch into the lit top lane. Premium/LE: hit the \"light lock\" target under the catapult."
+     ],
+     [
+      "Magna-Save",
+      "Press the action button when the ball heads into the right outlane. The drop targets relight it."
+     ],
+     [
+      "Super Modes",
+      "Light SUPER at the right spinner, launch to the center target. A successful Magna-Save collects their total and stops them."
+     ],
+     [
+      "WAR",
+      "Complete the top lanes: bonus multiplied and hurry-ups in the center. Take all three, then the center target for a KNIGHT letter."
+     ],
+     [
+      "RAGE",
+      "Complete the inlanes and outlanes to light Mystery behind the shield. The flippers move the letters."
+     ],
+     [
+      "Survival",
+      "Complete the \"add time\" targets: they add time to battles and light the save at the left outlane."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

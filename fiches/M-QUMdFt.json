@@ -1,0 +1,79 @@
+{
+ "guide": {
+  "id": "aladdin-s-castle",
+  "vps": [
+   "M-QUMdFt"
+  ],
+  "title": "Aladdin's Castle",
+  "sub": "Bally · 1976",
+  "source": "Rédigée pour Cyber Pinball d’après script de la table (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Marque un maximum de points. *Éteins les couloirs du haut* pour allumer tes avantages, puis encaisse *Aladdin’s Alley*.",
+    "note": "Commence par les couloirs du haut encore allumés."
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Couloirs du haut",
+      "Passe dans un couloir allumé pour l’éteindre. Tu marques 300, ton bonus avance et des passages s’allument en haut et en bas."
+     ],
+     [
+      "Aladdin’s Alley",
+      "Éteins la première paire de couloirs (A-B). Les sorties latérales paient alors la valeur Alley au lieu de 1000."
+     ],
+     [
+      "Valeur Alley",
+      "Chaque encaissement la fait monter : 500, 1000, 2000, 3000, 4000, 5000, puis Special. Les accès Aladdin’s Alley la paient aussi."
+     ],
+     [
+      "Special",
+      "Il donne un crédit ou une bille supplémentaire, selon le réglage de la machine. La suite de la progression dépend aussi du réglage."
+     ],
+     [
+      "Double Bonus",
+      "Éteins les couloirs C et D. Ton bonus comptera double."
+     ],
+     [
+      "Extra Ball",
+      "Éteins les quatre couloirs du haut. Tu rejoues avec une bille supplémentaire."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Bonus",
+      "Fais-le monter avec les couloirs du haut, les cibles A et B et le couloir intérieur gauche."
+     ],
+     [
+      "Passages allumés",
+      "Repasse sur les contacts allumés en haut et en bas. Ils font encore avancer le bonus."
+     ],
+     [
+      "Cibles A et B",
+      "Chacune vaut 300 et fait avancer le bonus."
+     ],
+     [
+      "Tilt",
+      "Secoue avec retenue. Trois coups trop rapprochés font tilt, et ton bonus est perdu."
+     ],
+     [
+      "Replay",
+      "Atteins les scores de replay réglés sur la machine pour gagner un crédit ou une bille supplémentaire."
+     ],
+     [
+      "Match",
+      "En fin de partie, si tes deux derniers chiffres sortent au tirage, tu gagnes un crédit."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

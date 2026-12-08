@@ -1,0 +1,79 @@
+{
+ "guide": {
+  "id": "aladdin-s-castle",
+  "vps": [
+   "M-QUMdFt"
+  ],
+  "title": "Aladdin's Castle",
+  "sub": "Bally · 1976",
+  "source": "Written for Cyber Pinball from the table script (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Score as many points as you can. *Turn off the top lanes* to light your bonuses, then cash in *Aladdin’s Alley*.",
+    "note": "Start while the top lanes are still lit."
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Top Lanes",
+      "Pass through a lit lane to turn it off. You score 300, your bonus advances, and rollovers light at the top and bottom."
+     ],
+     [
+      "Aladdin’s Alley",
+      "Turn off the first pair of lanes (A-B). The side exits then pay the Alley value instead of 1000."
+     ],
+     [
+      "Alley Value",
+      "Each cash-in raises it: 500, 1000, 2000, 3000, 4000, 5000, then Special. Aladdin’s Alley shots also pay it."
+     ],
+     [
+      "Special",
+      "It awards a credit or an extra ball, depending on the machine setting. What comes next in the progression also depends on the setting."
+     ],
+     [
+      "Double Bonus",
+      "Turn off lanes C and D. Your bonus will count double."
+     ],
+     [
+      "Extra Ball",
+      "Turn off all four top lanes. You get an extra ball to play."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Bonus",
+      "Build it with the top lanes, targets A and B, and the left inner lane."
+     ],
+     [
+      "Lit Rollovers",
+      "Pass over the lit rollovers at the top and bottom. They still advance the bonus."
+     ],
+     [
+      "Targets A and B",
+      "Each is worth 300 and advances the bonus."
+     ],
+     [
+      "Tilt",
+      "Nudge with care. Three hits too close together cause a tilt, and your bonus is lost."
+     ],
+     [
+      "Replay",
+      "Reach the replay scores set on the machine to win a credit or an extra ball."
+     ],
+     [
+      "Match",
+      "At the end of a game, if your last two digits come up on the match, you win a credit."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

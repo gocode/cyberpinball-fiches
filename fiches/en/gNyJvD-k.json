@@ -1,0 +1,102 @@
+{
+ "guide": {
+  "id": "airborne",
+  "vps": [
+   "gNyJvD-k"
+  ],
+  "title": "Airborne",
+  "sub": "Capcom · 1996",
+  "source": "Written for Cyber Pinball from the free Pinball Rule Sheets sheet (CC0).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "shots": {},
+    "intro": "Fly your jet through six aerial meetings: USA, France, Germany, Britain, Italy, Spain. *Complete the requested maneuvers* before the timer runs out, rise from Sergeant to Ace, then aim for *World Frenzy*.",
+    "note": "Start with the USA: send the ball around the tower via the tower ramp, then knock down the AIR targets."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Dogfight Mayhem (2 balls): lock 2 balls in the pilot's seat, at the very top, using the Injector.",
+     "Then shoot the two center dead-end ramps: Jackpot at 1.5 million. After 3 shots on one ramp, its pilot is shot down and it is worth 4 million. Ends as soon as one ball drains.",
+     "Air Frenzy (3 balls): lock 3 balls in the table's locks.",
+     "Light the locks: SHOW targets for the left saucer, 2 left yellow targets for the left outlane, AIR targets for the rear lock.",
+     "Jackpots in order: tower orbit (4 M), right center ramp (5 M), left center ramp (6 M), right ramp (Super, 10 M).",
+     "Keep your 3 balls: the Air Frenzy Jackpots are then doubled."
+    ]
+   },
+   {
+    "title": "World Frenzy",
+    "steps": [
+     "Advance through the meetings to Spain. There, the maneuvers can be done in any order you like.",
+     "Finish the Spain maneuvers, then send a ball into any lock.",
+     "Collect the rewards tied to your Ace ranks (one level every 6 maneuvers): Extra Ball, Special or points.",
+     "Play the 4-ball multiball: tower ramp, Jackpot at 5 million.",
+     "Right ramp: 15 million if the ball goes all the way around to the left flipper. 10 million if a weak shot drops into a jet entry.",
+     "Use the long ball saver at the start. The mode ends when only one ball remains."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Night Flying",
+      "Knock down the AIR targets, then the SHOW targets. For 30 seconds, the meeting timer stops and every shot is worth 500,000."
+     ],
+     [
+      "Upgrades",
+      "With the Injector (flipper buttons), go through the 3 jet entries. You earn them in order: Copilot, Jet Refueling, Targeting Capabilities, Engine Upgrade."
+     ],
+     [
+      "Targeting",
+      "Shoot the lit shot before time runs out: 7 million, then 1 million more each time. The delay gets shorter."
+     ],
+     [
+      "Mystery",
+      "Hit the green target, to the right of the tower ramp entry, in one-ball play. Spell AIRBORNE for a random prize."
+     ],
+     [
+      "Mach Spinner",
+      "Spin the spinner: 200,000, then 350,000 at Mach 2 and 500,000 at Mach 3. Engine Upgrade triples these values."
+     ],
+     [
+      "Formation",
+      "Complete the 5 shots between the center ramps and their 3 targets, then hit the middle target: 7 M, 13 M, 19 M and Extra Ball lit, then Special."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Skill shot",
+      "Launch, then press a flipper at the right moment: the Injector picks the entry. The sides are worth 1 or 4 million, and the pilot's seat holds the ball."
+     ],
+     [
+      "Fly-By",
+      "Chain the tower ramp or the right ramp outside a maneuver: 3 to 6 million."
+     ],
+     [
+      "Left Saucer",
+      "The SHOW targets raise its value: 1.5 M, 2.5 M, then 5 M and Extra Ball lit."
+     ],
+     [
+      "Timer",
+      "Save Night Flying for a difficult maneuver. The time left at the end of a meeting earns a bonus."
+     ],
+     [
+      "Bonus",
+      "Complete the JET lanes, above the bumpers, to raise the multiplier up to 10x."
+     ],
+     [
+      "Caution",
+      "Aim for Air Frenzy, which pays more. The Formation targets are risky: they sit near the center drain."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}
