@@ -1,0 +1,55 @@
+{
+ "guide": {
+  "id": "aztec",
+  "vps": [
+   "UrLUrItP"
+  ],
+  "title": "Aztec",
+  "sub": "Williams · 1976",
+  "source": "Written for Cyber Pinball from the table script (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Objective",
+    "all": true,
+    "intro": "Score as many points as you can. Light the letters of *AZTEC* and raise your *bonus* to open the Extra Ball and the Special.",
+    "note": "Start with the center button: it advances the bonus."
+   },
+   {
+    "title": "Other modes",
+    "tips": [
+     [
+      "Extra Ball",
+      "Light the letters A, Z and T. The Extra Ball lamp can then light up."
+     ],
+     [
+      "Special",
+      "Raise the bonus to 10. Add the letters A, Z, T, or A, E, C, to light the Special."
+     ],
+     [
+      "Z and T",
+      "Light these two letters to activate two more lamps, one of them on the left side."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Bonus",
+      "At the end of the ball, each bonus step is worth 5000 points. It is worth 10000 if double bonus is lit."
+     ],
+     [
+      "Buttons",
+      "The center one advances the bonus. The left and right ones are worth 100 points."
+     ],
+     [
+      "Tilt",
+      "Nudge gently. Hits that are too close together trigger TILT and turn off the game."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

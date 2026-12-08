@@ -1,0 +1,99 @@
+{
+ "guide": {
+  "id": "sharkey-s-shootout",
+  "vps": [
+   "__fy1P9r"
+  ],
+  "title": "Sharkey's Shootout",
+  "sub": "Stern · 2000",
+  "source": "Written for Cyber Pinball based on the free Pinball Rule Sheets sheet (CC0).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The goal",
+    "all": true,
+    "shots": {},
+    "intro": "Beat your opponents at pool to *grow your winnings*. After 5 wins, challenge the champion, then reach The Web.",
+    "note": "You always start in 8 ball: knock down the 7 drop targets, then shoot into the 8 hole."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Lock 3 balls: use the far-right loop (green lock light) or the inner loop just to its left. The locks are virtual.",
+     "During multiball, aim for the 4 main shots: each Jackpot is worth 5M.",
+     "Make 5 Jackpots, then go through the inner right lane: Super Jackpot, 5 times the Jackpot.",
+     "After that, you need one more Jackpot each time, up to 10. The Jackpot value also goes up after each Super.",
+     "Facing the character at the bottom, you play Stampede Multiball: Jackpots rise to 10M."
+    ]
+   },
+   {
+    "title": "Final mode",
+    "steps": [
+     "Win 5 pool games against your opponents.",
+     "Then beat the champion twice: in 8 ball and in 9 ball.",
+     "The Web starts: a 4-ball multiball.",
+     "Make 5 Jackpot shots to earn one extra ball."
+    ]
+   },
+   {
+    "title": "Other modes",
+    "tips": [
+     [
+      "9 ball",
+      "Knock down the targets in order, then shoot the left orbit. From target 3 or 4, a combo lets you finish sooner: grab it fast."
+     ],
+     [
+      "Trick Shot",
+      "After each win, aim for the 2 lit targets: +1.25M each, 30M maximum. The value is kept. Collect under the 8 or at the right orbit."
+     ],
+     [
+      "Game choice",
+      "During Trick Shot, switch games, usually with the slingshots. Try to finish on 9 ball, much easier."
+     ],
+     [
+      "Black Widow",
+      "Make 25 spinner laps, then shoot the left orbit. From the top flipper, aim for the target that blocks the right lanes: it lights locks. The spinner resets the countdown to 10M."
+     ],
+     [
+      "Bumper Pool",
+      "Started by CUE or the skill shot. Keep the bumpers active. The nearby hole restores time and raises the value. The middle blue target also restores time."
+     ],
+     [
+      "Mystery",
+      "Lit on the ramp with each ball. Relight it by spelling POOL in the bottom lanes."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Skill shot",
+      "Aim for the top center lane: 5M, then 5M more with each new success."
+     ],
+     [
+      "Bonus X",
+      "Complete CUE. The multiplier starts at 5x, then gains 3x each time."
+     ],
+     [
+      "Post saves",
+      "The buttons behind the flipper buttons raise a post at the outlane on the same side. Both together raise the center post."
+     ],
+     [
+      "PAYOFF",
+      "Spell it behind the drop targets for rewards and to relight the post saves. The lane under the ramp usually gives 2 letters."
+     ],
+     [
+      "Airball",
+      "If the right post sends the ball back into the launch lane, you score 5M."
+     ],
+     [
+      "Combos",
+      "Shoot the ramp when it's off: combos light up across several main shots."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

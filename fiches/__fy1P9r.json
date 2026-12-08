@@ -1,0 +1,99 @@
+{
+ "guide": {
+  "id": "sharkey-s-shootout",
+  "vps": [
+   "__fy1P9r"
+  ],
+  "title": "Sharkey's Shootout",
+  "sub": "Stern · 2000",
+  "source": "Rédigée pour Cyber Pinball d’après la feuille libre de Pinball Rule Sheets (CC0).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {},
+    "intro": "Bats tes adversaires au billard pour *faire grossir tes gains*. Après 5 victoires, défie la championne, puis atteins The Web.",
+    "note": "Tu démarres toujours en 8 ball : abats les 7 cibles tombantes, puis tire dans le trou de la 8."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Verrouille 3 billes : boucle tout à droite (voyant « lock » vert) ou boucle intérieure juste à sa gauche. Les verrous sont virtuels.",
+     "Pendant le multiball, vise les 4 tirs principaux : chaque Jackpot vaut 5M.",
+     "Réussis 5 Jackpots, puis passe par le couloir intérieur droit : Super Jackpot, 5 fois le Jackpot.",
+     "Ensuite, il faut un Jackpot de plus à chaque fois, jusqu'à 10. La valeur du Jackpot monte aussi après chaque Super.",
+     "Face au personnage du bas, tu joues Stampede Multiball : les Jackpots passent à 10M."
+    ]
+   },
+   {
+    "title": "Mode final",
+    "steps": [
+     "Gagne 5 parties de billard contre tes adversaires.",
+     "Bats ensuite la championne deux fois : en 8 ball et en 9 ball.",
+     "The Web démarre : un multiball à 4 billes.",
+     "Réussis 5 tirs Jackpot pour gagner une bille de plus."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "9 ball",
+      "Abats les cibles dans l'ordre, puis tire l'orbite gauche. Dès la cible 3 ou 4, un combo permet de finir plus tôt : prends-le vite."
+     ],
+     [
+      "Trick Shot",
+      "Après chaque victoire, vise les 2 cibles allumées : +1,25M chacune, 30M au maximum. La valeur est conservée. Encaisse sous la 8 ou à l'orbite droite."
+     ],
+     [
+      "Choix du jeu",
+      "Pendant Trick Shot, change de jeu, en général avec les slingshots. Essaie de finir sur 9 ball, bien plus facile."
+     ],
+     [
+      "Black Widow",
+      "Fais 25 tours de spinner, puis tire l'orbite gauche. Du flipper du haut, vise la cible qui barre les couloirs droits : ça allume des locks. Le spinner remet le compte à rebours à 10M."
+     ],
+     [
+      "Bumper Pool",
+      "Lancé par CUE ou le skill shot. Garde les bumpers actifs. Le trou voisin relance le temps et monte la valeur. La cible bleue du milieu relance aussi le temps."
+     ],
+     [
+      "Mystery",
+      "Allumé sur la rampe à chaque bille. Rallume-le en épelant POOL dans les couloirs du bas."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Skill shot",
+      "Vise le couloir central du haut : 5M, puis 5M de plus à chaque nouvelle réussite."
+     ],
+     [
+      "Bonus X",
+      "Complète CUE. Le multiplicateur commence à 5x, puis gagne 3x à chaque fois."
+     ],
+     [
+      "Post saves",
+      "Les boutons derrière ceux des flippers lèvent un plot à l'outlane du même côté. Les deux ensemble lèvent le plot central."
+     ],
+     [
+      "PAYOFF",
+      "Épelle-le derrière les cibles tombantes pour des gains et pour rallumer les post saves. Le couloir sous la rampe donne en général 2 lettres."
+     ],
+     [
+      "Airball",
+      "Si le plot droit renvoie la bille dans le couloir de lancement, tu marques 5M."
+     ],
+     [
+      "Combos",
+      "Tire la rampe quand elle est éteinte : des combos s'allument sur plusieurs tirs principaux."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

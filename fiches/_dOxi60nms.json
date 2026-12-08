@@ -1,0 +1,84 @@
+{
+ "guide": {
+  "id": "kiss",
+  "vps": [
+   "_dOxi60nms"
+  ],
+  "title": "KISS",
+  "sub": "Stern · 2015",
+  "source": "Rédigée pour Cyber Pinball d’après script de la table (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "*Marque le plus de points possible.* Vise les Super modes et les Hurry Up : ce sont les gros gains repérés sur cette table.",
+    "note": "Commence par les couloirs de retour : ils lancent les combos KISS et Army."
+   },
+   {
+    "title": "Hurry Up",
+    "tips": [
+     [
+      "KISS Combo",
+      "Passe par l’inlane droite pour lancer le combo."
+     ],
+     [
+      "KISS Hurry Up",
+      "Si les quatre lampes de cibles du combo sont déjà acquises, l’inlane droite lance le Hurry Up. Il démarre à 1 000 000 : file dans l’orbite gauche."
+     ],
+     [
+      "Army Combo",
+      "Passe par l’inlane gauche la plus à droite pour lancer le combo."
+     ],
+     [
+      "Army Hurry Up",
+      "Si les quatre lampes Army sont déjà acquises, ce même couloir lance le Hurry Up. Il démarre à 900 000 : monte la rampe centrale."
+     ]
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Super Ramps",
+      "Enchaîne rampe centrale et rampe droite : 75 000 par rampe, 150 000 en alternant. Le mode s’arrête à la dixième."
+     ],
+     [
+      "Super Bumpers",
+      "Chaque coup de bumper vaut 200 000, jusqu’à 50 coups."
+     ],
+     [
+      "Super Targets",
+      "Les cibles valent 40 000, jusqu’à 100 touches."
+     ],
+     [
+      "Super Spinner",
+      "Chaque tour rapporte 1 000 de plus que le précédent. Le mode se termine après 50 tours."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Bumpers",
+      "Prends l’orbite gauche, puis l’inlane la plus à gauche : un tir s’allume pour améliorer un bumper. Un bumper amélioré rapporte plus."
+     ],
+     [
+      "Bumper Catman",
+      "Quand son tir est allumé, passe par l’orbite droite pour l’améliorer."
+     ],
+     [
+      "Instrument",
+      "Quand la batterie est allumée, prends l’orbite gauche pour la gagner."
+     ],
+     [
+      "Front Row",
+      "Quand cette sauvegarde est acquise, ta prochaine bille perdue t’est rendue."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

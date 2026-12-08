@@ -1,0 +1,55 @@
+{
+ "guide": {
+  "id": "aztec",
+  "vps": [
+   "UrLUrItP"
+  ],
+  "title": "Aztec",
+  "sub": "Williams · 1976",
+  "source": "Rédigée pour Cyber Pinball d’après script de la table (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Marque un maximum de points. Allume les lettres de *AZTEC* et fais monter ton *bonus* pour ouvrir l’Extra Ball et le Special.",
+    "note": "Commence par le bouton central : il fait avancer le bonus."
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Extra Ball",
+      "Allume les lettres A, Z et T. La lampe Extra Ball peut alors s’allumer."
+     ],
+     [
+      "Special",
+      "Monte le bonus à 10. Ajoute les lettres A, Z, T, ou bien A, E, C, pour allumer le Special."
+     ],
+     [
+      "Z et T",
+      "Allume ces deux lettres pour activer deux lampes de plus, dont une sur le côté gauche."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Bonus",
+      "À la fin de la bille, chaque cran de bonus vaut 5000 points. Il en vaut 10000 si le double bonus est allumé."
+     ],
+     [
+      "Boutons",
+      "Le central fait avancer le bonus. Ceux de gauche et de droite rapportent 100 points."
+     ],
+     [
+      "Tilt",
+      "Secoue avec retenue. Des coups trop rapprochés déclenchent le TILT et éteignent le jeu."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

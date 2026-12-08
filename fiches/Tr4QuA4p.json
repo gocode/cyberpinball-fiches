@@ -1,0 +1,89 @@
+{
+ "guide": {
+  "id": "total-nuclear-annihilation",
+  "vps": [
+   "Tr4QuA4p"
+  ],
+  "title": "Total Nuclear Annihilation",
+  "sub": "Spooky Pinball · 2017",
+  "source": "Rédigée pour Cyber Pinball d’après la feuille libre de Pinball Rule Sheets (CC0).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "*Détruis les 9 réacteurs*, l’un après l’autre. Pour chacun : démarre-le, fais-le monter en état critique, puis détruis-le.",
+    "note": "Commence par la grille : touche les trois cibles jaunes pour la remplir de rose. Puis tire dans le scoop principal."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Verrouille deux billes dans le couloir aux trois cibles tombantes. Le lock est allumé au début de chaque bille.",
+     "Touche ensuite la cible de lock : le multiball à 3 billes démarre.",
+     "Abats les cibles tombantes : Jackpot 1x, 2x puis 3x. Le scoop derrière elles vaut le Super Jackpot (5x). Si tu traînes 5 secondes, les cibles remontent.",
+     "Vise ce scoop pour un add-a-ball. Dès le départ, fonce avant que les cibles remontent.",
+     "Profites-en : les points du plateau sont multipliés par le nombre de billes en jeu.",
+     "Après le multiball, lock bleu : fraie-toi un chemin jusqu’au scoop du fond pour le rallumer."
+    ]
+   },
+   {
+    "title": "Les 9 réacteurs",
+    "steps": [
+     "Remplis la grille avec les cibles jaunes, puis démarre le réacteur au scoop principal.",
+     "Monte au-delà de 99 : spinner, contacts et slings de la zone haute. Les côtés à kicker avancent plus vite.",
+     "Entre dans la zone haute par les orbites. Dès le 3e réacteur, une seule est allumée : slings et bumper la font changer.",
+     "Avant de détruire, gonfle la Reactor Value : touche les cibles 1, 2, 3 dans l’ordre, en haut.",
+     "État critique : touche toutes les cibles qui clignotent en blanc (RAD, DESTROY ou bumper) pour encaisser.",
+     "Le 9e réacteur détruit termine la partie. S’il te reste des billes, laisse filer : le Total Nuclear Annihilation Bonus est crédité à nouveau."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Reactor Jackpot",
+      "Réacteur démarré, remplis de nouveau la grille : tu gagnes 25 % de la Reactor Value."
+     ],
+     [
+      "Mystery Award",
+      "Complète les cibles R, A, D, puis tire dans le scoop principal."
+     ],
+     [
+      "Ball save",
+      "Allume trois lettres de S, A, V, E dans les couloirs du bas, puis passe dans la quatrième qui clignote : 10 secondes de protection. Les flippers déplacent les lettres."
+     ],
+     [
+      "Bonus Multiplier",
+      "Complète les rollovers C, O, R, E en haut pour augmenter le multiplicateur de fin de bille."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Hands-Free Skill Shot",
+      "Choisis la lettre CORE avant de lancer, puis ne la déplace plus. Réussi : 100 000, grille complète et un niveau de ball save."
+     ],
+     [
+      "Skill Shot",
+      "Si tu déplaces la lettre après le lancer, la réussite vaut 50 000 et un niveau de ball save."
+     ],
+     [
+      "Secret Skill Shot",
+      "Avec moins de 2 billes verrouillées, lance à fond au-delà des rollovers, puis envoie la bille dans le couloir de lock : 100 000 et lock."
+     ],
+     [
+      "Vol de lock",
+      "En multijoueur, les billes déjà verrouillées comptent pour toi quand ton tour commence."
+     ],
+     [
+      "Gros points",
+      "Détruis un réacteur pendant le multiball pour profiter du multiplicateur de plateau."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

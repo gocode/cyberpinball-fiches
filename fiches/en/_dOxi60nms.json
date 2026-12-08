@@ -1,0 +1,84 @@
+{
+ "guide": {
+  "id": "kiss",
+  "vps": [
+   "_dOxi60nms"
+  ],
+  "title": "KISS",
+  "sub": "Stern · 2015",
+  "source": "Written for Cyber Pinball from the table script (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "*Score as many points as you can.* Aim for the Super modes and the Hurry Ups: these are the big payouts found on this table.",
+    "note": "Start with the return lanes: they launch the KISS and Army combos."
+   },
+   {
+    "title": "Hurry Up",
+    "tips": [
+     [
+      "KISS Combo",
+      "Go through the right inlane to start the combo."
+     ],
+     [
+      "KISS Hurry Up",
+      "If all four combo target lamps are already lit, the right inlane starts the Hurry Up. It starts at 1,000,000: shoot into the left orbit."
+     ],
+     [
+      "Army Combo",
+      "Go through the far-right left inlane to start the combo."
+     ],
+     [
+      "Army Hurry Up",
+      "If all four Army lamps are already lit, this same lane starts the Hurry Up. It starts at 900,000: climb the center ramp."
+     ]
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Super Ramps",
+      "Chain the center ramp and right ramp: 75,000 per ramp, 150,000 when alternating. The mode ends after the tenth."
+     ],
+     [
+      "Super Bumpers",
+      "Each bumper hit is worth 200,000, up to 50 hits."
+     ],
+     [
+      "Super Targets",
+      "Targets are worth 40,000, up to 100 hits."
+     ],
+     [
+      "Super Spinner",
+      "Each turn is worth 1,000 more than the previous one. The mode ends after 50 turns."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Bumpers",
+      "Take the left orbit, then the far-left inlane: a shot lights up to upgrade a bumper. An upgraded bumper pays more."
+     ],
+     [
+      "Bumper Catman",
+      "When its shot is lit, go through the right orbit to upgrade it."
+     ],
+     [
+      "Instrument",
+      "When the drums are lit, take the left orbit to earn them."
+     ],
+     [
+      "Front Row",
+      "When this save is earned, your next lost ball is given back to you."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

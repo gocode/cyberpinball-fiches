@@ -1,0 +1,89 @@
+{
+ "guide": {
+  "id": "total-nuclear-annihilation",
+  "vps": [
+   "Tr4QuA4p"
+  ],
+  "title": "Total Nuclear Annihilation",
+  "sub": "Spooky Pinball · 2017",
+  "source": "Written for Cyber Pinball based on the free Pinball Rule Sheets sheet (CC0).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "*Destroy the 9 reactors*, one after the other. For each one: start it, bring it to critical state, then destroy it.",
+    "note": "Start with the grid: hit the three yellow targets to fill it with pink. Then shoot into the main scoop."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Lock two balls in the lane with the three drop targets. The lock is lit at the start of each ball.",
+     "Then hit the lock target: the 3-ball multiball starts.",
+     "Knock down the drop targets: Jackpot 1x, 2x, then 3x. The scoop behind them is worth the Super Jackpot (5x). If you linger for 5 seconds, the targets come back up.",
+     "Aim for this scoop for an add-a-ball. From the start, go fast before the targets come back up.",
+     "Make the most of it: the table points are multiplied by the number of balls in play.",
+     "After the multiball, blue lock: make your way to the rear scoop to light it again."
+    ]
+   },
+   {
+    "title": "The 9 Reactors",
+    "steps": [
+     "Fill the grid with the yellow targets, then start the reactor at the main scoop.",
+     "Climb past 99: spinner, contacts and slings in the upper zone. The sides to kick advance faster.",
+     "Enter the upper zone through the orbits. From the 3rd reactor on, only one is lit: slings and bumper make it change.",
+     "Before destroying, boost the Reactor Value: hit targets 1, 2, 3 in order, at the top.",
+     "Critical state: hit all the targets flashing white (RAD, DESTROY or bumper) to absorb it.",
+     "Destroying the 9th reactor ends the game. If you have balls left, let them drain: the Total Nuclear Annihilation Bonus is credited again."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Reactor Jackpot",
+      "Reactor started, refill the grid again: you earn 25% of the Reactor Value."
+     ],
+     [
+      "Mystery Award",
+      "Complete the R, A, D targets, then shoot into the main scoop."
+     ],
+     [
+      "Ball save",
+      "Light three of the letters S, A, V, E in the lower lanes, then pass through the fourth one, which flashes: 10 seconds of protection. The flippers move the letters."
+     ],
+     [
+      "Bonus Multiplier",
+      "Complete the C, O, R, E rollovers at the top to raise the end-of-ball multiplier."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Hands-Free Skill Shot",
+      "Choose the CORE letter before launching, then don't move it anymore. Success: 100,000, full grid and one level of ball save."
+     ],
+     [
+      "Skill Shot",
+      "If you move the letter after the launch, the success is worth 50,000 and one level of ball save."
+     ],
+     [
+      "Secret Skill Shot",
+      "With fewer than 2 balls locked, launch full power past the rollovers, then send the ball into the lock lane: 100,000 and a lock."
+     ],
+     [
+      "Lock Steal",
+      "In multiplayer, balls already locked count for you when your turn starts."
+     ],
+     [
+      "Big Points",
+      "Destroy a reactor during multiball to take advantage of the table multiplier."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

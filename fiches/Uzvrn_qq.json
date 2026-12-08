@@ -1,0 +1,100 @@
+{
+ "guide": {
+  "id": "spider-man",
+  "vps": [
+   "Uzvrn_qq"
+  ],
+  "title": "Spider-Man",
+  "sub": "Stern · 2007",
+  "source": "Rédigée pour Cyber Pinball d’après la feuille libre de Pinball Rule Sheets (CC0).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Bats quatre ennemis : Sandman, Doc Ock, Green Goblin et Venom. *Enchaîne les vagues de combats* pour atteindre Battle Royale. Les combats peuvent se jouer en même temps.",
+    "note": "Commence par le trou Doc Ock, à droite : ses combats sont des multiballs. Vague 1 : Extra Ball à l’orbite gauche. Vague 2 : Battle Royale. Vague 3 : Special sur la cible Light Lock."
+   },
+   {
+    "title": "Black Suit Multiball",
+    "steps": [
+     "Frappe la cible blanche Light Lock, entre l’orbite gauche et la rampe latérale, pour allumer les locks.",
+     "Tire trois fois dans une orbite allumée en vert. Le multiball démarre.",
+     "Prends les 12 Jackpots : deux sur chaque tir majeur (orbites, trois rampes, Doc Ock).",
+     "Prends ensuite les Super Jackpots : deux à la rampe gauche (4x), deux à la rampe latérale (8x). Puis les Jackpots reviennent.",
+     "Avant le multiball, joue les bumpers : chaque coup ajoute 500 points au Jackpot."
+    ]
+   },
+   {
+    "title": "Battle Royale",
+    "steps": [
+     "Termine la deuxième vague de combats, puis tire dans une orbite allumée.",
+     "Touche les tirs des quatre ennemis. Chaque tir réussi grossit le Royale Jackpot.",
+     "Pour Venom : rampe gauche ou latérale aux deux premiers tours, ensuite seulement la latérale.",
+     "Encaisse le Royale Jackpot à la rampe droite. Tu passes au tour suivant.",
+     "Aux deux premiers tours, ce Jackpot ajoute aussi une bille.",
+     "Complète les cibles Spider Sense puis passe dans son couloir : une bille de plus et 500 000."
+    ]
+   },
+   {
+    "title": "Combats et modes",
+    "tips": [
+     [
+      "Sandman",
+      "Abats les 3 cibles mobiles, ou touche celle qui clignote fort. Frappe les cibles du fond et Sandman (compte double), puis finis dans le trou."
+     ],
+     [
+      "Doc Ock",
+      "Tire dans son trou pour baisser la figurine. Le combat est un multiball : vise les Jackpots, puis le Super Jackpot au trou."
+     ],
+     [
+      "Green Goblin",
+      "Touche les 5 cibles vertes de gauche, puis l’une d’elles pour lancer le combat. Frappe ensuite les cibles demandées."
+     ],
+     [
+      "Venom",
+      "Tire la rampe latérale pour lancer le combat. Selon le combat, finis à la latérale, parfois aussi à la rampe gauche."
+     ],
+     [
+      "Flèches blanches",
+      "Réussis les 6 tirs fléchés. Le tir suivant passe en 2x jusqu’à la fin de la bille, et les orbites lancent un mode chronométré."
+     ],
+     [
+      "Modes chronométrés",
+      "Tu as 40 secondes. Termine le mode pour monter le tir multiplié à 3x."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Skill Shot",
+      "Lance dans le couloir WEB qui clignote : 250 000, multiplicateur de bonus augmenté et bumpers doublés pour la bille."
+     ],
+     [
+      "Super Skill Shot",
+      "Lance doucement jusqu’au flipper haut droit, puis tire la rampe latérale : 500 000. Attention, la sauvegarde de bille devient très courte."
+     ],
+     [
+      "Spider Sense",
+      "Complète les 3 cibles de droite, puis passe dans le couloir derrière. En multiball, il peut ajouter une bille."
+     ],
+     [
+      "Venom Value",
+      "Fais tourner le spinner de l’orbite gauche pour la faire monter."
+     ],
+     [
+      "Bonus",
+      "Épelle WEB en haut ou HERO dans les couloirs du bas pour augmenter le multiplicateur."
+     ],
+     [
+      "Last Chance",
+      "Quand Battle Royale est prêt, une bille perdue par un couloir extérieur est relancée."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

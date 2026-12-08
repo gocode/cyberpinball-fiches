@@ -1,0 +1,100 @@
+{
+ "guide": {
+  "id": "spider-man",
+  "vps": [
+   "Uzvrn_qq"
+  ],
+  "title": "Spider-Man",
+  "sub": "Stern · 2007",
+  "source": "Written for Cyber Pinball based on the free Pinball Rule Sheets sheet (CC0).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Goal",
+    "all": true,
+    "intro": "Beat four enemies: Sandman, Doc Ock, Green Goblin and Venom. *Chain together the battle waves* to reach Battle Royale. Battles can be played at the same time.",
+    "note": "Start with the Doc Ock hole, on the right: its battles are multiballs. Wave 1: Extra Ball at the left orbit. Wave 2: Battle Royale. Wave 3: Special on the Light Lock target."
+   },
+   {
+    "title": "Black Suit Multiball",
+    "steps": [
+     "Hit the white Light Lock target, between the left orbit and the side ramp, to light the locks.",
+     "Shoot three times into an orbit lit green. The multiball starts.",
+     "Collect the 12 Jackpots: two on each major shot (orbits, three ramps, Doc Ock).",
+     "Then collect the Super Jackpots: two at the left ramp (4x), two at the side ramp (8x). Then the Jackpots come back.",
+     "Before the multiball, play the bumpers: each hit adds 500 points to the Jackpot."
+    ]
+   },
+   {
+    "title": "Battle Royale",
+    "steps": [
+     "Finish the second wave of battles, then shoot into a lit orbit.",
+     "Hit the shots of the four enemies. Each successful shot grows the Royale Jackpot.",
+     "For Venom: left or side ramp on the first two turns, then only the side ramp.",
+     "Collect the Royale Jackpot at the right ramp. You move on to the next turn.",
+     "On the first two turns, this Jackpot also adds a ball.",
+     "Complete the Spider Sense targets, then go through its lane: one extra ball and 500,000."
+    ]
+   },
+   {
+    "title": "Battles and modes",
+    "tips": [
+     [
+      "Sandman",
+      "Knock down the 3 moving targets, or hit the one flashing fast. Hit the back targets and Sandman (counts double), then finish in the hole."
+     ],
+     [
+      "Doc Ock",
+      "Shoot into its hole to lower the figure. The battle is a multiball: aim for the Jackpots, then the Super Jackpot at the hole."
+     ],
+     [
+      "Green Goblin",
+      "Hit the 5 green left targets, then one of them to start the battle. Then hit the requested targets."
+     ],
+     [
+      "Venom",
+      "Shoot the side ramp to start the battle. Depending on the battle, finish at the side ramp, sometimes also at the left ramp."
+     ],
+     [
+      "White Arrows",
+      "Complete the 6 arrow shots. The next shot is 2x until the end of the ball, and the orbits start a timed mode."
+     ],
+     [
+      "Timed Modes",
+      "You have 40 seconds. Finish the mode to raise the multiplied shot to 3x."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Skill Shot",
+      "Launch into the flashing WEB lane: 250,000, bonus multiplier increased and bumpers doubled for the ball."
+     ],
+     [
+      "Super Skill Shot",
+      "Launch gently to the upper right flipper, then shoot the side ramp: 500,000. Careful, the ball save becomes very short."
+     ],
+     [
+      "Spider Sense",
+      "Complete the 3 right targets, then go through the lane behind. In multiball, it can add a ball."
+     ],
+     [
+      "Venom Value",
+      "Spin the spinner of the left orbit to raise it."
+     ],
+     [
+      "Bonus",
+      "Spell WEB at the top or HERO in the bottom lanes to raise the multiplier."
+     ],
+     [
+      "Last Chance",
+      "When Battle Royale is ready, a ball lost through an outer lane is relaunched."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}
