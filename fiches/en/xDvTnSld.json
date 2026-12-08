@@ -1,0 +1,84 @@
+{
+ "guide": {
+  "id": "barracora",
+  "vps": [
+   "xDvTnSld"
+  ],
+  "title": "Barracora",
+  "sub": "Williams · 1981",
+  "source": "Written for Cyber Pinball based on the free sheet from Pinball Rule Sheets (CC0).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The goal",
+    "all": true,
+    "intro": "Raise the bonus, *multiply it*, then collect it. The two drop-target banks raise the multipliers and light the locks.",
+    "note": "Start with the right A-C-O-R-A bank, then lock the ball in the top-left hole."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "2 balls: knock down the left B-A-RR bank in order. Then lock the ball in the bottom-left hole.",
+     "3 balls: finish both banks. Lock the top-left one first, then the bottom-left one.",
+     "Launch the new ball. The multiball starts a few seconds later.",
+     "Don't expect a jackpot or a multiplied score. The locks don't relight during multiball."
+    ]
+   },
+   {
+    "title": "Bonus and targets",
+    "tips": [
+     [
+      "Top lanes",
+      "The right flipper moves lights 1-2-3, the left one 4-5-6. Complete both sets to light bonus collect at the top-left hole."
+     ],
+     [
+      "Drop-target banks",
+      "Each completed bank raises the bonus multiplier and lights the spinner for 1k per spin for a short time."
+     ],
+     [
+      "Super bonus",
+      "Complete both banks to raise it. It stays earned from one ball to the next. The total multiplier caps at 25x."
+     ],
+     [
+      "Target bonus",
+      "In the center, the left target raises the value and the right one the multiplier. Collect by the top-right U-turn."
+     ],
+     [
+      "Double collect",
+      "Value and multiplier on the same notch? They stay after collecting: shoot the U-turn again. At most, it's worth 250k each time."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Backup ball",
+      "A ball locked at the top-left comes back out if you lose the ball in play. You keep your turn: lock it again as soon as possible."
+     ],
+     [
+      "Keep the bank ready",
+      "Leave two targets standing on the right to relight this lock fast. Avoid the center targets then: the ball often bounces back into the banks."
+     ],
+     [
+      "Big collect",
+      "The bonus rises up to 29k. At 25x, a full collect is worth 725k."
+     ],
+     [
+      "Values to earn",
+      "Sets 1-2-3 raise a left hole: 30k, 60k, 90k. Sets 4-5-6 raise the fixed top-right target: 20k, 40k, extra ball."
+     ],
+     [
+      "Tough table",
+      "You can start with the left bank and play the right one in multiball. Watch out if the bottom-left hole sends the ball back to the middle."
+     ],
+     [
+      "Gentle plunge",
+      "At the start of 2-ball multiball, plunge gently and control the ball. Use it to deflect the one coming out of the bottom-left hole."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

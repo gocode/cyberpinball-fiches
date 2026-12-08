@@ -1,0 +1,100 @@
+{
+ "guide": {
+  "id": "ghostbusters-limited-edition",
+  "vps": [
+   "DY3wUlic"
+  ],
+  "title": "Ghostbusters (Limited Edition)",
+  "sub": "Stern · 2016",
+  "source": "Rédigée pour Cyber Pinball d’après la feuille libre de Pinball Rule Sheets (CC0).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Chasse les fantômes et *termine les Scenes*, les modes du jeu. Chaque série complète ouvre un mini-wizard. Les neuf Scenes réussies ouvrent le grand mode final.",
+    "note": "Commence par la cible centrale pour faire descendre Slimer. Touche-le trois fois : les Scenes s’allument au scoop gauche, à la rampe gauche et à la boucle droite."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Storage Facility : allume les locks avec les billes captives de gauche (trois d’un coup), ou à 10, 30 et 50 Ghosts (un seul).",
+     "Bloque trois billes à la rampe gauche pour lancer le multiball.",
+     "Vise les tirs à fantômes pour les Jackpots. Attrape tous les fantômes affichés au centre : trois Super Jackpots s’allument.",
+     "Pour un Add-a-Ball, allume-le aux billes captives puis tire dans le scoop gauche.",
+     "Mass Hysteria, à 100 Ghosts : les flippers sont inversés ! Vise les tirs clignotants.",
+     "Pendant Mass Hysteria, la bille captive droite active ou coupe l’inversion. Bascule, marque un Jackpot, rebascule : les Jackpots montent."
+    ]
+   },
+   {
+    "title": "Mode final",
+    "steps": [
+     "Termine une série de Scenes : scoop gauche (2), rampe gauche (3) ou boucle droite (4). Le mini-wizard « We Came, We Saw… » s’allume.",
+     "Lance-le à la rampe gauche. Tous les tirs donnent des Jackpots. Varie-les pour atteindre le Super Jackpot de 100M.",
+     "Réussis les neuf Scenes, puis tire la rampe gauche : We’re Ready to Believe You!, multiball à 4 billes.",
+     "Attrape 100 Ghosts en 60 secondes. La bille captive rend du temps, mais relève les cibles Scoleri.",
+     "Avec les 100, tu accèdes à Are You a God? : enchaîne les tirs demandés pour décrocher un milliard."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Book Stacks",
+      "Touche la bille captive droite, puis encore dans les 10 secondes : Scoleri Brothers, Terror Dog, Gozer ou mini-mode Librarian."
+     ],
+     [
+      "Scoleri Brothers",
+      "Abats les deux cibles tombantes à moins de 10 secondes d’écart : trois Super Jackpots s’allument."
+     ],
+     [
+      "Tobin’s Spirit Guide",
+      "À 20 Ghosts, va au scoop gauche : tu reçois 3 à 5 récompenses au hasard."
+     ],
+     [
+      "Video mode",
+      "À 40 Ghosts, va au scoop droit. Selon le jeu choisi, devine des cartes ou capture des fantômes sans croiser les rayons."
+     ],
+     [
+      "Loopin’ Supers",
+      "À 60 Ghosts : enchaîne la rampe gauche pendant 21 secondes pour des Super Jackpots."
+     ],
+     [
+      "PKE Frenzy",
+      "À 80 Ghosts : tous les contacts paient. Le Jackpot est à la rampe droite et son multiplicateur baisse avec le temps."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Skill shot",
+      "Tu peux en choisir un sur le plateau ou aux couloirs du haut. Lis l’écran avant de lancer : le prix annoncé peut changer."
+     ],
+     [
+      "Super Jackpot",
+      "Il repart à 5M à chaque bille. Fais tourner le spinner pour le monter, jusqu’à 30M."
+     ],
+     [
+      "Slime",
+      "Frapper Slimer salit des tirs en vert. Nettoie-les tous pour qualifier le Super Jackpot."
+     ],
+     [
+      "Playfield X",
+      "Allume les multiplicateurs aux billes captives de gauche, puis vise les cibles devant la rampe : 2x, 3x, ou 6x si les deux clignotent."
+     ],
+     [
+      "Slot Pops",
+      "Insiste sur les bumpers pour une récompense mystère."
+     ],
+     [
+      "Perte de bille",
+      "Pendant une Scene, elle compte comme terminée, sauf la dernière de chaque série : celle-là doit être réussie."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

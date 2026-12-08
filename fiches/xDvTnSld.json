@@ -1,0 +1,84 @@
+{
+ "guide": {
+  "id": "barracora",
+  "vps": [
+   "xDvTnSld"
+  ],
+  "title": "Barracora",
+  "sub": "Williams · 1981",
+  "source": "Rédigée pour Cyber Pinball d’après la feuille libre de Pinball Rule Sheets (CC0).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Fais monter le bonus, *multiplie-le* puis encaisse-le. Les deux bancs de cibles tombantes montent les multiplicateurs et allument les locks.",
+    "note": "Commence par le banc droit A-C-O-R-A, puis loge la bille dans le trou en haut à gauche."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "2 billes : abats dans l’ordre le banc gauche B-A-RR. Loge ensuite la bille dans le trou en bas à gauche.",
+     "3 billes : termine les deux bancs. Verrouille d’abord en haut à gauche, puis en bas à gauche.",
+     "Lance la nouvelle bille. Le multiball démarre quelques secondes après.",
+     "N’attends ni jackpot ni score multiplié. Les locks ne se rallument pas pendant le multiball."
+    ]
+   },
+   {
+    "title": "Bonus et cibles",
+    "tips": [
+     [
+      "Couloirs du haut",
+      "Le flipper droit déplace les lumières 1-2-3, le gauche les 4-5-6. Termine les deux séries pour allumer l’encaissement du bonus au trou en haut à gauche."
+     ],
+     [
+      "Bancs tombants",
+      "Chaque banc terminé monte le multiplicateur de bonus et allume le spinner à 1k le tour pour un court moment."
+     ],
+     [
+      "Super bonus",
+      "Termine les deux bancs pour le faire monter. Il reste acquis d’une bille à l’autre. Le multiplicateur total plafonne à 25x."
+     ],
+     [
+      "Target bonus",
+      "Au centre, la cible gauche monte la valeur et la droite le multiplicateur. Encaisse par le demi-tour en haut à droite."
+     ],
+     [
+      "Double encaissement",
+      "Valeur et multiplicateur au même cran ? Ils restent après l’encaissement : refais le demi-tour. Au maximum, il vaut 250k à chaque fois."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Bille de secours",
+      "Une bille verrouillée en haut à gauche ressort si tu perds la bille en jeu. Tu continues ton tour : refais ce lock dès que possible."
+     ],
+     [
+      "Garde le banc prêt",
+      "Laisse deux cibles debout à droite pour rallumer vite ce lock. Évite alors les cibles centrales : la bille rebondit souvent dans les bancs."
+     ],
+     [
+      "Gros encaissement",
+      "Le bonus monte jusqu’à 29k. À 25x, un encaissement complet vaut 725k."
+     ],
+     [
+      "Valeurs à gagner",
+      "Les séries 1-2-3 montent un trou gauche : 30k, 60k, 90k. Les 4-5-6 montent la cible fixe en haut à droite : 20k, 40k, extra ball."
+     ],
+     [
+      "Table difficile",
+      "Tu peux commencer par le banc gauche et jouer le droit en multiball. Méfie-toi si le trou en bas à gauche renvoie la bille au milieu."
+     ],
+     [
+      "Lancer doux",
+      "Au départ du multiball à 2 billes, lance doucement et contrôle la bille. Sers-t’en pour dévier celle qui sort du trou en bas à gauche."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

@@ -1,0 +1,63 @@
+{
+ "guide": {
+  "id": "capt-fantastic-and-the-brown-dirt-cowboy",
+  "vps": [
+   "ekFqtEr5"
+  ],
+  "title": "Capt. Fantastic and the Brown Dirt Cowbo",
+  "sub": "Bally · 1976",
+  "source": "Rédigée pour Cyber Pinball d’après script de la table (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Marque un maximum de points. *Abats les 5 cibles tombantes* et fais monter le bonus avant de perdre ta bille.",
+    "note": "Commence par les cibles tombantes : elles ouvrent la voie à l’extra ball et au Special."
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Cibles tombantes",
+      "Chaque cible vaut 500. Abats les 5 pour gagner 3 000. Elles se relèvent ensuite : recommence."
+     ],
+     [
+      "Extra ball",
+      "Une première série complète allume l’extra ball. Passe alors dans le couloir allumé pour la gagner."
+     ],
+     [
+      "Special",
+      "En refaisant des séries, tu vises le Special, une partie gratuite. Selon le réglage, il est donné directement ou se prend dans un couloir allumé."
+     ],
+     [
+      "Double bonus",
+      "Passe dans les deux couloirs qui comptent pour le double bonus. Une fois les deux faits, ton bonus est payé double."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Bonus",
+      "Il est compté quand la bille sort, à 1 000 par cran, avec 15 crans au maximum."
+     ],
+     [
+      "Bumpers",
+      "Un bumper vaut 10 points, ou 100 quand sa valeur est montée."
+     ],
+     [
+      "Replay",
+      "Dépasse 70 000, 99 000 puis 131 000 points : chaque palier offre une partie gratuite."
+     ],
+     [
+      "Tilt",
+      "Secoue avec retenue. En cas de tilt, tu ne marques plus rien et le bonus de la bille est perdu."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

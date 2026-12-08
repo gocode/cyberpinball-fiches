@@ -1,0 +1,100 @@
+{
+ "guide": {
+  "id": "ghostbusters-limited-edition",
+  "vps": [
+   "DY3wUlic"
+  ],
+  "title": "Ghostbusters (Limited Edition)",
+  "sub": "Stern · 2016",
+  "source": "Written for Cyber Pinball based on the free sheet from Pinball Rule Sheets (CC0).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Hunt ghosts and *complete the Scenes*, the game's modes. Each completed set opens a mini-wizard. Completing the nine Scenes opens the grand final mode.",
+    "note": "Start with the center target to drop Slimer. Hit it three times: the Scenes light at the left scoop, the left ramp and the right loop."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Storage Facility: light the locks with the left captive balls (all three at once), or at 10, 30 and 50 Ghosts (one at a time).",
+     "Lock three balls at the left ramp to start multiball.",
+     "Aim for the ghost shots for Jackpots. Catch all the ghosts shown in the center: three Super Jackpots light up.",
+     "For an Add-a-Ball, light it at the captive balls, then shoot the left scoop.",
+     "Mass Hysteria, at 100 Ghosts: the flippers are reversed! Aim for the flashing shots.",
+     "During Mass Hysteria, the right captive ball turns the reversal on or off. Toggle it, score a Jackpot, toggle back: the Jackpots go up."
+    ]
+   },
+   {
+    "title": "Final Mode",
+    "steps": [
+     "Complete a set of Scenes: left scoop (2), left ramp (3) or right loop (4). The mini-wizard \"We Came, We Saw…\" lights up.",
+     "Start it at the left ramp. Every shot gives Jackpots. Vary them to reach the 100M Super Jackpot.",
+     "Complete the nine Scenes, then shoot the left ramp: We’re Ready to Believe You!, 4-ball multiball.",
+     "Catch 100 Ghosts in 60 seconds. The captive ball gives back time, but raises the Scoleri targets.",
+     "With the 100, you unlock Are You a God?: chain the requested shots to score a billion."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Book Stacks",
+      "Hit the right captive ball, then again within 10 seconds: Scoleri Brothers, Terror Dog, Gozer or the Librarian mini-mode."
+     ],
+     [
+      "Scoleri Brothers",
+      "Knock down both drop targets less than 10 seconds apart: three Super Jackpots light up."
+     ],
+     [
+      "Tobin’s Spirit Guide",
+      "At 20 Ghosts, go to the left scoop: you get 3 to 5 random rewards."
+     ],
+     [
+      "Video mode",
+      "At 40 Ghosts, go to the right scoop. Depending on the game chosen, guess cards or capture ghosts without crossing the beams."
+     ],
+     [
+      "Loopin’ Supers",
+      "At 60 Ghosts: chain the left ramp for 21 seconds for Super Jackpots."
+     ],
+     [
+      "PKE Frenzy",
+      "At 80 Ghosts: every contact pays. The Jackpot is at the right ramp and its multiplier drops over time."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Skill shot",
+      "You can pick one on the playfield or at the upper lanes. Read the screen before launching: the announced price may change."
+     ],
+     [
+      "Super Jackpot",
+      "It resets to 5M every ball. Spin the spinner to raise it, up to 30M."
+     ],
+     [
+      "Slime",
+      "Hitting Slimer dirties shots green. Clean them all to qualify the Super Jackpot."
+     ],
+     [
+      "Playfield X",
+      "Light the multipliers at the left captive balls, then aim at the targets in front of the ramp: 2x, 3x, or 6x if both are flashing."
+     ],
+     [
+      "Slot Pops",
+      "Keep hitting the bumpers for a mystery reward."
+     ],
+     [
+      "Ball loss",
+      "During a Scene, it counts as completed, except the last one in each set: that one must be completed."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

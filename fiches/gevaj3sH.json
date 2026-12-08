@@ -1,0 +1,100 @@
+{
+ "guide": {
+  "id": "mustang-limited-edition",
+  "vps": [
+   "gevaj3sH"
+  ],
+  "title": "Mustang (Limited Edition)",
+  "sub": "Stern · 2014",
+  "source": "Rédigée pour Cyber Pinball d’après la feuille libre de Pinball Rule Sheets (CC0).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {},
+    "intro": "Lance les six modes pour préparer *Drift*. Réussis-les tous pour préparer *Silverball Stampede*. En chemin, monte les vitesses et déclenche les multiballs.",
+    "note": "Commence au scoop pour choisir un mode. Abats les cibles tombantes pour passer les vitesses."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Gear Shift : abats toutes les cibles tombantes pour monter d’un rapport. Pour la 5e, touche ensuite une cible fixe derrière elles en 5 s. Pour la 6e, touche les deux, 5 s chacune.",
+     "Gear Shift : le Super Jackpot s’allume via les tombantes ou les mini-jackpots. Un multiball déjà joué sur un rapport ne revient pas.",
+     "Burnout : touche 4 fois la bille captive. Vise les jackpots rampe gauche, bille captive et orbite droite pour allumer le gros jackpot à la bille captive (10 millions).",
+     "Burnout : épelle BURNOUT par la rampe gauche. Elle renvoie alors au flipper gauche : tente le combo à la bille captive (20 millions).",
+     "Mustang : épelle MUSTANG avec les modes ou les Mystery Ford, puis tire au scoop. À 4 billes, vise les flèches jaunes.",
+     "Mustang : après un jackpot, retouche le même tir pour le Double Jackpot. Les autres tirs se rallument ensuite."
+    ]
+   },
+   {
+    "title": "Mode final",
+    "steps": [
+     "Lance les six modes : Drift se prépare au scoop.",
+     "Drift se joue à une bille, avec une longue sauvegarde. Touche les tirs allumés pour gonfler les points de style.",
+     "Encaisse à la rampe gauche. Les tirs éteints se rallument alors.",
+     "Réussis les six modes (voyants fixes) : Silverball Stampede se prépare au scoop."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Cruisin’",
+      "Deux départs. D’abord, touche chaque tir ; de gauche à droite, ça double. Ensuite : N2O, cible extrême gauche, rampe gauche, cible gauche, puis 4 fois le tir jaune mobile."
+     ],
+     [
+      "Road Coarse",
+      "Chronométré. Réussis 4 des 6 tirs allumés (N2O, rampe gauche, captive, orbite droite). Touche 4 fois les deux restants, puis le scoop pour finir 1er."
+     ],
+     [
+      "Police Pursuit",
+      "Alterne les côtés pour le feu jaune. Un tir allumé donne le feu rouge. Puis 2 fois l’orbite droite et 2 fois la rampe gauche."
+     ],
+     [
+      "Stunt Driver",
+      "Dans l’ordre : cible des vitesses, rampe gauche, rampe gauche ou orbite droite, puis orbite droite, captive ou cible droite."
+     ],
+     [
+      "Drag Race",
+      "Touche 5 fois les cibles fixes pour atteindre la 6e et lancer son multiball. Le mode est réussi au retour à une bille."
+     ],
+     [
+      "Rally Race",
+      "Un tir à gauche, deux à droite, puis le raccourci à la rampe gauche (raté : touche la captive). Finis par 2 rampes gauches et le N2O extrême gauche."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Super Skill Shot",
+      "Tiens le flipper gauche avant de lancer, puis bloque la bille. Touche A allumé : +2 vitesses (jusqu’à la 4e). GE ou RS : 1 million. Scoop : 2 millions."
+     ],
+     [
+      "RPM Scoring",
+      "Complète les 3 cibles fixes de droite : chacune vaut alors 2 millions, 4 avec le N2O. Retouche-les pour relancer le chrono."
+     ],
+     [
+      "Burnout relancé",
+      "Les bumpers relancent la séquence. Le combo monte à 40 millions, puis +20 à chaque fois. Tu peux amener un mode dans ce multiball."
+     ],
+     [
+      "Add-a-Ball",
+      "Épelle les couloirs du bas, puis tire au scoop pour ajouter une bille."
+     ],
+     [
+      "Upgrades",
+      "Complète-les tous : le scoop lance Upgrade Scoring. Une deuxième fois : Upgrade Multiball."
+     ],
+     [
+      "Super Jackpot",
+      "En Gear Shift, il vaut la somme des rapports (4e : 10 millions). Le premier en 6e vaut 50 millions. Pense à doubler avec le N2O."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

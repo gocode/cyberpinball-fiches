@@ -1,0 +1,100 @@
+{
+ "guide": {
+  "id": "mustang-limited-edition",
+  "vps": [
+   "gevaj3sH"
+  ],
+  "title": "Mustang (Limited Edition)",
+  "sub": "Stern · 2014",
+  "source": "Written for Cyber Pinball from the free Pinball Rule Sheets sheet (CC0).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "shots": {},
+    "intro": "Start the six modes to prepare *Drift*. Complete them all to prepare *Silverball Stampede*. Along the way, raise the gears and trigger the multiballs.",
+    "note": "Start at the scoop to choose a mode. Knock down the drop targets to shift gears."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Gear Shift: knock down all the drop targets to move up one gear. For 5th, then hit a standup target behind them within 5 s. For 6th, hit both, 5 s each.",
+     "Gear Shift: the Super Jackpot lights up via the drop targets or the mini-jackpots. A multiball already played on a gear won't come back.",
+     "Burnout: hit the captive ball 4 times. Aim for the left ramp, captive ball and right orbit jackpots to light the big jackpot at the captive ball (10 million).",
+     "Burnout: spell BURNOUT via the left ramp. It then returns to the left flipper: go for the captive ball combo (20 million).",
+     "Mustang: spell MUSTANG with the modes or the Mystery Fords, then shoot the scoop. At 4 balls, aim for the yellow arrows.",
+     "Mustang: after a jackpot, hit the same shot again for the Double Jackpot. The other shots then relight."
+    ]
+   },
+   {
+    "title": "Final Mode",
+    "steps": [
+     "Start all six modes: Drift is prepared at the scoop.",
+     "Drift is played on one ball, with a long save. Hit the lit shots to build up style points.",
+     "Cash out at the left ramp. The unlit shots then relight.",
+     "Complete the six modes (steady lights): Silverball Stampede is set up at the scoop."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Cruisin’",
+      "Two starts. First, hit each shot; left to right, it doubles. Then: N2O, far-left target, left ramp, left target, then 4 times the moving yellow shot."
+     ],
+     [
+      "Road Coarse",
+      "Timed. Complete 4 of the 6 lit shots (N2O, left ramp, captive, right orbit). Hit the remaining two 4 times, then the scoop to finish 1st."
+     ],
+     [
+      "Police Pursuit",
+      "Alternate sides for the yellow light. A lit shot gives the red light. Then 2 times the right orbit and 2 times the left ramp."
+     ],
+     [
+      "Stunt Driver",
+      "In order: gear target, left ramp, left ramp or right orbit, then right orbit, captive or right target."
+     ],
+     [
+      "Drag Race",
+      "Hit the standup targets 5 times to reach 6th and launch its multiball. The mode is complete once you're back to one ball."
+     ],
+     [
+      "Rally Race",
+      "One shot left, two right, then the shortcut to the left ramp (if missed, hit the captive). Finish with 2 left ramps and the far-left N2O."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Super Skill Shot",
+      "Hold the left flipper before launching, then hold the ball. Hit the lit A: +2 gears (up to 4th). GE or RS: 1 million. Scoop: 2 million."
+     ],
+     [
+      "RPM Scoring",
+      "Clear the 3 right standup targets: each is then worth 2 million, 4 with the N2O. Hit them again to restart the timer."
+     ],
+     [
+      "Burnout Restart",
+      "The bumpers restart the sequence. The combo rises to 40 million, then +20 each time. You can bring a mode into this multiball."
+     ],
+     [
+      "Add-a-Ball",
+      "Spell the bottom lanes, then shoot the scoop to add a ball."
+     ],
+     [
+      "Upgrades",
+      "Complete them all: the scoop starts Upgrade Scoring. A second time: Upgrade Multiball."
+     ],
+     [
+      "Super Jackpot",
+      "In Gear Shift, it is worth the sum of the gears (4th: 10 million). The first one at 6th is worth 50 million. Remember to double it with the N2O."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

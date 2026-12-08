@@ -1,0 +1,100 @@
+{
+ "guide": {
+  "id": "wheel-of-fortune",
+  "vps": [
+   "_DvTQf1O"
+  ],
+  "title": "Wheel of Fortune",
+  "sub": "Stern · 2007",
+  "source": "Rédigée pour Cyber Pinball d’après la feuille libre de Pinball Rule Sheets (CC0).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Touche les cibles des candidats pour deviner des consonnes, puis résous l’énigme. *Le candidat qui clignote* gagne les points et les lots.",
+    "note": "Commence par les cibles des candidats. Quand le scoop s’allume, vas-y pour acheter une voyelle ou résoudre l’énigme."
+   },
+   {
+    "title": "Wheel of Fortune Multiball",
+    "steps": [
+     "Touche les cibles vertes de MULTIBALL, puis tire dans le scoop pour lancer 3 billes.",
+     "La 1re fois, toute cible donne une lettre. La 2e, touche chaque lettre une fois. La 3e, deux fois.",
+     "Prends 4 jackpots, d’abord sur les tirs de gauche : simple (dès 750k), Double, Triple, puis Super (5x).",
+     "Après le Super, touche un candidat : 6 tirs majeurs s’allument à la moitié du jackpot.",
+     "Réussis ces 6 tirs pour relancer la série de 4 jackpots."
+    ]
+   },
+   {
+    "title": "Trip Multiball",
+    "steps": [
+     "Résous une énigme avec un candidat qui a un Trip dans sa cagnotte, ou résous une Prize Puzzle.",
+     "À 3 billes, vise rampe gauche, scoop, rampe centrale et rampe droite. Jackpot dès 500k.",
+     "Chaque tir réussi s’éteint. Enchaîne les autres : Double, Triple, puis Super Jackpot (5x).",
+     "Fais un combo de deux jackpots pour doubler le suivant.",
+     "Termine la série pour ajouter 100k au jackpot de base."
+    ]
+   },
+   {
+    "title": "Modes Bonus Wheel",
+    "intro": "Épelle BONUS avec les tirs majeurs, puis tire dans le scoop. La rampe centrale *change les valeurs* de la roue.",
+    "tips": [
+     [
+      "Wheel Frenzy",
+      "Chaque contact marque la valeur jaune. Touche le candidat gauche ou droit pour en changer."
+     ],
+     [
+      "Risky Spinning",
+      "Prends les jackpots sur les 5 tirs BONUS. Allume les candidats pour ajouter leur valeur. Évite Bankrupt."
+     ],
+     [
+      "Ramp Rampage",
+      "Enchaîne les 3 rampes : 10x la valeur de leur couleur, et le multiplicateur monte à chaque tir."
+     ],
+     [
+      "Combos",
+      "Tire un des 5 tirs BONUS (3 valeurs, 5x), puis vite un autre pour monter le multiplicateur."
+     ],
+     [
+      "Keep it Spinning",
+      "Touche un maximum de contacts pour que la roue tourne. Chaque tour complet vaut 75k."
+     ],
+     [
+      "Stop the Wheel / Contestant Hurry-Up",
+      "Stop : vise le candidat qui clignote. Hurry-Up : touche un candidat, puis vite un tir BONUS."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Toss-Up Skill Shot",
+      "Lance fort, mais pas à fond, pour passer la boucle Toss-Up (1M). Tire ensuite le scoop pour un Hurry-Up."
+     ],
+     [
+      "Rampes doubles",
+      "Rampe gauche ou droite : le tir suivant vaut double. Les deux à la suite, cibles tombantes baissées : x4."
+     ],
+     [
+      "Cibles tombantes",
+      "Devant la rampe droite, elles allument dans l’ordre Free Spin (bille sauvée), Big Money et Wild Card."
+     ],
+     [
+      "Free Spin et Big Money",
+      "Pousse la borne avec doigté pour faire tomber la bille dans le couloir allumé, sur les côtés ou au centre."
+     ],
+     [
+      "Super Loops",
+      "Passe dans le couloir de retour droit, puis tire vite la boucle gauche."
+     ],
+     [
+      "Extra Ball",
+      "Réussis 10 rampes pour l’allumer. Tu peux aussi la gagner par la cagnotte d’un candidat."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

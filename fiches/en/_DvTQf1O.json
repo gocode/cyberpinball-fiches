@@ -1,0 +1,100 @@
+{
+ "guide": {
+  "id": "wheel-of-fortune",
+  "vps": [
+   "_DvTQf1O"
+  ],
+  "title": "Wheel of Fortune",
+  "sub": "Stern · 2007",
+  "source": "Written for Cyber Pinball based on the free Pinball Rule Sheets sheet (CC0).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Hit the contestant targets to guess consonants, then solve the puzzle. *The flashing contestant* scores points and prizes.",
+    "note": "Start with the contestant targets. When the scoop lights up, go ahead and buy a vowel or solve the puzzle."
+   },
+   {
+    "title": "Wheel of Fortune Multiball",
+    "steps": [
+     "Hit the green MULTIBALL targets, then shoot the scoop to start 3 balls.",
+     "The 1st time, any target gives a letter. The 2nd, hit each letter once. The 3rd, twice.",
+     "Make 4 jackpots, starting with the left shots: single (from 750k), Double, Triple, then Super (5x).",
+     "After the Super, hit a contestant: 6 major shots light up at half the jackpot value.",
+     "Make these 6 shots to relaunch the 4-jackpot series."
+    ]
+   },
+   {
+    "title": "Trip Multiball",
+    "steps": [
+     "Solve a puzzle with a contestant who has a Trip in their pot, or solve a Prize Puzzle.",
+     "At 3 balls, aim for the left ramp, scoop, center ramp and right ramp. Jackpot from 500k.",
+     "Each successful shot turns off. Chain the others: Double, Triple, then Super Jackpot (5x).",
+     "Make a combo of two jackpots to double the next one.",
+     "Finish the series to add 100k to the base jackpot."
+    ]
+   },
+   {
+    "title": "Bonus Wheel Modes",
+    "intro": "Spell BONUS with the major shots, then shoot the scoop. The center ramp *changes the values* on the wheel.",
+    "tips": [
+     [
+      "Wheel Frenzy",
+      "Each contact scores the yellow value. Hit the left or right contestant to change it."
+     ],
+     [
+      "Risky Spinning",
+      "Take jackpots on the 5 BONUS shots. Light the contestants to add their value. Avoid Bankrupt."
+     ],
+     [
+      "Ramp Rampage",
+      "Chain the 3 ramps: 10x their color's value, and the multiplier goes up with each shot."
+     ],
+     [
+      "Combos",
+      "Shoot one of the 5 BONUS shots (3 values, 5x), then quickly another to raise the multiplier."
+     ],
+     [
+      "Keep it Spinning",
+      "Hit as many contacts as you can to keep the wheel spinning. Each full turn is worth 75k."
+     ],
+     [
+      "Stop the Wheel / Contestant Hurry-Up",
+      "Stop: aim for the flashing contestant. Hurry-Up: hit a contestant, then quickly a BONUS shot."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Toss-Up Skill Shot",
+      "Launch firmly, but not all the way, to get through the Toss-Up loop (1M). Then shoot the scoop for a Hurry-Up."
+     ],
+     [
+      "Double ramps",
+      "Left or right ramp: the next shot is worth double. Both in a row, drop targets down: x4."
+     ],
+     [
+      "Drop targets",
+      "In front of the right ramp, they light in order: Free Spin (ball saved), Big Money and Wild Card."
+     ],
+     [
+      "Free Spin and Big Money",
+      "Nudge the post carefully to drop the ball into the lit lane, at the sides or in the center."
+     ],
+     [
+      "Super Loops",
+      "Go through the right return lane, then quickly shoot the left loop."
+     ],
+     [
+      "Extra Ball",
+      "Make 10 ramps to light it. You can also win it through a contestant's pot."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

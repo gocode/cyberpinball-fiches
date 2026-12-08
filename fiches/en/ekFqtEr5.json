@@ -1,0 +1,63 @@
+{
+ "guide": {
+  "id": "capt-fantastic-and-the-brown-dirt-cowboy",
+  "vps": [
+   "ekFqtEr5"
+  ],
+  "title": "Capt. Fantastic and the Brown Dirt Cowbo",
+  "sub": "Bally · 1976",
+  "source": "Written for Cyber Pinball from the table script (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Goal",
+    "all": true,
+    "intro": "Score as many points as you can. *Clear the 5 drop targets* and raise the bonus before you lose your ball.",
+    "note": "Start with the drop targets: they open the way to the extra ball and the Special."
+   },
+   {
+    "title": "Other modes",
+    "tips": [
+     [
+      "Drop targets",
+      "Each target is worth 500. Clear all 5 to earn 3,000. They then reset: start again."
+     ],
+     [
+      "Extra ball",
+      "Complete one full series to light the extra ball. Then go through the lit lane to win it."
+     ],
+     [
+      "Special",
+      "By completing more series, you aim for the Special, a free game. Depending on the setting, it is awarded directly or must be taken from a lit lane."
+     ],
+     [
+      "Double bonus",
+      "Go through both lanes that count for the double bonus. Once you have made both, your bonus is paid double."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Bonus",
+      "It is counted when the ball drains, at 1,000 per level, with 15 levels at most."
+     ],
+     [
+      "Bumpers",
+      "A bumper is worth 10 points, or 100 once its value has been raised."
+     ],
+     [
+      "Replay",
+      "Exceed 70,000, 99,000 then 131,000 points: each threshold awards a free game."
+     ],
+     [
+      "Tilt",
+      "Nudge with care. If you tilt, you stop scoring and the ball's bonus is lost."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}
