@@ -1,0 +1,68 @@
+{
+ "guide": {
+  "id": "big-deal",
+  "vps": [
+   "kKUo_nB9K6"
+  ],
+  "title": "Big Deal",
+  "sub": "Williams · 1977",
+  "source": "Rédigée pour Cyber Pinball d’après script de la table (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {},
+    "intro": "Marque le plus de points possible. *Réunis les quatre couleurs de cartes* et *abats les cibles BIG DEAL* pour décrocher les grosses récompenses.",
+    "note": "Commence par les passages pique, cœur, carreau et trèfle."
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Les quatre couleurs",
+      "Allume pique, cœur, carreau et trèfle. Le bonus est alors doublé, et deux cibles de 500 points peuvent passer à 5 000."
+     ],
+     [
+      "Horseshoe",
+      "Vise le fer à cheval : 10 000 points par couleur déjà allumée, jusqu’à 40 000."
+     ],
+     [
+      "BIG DEAL",
+      "Abats tout BIG ou tout DEAL pour allumer une étoile. Les cibles tombées du mot complété se relèvent. Il y a deux étoiles à allumer."
+     ],
+     [
+      "Extra Ball",
+      "Deux étoiles allumées : l’Extra Ball s’allume. Va la chercher dans le fer à cheval."
+     ],
+     [
+      "Special",
+      "Deux étoiles allumées, abats ensuite les sept cibles BIG DEAL pour gagner un crédit."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Bonus",
+      "Il monte jusqu’à 10 crans de 10 000 points, comptés à la perte de la bille. Avec les quatre couleurs, chaque cran vaut 20 000."
+     ],
+     [
+      "Replay",
+      "En partie à 5 billes, gagne un crédit à 520 000 points, puis à 780 000."
+     ],
+     [
+      "Match",
+      "En fin de partie, si les deux derniers chiffres de ton score sortent au tirage, tu gagnes un crédit."
+     ],
+     [
+      "Tilt",
+      "Secoue la borne avec mesure : trop de coups et la table se coupe."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

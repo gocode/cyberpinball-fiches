@@ -1,0 +1,67 @@
+{
+ "guide": {
+  "id": "heat-wave",
+  "vps": [
+   "G8o1Kyxq"
+  ],
+  "title": "Heat Wave",
+  "sub": "Williams · 1964",
+  "source": "Written for Cyber Pinball from the table script (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Score as many points as you can and *heat up the temperature*. The hotter it gets, the more the main target pays.",
+    "note": "Start with the rollover lanes: each one gives 10 points and one notch of temperature."
+   },
+   {
+    "title": "The Thermometer",
+    "tips": [
+     [
+      "Rising",
+      "Each rollover that heats up adds 1 degree, up to 25 degrees maximum."
+     ],
+     [
+      "Main target",
+      "It starts at 100 points, then gains 100 more every 5 degrees, up to 500."
+     ],
+     [
+      "Special",
+      "At 25 degrees, hit the main target to win a credit."
+     ],
+     [
+      "Bumpers",
+      "Rising temperature lights them up. Above 20 degrees, four bumpers are lit."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Lit is better",
+      "A lit bumper is worth ten times more: 10 instead of 1, or 100 instead of 10 for one of them. A slingshot goes from 1 to 10."
+     ],
+     [
+      "Outer lanes",
+      "They give 100 points. When lit, their value follows the temperature, up to 600. If their Special is lit, you win a credit."
+     ],
+     [
+      "Replay",
+      "In 3-ball play: credit at 1000, 1200 and 1400 points. In 5-ball play: at 1500 and 1600."
+     ],
+     [
+      "Match",
+      "At the end of the game, if the last digit of your score matches the drawn number, you win a credit."
+     ],
+     [
+      "Tilt",
+      "Pace your nudges. Too many hard shakes in quick succession trigger tilt."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

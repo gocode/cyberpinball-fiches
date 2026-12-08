@@ -1,0 +1,67 @@
+{
+ "guide": {
+  "id": "big-horse",
+  "vps": [
+   "2HTZbOMS"
+  ],
+  "title": "Big Horse",
+  "sub": "Maresa · 1975",
+  "source": "Written for Cyber Pinball from the table script (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Score as many points as you can and win *free games*. There is no multiball: everything is played through the *lamps* on the lanes, holes and targets.",
+    "note": "Start with the lanes: some of them boost the holes or the bumpers."
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Lit Lanes",
+      "A lane with its lamp lit is worth 1,000 instead of 500 and advances the bonus one step. Its lamp then goes out."
+     ],
+     [
+      "Holes",
+      "A hole is worth 1,000. Two lanes are linked to each of the three holes: each adds 1,000 once its recall lamp is lit. Maximum: 3,000."
+     ],
+     [
+      "Bumpers",
+      "A bumper is worth 100, then 1,000 once lit. Each of the two has its own lane that lights it."
+     ],
+     [
+      "Targets",
+      "A target is worth 500. If its lamp is lit, it also advances the bonus one step."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Target Special",
+      "Raise the bonus to its maximum of 16 steps. Then hit a lit target: you win a free game."
+     ],
+     [
+      "Lane Special",
+      "Two lanes are worth 1,000. When their Special lamp is lit, they also award a free game."
+     ],
+     [
+      "Score Milestones",
+      "Reach 64,000, 77,000 then 89,000 points: each milestone aims for a free game."
+     ],
+     [
+      "Match",
+      "The Match lottery can award you a game if the last digit of your score matches the number drawn."
+     ],
+     [
+      "Tilt",
+      "Nudge the machine with care. A tilt costs you your remaining balls."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

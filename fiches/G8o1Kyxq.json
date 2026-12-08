@@ -1,0 +1,67 @@
+{
+ "guide": {
+  "id": "heat-wave",
+  "vps": [
+   "G8o1Kyxq"
+  ],
+  "title": "Heat Wave",
+  "sub": "Williams · 1964",
+  "source": "Rédigée pour Cyber Pinball d’après script de la table (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Marque un maximum de points et *fais monter la température*. Plus il fait chaud, plus la cible principale rapporte.",
+    "note": "Commence par les passages à contacts : chacun donne 10 points et un cran de température."
+   },
+   {
+    "title": "Le thermomètre",
+    "tips": [
+     [
+      "Monter",
+      "Chaque passage à contact qui chauffe ajoute 1 degré, jusqu’à 25 au maximum."
+     ],
+     [
+      "Cible principale",
+      "Elle vaut 100 points au départ, puis 100 de plus tous les 5 degrés, jusqu’à 500."
+     ],
+     [
+      "Special",
+      "À 25 degrés, touche la cible principale pour gagner un crédit."
+     ],
+     [
+      "Bumpers",
+      "La montée en température en allume. Au-delà de 20 degrés, quatre bumpers sont allumés."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Allumé, c’est mieux",
+      "Un bumper allumé vaut dix fois plus : 10 au lieu de 1, ou 100 au lieu de 10 pour l’un d’eux. Un slingshot passe de 1 à 10."
+     ],
+     [
+      "Couloirs extérieurs",
+      "Ils donnent 100 points. Allumés, leur valeur suit la température, jusqu’à 600. Si leur Special est allumé, tu gagnes un crédit."
+     ],
+     [
+      "Replay",
+      "En 3 billes : crédit à 1000, 1200 et 1400 points. En 5 billes : à 1500 et 1600."
+     ],
+     [
+      "Match",
+      "En fin de partie, si le dernier chiffre de ton score correspond au tirage, tu gagnes un crédit."
+     ],
+     [
+      "Tilt",
+      "Dose tes secousses. Trop de coups rapprochés déclenchent le tilt."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

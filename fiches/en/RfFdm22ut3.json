@@ -1,0 +1,68 @@
+{
+ "guide": {
+  "id": "skylab",
+  "vps": [
+   "RfFdm22ut3"
+  ],
+  "title": "Skylab",
+  "sub": "Williams · 1974",
+  "source": "Written for Cyber Pinball based on the table script (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "shots": {},
+    "intro": "Score as many points as you can. *Build up the bonus* with the lanes lit and aim for the *Extra Ball* from the captive balls.",
+    "note": "Start with the lit lanes: 1,000 points and one bonus step."
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Bonus",
+      "Each ball starts with one bonus step. The top lanes and the Lane lanes add one if they are lit. Maximum: 8 steps, worth 24,000."
+     ],
+     [
+      "Double Bonus",
+      "On your last ball, the bonus counts double."
+     ],
+     [
+      "Rocket",
+      "When a Rocket light is lit, gather the three captive balls on its side to win an Extra Ball."
+     ],
+     [
+      "Special",
+      "Raise the bonus to its maximum: a Special lane lights up, on the left or the right. Shoot through it to win a credit."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Lanes",
+      "When unlit, the top lanes and Lane lanes are worth 100. An unlit Special lane is worth 1,000."
+     ],
+     [
+      "Bumpers",
+      "Each bumper gives 100 points. Each slingshot gives 10."
+     ],
+     [
+      "Credit Scores",
+      "In 5-ball play: one credit at 137,000, another at 178,000. In 3-ball play: at 73,000 and 94,000."
+     ],
+     [
+      "Match",
+      "At the end of the game, if the last two digits of your score match the draw, you win a credit."
+     ],
+     [
+      "Tilt",
+      "Nudge with care: Tilt shuts down the table."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

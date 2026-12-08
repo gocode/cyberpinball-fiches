@@ -1,0 +1,85 @@
+{
+ "guide": {
+  "id": "ben-hur",
+  "vps": [
+   "j6P_Ik_W8i"
+  ],
+  "title": "Ben Hur",
+  "sub": "Staal · 1977",
+  "source": "Written for Cyber Pinball from the table script (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "shots": {},
+    "intro": "Complete the *five bonus numbers* to win an *Extra Ball*. Each completed number also adds 10,000 points to the end-of-ball count.",
+    "note": "Start by aiming for the ramps and targets whose light is on."
+   },
+   {
+    "title": "Bonus and Extra Ball",
+    "tips": [
+     [
+      "Complete a number",
+      "Hit a ramp or target for that number when its light is on. One good hit is enough."
+     ],
+     [
+      "Extra Ball",
+      "Collect all 5 bonuses on the same ball. You can only win one per ball."
+     ],
+     [
+      "Double Bonus",
+      "Light up the five drop targets. The bonus multiplier goes to 2."
+     ],
+     [
+      "End of ball",
+      "Each bonus is worth 10,000, or 20,000 with Double Bonus. The bonus resets to zero on the next ball."
+     ]
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Black Horse",
+      "Pass over the lit Black Horse: the light moves to the left and right ones. They are then worth 5,000 instead of 500."
+     ],
+     [
+      "Bumpers",
+      "When lit, they are worth 500 instead of 100. Some shots light them, others turn them off."
+     ],
+     [
+      "Side targets",
+      "When lit, they score 10,000 instead of 1,000. Double Bonus doubles these points."
+     ],
+     [
+      "Special",
+      "When the top Special target is lit, hit it: 20,000 points and one credit."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Outlanes",
+      "Each outlane, left and right, scores 5,000 points."
+     ],
+     [
+      "Score credits",
+      "In a 3-ball game: one credit at 190,000, 280,000 and 370,000. At 5 balls, the planned thresholds are 320,000, 480,000 and 620,000."
+     ],
+     [
+      "Match",
+      "If the last two digits of your score match the random draw, you win a credit."
+     ],
+     [
+      "Tilt",
+      "Nudge with care. On Tilt, the table shuts off until the ball is lost."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

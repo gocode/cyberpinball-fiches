@@ -1,0 +1,68 @@
+{
+ "guide": {
+  "id": "skylab",
+  "vps": [
+   "RfFdm22ut3"
+  ],
+  "title": "Skylab",
+  "sub": "Williams · 1974",
+  "source": "Rédigée pour Cyber Pinball d’après script de la table (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {},
+    "intro": "Marque un maximum de points. *Fais monter le bonus* avec les couloirs allumés et vise l’*Extra Ball* des billes captives.",
+    "note": "Commence par les couloirs allumés : 1 000 points et un cran de bonus."
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Bonus",
+      "Chaque bille démarre avec un cran. Les couloirs du haut et les couloirs Lane en ajoutent un s’ils sont allumés. Maximum : 8 crans, soit 24 000."
+     ],
+     [
+      "Bonus double",
+      "Sur ta dernière bille, le bonus compte double."
+     ],
+     [
+      "Rocket",
+      "Quand une lumière Rocket est allumée, réunis les trois billes captives de son côté pour gagner une Extra Ball."
+     ],
+     [
+      "Special",
+      "Monte le bonus au maximum : un couloir Special s’allume, à gauche ou à droite. Passe dedans pour gagner un crédit."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Couloirs",
+      "Éteints, les couloirs du haut et Lane valent 100. Un couloir Special éteint vaut 1 000."
+     ],
+     [
+      "Bumpers",
+      "Chaque bumper donne 100 points. Chaque slingshot en donne 10."
+     ],
+     [
+      "Scores à crédit",
+      "En 5 billes : un crédit à 137 000, un autre à 178 000. En 3 billes : à 73 000 et 94 000."
+     ],
+     [
+      "Match",
+      "En fin de partie, si les deux derniers chiffres de ton score sortent au tirage, tu gagnes un crédit."
+     ],
+     [
+      "Tilt",
+      "Secoue avec mesure : le Tilt coupe la table."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

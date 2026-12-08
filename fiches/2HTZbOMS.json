@@ -1,0 +1,67 @@
+{
+ "guide": {
+  "id": "big-horse",
+  "vps": [
+   "2HTZbOMS"
+  ],
+  "title": "Big Horse",
+  "sub": "Maresa · 1975",
+  "source": "Rédigée pour Cyber Pinball d’après script de la table (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Marque un maximum de points et gagne des *parties gratuites*. Il n’y a pas de multiball : tout se joue sur les *lampes* des couloirs, des trous et des cibles.",
+    "note": "Commence par les couloirs : certains renforcent les trous ou les bumpers."
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Couloirs allumés",
+      "Un couloir à lampe allumée vaut 1 000 au lieu de 500 et avance le bonus d’un cran. Sa lampe s’éteint ensuite."
+     ],
+     [
+      "Trous",
+      "Un trou vaut 1 000. Deux couloirs sont liés à chacun des trois trous : chacun ajoute 1 000 une fois sa lampe de rappel allumée. Maximum : 3 000."
+     ],
+     [
+      "Bumpers",
+      "Un bumper vaut 100, puis 1 000 une fois allumé. Chacun des deux a son couloir qui l’allume."
+     ],
+     [
+      "Cibles",
+      "Une cible vaut 500. Si sa lampe est allumée, elle avance aussi le bonus d’un cran."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Special des cibles",
+      "Monte le bonus à son maximum de 16 crans. Touche alors une cible allumée : tu gagnes une partie gratuite."
+     ],
+     [
+      "Special des couloirs",
+      "Deux couloirs valent 1 000. Quand leur lampe Special est allumée, ils donnent aussi une partie gratuite."
+     ],
+     [
+      "Paliers de score",
+      "Atteins 64 000, 77 000 puis 89 000 points : chaque palier vise une partie gratuite."
+     ],
+     [
+      "Match",
+      "La loterie Match peut t’offrir une partie si la fin de ton score correspond au nombre tiré."
+     ],
+     [
+      "Tilt",
+      "Secoue la borne avec retenue. Un tilt te coûte tes billes restantes."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

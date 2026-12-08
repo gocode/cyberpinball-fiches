@@ -1,0 +1,68 @@
+{
+ "guide": {
+  "id": "big-deal",
+  "vps": [
+   "kKUo_nB9K6"
+  ],
+  "title": "Big Deal",
+  "sub": "Williams · 1977",
+  "source": "Written for Cyber Pinball from the table script (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The goal",
+    "all": true,
+    "shots": {},
+    "intro": "Score as many points as possible. *Collect the four card suits* and *knock down the BIG DEAL targets* to win the big rewards.",
+    "note": "Start with the spade, heart, diamond and club lanes."
+   },
+   {
+    "title": "Other modes",
+    "tips": [
+     [
+      "The four suits",
+      "Light spade, heart, diamond and club. The bonus is then doubled, and two 500-point targets can go up to 5,000."
+     ],
+     [
+      "Horseshoe",
+      "Aim for the horseshoe: 10,000 points per suit already lit, up to 40,000."
+     ],
+     [
+      "BIG DEAL",
+      "Knock down all BIG or all DEAL to light a star. Targets that dropped from the completed word come back up. There are two stars to light."
+     ],
+     [
+      "Extra Ball",
+      "Two stars lit: the Extra Ball lights. Go get it in the horseshoe."
+     ],
+     [
+      "Special",
+      "Two stars lit, then knock down all seven BIG DEAL targets to win a credit."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Bonus",
+      "It climbs up to 10 notches of 10,000 points, counted when the ball is lost. With all four suits, each notch is worth 20,000."
+     ],
+     [
+      "Replay",
+      "In a 5-ball game, win a credit at 520,000 points, then at 780,000."
+     ],
+     [
+      "Match",
+      "At the end of the game, if the last two digits of your score come up in the draw, you win a credit."
+     ],
+     [
+      "Tilt",
+      "Shake the machine with care: too many hits and the table cuts out."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

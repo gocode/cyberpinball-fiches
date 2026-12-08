@@ -1,0 +1,85 @@
+{
+ "guide": {
+  "id": "ben-hur",
+  "vps": [
+   "j6P_Ik_W8i"
+  ],
+  "title": "Ben Hur",
+  "sub": "Staal · 1977",
+  "source": "Rédigée pour Cyber Pinball d’après script de la table (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {},
+    "intro": "Valide les *cinq numéros de bonus* pour gagner un *Extra Ball*. Chaque numéro validé ajoute aussi 10 000 points au décompte de fin de bille.",
+    "note": "Commence par viser les passages et cibles de bonus dont la lumière est allumée."
+   },
+   {
+    "title": "Bonus et Extra Ball",
+    "tips": [
+     [
+      "Valider un numéro",
+      "Touche un passage ou une cible de ce numéro quand sa lumière est allumée. Une seule bonne touche suffit."
+     ],
+     [
+      "Extra Ball",
+      "Réunis les 5 bonus sur la même bille. Tu ne peux en gagner qu’un par bille."
+     ],
+     [
+      "Double Bonus",
+      "Fais allumer les voyants des cinq cibles tombantes. Le multiplicateur de bonus passe à 2."
+     ],
+     [
+      "Fin de bille",
+      "Chaque bonus vaut 10 000, ou 20 000 avec le Double Bonus. Le bonus repart de zéro à la bille suivante."
+     ]
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Black Horse",
+      "Passe sur le Black Horse allumé : la lumière se déplace vers ceux de gauche et de droite. Ils valent alors 5 000 au lieu de 500."
+     ],
+     [
+      "Bumpers",
+      "Allumés, ils valent 500 au lieu de 100. Certains passages les allument, d’autres les éteignent."
+     ],
+     [
+      "Cibles latérales",
+      "Allumées, elles rapportent 10 000 au lieu de 1 000. Le Double Bonus double ces points."
+     ],
+     [
+      "Special",
+      "Quand la cible Special du haut est allumée, touche-la : 20 000 points et un crédit."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Couloirs extérieurs",
+      "Chaque couloir extérieur, à gauche comme à droite, donne 5 000 points."
+     ],
+     [
+      "Crédits au score",
+      "En partie à 3 billes : un crédit à 190 000, 280 000 et 370 000. À 5 billes, les paliers prévus sont 320 000, 480 000 et 620 000."
+     ],
+     [
+      "Match",
+      "Si les deux derniers chiffres de ton score sortent au tirage, tu gagnes un crédit."
+     ],
+     [
+      "Tilt",
+      "Secoue avec mesure. En cas de Tilt, la table se coupe jusqu’à la perte de la bille."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}
