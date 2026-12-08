@@ -1,0 +1,93 @@
+{
+ "guide": {
+  "id": "jive-time",
+  "vps": [
+   "aFC3atNn"
+  ],
+  "title": "Jive Time",
+  "sub": "Williams · 1970",
+  "source": "Rédigée pour Cyber Pinball d’après script de la table (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {},
+    "intro": "Marque un maximum de points. *Monte le bonus avec les cibles*, puis va au trou du haut : il lance la roue, qui peut te le payer. Une partie compte 5 billes par défaut.",
+    "note": "Commence par les quatre cibles de bonus, puis vise le trou du haut."
+   },
+   {
+    "title": "Le bonus et la roue",
+    "tips": [
+     [
+      "Monter le bonus",
+      "Chacune des quatre cibles de bonus donne 1 000 points et fait avancer le bonus d’un cran, sur une échelle qui va jusqu’à 10 000."
+     ],
+     [
+      "Collect bonus",
+      "La roue peut te verser le bonus en cours. Il redescend alors à 1 000."
+     ],
+     [
+      "Double bonus",
+      "Sur cette case, le bonus est payé deux fois."
+     ],
+     [
+      "Autres cases",
+      "La roue peut aussi donner 10 000, 3 000 ou 1 000 points."
+     ],
+     [
+      "West Gate",
+      "Une autre case donne 500 points et ouvre la West Gate. Elle se referme quand la bille se perd."
+     ],
+     [
+      "À garder",
+      "Perdre la bille ne paie pas le bonus. Par défaut, il reste acquis, même pour la partie suivante."
+     ]
+    ]
+   },
+   {
+    "title": "Bumpers et plots",
+    "tips": [
+     [
+      "Bumpers verts et jaunes",
+      "Ils valent 100 points. Quand leur couleur est allumée, ils passent à 1 000."
+     ],
+     [
+      "Allumer les couleurs",
+      "Vise la cible Green On ou Yellow On pour allumer la couleur voulue. Tout s’éteint à la perte de la bille."
+     ],
+     [
+      "Lever les plots",
+      "Deux cibles font monter l’une un petit plot, l’autre le plot central. Chacune donne 1 000 points."
+     ],
+     [
+      "Baisser les plots",
+      "Le bouton Down Post les redescend et donne 1 000 points. Ils retombent aussi quand la bille se perd."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Bille en plus",
+      "Sur une bille neuve, atteins le trou du haut avant de marquer le moindre point, tant que le voyant Special est allumé : tu gagnes une bille."
+     ],
+     [
+      "Bille rendue",
+      "Si la bille sort sans avoir marqué un seul point, elle t’est relancée sans être décomptée."
+     ],
+     [
+      "Parties gratuites",
+      "Franchis les paliers de score pour gagner des parties. En fin de partie, si tes deux derniers chiffres égalent le nombre Match, tu en gagnes une aussi."
+     ],
+     [
+      "Tilt",
+      "Secoue avec retenue. Trois secousses rapprochées coupent les flippers et la bille est perdue."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

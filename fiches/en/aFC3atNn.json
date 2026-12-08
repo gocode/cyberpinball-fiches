@@ -1,0 +1,93 @@
+{
+ "guide": {
+  "id": "jive-time",
+  "vps": [
+   "aFC3atNn"
+  ],
+  "title": "Jive Time",
+  "sub": "Williams · 1970",
+  "source": "Written for Cyber Pinball from the table script (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "shots": {},
+    "intro": "Score as many points as you can. *Build up the bonus with the targets*, then go to the top hole: it launches the wheel, which may pay it out to you. A game counts 5 balls by default.",
+    "note": "Start with the four bonus targets, then aim for the top hole."
+   },
+   {
+    "title": "The Bonus and the Wheel",
+    "tips": [
+     [
+      "Build the bonus",
+      "Each of the four bonus targets gives 1,000 points and moves the bonus up one step, on a scale going up to 10,000."
+     ],
+     [
+      "Collect bonus",
+      "The wheel can pay you the current bonus. It then drops back to 1,000."
+     ],
+     [
+      "Double bonus",
+      "On this slot, the bonus is paid twice."
+     ],
+     [
+      "Other slots",
+      "The wheel can also give 10,000, 3,000 or 1,000 points."
+     ],
+     [
+      "West Gate",
+      "Another slot gives 500 points and opens the West Gate. It closes when the ball is lost."
+     ],
+     [
+      "To Keep in Mind",
+      "Losing the ball does not pay the bonus. By default, it stays earned, even for the next game."
+     ]
+    ]
+   },
+   {
+    "title": "Bumpers and Posts",
+    "tips": [
+     [
+      "Green and yellow bumpers",
+      "They are worth 100 points. When their colour is lit, they go up to 1,000."
+     ],
+     [
+      "Light the colours",
+      "Hit the Green On or Yellow On target to light the colour you want. Everything turns off when the ball is lost."
+     ],
+     [
+      "Raise the posts",
+      "Two targets raise either a small post or the central post. Each gives 1,000 points."
+     ],
+     [
+      "Lower the posts",
+      "The Down Post button lowers them and gives 1,000 points. They also drop when the ball is lost."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Extra ball",
+      "On a fresh ball, reach the top hole before scoring any points, as long as the Special light is lit: you win an extra ball."
+     ],
+     [
+      "Ball returned",
+      "If the ball drains without having scored a single point, it is returned to you without being counted."
+     ],
+     [
+      "Free games",
+      "Reach the score thresholds to win games. At the end of a game, if your last two digits match the Match number, you win one more game too."
+     ],
+     [
+      "Tilt",
+      "Nudge with restraint. Three close nudges cut off the flippers and the ball is lost."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

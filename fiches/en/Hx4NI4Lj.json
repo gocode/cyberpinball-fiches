@@ -1,0 +1,71 @@
+{
+ "guide": {
+  "id": "mr-doom",
+  "vps": [
+   "Hx4NI4Lj"
+  ],
+  "title": "Mr. Doom",
+  "sub": "Recel · 1979",
+  "source": "Written for Cyber Pinball based on the table script (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Score as many points as you can. *Knock down the drop targets* on the left and right: they raise your bonus and set up the rewards of the captive targets.",
+    "note": "Start with the two drop target banks."
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Drop Targets",
+      "Each target knocked down is worth 5,000 points and adds one bonus level, up to 15."
+     ],
+     [
+      "Captive, Left Bank",
+      "Its reward depends on how many times the left bank has dropped: once, 50,000; twice, Extra Ball; three times, Special."
+     ],
+     [
+      "Captive, Right Bank",
+      "Right bank dropped once: its captive target is worth 50,000. Dropped twice: it gives Double Bonus."
+     ],
+     [
+      "End-of-Ball Bonus",
+      "Each level pays 10,000 points, or 20,000 with Double Bonus."
+     ],
+     [
+      "New Ball",
+      "The bonus, the Double Bonus and the bank count all reset to zero. Make the most of every ball."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Lights",
+      "Watch the lit passages: depending on the light, they give Double Bonus or an Extra Ball."
+     ],
+     [
+      "Extra Ball",
+      "Extra Ball rewards do not stack: only one per ball."
+     ],
+     [
+      "Score Levels",
+      "Table setting: Extra Ball at 550,000 points, Special at 750,000 and then at 920,000."
+     ],
+     [
+      "Lottery",
+      "At the end of the game, if the last two digits of your score match the Match number, you win a credit."
+     ],
+     [
+      "Tilt",
+      "Nudge the table with care. Too many hits in quick succession trigger Tilt."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

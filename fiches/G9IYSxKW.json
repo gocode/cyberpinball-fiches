@@ -1,0 +1,72 @@
+{
+ "guide": {
+  "id": "fifteen",
+  "vps": [
+   "G9IYSxKW"
+  ],
+  "title": "Fifteen",
+  "sub": "Inder · 1974",
+  "source": "Rédigée pour Cyber Pinball d’après script de la table (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Marque un maximum de points en *5 billes*. Vise surtout ce qui est *allumé* : cela peut rapporter bien plus, ou donner un crédit.",
+    "note": "Commence par toucher les passages et les cibles dont la lampe est allumée."
+   },
+   {
+    "title": "Les lampes à collecter",
+    "tips": [
+     [
+      "Passages et cibles",
+      "Certains passages et certaines cibles ont une lampe à collecter. Touche-les quand elle est allumée : elle s’éteint et une autre s’allume à la place."
+     ],
+     [
+      "Sans lampe",
+      "Un passage ou une cible rapporte quand même des points, même sans lampe à collecter."
+     ],
+     [
+      "Special allumé",
+      "Un passage et une cible peuvent donner un crédit. Vise-les quand leur lampe de Special est allumée."
+     ]
+    ]
+   },
+   {
+    "title": "Les gros points",
+    "tips": [
+     [
+      "Trous",
+      "Un trou vaut 500 points. Allumé, il en vaut 5 000."
+     ],
+     [
+      "Bumpers",
+      "L’un passe de 10 à 100 points quand il est allumé. L’autre passe de 100 à 1 000."
+     ],
+     [
+      "Champignons",
+      "Trois d’entre eux passent de 100 à 1 000 points quand ils sont allumés. Un quatrième vaut toujours 1 000."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Special au score",
+      "Atteins 54 000, 79 000 puis 99 000 points : chaque palier donne un crédit."
+     ],
+     [
+      "Match",
+      "En fin de partie, un nombre tiré au hasard peut t’offrir un crédit s’il correspond aux deux derniers chiffres de ton score."
+     ],
+     [
+      "Tilt",
+      "Secoue la borne avec retenue. Au tilt, la table se coupe."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

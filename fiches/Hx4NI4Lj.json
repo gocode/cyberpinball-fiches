@@ -1,0 +1,71 @@
+{
+ "guide": {
+  "id": "mr-doom",
+  "vps": [
+   "Hx4NI4Lj"
+  ],
+  "title": "Mr. Doom",
+  "sub": "Recel · 1979",
+  "source": "Rédigée pour Cyber Pinball d’après script de la table (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Marque le plus de points possible. *Abats les cibles tombantes* à gauche et à droite : elles font monter ton bonus et préparent les récompenses des cibles captives.",
+    "note": "Commence par les deux bancs de cibles tombantes."
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Cibles tombantes",
+      "Chaque cible abattue vaut 5 000 points et ajoute un cran de bonus, jusqu’à 15."
+     ],
+     [
+      "Captive, banc gauche",
+      "Sa récompense suit le nombre de fois où le banc gauche est tombé : une fois, 50 000 ; deux fois, Extra Ball ; trois fois, Special."
+     ],
+     [
+      "Captive, banc droit",
+      "Banc droit tombé une fois : sa cible captive vaut 50 000. Tombé deux fois : elle donne le Double Bonus."
+     ],
+     [
+      "Bonus de fin de bille",
+      "Chaque cran paie 10 000 points, ou 20 000 avec le Double Bonus."
+     ],
+     [
+      "Nouvelle bille",
+      "Le bonus, le Double Bonus et le compte des bancs repartent à zéro. Profite de chaque bille à fond."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Lumières",
+      "Surveille les passages allumés : selon la lumière, ils donnent le Double Bonus ou une Extra Ball."
+     ],
+     [
+      "Extra Ball",
+      "Les récompenses d’Extra Ball ne se cumulent pas : une seule par bille."
+     ],
+     [
+      "Paliers de score",
+      "Réglage de la table : Extra Ball à 550 000 points, Special à 750 000 puis à 920 000."
+     ],
+     [
+      "Loterie",
+      "En fin de partie, si les deux derniers chiffres de ton score sortent au Match, tu gagnes un crédit."
+     ],
+     [
+      "Tilt",
+      "Secoue la table avec mesure. Trop de coups rapprochés déclenchent le Tilt."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

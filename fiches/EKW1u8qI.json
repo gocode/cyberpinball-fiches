@@ -1,0 +1,75 @@
+{
+ "guide": {
+  "id": "sons-of-anarchy",
+  "vps": [
+   "EKW1u8qI"
+  ],
+  "title": "Sons of Anarchy",
+  "sub": "Original · 2019",
+  "source": "Rédigée pour Cyber Pinball d’après script de la table (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Marque un maximum de points. *Allume les missions, lance-les dans les trous* et va jusqu’à la mission finale.",
+    "note": "Commence par toucher les cibles qui allument la mission, puis envoie la bille dans un trou."
+   },
+   {
+    "title": "Missions et locks",
+    "tips": [
+     [
+      "Lancer une mission",
+      "Quand elle est allumée, rentre la bille dans un trou prévu pour la lancer. Hors multiball, elle démarre."
+     ],
+     [
+      "Lock",
+      "Quand le lock est allumé, envoie la bille dans un trou pour la bloquer."
+     ],
+     [
+      "Pendant les missions",
+      "Selon la mission, vise les cibles WEAPON, les bumpers ou d’autres cibles."
+     ],
+     [
+      "Spinner",
+      "Il vaut 100 points hors mission et 1 000 pendant une mission."
+     ],
+     [
+      "Jackpot",
+      "Il vaut 1 million, plus 10 % de ton score."
+     ]
+    ]
+   },
+   {
+    "title": "Mode final",
+    "steps": [
+     "Quand la mission finale est prête, rentre la bille dans un trou pour la démarrer.",
+     "Vise les trous : chacun ajoute un bonus de 20 000 points.",
+     "Fais travailler les bumpers : chaque coup ajoute un bonus de 5 000 points."
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Kickback",
+      "Allume les deux couloirs de retour. Tu actives le kickback à gauche et un bonus de sortie."
+     ],
+     [
+      "Sortie allumée",
+      "Une sortie latérale peut rapporter 20 000 points de plus quand le voyant rouge de droite est allumé."
+     ],
+     [
+      "Loop",
+      "La boucle donne 2 500 points et réinitialise les cibles WEAPON."
+     ],
+     [
+      "Ball save",
+      "La sauvegarde de bille est réglée sur 15 secondes. Surveille le voyant Shoot Again."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

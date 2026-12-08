@@ -1,0 +1,75 @@
+{
+ "guide": {
+  "id": "sons-of-anarchy",
+  "vps": [
+   "EKW1u8qI"
+  ],
+  "title": "Sons of Anarchy",
+  "sub": "Original · 2019",
+  "source": "Written for Cyber Pinball from the table script (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Score as many points as you can. *Light the missions, shoot the ball into the holes* and go all the way to the final mission.",
+    "note": "Start by hitting the targets that light the mission, then send the ball into a hole."
+   },
+   {
+    "title": "Missions and Locks",
+    "tips": [
+     [
+      "Starting a mission",
+      "When it is lit, shoot the ball into the hole set up to start it. Outside multiball, it starts."
+     ],
+     [
+      "Lock",
+      "When the lock is lit, send the ball into a hole to lock it."
+     ],
+     [
+      "During missions",
+      "Depending on the mission, aim for the WEAPON targets, the bumpers or other targets."
+     ],
+     [
+      "Spinner",
+      "It is worth 100 points outside a mission and 1,000 points during a mission."
+     ],
+     [
+      "Jackpot",
+      "It is worth 1 million, plus 10% of your score."
+     ]
+    ]
+   },
+   {
+    "title": "Final Mode",
+    "steps": [
+     "When the final mission is ready, shoot the ball into a hole to start it.",
+     "Aim for the holes: each one adds a 20,000-point bonus.",
+     "Work the bumpers: each hit adds a 5,000-point bonus."
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Kickback",
+      "Light both return lanes. You activate the kickback on the left and an exit bonus."
+     ],
+     [
+      "Exit lit",
+      "A side exit can be worth 20,000 extra points when the red light on the right is lit."
+     ],
+     [
+      "Loop",
+      "The loop gives 2,500 points and resets the WEAPON targets."
+     ],
+     [
+      "Ball save",
+      "The ball save is set to 15 seconds. Watch the Shoot Again light."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

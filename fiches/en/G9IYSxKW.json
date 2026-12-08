@@ -1,0 +1,72 @@
+{
+ "guide": {
+  "id": "fifteen",
+  "vps": [
+   "G9IYSxKW"
+  ],
+  "title": "Fifteen",
+  "sub": "Inder · 1974",
+  "source": "Written for Cyber Pinball based on the table script (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The goal",
+    "all": true,
+    "intro": "Score as many points as you can in *5 balls*. Focus especially on what is *lit*: it can be worth much more, or give a credit.",
+    "note": "Start by hitting the lanes and targets whose lamp is lit."
+   },
+   {
+    "title": "Lamps to collect",
+    "tips": [
+     [
+      "Lanes and targets",
+      "Some lanes and targets have a lamp to collect. Hit them when the lamp is lit: it goes out and another one lights up instead."
+     ],
+     [
+      "No lamp",
+      "A lane or target still scores points even without a lamp to collect."
+     ],
+     [
+      "Special lit",
+      "A lane and a target can give a credit. Aim for them when their Special lamp is lit."
+     ]
+    ]
+   },
+   {
+    "title": "Big points",
+    "tips": [
+     [
+      "Holes",
+      "A hole is worth 500 points. When lit, it is worth 5,000."
+     ],
+     [
+      "Bumpers",
+      "One goes from 10 to 100 points when lit. The other goes from 100 to 1,000."
+     ],
+     [
+      "Mushrooms",
+      "Three of them go from 100 to 1,000 points when lit. A fourth is always worth 1,000."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Special at score",
+      "Reach 54,000, 79,000, then 99,000 points: each milestone gives a credit."
+     ],
+     [
+      "Match",
+      "At the end of a game, a randomly drawn number can give you a credit if it matches the last two digits of your score."
+     ],
+     [
+      "Tilt",
+      "Nudge the machine with restraint. On tilt, the table shuts off."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

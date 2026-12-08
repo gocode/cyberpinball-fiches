@@ -1,0 +1,68 @@
+{
+ "guide": {
+  "id": "strip-joker-poker",
+  "vps": [
+   "IiQbPC_2F2"
+  ],
+  "title": "Strip Joker Poker",
+  "sub": "Gottlieb · 1978",
+  "source": "Written for Cyber Pinball based on the table script (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "shots": {},
+    "intro": "Score *as many points as possible*. Hit the lit A, B, C targets and the drop targets, then collect your bonus at the end of the ball.",
+    "note": "Start with the A, B and C targets: they are lit at the start of every new ball."
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "A, B, C Targets",
+      "Hit a lit letter for 5,000 points. Its lamp goes out. After that, the target is only worth 500."
+     ],
+     [
+      "Drop Targets",
+      "Knock down the ace and joker targets: 1,000 points each, and their lamp lights up."
+     ],
+     [
+      "Bonus",
+      "At the end of the ball, the lit bonus levels pay 1,000 to 5,000 points each. With Double Bonus lit, they count twice."
+     ],
+     [
+      "Strip Videos",
+      "With the PuP-Pack, score points to launch the videos: one every 10,000 points. Each character has 10 pieces of clothing to remove."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Extra Ball",
+      "When its lamp is lit, hit the Extra Ball target to play again. When it's out, it gives 500 points."
+     ],
+     [
+      "Special",
+      "When its lamp is lit, hit the Special target to win a credit. It also gives 500 points."
+     ],
+     [
+      "Bumpers",
+      "In a 3-ball game, each hit is worth 1,000 points. Otherwise, it is worth 100."
+     ],
+     [
+      "Tilt",
+      "Nudge gently. A tilt makes you lose the ball's bonus."
+     ],
+     [
+      "Lottery",
+      "At the end of the game, if the last two digits of your score come up in the draw, you win a credit."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

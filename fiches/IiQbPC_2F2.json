@@ -1,0 +1,68 @@
+{
+ "guide": {
+  "id": "strip-joker-poker",
+  "vps": [
+   "IiQbPC_2F2"
+  ],
+  "title": "Strip Joker Poker",
+  "sub": "Gottlieb · 1978",
+  "source": "Rédigée pour Cyber Pinball d’après script de la table (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {},
+    "intro": "Marque *le plus de points possible*. Vise les cibles A, B, C allumées et les cibles tombantes, puis encaisse ton bonus en fin de bille.",
+    "note": "Commence par les cibles A, B et C : elles sont allumées à chaque nouvelle bille."
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Cibles A, B, C",
+      "Touche une lettre allumée pour 5 000 points. Sa lampe s’éteint. Ensuite, la cible ne vaut plus que 500."
+     ],
+     [
+      "Cibles tombantes",
+      "Abats les cibles des as et du joker : 1 000 points chacune, et leur lampe s’allume."
+     ],
+     [
+      "Bonus",
+      "En fin de bille, les paliers allumés paient de 1 000 à 5 000 points chacun. Avec le Double Bonus allumé, ils comptent deux fois."
+     ],
+     [
+      "Strip Videos",
+      "Avec le PuP-Pack, marque des points pour lancer les vidéos : une tous les 10 000 points. Chaque personnage a 10 vêtements à retirer."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Extra Ball",
+      "Quand sa lampe est allumée, touche la cible Extra Ball pour rejouer. Éteinte, elle donne 500 points."
+     ],
+     [
+      "Special",
+      "Quand sa lampe est allumée, touche la cible Special pour gagner un crédit. Elle donne aussi 500 points."
+     ],
+     [
+      "Bumpers",
+      "En partie à 3 billes, chaque coup vaut 1 000 points. Sinon, il en vaut 100."
+     ],
+     [
+      "Tilt",
+      "Secoue avec douceur. Un tilt te fait perdre le bonus de la bille."
+     ],
+     [
+      "Loterie",
+      "En fin de partie, si les deux derniers chiffres de ton score sortent au tirage, tu gagnes un crédit."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}
