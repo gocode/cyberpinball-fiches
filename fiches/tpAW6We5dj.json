@@ -1,0 +1,71 @@
+{
+ "guide": {
+  "id": "cannes",
+  "vps": [
+   "tpAW6We5dj"
+  ],
+  "title": "Cannes",
+  "sub": "Segasa · 1976",
+  "source": "Rédigée pour Cyber Pinball d’après script de la table (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Marque un maximum de points et *fais grimper le bonus*. Chaque cran vaut 2 000 points, encaissés quand tu perds la bille.",
+    "note": "Commence par les couloirs et les cibles qui ajoutent du bonus, puis cherche à le doubler."
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Cible mobile",
+      "Au centre, elle donne 5 000 points, ou 1 000 points avec parfois une récompense à allumer : Double Bonus, Special ou Extra Ball."
+     ],
+     [
+      "Double Bonus",
+      "Quand les trous latéraux s’allument, mets la bille dans l’un d’eux. Le bonus de fin de bille compte double."
+     ],
+     [
+      "Extra Ball",
+      "Une fois allumée par la cible mobile, passe dans le couloir central du haut. Une seule par bille."
+     ],
+     [
+      "Special",
+      "La cible mobile peut l’allumer sur les couloirs extérieurs. Il change de côté au fil des tirs. Passe du côté allumé pour gagner un crédit."
+     ],
+     [
+      "Collecte du bonus",
+      "Le trou du haut paie ton bonus en cours de bille, sans le doubler. Le bonus repart ensuite à un cran."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Lumières alternées",
+      "Couloirs, cibles, trous et cible mobile font changer les lumières de côté. Regarde avant de viser."
+     ],
+     [
+      "Couloirs du haut",
+      "Un couloir latéral allumé ajoute trois crans de bonus. Le central en ajoute un et vaut 10 000 points."
+     ],
+     [
+      "Cibles latérales",
+      "Elles valent 1 000 points. Allumées, elles ajoutent aussi un cran de bonus."
+     ],
+     [
+      "Spinner",
+      "Deux tours ajoutent un cran de bonus. Quand il est allumé, à 20 crans, chaque tour passe de 100 à 1 000 points."
+     ],
+     [
+      "Crédits au score",
+      "En 3 billes, gagne un crédit à 370 000, 460 000 et 550 000 points. En 5 billes : 530 000 et 710 000."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

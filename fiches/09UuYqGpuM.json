@@ -1,0 +1,92 @@
+{
+ "guide": {
+  "id": "monaco",
+  "vps": [
+   "09UuYqGpuM"
+  ],
+  "title": "Monaco",
+  "sub": "Segasa · 1977",
+  "source": "Rédigée pour Cyber Pinball d’après script de la table (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Marque un maximum de points. *Monte le bonus* et allume les repères *1, 2 et 3* avec la cible mobile. Il n’y a pas de multiball.",
+    "note": "Commence par les couloirs du haut : le central vaut 10 000 et fait avancer le bonus."
+   },
+   {
+    "title": "La cible mobile 1-2-3",
+    "tips": [
+     [
+      "Couloirs du haut",
+      "Passe au centre, ou sur un côté allumé, pour monter le bonus et faire avancer le bonus central. Celui-ci détermine ce que donne la cible mobile."
+     ],
+     [
+      "Cible mobile",
+      "Selon l’état du bonus central, elle donne 5 000 points, ou 1 000 points et allume le 1, le 2 ou le 3. Chaque chiffre allume aussi les deux trous latéraux."
+     ],
+     [
+      "DOUBLE BONUS",
+      "Allume le 1 ou le 3 à la cible mobile pour doubler le bonus."
+     ],
+     [
+      "EXTRA BALL",
+      "Allume le 2, puis passe dans le couloir central du haut. Une seule bille supplémentaire par bille jouée."
+     ],
+     [
+      "SPECIAL",
+      "Réunis 1, 2 et 3. Un couloir latéral s’allume pour un crédit. Le SPECIAL change ensuite de côté en cours de jeu."
+     ]
+    ]
+   },
+   {
+    "title": "Bonus et spinner",
+    "tips": [
+     [
+      "Bonus",
+      "Chaque cran vaut 10 000, ou 20 000 en double. Il monte jusqu’à 10 crans."
+     ],
+     [
+      "Trou du haut",
+      "Mets-y la bille pour encaisser le bonus sans la perdre. Le bonus repart ensuite d’un cran."
+     ],
+     [
+      "Spinner",
+      "Il vaut 100 par tour, et 1 000 quand le bonus est à 10. Tous les 10 tours, il ajoute un cran de bonus."
+     ],
+     [
+      "Cibles gauche et droite",
+      "Chacune vaut 1 000. Vise celle qui est allumée pour gagner aussi un cran de bonus."
+     ],
+     [
+      "Trous latéraux",
+      "Ils valent 5 000, et 10 000 quand ils sont allumés."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Lumières alternées",
+      "Certains couloirs et les trous font passer les lumières d’un côté à l’autre. Regarde où elles sont avant de viser."
+     ],
+     [
+      "Couloirs latéraux",
+      "Ceux qui portent le SPECIAL donnent 10 000 et un cran de bonus, même éteints."
+     ],
+     [
+      "Crédits au score",
+      "En partie à 3 billes, vise 530 000, 620 000 puis 710 000 points : chaque palier est prévu pour donner un crédit."
+     ],
+     [
+      "Tilt",
+      "Secoue la table avec retenue : le tilt la désactive jusqu’à la perte de la bille."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

@@ -1,0 +1,92 @@
+{
+ "guide": {
+  "id": "monaco",
+  "vps": [
+   "09UuYqGpuM"
+  ],
+  "title": "Monaco",
+  "sub": "Segasa · 1977",
+  "source": "Written for Cyber Pinball from the table script (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The goal",
+    "all": true,
+    "intro": "Score as many points as you can. *Raise the bonus* and light markers *1, 2 and 3* with the moving target. There is no multiball.",
+    "note": "Start with the top lanes: the center one is worth 10 000 and advances the bonus."
+   },
+   {
+    "title": "The 1-2-3 moving target",
+    "tips": [
+     [
+      "Top lanes",
+      "Shoot through the center, or a lit side, to raise the bonus and advance the center bonus. The center bonus sets what the moving target gives."
+     ],
+     [
+      "Moving target",
+      "Depending on the center bonus state, it scores 5 000 points, or 1 000 points and lights 1, 2 or 3. Each number also lights both side holes."
+     ],
+     [
+      "DOUBLE BONUS",
+      "Light 1 or 3 at the moving target to double the bonus."
+     ],
+     [
+      "EXTRA BALL",
+      "Light 2, then go through the top center lane. Only one extra ball per ball played."
+     ],
+     [
+      "SPECIAL",
+      "Collect 1, 2 and 3. A side lane lights up for a credit. SPECIAL then switches sides during play."
+     ]
+    ]
+   },
+   {
+    "title": "Bonus and spinner",
+    "tips": [
+     [
+      "Bonus",
+      "Each step is worth 10 000, or 20 000 when doubled. It goes up to 10 steps."
+     ],
+     [
+      "Top hole",
+      "Shoot the ball into it to collect the bonus without losing the ball. The bonus then restarts at one step."
+     ],
+     [
+      "Spinner",
+      "It is worth 100 per turn, and 1 000 when the bonus is at 10. Every 10 turns, it adds one bonus step."
+     ],
+     [
+      "Left and right targets",
+      "Each is worth 1 000. Aim for the lit one to also gain one bonus step."
+     ],
+     [
+      "Side holes",
+      "They are worth 5 000, or 10 000 when lit."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Alternating lights",
+      "Some lanes and holes switch the lights from one side to the other. Check where they are before you aim."
+     ],
+     [
+      "Side lanes",
+      "The ones carrying SPECIAL give 10 000 and one bonus step, even when unlit."
+     ],
+     [
+      "Score credits",
+      "In a 3-ball game, aim for 530 000, 620 000 then 710 000 points: each threshold is set to give a credit."
+     ],
+     [
+      "Tilt",
+      "Nudge the table gently: a tilt disables it until the ball is lost."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

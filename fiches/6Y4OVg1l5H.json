@@ -1,0 +1,72 @@
+{
+ "guide": {
+  "id": "the-grinch",
+  "vps": [
+   "6Y4OVg1l5H"
+  ],
+  "title": "The Grinch",
+  "sub": "Original · 2022",
+  "source": "Rédigée pour Cyber Pinball d’après script de la table (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {},
+    "intro": "Tu as 5 billes pour marquer le plus possible. *Allume les six lumières* du Special et *encaisse ton bonus* dans le trou.",
+    "note": "Commence par les cibles et les passages dont la lumière est à prendre."
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Les six lumières",
+      "Touche les quatre cibles latérales et franchis les deux passages liés à la série. Les six réunies donnent 50 000."
+     ],
+     [
+      "Après la série",
+      "De nouvelles lumières Special s'allument sur une cible et un passage. Vise-les pour reprendre 50 000."
+     ],
+     [
+      "Bonus",
+      "Certains passages font monter le bonus, jusqu'à 10 crans. Envoie la bille dans le trou à bonus : chaque cran vaut 1 000."
+     ],
+     [
+      "Multiplicateur x2",
+      "Passe deux fois dans le passage du x2. Le premier passage allume un bumper, le second double le bonus."
+     ],
+     [
+      "Multiplicateur x3",
+      "Même principe dans le passage du x3 : un passage allume l'autre bumper, le suivant triple le bonus."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Ordre des multiplicateurs",
+      "Prends le x2 avant le x3. Valider le x2 après coup te fait redescendre."
+     ],
+     [
+      "Gros encaissement",
+      "Monte le bonus à 10 et le multiplicateur à x3 avant de viser le trou : 30 000 d'un coup."
+     ],
+     [
+      "Bumpers",
+      "Un bumper allumé vaut 100 au lieu de 10."
+     ],
+     [
+      "Cible centrale",
+      "Elle vaut 500. Allumée, elle peut rapporter 5 000, ou un Special de 50 000."
+     ],
+     [
+      "Tilt",
+      "Secoue avec retenue : trop de coups rapprochés déclenchent le tilt."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

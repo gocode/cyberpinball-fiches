@@ -1,0 +1,76 @@
+{
+ "guide": {
+  "id": "super-star",
+  "vps": [
+   "3JJM_LuN"
+  ],
+  "title": "Super Star",
+  "sub": "Williams · 1972",
+  "source": "Rédigée pour Cyber Pinball d’après script de la table (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Marque un maximum de points. *Allume les trois couloirs du haut* pour viser une partie gratuite, et *monte ton bonus* avant de rejoindre le trou éjecteur.",
+    "note": "Commence par les couloirs du haut."
+   },
+   {
+    "title": "Special des couloirs",
+    "steps": [
+     "Passe dans les couloirs du haut pour allumer leurs trois lampes.",
+     "Complète les trois : tu marques 5000 points et le Special s’allume.",
+     "Envoie ensuite la bille dans le trou éjecteur."
+    ],
+    "final": "Le Special donne une partie gratuite. Les lampes des couloirs s’éteignent et les poteaux redescendent."
+   },
+   {
+    "title": "Bonus et poteaux",
+    "tips": [
+     [
+      "Monter le bonus",
+      "Touche les cibles de bonus ou passe sur un contact dont la lampe est allumée. Le maximum est de 20."
+     ],
+     [
+      "Encaisser",
+      "Va dans le trou éjecteur. Chaque point de bonus vaut 1000 points."
+     ],
+     [
+      "Extra Ball",
+      "Monte le bonus à 20, puis rejoins le trou éjecteur pour gagner une bille en plus."
+     ],
+     [
+      "Lever les poteaux",
+      "Certaines cibles à 100 points lèvent le poteau gauche ou droit."
+     ],
+     [
+      "Attention",
+      "Les deux cibles de bonus à 100 points abaissent aussi un poteau levé, chacune de son côté."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Bumpers",
+      "Les couloirs du haut allument trois bumpers : ils passent de 10 à 100 points. Un quatrième vaut toujours 100."
+     ],
+     [
+      "Gros points",
+      "La cible tombante centrale vaut 1000 points. Deux contacts de la table valent aussi 1000."
+     ],
+     [
+      "Parties gratuites",
+      "Vise les paliers de 45000, 65000, 85000 et 99000 points."
+     ],
+     [
+      "Tilt",
+      "Secoue avec douceur : un tilt te retire toutes tes billes restantes."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

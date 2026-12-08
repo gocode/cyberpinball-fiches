@@ -1,0 +1,76 @@
+{
+ "guide": {
+  "id": "gun-men",
+  "vps": [
+   "RMHo_TchqR"
+  ],
+  "title": "Gun Men",
+  "sub": "Staal · 1979",
+  "source": "Rédigée pour Cyber Pinball d’après script de la table (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {},
+    "intro": "Marque un maximum de points. Allume les lettres *B-O-N-U-S* et abats les *4 cibles tombantes* pour gonfler ton bonus de fin de bille.",
+    "note": "Commence par les passages des lettres encore allumées."
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "BONUS",
+      "Passe sur chaque lettre allumée de B-O-N-U-S. Chacune ajoute un cran de bonus. À la perte de la bille, chaque cran rapporte 10 000."
+     ],
+     [
+      "EXTRA BALL",
+      "Monte le bonus à 5 crans pour gagner une bille supplémentaire. Une seule par bille jouée."
+     ],
+     [
+      "DOUBLE BONUS",
+      "Abats les 4 cibles tombantes pour doubler le bonus de fin de bille."
+     ],
+     [
+      "CIBLES FIXES",
+      "Réglage d'origine : réunis les 4 cibles tombantes et les 5 lettres pour les allumer. Une cible fixe allumée vaut 10 000 au lieu de 1 000."
+     ],
+     [
+      "SPECIAL",
+      "Touche la cible Special du haut quand elle est allumée : 10 000 et un crédit. D'origine, elle s'éteint ensuite et les cibles tombantes se relèvent."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Bumpers",
+      "Allumés, ils passent de 100 à 1 000. Le passage en haut à gauche ou une cible de droite peut les allumer, selon les lampes."
+     ],
+     [
+      "Piège",
+      "Une autre cible de droite éteint les bumpers. Elle ne rapporte que 500."
+     ],
+     [
+      "Cibles à 5 000",
+      "La cible de gauche et une cible de droite valent 5 000 quand elles sont allumées, 500 sinon."
+     ],
+     [
+      "Couloirs extérieurs",
+      "À gauche comme à droite, ils donnent 5 000."
+     ],
+     [
+      "Crédits au score",
+      "En 5 billes : 320 000, 480 000 et 620 000. En 3 billes : 190 000, 280 000 et 370 000."
+     ],
+     [
+      "Match",
+      "Si les deux derniers chiffres de ton score tombent sur le nombre tiré au sort, tu gagnes un crédit."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

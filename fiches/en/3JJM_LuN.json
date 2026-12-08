@@ -1,0 +1,76 @@
+{
+ "guide": {
+  "id": "super-star",
+  "vps": [
+   "3JJM_LuN"
+  ],
+  "title": "Super Star",
+  "sub": "Williams · 1972",
+  "source": "Written for Cyber Pinball from the table script (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The goal",
+    "all": true,
+    "intro": "Score as many points as you can. *Light the three top lanes* to aim for a free game, and *raise your bonus* before reaching the ejector hole.",
+    "note": "Start with the top lanes."
+   },
+   {
+    "title": "Lane Special",
+    "steps": [
+     "Roll through the top lanes to light their three lamps.",
+     "Complete all three: you score 5000 points and the Special lights up.",
+     "Then send the ball into the ejector hole."
+    ],
+    "final": "The Special gives a free game. The lane lights turn off and the posts drop down."
+   },
+   {
+    "title": "Bonus and posts",
+    "tips": [
+     [
+      "Raise the bonus",
+      "Hit the bonus targets or pass over a switch whose lamp is lit. The maximum is 20."
+     ],
+     [
+      "Collect",
+      "Go into the ejector hole. Each bonus point is worth 1000 points."
+     ],
+     [
+      "Extra Ball",
+      "Raise the bonus to 20, then reach the ejector hole to win an extra ball."
+     ],
+     [
+      "Raise the posts",
+      "Some 100-point targets raise the left or right post."
+     ],
+     [
+      "Warning",
+      "The two 100-point bonus targets also lower a raised post, each on its own side."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Bumpers",
+      "The top lanes light three bumpers: they go from 10 to 100 points. A fourth is always worth 100."
+     ],
+     [
+      "Big points",
+      "The center drop target is worth 1000 points. Two switches on the table are also worth 1000."
+     ],
+     [
+      "Free games",
+      "Aim for the 45000, 65000, 85000 and 99000 point thresholds."
+     ],
+     [
+      "Tilt",
+      "Nudge gently: a tilt takes away all your remaining balls."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

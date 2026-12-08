@@ -1,0 +1,72 @@
+{
+ "guide": {
+  "id": "the-grinch",
+  "vps": [
+   "6Y4OVg1l5H"
+  ],
+  "title": "The Grinch",
+  "sub": "Original · 2022",
+  "source": "Written for Cyber Pinball based on the table script (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "shots": {},
+    "intro": "You have 5 balls to score as much as you can. *Light the six lights* for Special and *cash in your bonus* in the hole.",
+    "note": "Start with the targets and ramps whose light is ready to collect."
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "The Six Lights",
+      "Hit the four side targets and go through the two ramps linked to the series. All six together give 50,000."
+     ],
+     [
+      "After the Series",
+      "New Special lights come on at a target and a ramp. Aim for them to collect 50,000 again."
+     ],
+     [
+      "Bonus",
+      "Some ramps raise the bonus, up to 10 steps. Send the ball into the bonus hole: each step is worth 1,000."
+     ],
+     [
+      "Multiplier x2",
+      "Go through the x2 ramp twice. The first pass lights a bumper, the second doubles the bonus."
+     ],
+     [
+      "Multiplier x3",
+      "Same idea on the x3 ramp: one pass lights the other bumper, the next one triples the bonus."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Multiplier Order",
+      "Take the x2 before the x3. Locking in the x2 after the fact drops you back down."
+     ],
+     [
+      "Big Cash-In",
+      "Raise the bonus to 10 and the multiplier to x3 before aiming for the hole: 30,000 in one go."
+     ],
+     [
+      "Bumpers",
+      "A lit bumper is worth 100 instead of 10."
+     ],
+     [
+      "Center Target",
+      "It is worth 500. When lit, it can give you 5,000, or a 50,000 Special."
+     ],
+     [
+      "Tilt",
+      "Nudge gently: too many close hits in a row trigger tilt."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

@@ -1,0 +1,71 @@
+{
+ "guide": {
+  "id": "cannes",
+  "vps": [
+   "tpAW6We5dj"
+  ],
+  "title": "Cannes",
+  "sub": "Segasa · 1976",
+  "source": "Written for Cyber Pinball based on the table script (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Score as many points as you can and *raise the bonus*. Each step is worth 2,000 points, collected when you lose the ball.",
+    "note": "Start with the lanes and targets that add bonus, then try to double it."
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Moving Target",
+      "In the center, it gives 5,000 points, or 1,000 points with sometimes a reward to light: Double Bonus, Special or Extra Ball."
+     ],
+     [
+      "Double Bonus",
+      "When the side holes light up, put the ball in one of them. The end-of-ball bonus counts double."
+     ],
+     [
+      "Extra Ball",
+      "Once lit by the moving target, pass through the top center lane. Only one per ball."
+     ],
+     [
+      "Special",
+      "The moving target can light it on the outer lanes. It switches sides as you shoot. Pass through the lit side to win a credit."
+     ],
+     [
+      "Bonus Collection",
+      "The top hole pays out your current bonus during the ball, without doubling it. The bonus then resets to one step."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Alternating Lights",
+      "Lanes, targets, holes and the moving target switch the lights to the other side. Check before you aim."
+     ],
+     [
+      "Top Lanes",
+      "A lit side lane adds three bonus steps. The center one adds one and is worth 10,000 points."
+     ],
+     [
+      "Side Targets",
+      "They are worth 1,000 points. When lit, they also add one bonus step."
+     ],
+     [
+      "Spinner",
+      "Two turns add one bonus step. When it is lit, at 20 steps, each turn goes from 100 to 1,000 points."
+     ],
+     [
+      "Score Credits",
+      "In 3-ball play, earn a credit at 370,000, 460,000 and 550,000 points. In 5-ball: 530,000 and 710,000."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}
