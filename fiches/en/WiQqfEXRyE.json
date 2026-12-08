@@ -1,0 +1,89 @@
+{
+ "guide": {
+  "id": "honey",
+  "vps": [
+   "WiQqfEXRyE"
+  ],
+  "title": "Honey",
+  "sub": "Williams · 1971",
+  "source": "Written for Cyber Pinball from the table script (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "shots": {},
+    "intro": "Score as many points as you can. *Raise the value of the side holes* until you light the Extra Ball. There is no end-of-ball bonus.",
+    "note": "Start with the lit numbered contacts and the A and B targets."
+   },
+   {
+    "title": "Side Holes",
+    "tips": [
+     [
+      "Advance",
+      "Hit the lit numbers, 1 to 5, then start over. The top advance counts too while it is lit. Each success scores 100 points and one notch."
+     ],
+     [
+      "Value",
+      "The left and right holes are worth 500 at first, 1000 after 5 notches, 3000 after 10."
+     ],
+     [
+      "Extra Ball",
+      "At 15 notches, the Extra Ball light turns on on one side. Slingshots make it switch sides. Put the ball in the lit hole."
+     ],
+     [
+      "Good to Know",
+      "The notch count resets to zero with each new ball."
+     ]
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Center Hole",
+      "It pays the lit value: 1000, 3000, 5000 or 10000. Each visit raises it, as does the center pass. After 10000 collected, it goes back to 1000."
+     ],
+     [
+      "A and B Targets",
+      "Knock down both: 300 points. If the bottom gate is closed and no Extra Ball is waiting, it opens and you gain 3 notches."
+     ],
+     [
+      "Bottom Gate",
+      "It closes when the ball passes into the plunger lane."
+     ],
+     [
+      "Bumpers",
+      "The center one is always worth 100. The others are worth 10, or 100 once lit."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Red Bumpers",
+      "Go left when its lamp is lit: 1000 points and the reds light up. Otherwise, you score 500."
+     ],
+     [
+      "Green Bumpers",
+      "Same idea with the right lane to light the greens."
+     ],
+     [
+      "Alternation",
+      "Each slingshot hit switches the lit passage, left or right."
+     ],
+     [
+      "Free Games",
+      "In 5-ball play, you win a credit at 44000, 65000 and 81000 points."
+     ],
+     [
+      "Match",
+      "At the end of a game, if the last two digits of your score match the draw, you win a credit."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

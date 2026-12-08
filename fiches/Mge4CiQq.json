@@ -1,0 +1,71 @@
+{
+ "guide": {
+  "id": "magic-city",
+  "vps": [
+   "Mge4CiQq"
+  ],
+  "title": "Magic City",
+  "sub": "Williams · 1967",
+  "source": "Rédigée pour Cyber Pinball d’après script de la table (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Complète les lumières *MAGIC CITY* pour allumer un Special sur un couloir extérieur. Un Special te donne un crédit.",
+    "note": "Commence par les passages à fil et les cibles."
+   },
+   {
+    "title": "Mode final",
+    "steps": [
+     "Franchis les cinq passages à fil de lettres. Chacun vaut 100 points.",
+     "Touche les cibles dont la lettre attend. Une cible vaut 10 points.",
+     "Une fois MAGIC CITY complet, vise le couloir extérieur où le Special est allumé, à gauche ou à droite."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Lettre en cours",
+      "Un contact dédié donne 50 points et valide la lettre désignée par le compteur tournant. Le compteur avance ensuite."
+     ],
+     [
+      "Bumpers allumés",
+      "Ce même contact allume des bumpers : trois d’entre eux passent de 1 à 10 points."
+     ],
+     [
+      "Bonne position",
+      "Sur une position précise du compteur, ce contact fait passer un autre bumper de 10 à 100 points. Il allume aussi les Specials des deux couloirs centraux."
+     ],
+     [
+      "Changer de lettre",
+      "L’un des bumpers fait avancer le compteur quand tu le touches."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Couloirs du bas",
+      "Les couloirs centraux valent 100 points. À gauche et à droite du centre, un Special allumé donne un crédit à la place."
+     ],
+     [
+      "Replay",
+      "Atteins les paliers de score de la carte pour gagner des crédits."
+     ],
+     [
+      "Match",
+      "En fin de partie, si le dernier chiffre de ton score sort au tirage, tu gagnes un crédit."
+     ],
+     [
+      "Tilt",
+      "Secoue avec retenue. Un tilt coupe bumpers et slingshots et te fait perdre les billes restantes."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

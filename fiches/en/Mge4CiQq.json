@@ -1,0 +1,71 @@
+{
+ "guide": {
+  "id": "magic-city",
+  "vps": [
+   "Mge4CiQq"
+  ],
+  "title": "Magic City",
+  "sub": "Williams · 1967",
+  "source": "Written for Cyber Pinball from the table script (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Complete the *MAGIC CITY* lights to light a Special on an outer lane. A Special gives you a credit.",
+    "note": "Start with the wire ramps and the targets."
+   },
+   {
+    "title": "Final Mode",
+    "steps": [
+     "Pass through the five letter wire ramps. Each is worth 100 points.",
+     "Hit the targets whose letter is still waiting. Each target is worth 10 points.",
+     "Once MAGIC CITY is complete, aim for the outer lane where the Special is lit, left or right."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Current Letter",
+      "A dedicated switch gives 50 points and validates the letter shown by the rotating counter. The counter then advances."
+     ],
+     [
+      "Lit Bumpers",
+      "This same switch lights bumpers: three of them go from 1 to 10 points."
+     ],
+     [
+      "Good Position",
+      "At one specific counter position, this switch raises another bumper from 10 to 100 points. It also lights the Specials in both center lanes."
+     ],
+     [
+      "Change Letter",
+      "One of the bumpers advances the counter when you hit it."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Bottom Lanes",
+      "The center lanes are worth 100 points. To the left and right of center, a lit Special gives a credit instead."
+     ],
+     [
+      "Replay",
+      "Reach the score levels on the card to win credits."
+     ],
+     [
+      "Match",
+      "At the end of the game, if the last digit of your score comes up in the draw, you win a credit."
+     ],
+     [
+      "Tilt",
+      "Nudge gently. A tilt disables bumpers and slingshots and costs you the remaining balls."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

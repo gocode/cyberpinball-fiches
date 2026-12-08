@@ -1,0 +1,80 @@
+{
+ "guide": {
+  "id": "hang-glider",
+  "vps": [
+   "RMA_-4X_"
+  ],
+  "title": "Hang Glider",
+  "sub": "Bally · 1976",
+  "source": "Rédigée pour Cyber Pinball d’après script de la table (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Marque un maximum de points. *Fais monter le Gold Bonus*, jusqu’à 15 crans, puis encaisse-le.",
+    "note": "Commence par viser la cible allumée : elle fait avancer le bonus."
+   },
+   {
+    "title": "Gold Bonus",
+    "tips": [
+     [
+      "Cibles du bonus",
+      "Allumée, une de ces cinq cibles donne 500 points et un cran. Éteinte, elle donne 100 points. La cible allumée change quand le bonus monte."
+     ],
+     [
+      "Couloirs",
+      "Trois des couloirs donnent 500 points et un cran de bonus."
+     ],
+     [
+      "Cartes",
+      "Touche les cinq cibles des cartes pour les allumer. Chacune donne 500 points."
+     ],
+     [
+      "Trou",
+      "Il fait défiler les cartes à 100 points le pas. Chaque carte allumée ajoute un cran de bonus."
+     ]
+    ]
+   },
+   {
+    "title": "Double Bonus",
+    "tips": [
+     [
+      "Allumer",
+      "Passe dans le couloir de droite quand sa lampe est allumée. Elle s’allume par intermittence au fil du jeu."
+     ],
+     [
+      "Effet",
+      "Le Double Bonus augmente la valeur de ton bonus. Le spinner s’allume en même temps."
+     ],
+     [
+      "Spinner",
+      "Allumé, il vaut 1 000 points au lieu de 100. Vise-le dès que possible."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Special",
+      "Monte le bonus à 15. Un des deux couloirs à 1 000 points peut alors allumer le Special : va le chercher."
+     ],
+     [
+      "Bumpers",
+      "Deux bumpers valent 100 points. Le troisième et les slingshots en valent 10."
+     ],
+     [
+      "Match",
+      "En fin de partie, un nombre est tiré au hasard. S’il égale les deux derniers chiffres de ton score, tu gagnes le Special."
+     ],
+     [
+      "Tilt",
+      "Secoue avec retenue. Trois alertes rapprochées déclenchent le tilt."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

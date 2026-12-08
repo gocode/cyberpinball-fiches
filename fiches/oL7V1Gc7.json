@@ -1,0 +1,69 @@
+{
+ "guide": {
+  "id": "centigrade-37",
+  "vps": [
+   "oL7V1Gc7"
+  ],
+  "title": "Centigrade 37",
+  "sub": "Gottlieb · 1977",
+  "source": "Rédigée pour Cyber Pinball d’après script de la table (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Fais *monter le thermomètre* jusqu’en haut, au cran 24. Le Special s’allume alors : va le chercher au trou éjecteur pour gagner un crédit.",
+    "note": "Commence par les couloirs A, B, C et D."
+   },
+   {
+    "title": "Le Special",
+    "steps": [
+     "Passe par les couloirs A, B, C et D. Chacun allume une cible tombante et un bonus au trou éjecteur.",
+     "Réunis les quatre : le thermomètre gagne 5 crans, une fois par partie.",
+     "Abats les cibles tombantes allumées : un cran chacune.",
+     "Vise les passages allumés du labyrinthe et les couloirs intérieurs allumés : un cran et 5 000 points.",
+     "Au cran 24, envoie la bille dans le trou éjecteur pour prendre le Special."
+    ]
+   },
+   {
+    "title": "Autres coups",
+    "tips": [
+     [
+      "Trou éjecteur",
+      "Il vaut 1 000 points, plus 1 000 par bonus allumé avec les couloirs A à D. Maximum : 5 000."
+     ],
+     [
+      "Cibles fixes",
+      "Éteintes, elles donnent 500 points. Allumées, 5 000 points, avec le double avancement ou la remontée des cibles tombantes."
+     ],
+     [
+      "Double avancement",
+      "Une fois allumé, chaque avance d’un cran en vaut deux. Cherche-le tôt."
+     ],
+     [
+      "Couloirs extérieurs",
+      "Ils rapportent 500 points et un cran de température."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Bumpers",
+      "Deux valent 100 points. Le troisième en vaut 1 000."
+     ],
+     [
+      "Cibles tombantes",
+      "Chacune donne 500 points, même éteinte. Seules les allumées font monter le thermomètre."
+     ],
+     [
+      "Match",
+      "En fin de partie, si le nombre tiré égale les deux derniers chiffres de ton score, tu gagnes un crédit."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

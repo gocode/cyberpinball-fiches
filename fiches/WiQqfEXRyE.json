@@ -1,0 +1,89 @@
+{
+ "guide": {
+  "id": "honey",
+  "vps": [
+   "WiQqfEXRyE"
+  ],
+  "title": "Honey",
+  "sub": "Williams · 1971",
+  "source": "Rédigée pour Cyber Pinball d’après script de la table (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {},
+    "intro": "Marque un maximum de points. *Fais monter la valeur des trous latéraux* jusqu’à allumer l’Extra Ball. Il n’y a pas de bonus de fin de bille.",
+    "note": "Commence par les contacts numérotés allumés et les cibles A et B."
+   },
+   {
+    "title": "Trous latéraux",
+    "tips": [
+     [
+      "Avancer",
+      "Touche les numéros allumés, de 1 à 5, puis recommence. L’avance du haut compte aussi tant qu’elle est allumée. Chaque réussite donne 100 points et un cran."
+     ],
+     [
+      "Valeur",
+      "Les trous gauche et droit valent 500 au départ, 1000 après 5 crans, 3000 après 10."
+     ],
+     [
+      "Extra Ball",
+      "À 15 crans, la lampe Extra Ball s’allume sur un côté. Les slingshots la font changer de côté. Mets la bille dans le trou allumé."
+     ],
+     [
+      "À savoir",
+      "Le compte des crans repart de zéro à chaque nouvelle bille."
+     ]
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Trou central",
+      "Il paie la valeur allumée : 1000, 3000, 5000 ou 10000. Chaque visite la fait monter, comme le passage central. Après 10000 encaissés, elle revient à 1000."
+     ],
+     [
+      "Cibles A et B",
+      "Abats les deux : 300 points. Si la porte du bas est fermée et qu’aucune Extra Ball n’attend, elle s’ouvre et tu gagnes 3 crans."
+     ],
+     [
+      "Porte du bas",
+      "Elle se referme quand la bille passe dans le couloir de lancement."
+     ],
+     [
+      "Bumpers",
+      "Le central vaut toujours 100. Les autres valent 10, ou 100 une fois allumés."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Bumpers rouges",
+      "Passe à gauche quand sa lampe est allumée : 1000 points et les rouges s’allument. Sinon, tu marques 500."
+     ],
+     [
+      "Bumpers verts",
+      "Même principe avec le passage de droite pour allumer les verts."
+     ],
+     [
+      "Alternance",
+      "Chaque coup de slingshot change le passage allumé, gauche ou droite."
+     ],
+     [
+      "Parties gratuites",
+      "En 5 billes, tu gagnes un crédit à 44000, 65000 et 81000 points."
+     ],
+     [
+      "Match",
+      "En fin de partie, si les deux derniers chiffres de ton score sortent au tirage, tu gagnes un crédit."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

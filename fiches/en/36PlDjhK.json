@@ -1,0 +1,101 @@
+{
+ "guide": {
+  "id": "aerosmith-pro",
+  "vps": [
+   "36PlDjhK"
+  ],
+  "title": "Aerosmith (Pro)",
+  "sub": "Stern · 2017",
+  "source": "Written for Cyber Pinball based on the free sheet from Pinball Rule Sheets (CC0).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Objective",
+    "all": true,
+    "shots": {},
+    "intro": "Pick a song and shoot the lit shots to *fill the flower* on screen. Start both multiballs, Toybox and Elevator, and aim for the final modes *Medley Multiball* and *Final Tour*.",
+    "note": "Start by choosing your song with the flippers at the start of the ball. Each mode lasts 60 seconds."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Toybox: shoot the toy chest, then the lock cup. Once 3 balls are locked, the action button lets you, when indicated, push back the multiball to lock up to 6. At 6 balls, the base jackpots double.",
+     "In Toybox Multiball, make the 8 shots twice. Every 8th jackpot is a super. After two supers, take the moving double jackpot, then the double super at the lock cup.",
+     "During this multiball, shoot the chest then relock at the cup: 1 ball gives 20 s of 2x scoring, 2 balls give 3x. Three times maximum.",
+     "Elevator: shoot both orbits to light the elevator lock. Lock 3 balls to start Elevator Multiball. Next times, more shots are needed.",
+     "In Elevator Multiball, shoot a lit major shot, then the elevator for the jackpot. Do this for all major shots, then take the Super Jackpot at the elevator.",
+     "In both multiballs, the first Mystery collected adds a ball."
+    ]
+   },
+   {
+    "title": "Final Mode",
+    "steps": [
+     "Medley Multiball: score at least one award in each song, then shoot the left cup. Each song already completed adds 10M to the 10M starting bonus.",
+     "Each step picks up an unfinished song. Complete its task: the next one starts and a ball is added.",
+     "After the nine Medley songs, shoot the left scoop for the Super Jackpot. It ends the mode.",
+     "Final Tour: finish the 9 songs. Cross 24 cities in sets of 8 shots, at 10M, 20M, then 30M.",
+     "After the 24 shots, take the 100M Super Jackpot at the left scoop. All multipliers count: keep them in play!"
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Rats in the Cellar",
+      "8 shots, alternating left and right. Reward: Super spinner for 100 turns."
+     ],
+     [
+      "Dude Looks Like A Lady",
+      "10 shots, with two lit shots at a time. Reward: Super lanes for 10 inlanes."
+     ],
+     [
+      "Back in the Saddle",
+      "8 shots: right spinner, then a shot the bumpers move. Reward: Super pops for 100 hits."
+     ],
+     [
+      "Sweet Emotion",
+      "12 shots: ejects and cups, left to right for more points, then the major shots. Reward: Super scoring 60 s."
+     ],
+     [
+      "Walk This Way / Last Child",
+      "Walk This Way: 10 shots, mostly at the ramps, then Super ramps (10). Last Child: 8 shots, mostly at the orbits, then Super loops (10)."
+     ],
+     [
+      "Same Old Song & Dance",
+      "10 shots, one random shot at a time. Reward: a shot multiplier and Super targets for 20 targets."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Skill shots",
+      "Plunge gently into the lock cup: 500k and 1 Smart Missile. Or hold the left flipper, launch short, then make the lit shot with the right flipper: 1M and 2 missiles."
+     ],
+     [
+      "Crank it Up",
+      "During a song, make a lit shot then go to the left scoop: the mode pays more and usually gets easier."
+     ],
+     [
+      "Smart Missile",
+      "The action button validates a lit song shot, starting from the left of the playfield."
+     ],
+     [
+      "AEROSMITH",
+      "Complete these targets to light the Mystery at the left ejector and the \"X\" on the major shots. A taken \"X\" doubles that shot until the end of the ball."
+     ],
+     [
+      "VIP Pass et Bonus X",
+      "Complete the two targets around the chest enough times to earn the right outlane save. The DUDE inlanes raise the bonus up to 10x."
+     ],
+     [
+      "Extra ball",
+      "Launch 3 songs, or build up Dead Shot Jackys by shooting outside the lit shots. It is taken at the left ejector."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

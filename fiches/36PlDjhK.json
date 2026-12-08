@@ -1,0 +1,101 @@
+{
+ "guide": {
+  "id": "aerosmith-pro",
+  "vps": [
+   "36PlDjhK"
+  ],
+  "title": "Aerosmith (Pro)",
+  "sub": "Stern · 2017",
+  "source": "Rédigée pour Cyber Pinball d’après la feuille libre de Pinball Rule Sheets (CC0).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {},
+    "intro": "Choisis une chanson et tire les coups allumés pour *remplir la fleur* à l’écran. Lance les deux multiballs, Toybox et Elevator, et vise les modes finaux *Medley Multiball* et *Final Tour*.",
+    "note": "Commence par choisir ta chanson aux flippers en début de bille. Chaque mode dure 60 secondes."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Toybox : tire le coffre à jouets, puis la coupelle de lock. Dès 3 billes bloquées, le bouton d’action permet, quand c’est indiqué, de repousser le multiball pour en bloquer jusqu’à 6. À 6 billes, les jackpots de base doublent.",
+     "En Toybox Multiball, réussis les 8 tirs deux fois. Chaque 8e jackpot est un super. Après deux supers, prends le double jackpot mobile, puis le double super à la coupelle de lock.",
+     "Pendant ce multiball, tire le coffre puis rebloque à la coupelle : 1 bille donne 20 s de score 2x, 2 billes donnent 3x. Trois fois au maximum.",
+     "Elevator : tire les deux orbites pour allumer le lock à l’ascenseur. Bloque 3 billes pour lancer Elevator Multiball. Les fois suivantes, il faut plus de tirs.",
+     "En Elevator Multiball, tire un tir majeur allumé, puis l’ascenseur pour le jackpot. Fais-le pour tous les tirs majeurs, puis prends le Super Jackpot à l’ascenseur.",
+     "Dans les deux multiballs, la première Mystery récupérée ajoute une bille."
+    ]
+   },
+   {
+    "title": "Mode final",
+    "steps": [
+     "Medley Multiball : marque au moins une récompense dans chaque chanson, puis tire la coupelle gauche. Chaque chanson déjà terminée ajoute 10M au bonus de départ de 10M.",
+     "Chaque étape reprend une chanson non terminée. Réussis sa tâche : la suivante démarre et une bille s’ajoute.",
+     "Après les neuf chansons de Medley, tire le scoop gauche pour le Super Jackpot. Il met fin au mode.",
+     "Final Tour : termine les 9 chansons. Traverse 24 villes par séries de 8 tirs, à 10M, 20M puis 30M.",
+     "Après les 24 tirs, prends le Super Jackpot de 100M au scoop gauche. Tous les multiplicateurs comptent : fais-les jouer !"
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Rats in the Cellar",
+      "8 tirs, en alternant gauche et droite. Récompense : Super spinner pour 100 tours."
+     ],
+     [
+      "Dude Looks Like A Lady",
+      "10 tirs, avec deux coups allumés à la fois. Récompense : Super lanes pour 10 inlanes."
+     ],
+     [
+      "Back in the Saddle",
+      "8 tirs : spinner droit, puis un coup que les bumpers déplacent. Récompense : Super pops pour 100 coups."
+     ],
+     [
+      "Sweet Emotion",
+      "12 tirs : éjecteurs et coupelles, de gauche à droite pour plus de points, puis les tirs majeurs. Récompense : Super scoring 60 s."
+     ],
+     [
+      "Walk This Way / Last Child",
+      "Walk This Way : 10 tirs, surtout aux rampes, puis Super ramps (10). Last Child : 8 tirs, surtout aux orbites, puis Super loops (10)."
+     ],
+     [
+      "Same Old Song & Dance",
+      "10 tirs, un coup au hasard à la fois. Récompense : un multiplicateur de tir et Super targets pour 20 cibles."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Skill shots",
+      "Lance doucement dans la coupelle de lock : 500k et 1 Smart Missile. Ou tiens le flipper gauche, lance court, puis réussis au flipper droit le tir allumé : 1M et 2 missiles."
+     ],
+     [
+      "Crank it Up",
+      "Pendant une chanson, réussis un tir allumé puis va au scoop gauche : le mode rapporte plus et devient en général plus facile."
+     ],
+     [
+      "Smart Missile",
+      "Le bouton d’action valide un tir de chanson allumé, en commençant par la gauche du plateau."
+     ],
+     [
+      "AEROSMITH",
+      "Complète ces cibles pour allumer la Mystery à l’éjecteur gauche et les « X » aux tirs majeurs. Un « X » pris double ce tir jusqu’à la fin de la bille."
+     ],
+     [
+      "VIP Pass et Bonus X",
+      "Complète les deux cibles autour du coffre assez de fois pour la sauvegarde à l’outlane droit. Les inlanes DUDE montent le bonus jusqu’à 10x."
+     ],
+     [
+      "Extra ball",
+      "Lance 3 chansons, ou accumule les Dead Shot Jackys en tirant hors des coups allumés. Elle se prend à l’éjecteur gauche."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

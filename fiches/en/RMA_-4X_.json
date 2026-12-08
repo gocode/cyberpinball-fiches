@@ -1,0 +1,80 @@
+{
+ "guide": {
+  "id": "hang-glider",
+  "vps": [
+   "RMA_-4X_"
+  ],
+  "title": "Hang Glider",
+  "sub": "Bally · 1976",
+  "source": "Written for Cyber Pinball based on the table script (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Score as many points as you can. *Raise the Gold Bonus*, up to 15 notches, then collect it.",
+    "note": "Start by aiming for the lit target: it advances the bonus."
+   },
+   {
+    "title": "Gold Bonus",
+    "tips": [
+     [
+      "Bonus targets",
+      "When lit, one of these five targets gives 500 points and one notch. When unlit, it gives 100 points. The lit target changes as the bonus rises."
+     ],
+     [
+      "Lanes",
+      "Three of the lanes give 500 points and one bonus notch."
+     ],
+     [
+      "Cards",
+      "Hit all five card targets to light them. Each one gives 500 points."
+     ],
+     [
+      "Hole",
+      "It scrolls the cards at 100 points per step. Each lit card adds one bonus notch."
+     ]
+    ]
+   },
+   {
+    "title": "Double Bonus",
+    "tips": [
+     [
+      "Lighting",
+      "Goes into the right lane when its lamp is lit. It lights on and off intermittently during play."
+     ],
+     [
+      "Effect",
+      "Double Bonus increases the value of your bonus. The spinner lights up at the same time."
+     ],
+     [
+      "Spinner",
+      "When lit, it is worth 1,000 points instead of 100. Aim for it as soon as possible."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Special",
+      "Raise the bonus to 15. One of the two 1,000-point lanes can then light the Special: go get it."
+     ],
+     [
+      "Bumpers",
+      "Two bumpers are worth 100 points. The third and the slingshots are worth 10."
+     ],
+     [
+      "Match",
+      "At the end of the game, a number is drawn at random. If it matches the last two digits of your score, you win the Special."
+     ],
+     [
+      "Tilt",
+      "Nudge with restraint. Three warnings in quick succession trigger tilt."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

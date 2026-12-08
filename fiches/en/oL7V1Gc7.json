@@ -1,0 +1,69 @@
+{
+ "guide": {
+  "id": "centigrade-37",
+  "vps": [
+   "oL7V1Gc7"
+  ],
+  "title": "Centigrade 37",
+  "sub": "Gottlieb · 1977",
+  "source": "Written for Cyber Pinball based on the table script (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The goal",
+    "all": true,
+    "intro": "Make *the thermometer rise* all the way to the top, notch 24. The Special then lights up: go get it at the eject hole to win a credit.",
+    "note": "Start with lanes A, B, C and D."
+   },
+   {
+    "title": "The Special",
+    "steps": [
+     "Pass through lanes A, B, C and D. Each one lights a drop target and a bonus at the eject hole.",
+     "Collect all four: the thermometer gains 5 notches, once per game.",
+     "Knock down the lit drop targets: one notch each.",
+     "Aim for the lit ramps in the maze and the lit inner lanes: one notch and 5,000 points.",
+     "At notch 24, send the ball into the eject hole to take the Special."
+    ]
+   },
+   {
+    "title": "Other shots",
+    "tips": [
+     [
+      "Eject hole",
+      "It is worth 1,000 points, plus 1,000 per bonus lit with lanes A to D. Maximum: 5,000."
+     ],
+     [
+      "Fixed targets",
+      "When off, they give 500 points. When lit, 5,000 points, with double advance or the raising of the drop targets."
+     ],
+     [
+      "Double advance",
+      "Once lit, each notch advanced counts as two. Look for it early."
+     ],
+     [
+      "Outer lanes",
+      "They give 500 points and one notch of temperature."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Bumpers",
+      "Two are worth 100 points. The third is worth 1,000."
+     ],
+     [
+      "Drop targets",
+      "Each gives 500 points, even when off. Only the lit ones raise the thermometer."
+     ],
+     [
+      "Match",
+      "At the end of a game, if the matched number equals the last two digits of your score, you win a credit."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}
