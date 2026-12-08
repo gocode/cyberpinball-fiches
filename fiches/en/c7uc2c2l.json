@@ -1,0 +1,85 @@
+{
+ "guide": {
+  "id": "a-go-go",
+  "vps": [
+   "c7uc2c2l"
+  ],
+  "title": "A-Go-Go",
+  "sub": "Williams · 1966",
+  "source": "Written for Cyber Pinball from the table script (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The goal",
+    "all": true,
+    "shots": {},
+    "intro": "Score as many points as you can. *Raise the bonus*, then *collect it with the wheel* before you lose your ball.",
+    "note": "Start by advancing the bonus, then aim for the hole that starts the wheel."
+   },
+   {
+    "title": "Bonus and wheel",
+    "tips": [
+     [
+      "Raise the bonus",
+      "Roll over the bonus advance switches or hit the targets made for it. Each time: 100 points and 100 bonus, up to 1900."
+     ],
+     [
+      "Start the wheel",
+      "Send the ball into the wheel hole. A lower outer lane also starts it when its wheel lamp is lit."
+     ],
+     [
+      "Collect",
+      "The wheel can pay out the bonus. It then resets to 100."
+     ],
+     [
+      "Other prizes",
+      "The wheel can also award 50 points, 500 points, or 200 points with an extra ball."
+     ],
+     [
+      "Warning",
+      "A lost ball resets the bonus to 100. It is not paid out at the drain."
+     ]
+    ]
+   },
+   {
+    "title": "Lamps and lanes",
+    "tips": [
+     [
+      "Yellow bumpers",
+      "Hit the targets that light them: 100 points. Lit left and right bumpers are worth 10 points instead of 1."
+     ],
+     [
+      "Lamps that change",
+      "Bumpers and slingshots toggle lamps. Check which ones are lit before you aim."
+     ],
+     [
+      "Upper left lane",
+      "Lit, it is worth 500 points. Unlit, 100."
+     ],
+     [
+      "Right side lane",
+      "Lit, it is worth 100 points. Unlit, 50."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Extra ball",
+      "Some score thresholds light the extra ball."
+     ],
+     [
+      "Tilt",
+      "Nudge with care. Tilt disables the flippers and bumpers, and makes you lose the extra ball."
+     ],
+     [
+      "Match",
+      "If the option is on, a final score digit matching the end-of-game draw awards a credit."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

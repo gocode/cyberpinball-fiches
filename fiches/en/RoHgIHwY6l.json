@@ -1,0 +1,101 @@
+{
+ "guide": {
+  "id": "the-walking-dead-pro",
+  "vps": [
+   "RoHgIHwY6l"
+  ],
+  "title": "The Walking Dead (Pro)",
+  "sub": "Stern · 2014",
+  "source": "Written for Cyber Pinball based on the free sheet from Pinball Rule Sheets (CC0).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Survive the zombies: *start the multiballs* and *play the Dead Features*. Each Multi-Kill lights a light. Light them all to reach *Horde*.",
+    "note": "Start by hitting the prison doors and knocking down the drop targets."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Prison: hit the doors to spell PRISON. Then clear the yard through the lit shots or the zombie head, and finally hit the head one last time. 3 balls.",
+     "In Prison, open the doors (door or major shot) and hit the head for a jackpot. After 6, aim for Riot: super jackpot. Then climb the ramps and collect at the prison.",
+     "Well Walker: spell WELL, hit the Well Walker when the letters flash, then 5 more times when they scroll.",
+     "In Well Walker, hit the targets to relight each letter, then hit the walker. After the super jackpot, climb the ramps and collect at the walker.",
+     "Blood Bath: knock down the targets to gather First Aid, Weapons and Food. Clear the row again: 2 balls. Each cleared row collects the jackpot.",
+     "You can combine Blood Bath with Prison or Well Walker. Prison and Well Walker do not combine with each other."
+    ]
+   },
+   {
+    "title": "Final Mode",
+    "steps": [
+     "Make Multi-Kills in the modes, the multiballs and the other objectives until all their lights are lit. Then shoot Woodbury to start Horde.",
+     "Horde starts with 2 balls. Shoot the walkers before they reach you, or the flippers go out. The closer they get, the more the jackpot is multiplied, up to x4.",
+     "The first wave requires 3 kills, then one more for each wave. Each completed wave gives a super jackpot and one extra ball.",
+     "With a single ball and enough waves (3 by default), Woodbury offers FIGHT or ESCAPE. Choose ESCAPE to collect the accumulated value and leave without risk.",
+     "Siege: make 12 jackpots at the prison in Prison Multiball, over one or more games of the multiball. Then shoot the prison.",
+     "Last Man Standing: kill 115 walkers, then shoot Woodbury. At 4 balls, kill 115 more for a 100M bonus."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Dead Features",
+      "Clear the target row (once, then twice for the following ones) and shoot a flashing mode. During the mode, each cleared row adds 10 seconds."
+     ],
+     [
+      "Barn and CDC",
+      "Barn: repeat the left orbit. CDC: climb the left ramp to light red arrows, shoot one, then do the left ramp twice."
+     ],
+     [
+      "Riot and Tunnel",
+      "Riot: repeat the Riot shot. Tunnel: all shots are worth 5M. Shoot the Tunnel first to raise the values, then another shot, and finish at the Tunnel."
+     ],
+     [
+      "Arena",
+      "Chain the right ramp into combos. After a ramp, Woodbury lights briefly to finish the mode and collect a bonus."
+     ],
+     [
+      "Escape Terminus",
+      "Play the 5 Dead Features, then relight with the targets. Shoot one of the flashing shots, then collect the 5 hurry-ups."
+     ],
+     [
+      "Crossbow",
+      "Get Weapons, then shoot the right ramp. Make 3 Crossbow shots to start Crossbow Frenzy. Outside multiball, a missed shot on certain targets ends the mode."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Skill shot",
+      "Send the ball into the lit lane: 250K the first time, more after that. Lit passages add points."
+     ],
+     [
+      "2X Playfield",
+      "Hit the targets on each side of the prison, then the Tower target above the upper lanes: points doubled for 20 seconds."
+     ],
+     [
+      "Shot Multiplier",
+      "Every 2 walkers killed, an X lights near the return lanes. Pass over it, then shoot: the shot is multiplied. Waiting makes the X rise."
+     ],
+     [
+      "Bicycle Girl",
+      "After 5 zombies killed (factory setting), shoot the left ramp. Make 3 left ramps before the value fades too much."
+     ],
+     [
+      "Pops and BIT",
+      "Pops raise a jackpot: when the Tunnel's yellow light flashes, collect at the Tunnel. A ball lost down a lit outer lane pays BIT."
+     ],
+     [
+      "Supplies",
+      "First Aid raises the value of the yard walkers. Food increases the Well Walker multiplier. Weapons lights Crossbow."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

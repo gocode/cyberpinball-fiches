@@ -1,0 +1,75 @@
+{
+ "guide": {
+  "id": "liberty-bell",
+  "vps": [
+   "shdEnIod"
+  ],
+  "title": "Liberty Bell",
+  "sub": "Williams · 1977",
+  "source": "Written for Cyber Pinball based on the table script (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Score as many points as you can. *Hit the drop targets in pairs* to raise the value of a hole, then go cash it in.",
+    "note": "Start with the target pairs."
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Hole Value",
+      "Each completed target pair raises the value: 500, 5,000, 10,000, 20,000, then 30,000. It resets to 500 with each ball."
+     ],
+     [
+      "Cash In",
+      "Put the ball in the lit-value hole. You get the lit amount and one bonus step."
+     ],
+     [
+      "Bonus",
+      "Each step is worth 10,000 points or more. You can climb up to 10 steps."
+     ],
+     [
+      "Double Bonus",
+      "Aim for one of the other two holes when its double bonus lamp is lit."
+     ],
+     [
+      "Extra Ball",
+      "Pass through one of the two 10,000 contacts when its extra ball lamp is lit."
+     ],
+     [
+      "Free Game",
+      "With the 4th star lit, complete both target pairs to win a credit."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Spinners",
+      "One turn is worth 100 points, or 1,000 if the spinner lamp is lit. At ball launch, it's the left one."
+     ],
+     [
+      "Cumulative Turns",
+      "Both spinners share the same counter. Every 10 turns, you earn one bonus step."
+     ],
+     [
+      "C-D Pair",
+      "If the center lamp is lit, completing this pair gives one bonus step."
+     ],
+     [
+      "Replays",
+      "Three score thresholds each give one credit."
+     ],
+     [
+      "Tilt",
+      "Nudge with care. Tilt disables the flippers and costs you the bonus."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

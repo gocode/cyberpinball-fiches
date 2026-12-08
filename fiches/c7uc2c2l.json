@@ -1,0 +1,85 @@
+{
+ "guide": {
+  "id": "a-go-go",
+  "vps": [
+   "c7uc2c2l"
+  ],
+  "title": "A-Go-Go",
+  "sub": "Williams · 1966",
+  "source": "Rédigée pour Cyber Pinball d’après script de la table (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {},
+    "intro": "Marque un maximum de points. *Fais monter le bonus*, puis *encaisse-le avec la roue* avant de perdre ta bille.",
+    "note": "Commence par avancer le bonus, puis vise le trou qui lance la roue."
+   },
+   {
+    "title": "Bonus et roue",
+    "tips": [
+     [
+      "Monter le bonus",
+      "Passe sur les contacts d’avance du bonus ou touche les cibles prévues pour ça. Chaque fois : 100 points et 100 de bonus, jusqu’à 1900."
+     ],
+     [
+      "Lancer la roue",
+      "Envoie la bille dans le trou de la roue. Un couloir extérieur du bas la lance aussi quand sa lampe de roue est allumée."
+     ],
+     [
+      "Encaisser",
+      "La roue peut te verser le bonus. Il repart alors à 100."
+     ],
+     [
+      "Autres lots",
+      "La roue peut aussi donner 50 points, 500 points, ou 200 points avec une bille à rejouer."
+     ],
+     [
+      "Attention",
+      "Une bille perdue remet le bonus à 100. Il n’est pas versé à la sortie."
+     ]
+    ]
+   },
+   {
+    "title": "Lampes et couloirs",
+    "tips": [
+     [
+      "Bumpers jaunes",
+      "Touche les cibles qui les allument : 100 points. Les bumpers gauche et droit allumés valent 10 points au lieu de 1."
+     ],
+     [
+      "Lampes qui changent",
+      "Les bumpers et les slingshots font basculer des lampes. Regarde lesquelles sont allumées avant de viser."
+     ],
+     [
+      "Couloir haut gauche",
+      "Allumé, il vaut 500 points. Éteint, 100."
+     ],
+     [
+      "Couloir latéral droit",
+      "Allumé, il vaut 100 points. Éteint, 50."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Bille en plus",
+      "Certains paliers de score allument la bille à rejouer."
+     ],
+     [
+      "Tilt",
+      "Secoue avec retenue. Le tilt coupe les flippers et les bumpers, et te fait perdre la bille à rejouer."
+     ],
+     [
+      "Match",
+      "Si l’option est active, un dernier chiffre de score égal au tirage de fin de partie donne un crédit."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

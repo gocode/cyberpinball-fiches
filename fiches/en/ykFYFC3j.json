@@ -1,0 +1,60 @@
+{
+ "guide": {
+  "id": "lightning-ball",
+  "vps": [
+   "ykFYFC3j"
+  ],
+  "title": "Lightning Ball",
+  "sub": "Gottlieb · 1959",
+  "source": "Written for Cyber Pinball from the table script (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The goal",
+    "all": true,
+    "shots": {},
+    "intro": "*Score as many points as you can* to win free games. By default, you play with 5 balls.",
+    "note": "Start with the numbers and the three colors."
+   },
+   {
+    "title": "Other modes",
+    "tips": [
+     [
+      "Numbers",
+      "Pass over the number targets. Each one turns off its number and lights a light in the center."
+     ],
+     [
+      "Lit numbers",
+      "A target is worth 10 points instead of 1 when its numbered flash is lit."
+     ],
+     [
+      "Three colors",
+      "Hit green, yellow and blue to turn all three off. You then advance one letter."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Bumpers and slingshots",
+      "When lit, they are worth 10 points. When off, only 1."
+     ],
+     [
+      "Free games",
+      "Reach the score thresholds set on the table. Each one gives one credit."
+     ],
+     [
+      "Match",
+      "At the end of the game, a number is drawn at random. If it matches the last digit of your score, you win a credit."
+     ],
+     [
+      "Tilt",
+      "Nudge gently. Tilt cuts off the flippers and scoring. Depending on the setting, it can end the game."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

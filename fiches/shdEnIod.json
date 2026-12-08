@@ -1,0 +1,75 @@
+{
+ "guide": {
+  "id": "liberty-bell",
+  "vps": [
+   "shdEnIod"
+  ],
+  "title": "Liberty Bell",
+  "sub": "Williams · 1977",
+  "source": "Rédigée pour Cyber Pinball d’après script de la table (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Marque un maximum de points. *Abats les cibles tombantes par paires* pour faire monter la valeur d’un trou, puis va l’encaisser.",
+    "note": "Commence par les paires de cibles."
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Valeur du trou",
+      "Chaque paire de cibles complétée fait monter la valeur : 500, 5 000, 10 000, 20 000 puis 30 000. Elle repart à 500 à chaque bille."
+     ],
+     [
+      "Encaisser",
+      "Mets la bille dans le trou à valeur. Tu touches le montant allumé et un cran de bonus."
+     ],
+     [
+      "Bonus",
+      "Chaque cran rapporte 10 000 points ou plus. Tu peux monter jusqu’à 10 crans."
+     ],
+     [
+      "Double bonus",
+      "Vise l’un des deux autres trous quand sa lampe de double bonus est allumée."
+     ],
+     [
+      "Extra ball",
+      "Passe par un des deux contacts à 10 000 quand sa lampe d’extra ball est allumée."
+     ],
+     [
+      "Partie gratuite",
+      "Avec la 4e étoile allumée, complète les deux paires de cibles pour gagner un crédit."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Spinners",
+      "Un tour vaut 100 points, ou 1 000 si la lampe du spinner est allumée. Au départ de la bille, c’est le gauche."
+     ],
+     [
+      "Tours cumulés",
+      "Les deux spinners partagent le même compteur. Tous les 10 tours, tu gagnes un cran de bonus."
+     ],
+     [
+      "Paire C-D",
+      "Si la lampe centrale est allumée, compléter cette paire donne un cran de bonus."
+     ],
+     [
+      "Replays",
+      "Trois paliers de score donnent chacun un crédit."
+     ],
+     [
+      "Tilt",
+      "Secoue avec retenue. Le tilt coupe les flippers et te fait perdre le bonus."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

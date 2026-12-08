@@ -1,0 +1,60 @@
+{
+ "guide": {
+  "id": "lightning-ball",
+  "vps": [
+   "ykFYFC3j"
+  ],
+  "title": "Lightning Ball",
+  "sub": "Gottlieb · 1959",
+  "source": "Rédigée pour Cyber Pinball d’après script de la table (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {},
+    "intro": "*Marque un maximum de points* pour gagner des parties gratuites. Par défaut, tu joues avec 5 billes.",
+    "note": "Commence par les numéros et les trois couleurs."
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Numéros",
+      "Passe sur les contacts des numéros. Chacun éteint son numéro et allume un voyant au centre."
+     ],
+     [
+      "Numéros allumés",
+      "Un contact vaut 10 points au lieu de 1 quand son éclair numéroté est allumé."
+     ],
+     [
+      "Trois couleurs",
+      "Touche le vert, le jaune et le bleu pour éteindre les trois. Tu avances alors d'une lettre."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Bumpers et slingshots",
+      "Allumés, ils valent 10 points. Éteints, seulement 1."
+     ],
+     [
+      "Parties gratuites",
+      "Atteins les paliers de score réglés sur la table. Chacun donne un crédit."
+     ],
+     [
+      "Match",
+      "En fin de partie, un chiffre est tiré au sort. S'il égale le dernier chiffre de ton score, tu gagnes un crédit."
+     ],
+     [
+      "Tilt",
+      "Secoue avec retenue. Le tilt coupe les flippers et les points. Selon le réglage, il met fin à la partie."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

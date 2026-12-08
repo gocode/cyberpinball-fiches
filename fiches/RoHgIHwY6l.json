@@ -1,0 +1,101 @@
+{
+ "guide": {
+  "id": "the-walking-dead-pro",
+  "vps": [
+   "RoHgIHwY6l"
+  ],
+  "title": "The Walking Dead (Pro)",
+  "sub": "Stern · 2014",
+  "source": "Rédigée pour Cyber Pinball d’après la feuille libre de Pinball Rule Sheets (CC0).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Survis aux zombies : *lance les multiballs* et *joue les Dead Features*. Chaque Multi-Kill allume un voyant. Allume-les tous pour atteindre *Horde*.",
+    "note": "Commence par frapper les portes de la prison et abattre les cibles tombantes."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Prison : frappe les portes pour épeler PRISON. Nettoie ensuite la cour par les tirs allumés ou la tête de zombie, puis frappe la tête une dernière fois. 3 billes.",
+     "En Prison, ouvre les portes (porte ou tir majeur) et frappe la tête pour un jackpot. Après 6, vise Riot : super jackpot. Puis monte les rampes et encaisse à la prison.",
+     "Well Walker : épelle WELL, frappe le Well Walker quand les lettres clignotent, puis encore 5 fois quand elles défilent.",
+     "En Well Walker, touche des contacts pour rallumer chaque lettre, puis frappe le walker. Après le super jackpot, monte les rampes et encaisse au walker.",
+     "Blood Bath : abats les cibles pour réunir First Aid, Weapons et Food. Vide encore la rangée : 2 billes. Chaque rangée vidée encaisse le jackpot.",
+     "Tu peux cumuler Blood Bath avec Prison ou Well Walker. Prison et Well Walker ne se cumulent pas entre eux."
+    ]
+   },
+   {
+    "title": "Mode final",
+    "steps": [
+     "Réussis des Multi-Kills dans les modes, les multiballs et les autres objectifs jusqu’à allumer tous leurs voyants. Tire alors Woodbury pour lancer Horde.",
+     "Horde démarre à 2 billes. Tire les walkers avant qu’ils t’atteignent, sinon les flippers s’éteignent. Plus ils sont proches, plus le jackpot est multiplié, jusqu’à x4.",
+     "La première vague demande 3 kills, puis un de plus à chaque vague. Chaque vague finie donne un super jackpot et une bille en plus.",
+     "Avec une seule bille et assez de vagues (3 par défaut), Woodbury propose FIGHT ou ESCAPE. Choisis ESCAPE pour encaisser la valeur accumulée et sortir sans risque.",
+     "Siege : réussis 12 jackpots à la prison en Prison Multiball, sur une ou plusieurs parties du multiball. Tire ensuite la prison.",
+     "Last Man Standing : tue 115 walkers, puis tire Woodbury. À 4 billes, tues-en encore 115 pour un bonus de 100M."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Dead Features",
+      "Vide la rangée de cibles (1 fois, puis 2 fois pour les suivants) et tire un mode qui clignote. Pendant le mode, chaque rangée vidée ajoute 10 secondes."
+     ],
+     [
+      "Barn et CDC",
+      "Barn : répète l’orbite gauche. CDC : monte la rampe gauche pour allumer des flèches rouges, tires-en une, puis fais deux fois la rampe gauche."
+     ],
+     [
+      "Riot et Tunnel",
+      "Riot : répète le tir Riot. Tunnel : tous les tirs valent 5M. Tire d’abord le Tunnel pour monter les valeurs, puis un autre tir, et finis au Tunnel."
+     ],
+     [
+      "Arena",
+      "Enchaîne la rampe droite en combo. Après une rampe, Woodbury s’allume brièvement pour finir le mode et encaisser un bonus."
+     ],
+     [
+      "Escape Terminus",
+      "Joue les 5 Dead Features, puis rallume avec les cibles. Tire un des tirs clignotants, puis encaisse les 5 hurry-ups."
+     ],
+     [
+      "Crossbow",
+      "Obtiens Weapons, puis tire la rampe droite. Réussis 3 tirs Crossbow pour lancer Crossbow Frenzy. Hors multiball, un tir raté sur certaines cibles arrête le mode."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Skill shot",
+      "Envoie la bille dans le couloir allumé : 250K la première fois, davantage ensuite. Les passages allumés ajoutent des points."
+     ],
+     [
+      "2X Playfield",
+      "Touche les cibles de chaque côté de la prison, puis la cible Tower au-dessus des couloirs du haut : points doublés pendant 20 secondes."
+     ],
+     [
+      "Shot Multiplier",
+      "Tous les 2 walkers tués, un X s’allume près des couloirs de retour. Passe dessus puis tire : le coup est multiplié. Attendre fait grimper le X."
+     ],
+     [
+      "Bicycle Girl",
+      "Après 5 zombies tués (réglage d’usine), tire la rampe gauche. Réussis 3 rampes gauches avant que la valeur ne fonde trop."
+     ],
+     [
+      "Pops et BIT",
+      "Les pops font monter un jackpot : quand le voyant jaune du Tunnel clignote, encaisse au Tunnel. Une bille perdue par un couloir extérieur allumé paie BIT."
+     ],
+     [
+      "Supplies",
+      "First Aid augmente la valeur des walkers de la cour. Food monte le multiplicateur du Well Walker. Weapons allume Crossbow."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}
