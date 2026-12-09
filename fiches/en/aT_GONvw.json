@@ -1,0 +1,63 @@
+{
+ "guide": {
+  "id": "the-addams-family",
+  "vps": [
+   "aT_GONvw"
+  ],
+  "title": "The Addams Family",
+  "sub": "Bally · 1992",
+  "source": "Written for Cyber Pinball from the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "shots": {},
+    "intro": "Visit the rooms of the manor and *open the secret library* to loot the family treasure.",
+    "note": "Start by spelling G-R-E-E-D: the library opens onto the VAULT."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Spell G-R-E-E-D to open the library.",
+     "Lock 3 balls: aim for the flashing LOCK lamps or the VAULT.",
+     "In multiball, aim for the jackpot arrow (Train Wreck).",
+     "Jackpot: 10 million, plus 1 million per shot into the library during multiball.",
+     "Shoot the left side ramp for the Super Jackpot: 2 or 3 times the jackpot.",
+     "Jackpot collected? Send a ball into the open library to relight it."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Mansion Awards",
+      "The bumpers change the lit window of the manor. Collect its prize at the electric chair when its yellow lamp is lit."
+     ],
+     [
+      "Relight the Chair",
+      "Go through the right flipper lane to relight the yellow lamp."
+     ],
+     [
+      "Swamp",
+      "Any ball that drops into the swamp collects the current Graveyard value, tied to the bumpers."
+     ],
+     [
+      "Swamp x5",
+      "Send the ball into the swamp with the left mini-flipper: the Graveyard value is multiplied by 5."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Skill Shot",
+      "At the plunger, control your shot to reach Thing's eject hole."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

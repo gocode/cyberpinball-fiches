@@ -1,0 +1,72 @@
+{
+ "guide": {
+  "id": "twilight-zone",
+  "vps": [
+   "WMwkA7_p"
+  ],
+  "title": "Twilight Zone",
+  "sub": "Bally · 1993",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Light all the door panels to *open THE DOOR*. Along the way, start multiball and face The Power.",
+    "note": "Start with the ramps: they serve the door and multiball."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Spell GUM-BALL by shooting the left and right ramps.",
+     "Lock balls in the lock zone, above the Player Piano."
+    ]
+   },
+   {
+    "title": "The Door",
+    "steps": [
+     "Shoot the left ramp to light the Player Piano.",
+     "Go to the Player Piano: you earn the flashing door panel.",
+     "Shoot the right ramp to light the Slot Machine.",
+     "Go to the Slot Machine: it gives you a random panel.",
+     "Light all the panels to try to open the door."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Power Ball",
+      "When the Gumball arrow flashes, shoot up the right side. The white ball then comes out of the ball trough."
+     ],
+     [
+      "Power Ball Mania",
+      "Send the white ball back into the ball trough to launch it. Then shoot the right ramp to face The Power."
+     ],
+     [
+      "Battle the Power",
+      "Shoot the Hitch-Hiker tunnel several times to light it. Fight with the Magna-Flip."
+     ],
+     [
+      "The Clock",
+      "Use the clock to stop time."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Extra Ball",
+      "Chain passes through the left ramp to light it."
+     ],
+     [
+      "Buy Extra Ball",
+      "At the end of a game, you can buy a ball for one credit. Your score and progress stay in place."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

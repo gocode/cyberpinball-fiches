@@ -1,0 +1,72 @@
+{
+ "guide": {
+  "id": "twilight-zone",
+  "vps": [
+   "WMwkA7_p"
+  ],
+  "title": "Twilight Zone",
+  "sub": "Bally · 1993",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Allume tous les panneaux de la porte pour *ouvrir THE DOOR*. En chemin, lance le multiball et affronte The Power.",
+    "note": "Commence par les rampes : elles servent à la porte et au multiball."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Épelle GUM-BALL en tirant dans les rampes gauche et droite.",
+     "Verrouille des billes dans la zone de lock, au-dessus du Player Piano."
+    ]
+   },
+   {
+    "title": "The Door",
+    "steps": [
+     "Tire la rampe gauche pour allumer le Player Piano.",
+     "Va au Player Piano : tu gagnes le panneau de porte qui clignote.",
+     "Tire la rampe droite pour allumer la Slot Machine.",
+     "Va à la Slot Machine : elle donne un panneau au hasard.",
+     "Allume tous les panneaux pour tenter d’ouvrir la porte."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Power Ball",
+      "Quand la flèche Gumball clignote, tire par le côté droit. La bille blanche sort alors du distributeur."
+     ],
+     [
+      "Power Ball Mania",
+      "Renvoie la bille blanche dans le distributeur pour la lancer. Tire ensuite la rampe droite pour affronter The Power."
+     ],
+     [
+      "Battle the Power",
+      "Tire plusieurs fois dans le tunnel Hitch-Hiker pour l’allumer. Combats avec le Magna-Flip."
+     ],
+     [
+      "The Clock",
+      "Sers-toi de l’horloge pour arrêter le temps."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Extra Ball",
+      "Enchaîne les passages par la rampe gauche pour l’allumer."
+     ],
+     [
+      "Buy Extra Ball",
+      "En fin de partie, tu peux acheter une bille pour un crédit. Ton score et ta progression restent en place."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

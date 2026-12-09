@@ -1,0 +1,72 @@
+{
+ "guide": {
+  "id": "fish-tales",
+  "vps": [
+   "tV1GotAP"
+  ],
+  "title": "Fish Tales",
+  "sub": "Williams · 1992",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Go big on fishing! Aim for the Casters Club *multiball* and its jackpots, then tell your stories to start *Rock the Boat*.",
+    "note": "Start by filling the Casters Club: lock 3 balls to start the multiball."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Lock 3 balls in the Casters Club. The spinner charges and the multiball starts.",
+     "During multiball, send a ball back into the Casters Club to light the Jackpot.",
+     "Put 2 balls in there to aim for the Double Jackpot.",
+     "Collect it by shooting the upper-right ejector."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Rock the Boat",
+      "Catch a fish at one of the target banks, then shoot the spinner: the score grows and a story lights up. Collect all 4. Each shot at the boat is then worth 10 million."
+     ],
+     [
+      "Feed Frenzy",
+      "Complete your skewer of 4 fish to light it. Each purple fish arrow scores 5 million."
+     ],
+     [
+      "Monster Fish",
+      "Chain the Port and Starboard ramps. You build the School bonus and light this hurry-up."
+     ],
+     [
+      "Video Mode",
+      "Once started, hit the boats and vehicles that pass by. Shoot with the button on the spinner handle, at the front of the cabinet."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "L-I-E Lanes",
+      "Go through these upper lanes to raise the bonus multiplier."
+     ],
+     [
+      "Captive Ball",
+      "Long Cast loops raise its reward. Then hit it to take whatever is lit."
+     ],
+     [
+      "Its Rewards",
+      "Points, Hold Bonus, Video Mode, Rock the Boat, Extra Ball lit, or immediate multiball."
+     ],
+     [
+      "Special",
+      "Once you have taken everything from the captive ball, keep hitting it. This lights the Special at the outer lanes."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

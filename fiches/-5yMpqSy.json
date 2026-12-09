@@ -1,0 +1,81 @@
+{
+ "guide": {
+  "id": "medieval-madness",
+  "vps": [
+   "-5yMpqSy"
+  ],
+  "title": "Medieval Madness",
+  "sub": "Williams · 1997",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "*Détruis les châteaux* pour aller attaquer le King of Payne. Ton objectif ultime : *Battle for the Kingdom*, pour le renverser et ramener l’ordre.",
+    "note": "Commence par le château : pont-levis, puis grille, puis l’intérieur."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Bloque trois billes dans le château pour lancer Raid the Castle Multiball.",
+     "Tire dans les rampes pour les jackpots.",
+     "Prends cinq jackpots pour allumer le Super Jackpot.",
+     "Réussis le Super Jackpot pour allumer l’Extra Ball."
+    ]
+   },
+   {
+    "title": "Mode final",
+    "steps": [
+     "Réussis trois fois chacun : Joust Victory, Catapult Slam, Revolting Peasants et Save the Damsels.",
+     "Détruis aussi tous les châteaux et dix Trolls.",
+     "Battle for the Kingdom s’allume : tire au centre pour le lancer.",
+     "Touche tous les tirs clignotants pour détruire le King of Payne."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Trolls",
+      "Touche les cibles jaunes du centre, puis tire dans l’éjecteur droit pour démarrer. Frappe les Trolls pour les détruire."
+     ],
+     [
+      "Troll Madness",
+      "Détruis les Trolls pour l’allumer à l’éjecteur droit."
+     ],
+     [
+      "Multiball Madness",
+      "Réussis Joust, Catapult, Peasants, Damsels ou Trolls, puis tire à l’éjecteur droit. Plus tu en as réussi, plus ça rapporte."
+     ],
+     [
+      "Jackpots Madness",
+      "En Multiball Madness, vise les flèches clignotantes pour les jackpots et les tirs à flash pour les super jackpots."
+     ],
+     [
+      "Hurry Up",
+      "Une fois Multiball Madness allumé, réussis l’un de ces objectifs. Puis tire au centre pour encaisser."
+     ],
+     [
+      "Royal Madness",
+      "Réussis les cinq objectifs et Multiball Madness. Démarre à l’éjecteur droit, puis fais les six tirs à temps pour une Extra Ball."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Super Skill Shot",
+      "Tiens le flipper gauche pendant le lancement, puis réussis un tir clignotant."
+     ],
+     [
+      "Extra Ball",
+      "Allume-la en détruisant des châteaux, avec des Hurry Up ou avec le Super Jackpot du multiball château. Prends-la à l’éjecteur droit."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

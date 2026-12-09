@@ -1,0 +1,81 @@
+{
+ "guide": {
+  "id": "medieval-madness",
+  "vps": [
+   "-5yMpqSy"
+  ],
+  "title": "Medieval Madness",
+  "sub": "Williams · 1997",
+  "source": "Written for Cyber Pinball from the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "*Destroy the castles* to go after the King of Payne. Your ultimate goal: *Battle for the Kingdom*, to overthrow him and restore order.",
+    "note": "Start with the castle: drawbridge, then gate, then the interior."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Lock three balls in the castle to start Raid the Castle Multiball.",
+     "Shoot the ramps for jackpots.",
+     "Collect five jackpots to light the Super Jackpot.",
+     "Make the Super Jackpot to light Extra Ball."
+    ]
+   },
+   {
+    "title": "Final Mode",
+    "steps": [
+     "Complete each of these three times: Joust Victory, Catapult Slam, Revolting Peasants and Save the Damsels.",
+     "Also destroy all the castles and ten Trolls.",
+     "Battle for the Kingdom lights up: shoot the center to start it.",
+     "Hit all the flashing shots to destroy the King of Payne."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Trolls",
+      "Hit the yellow targets in the center, then shoot the right eject to start. Hit the Trolls to destroy them."
+     ],
+     [
+      "Troll Madness",
+      "Destroy the Trolls to light it at the right eject."
+     ],
+     [
+      "Multiball Madness",
+      "Complete Joust, Catapult, Peasants, Damsels or Trolls, then shoot the right eject. The more you have completed, the more it pays."
+     ],
+     [
+      "Jackpots Madness",
+      "In Multiball Madness, aim for the flashing arrows for jackpots and the flash shots for super jackpots."
+     ],
+     [
+      "Hurry Up",
+      "Once Multiball Madness is lit, complete one of these objectives. Then shoot the center to collect."
+     ],
+     [
+      "Royal Madness",
+      "Complete the five objectives and Multiball Madness. Start at the right eject, then make the six shots in time for an Extra Ball."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Super Skill Shot",
+      "Hold the left flipper during the launch, then make a flashing shot."
+     ],
+     [
+      "Extra Ball",
+      "Light it by destroying castles, with Hurry Ups, or with the Super Jackpot from castle multiball. Collect it at the right eject."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

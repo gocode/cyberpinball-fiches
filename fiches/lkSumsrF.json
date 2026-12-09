@@ -1,0 +1,78 @@
+{
+ "guide": {
+  "id": "indiana-jones-the-pinball-adventure",
+  "vps": [
+   "lkSumsrF"
+  ],
+  "title": "Indiana Jones - The Pinball Adventure",
+  "sub": "Williams · 1993",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {},
+    "intro": "Lance les modes depuis l’éjecteur et termine-les. *Tous les modes réussis* t’ouvrent un multiball à 6 billes.",
+    "note": "Pour commencer : vise l’éjecteur quand le départ de mode y est allumé."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Abats les 3 cibles tombantes groupées : le *Lock* s’allume.",
+     "Envoie 3 billes au centre, vers l’idole, pour démarrer le multiball.",
+     "Passe par la rampe gauche pour allumer le *Jackpot*.",
+     "Encaisse-le à la rampe droite.",
+     "Le tir central peut doubler ou tripler le Jackpot."
+    ]
+   },
+   {
+    "title": "Mode final",
+    "steps": [
+     "Quand le mode est prêt, tire dans l’éjecteur allumé. Le plateau indique lequel démarre.",
+     "Suis les consignes de l’afficheur.",
+     "Termine tous les modes pour décrocher le *multiball à 6 billes*."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Path of Adventure",
+      "Complète les cibles A-D-V-E-N-T-U-R-E, puis monte la rampe droite. Sur le mini-plateau, vise les couloirs allumés en l’inclinant avec les boutons de flippers."
+     ],
+     [
+      "Lost Treasure",
+      "Abats la cible tombante isolée, puis frappe la bille captive : multiball à 2 billes. Tant qu’il dure, retape-la pour les trésors."
+     ],
+     [
+      "Hurry-Up",
+      "Les deux rampes allument les 6 lampes ailées au milieu du plateau. Tire ensuite au centre pour empocher le score."
+     ],
+     [
+      "Friends Jackpot",
+      "Allume 5 amis : la boucle vaut plus et un Jackpot s’allume à la rampe droite."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Couloirs I-N-D-Y",
+      "Ils font monter le multiplicateur de bonus et les lampes FRIEND."
+     ],
+     [
+      "Extra Ball",
+      "La progression par les couloirs I-N-D-Y finit par l’allumer à l’éjecteur."
+     ],
+     [
+      "Hand of Fate",
+      "Passe par un couloir de retour, gauche ou droit, puis vise l’éjecteur : récompense au hasard."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

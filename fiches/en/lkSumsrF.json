@@ -1,0 +1,78 @@
+{
+ "guide": {
+  "id": "indiana-jones-the-pinball-adventure",
+  "vps": [
+   "lkSumsrF"
+  ],
+  "title": "Indiana Jones - The Pinball Adventure",
+  "sub": "Williams · 1993",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "shots": {},
+    "intro": "Launch modes from the eject hole and finish them. *Complete all modes* to open a 6-ball multiball.",
+    "note": "To start: aim for the eject hole when the mode start is lit there."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Clear the 3 grouped drop targets: the *Lock* lights up.",
+     "Send 3 balls to the center, toward the idol, to start the multiball.",
+     "Go through the left ramp to light the *Jackpot*.",
+     "Collect it at the right ramp.",
+     "The center shot can double or triple the Jackpot."
+    ]
+   },
+   {
+    "title": "Final Mode",
+    "steps": [
+     "When the mode is ready, shoot into the lit eject hole. The playfield shows which one starts.",
+     "Follow the display prompts.",
+     "Finish all modes to unlock the *6-ball multiball*."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Path of Adventure",
+      "Complete the A-D-V-E-N-T-U-R-E targets, then climb the right ramp. On the mini-playfield, aim for the lit lanes by tilting it with the flipper buttons."
+     ],
+     [
+      "Lost Treasure",
+      "Clear the isolated drop target, then hit the captive ball: 2-ball multiball. While it lasts, hit it again for treasures."
+     ],
+     [
+      "Hurry-Up",
+      "Both ramps light the 6 winged lamps in the middle of the playfield. Then shoot the center to collect the score."
+     ],
+     [
+      "Friends Jackpot",
+      "Light 5 friends: the loop is worth more, and a Jackpot lights at the right ramp."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "I-N-D-Y Lanes",
+      "They raise the bonus multiplier and the FRIEND lamps."
+     ],
+     [
+      "Extra Ball",
+      "Progressing through the I-N-D-Y lanes eventually lights it at the eject hole."
+     ],
+     [
+      "Hand of Fate",
+      "Go through a return lane, left or right, then aim for the eject hole: a random reward."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

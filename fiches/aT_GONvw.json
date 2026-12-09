@@ -1,0 +1,63 @@
+{
+ "guide": {
+  "id": "the-addams-family",
+  "vps": [
+   "aT_GONvw"
+  ],
+  "title": "The Addams Family",
+  "sub": "Bally · 1992",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {},
+    "intro": "Visite les pièces du manoir et *ouvre la bibliothèque secrète* pour piller le trésor de la famille.",
+    "note": "Commence par épeler G-R-E-E-D : la bibliothèque s’ouvre sur le VAULT."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Épelle G-R-E-E-D pour ouvrir la bibliothèque.",
+     "Bloque 3 billes : vise les lampes LOCK qui clignotent ou le VAULT.",
+     "En multiball, vise la flèche de jackpot (Train Wreck).",
+     "Jackpot : 10 millions, plus 1 million par coup dans la bibliothèque pendant le multiball.",
+     "Tire la rampe latérale gauche pour le Super Jackpot : 2 ou 3 fois le jackpot.",
+     "Jackpot pris ? Envoie une bille dans la bibliothèque ouverte pour le relancer."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Mansion Awards",
+      "Les bumpers changent la fenêtre allumée du manoir. Prends son prix à la chaise électrique quand sa lampe jaune brille."
+     ],
+     [
+      "Rallumer la chaise",
+      "Passe par le couloir du flipper droit pour rallumer la lampe jaune."
+     ],
+     [
+      "Swamp",
+      "Toute bille qui tombe dans le marais encaisse la valeur Graveyard en cours, liée aux bumpers."
+     ],
+     [
+      "Swamp x5",
+      "Envoie la bille dans le marais avec le mini-flipper gauche : la valeur Graveyard est multipliée par 5."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Skill Shot",
+      "Au lanceur, dose ton tir pour atteindre le trou éjecteur de Thing."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

@@ -1,0 +1,72 @@
+{
+ "guide": {
+  "id": "fish-tales",
+  "vps": [
+   "tV1GotAP"
+  ],
+  "title": "Fish Tales",
+  "sub": "Williams · 1992",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Pêche gros ! Vise le *multiball* du Casters Club et ses jackpots, puis raconte tes histoires pour lancer *Rock the Boat*.",
+    "note": "Commence par remplir le Casters Club : 3 billes bloquées lancent le multiball."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Bloque 3 billes au Casters Club. Le moulinet se charge et le multiball démarre.",
+     "En multiball, remets une bille au Casters Club pour allumer le Jackpot.",
+     "Places-y 2 billes pour viser le Double Jackpot.",
+     "Encaisse en tirant dans l’éjecteur en haut à droite."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Rock the Boat",
+      "Attrape un poisson à l’un des bancs de cibles, puis tire le spinner : le score grossit et une histoire s’allume. Réunis les 4. Chaque tir au bateau vaut alors 10 millions."
+     ],
+     [
+      "Feed Frenzy",
+      "Complète ta brochette de 4 poissons pour l’allumer. Chaque flèche poisson violette rapporte 5 millions."
+     ],
+     [
+      "Monster Fish",
+      "Enchaîne les rampes Port et Starboard. Tu montes le bonus School et tu allumes ce hurry-up."
+     ],
+     [
+      "Video Mode",
+      "Une fois lancé, touche les bateaux et engins qui passent. Tire avec le bouton de la poignée du moulinet, à l’avant de la borne."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Couloirs L-I-E",
+      "Passe par ces couloirs du haut pour augmenter le multiplicateur de bonus."
+     ],
+     [
+      "Bille captive",
+      "Les boucles Long Cast font monter sa récompense. Frappe-la ensuite pour prendre ce qui est allumé."
+     ],
+     [
+      "Ses récompenses",
+      "Points, Hold Bonus, Video Mode, Rock the Boat, Extra Ball allumée ou multiball immédiat."
+     ],
+     [
+      "Special",
+      "Quand tu as tout pris à la bille captive, continue de la frapper. Tu allumes le Special aux couloirs extérieurs."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}
