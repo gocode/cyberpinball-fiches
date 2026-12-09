@@ -1,0 +1,88 @@
+{
+ "guide": {
+  "id": "south-park",
+  "vps": [
+   "FkkA7R0w"
+  ],
+  "title": "South Park",
+  "sub": "Sega · 1999",
+  "source": "Written for Cyber Pinball from the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "shots": {},
+    "intro": "Hit each character (Stan, Chef, Kyle, Kenny, Cartman) to start their *Feature*, then *complete* it. Always aim for the *Flashing Shots*. Watch the scoreboard: it gives you instructions.",
+    "note": "Start with the targets under the toilets to arm the multiball, then go through the characters."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Shoot the targets under the toilets until you have hit them all.",
+     "Then send the ball up the ramp to start the Multiball."
+    ]
+   },
+   {
+    "title": "Final Mode",
+    "steps": [
+     "Play the Features of all the characters: Chef's shot lights up for Spooky Vision.",
+     "Complete all the Features: Chef's shot lights up this time for Volcano.",
+     "During Volcano, do each character three times to win the Wizard Award."
+    ],
+    "final": "Wizard Award"
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Stan",
+      "Hit Stan to collect Jackpots. Collect the ones shown to complete."
+     ],
+     [
+      "Chef",
+      "Shoot the Flashing Shots to win prizes. Make them all to complete."
+     ],
+     [
+      "Kyle",
+      "Shoot the ramp to complete."
+     ],
+     [
+      "Kenny",
+      "Hit Kenny to take the prize and complete."
+     ],
+     [
+      "Cartman",
+      "Hit Cartman to take a prize. Take the ones shown to complete."
+     ],
+     [
+      "Spooky Vision",
+      "During this mode, completing all shots raises the Jackpot."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Skill shot",
+      "Take the flashing light on the side targets. The flippers move the light."
+     ],
+     [
+      "Extra Ball",
+      "Mystery or Consolation can light Extra Ball."
+     ],
+     [
+      "Special",
+      "Consolation or the Features can light Special."
+     ],
+     [
+      "Lit face",
+      "Solid: character completed. Flashing: played but not completed."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

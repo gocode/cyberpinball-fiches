@@ -1,0 +1,88 @@
+{
+ "guide": {
+  "id": "south-park",
+  "vps": [
+   "FkkA7R0w"
+  ],
+  "title": "South Park",
+  "sub": "Sega · 1999",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {},
+    "intro": "Touche chaque personnage (Stan, Chef, Kyle, Kenny, Cartman) pour lancer sa *Feature* puis la *compléter*. Vise toujours les *Flashing Shots*. Regarde l'écran à points : il donne les consignes.",
+    "note": "Commence par les cibles sous les toilettes pour armer le multiball, puis enchaîne les personnages."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Tire dans les cibles situées sous les toilettes, jusqu'à les avoir toutes faites.",
+     "Envoie ensuite la bille dans la rampe pour démarrer le Multiball."
+    ]
+   },
+   {
+    "title": "Mode final",
+    "steps": [
+     "Joue les Features de tous les personnages : le tir de Chef s'allume pour Spooky Vision.",
+     "Complète toutes les Features : le tir de Chef s'allume cette fois pour Volcano.",
+     "Pendant Volcano, fais chaque personnage trois fois pour décrocher le Wizard Award."
+    ],
+    "final": "Wizard Award"
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Stan",
+      "Touche Stan pour prendre des Jackpots. Prends ceux qui sont indiqués pour compléter."
+     ],
+     [
+      "Chef",
+      "Tire les Flashing Shots pour gagner des prix. Fais-les tous pour compléter."
+     ],
+     [
+      "Kyle",
+      "Tire dans la rampe pour compléter."
+     ],
+     [
+      "Kenny",
+      "Touche Kenny pour prendre le prix et compléter."
+     ],
+     [
+      "Cartman",
+      "Touche Cartman pour prendre un prix. Prends ceux qui sont indiqués pour compléter."
+     ],
+     [
+      "Spooky Vision",
+      "Pendant ce mode, compléter tous les tirs fait monter le Jackpot."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Skill shot",
+      "Prends la lumière clignotante sur les cibles latérales. Les flippers déplacent la lumière."
+     ],
+     [
+      "Extra Ball",
+      "Mystery ou Consolation peuvent allumer Extra Ball."
+     ],
+     [
+      "Special",
+      "Consolation ou les Features peuvent allumer Special."
+     ],
+     [
+      "Visage allumé",
+      "Fixe : personnage complété. Clignotant : joué mais pas complété."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}
