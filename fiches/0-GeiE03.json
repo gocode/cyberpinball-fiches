@@ -1,0 +1,64 @@
+{
+ "guide": {
+  "id": "congo",
+  "vps": [
+   "0-GeiE03"
+  ],
+  "title": "Congo",
+  "sub": "Williams · 1995",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Ramasse des *diamants*. Ils ouvrent la route du *Volcano Multi-Ball*, puis du *Super Multi-Ball*.",
+    "note": "Vise d’abord quatre diamants pour allumer le lock."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "*Volcano Multi-Ball* : réunis quatre diamants. Le Lock s’allume.",
+     "Bloque trois billes pour lancer ce multiball à 3 billes.",
+     "*Super Multi-Ball* : atteins 100 diamants. Il se joue à 5 billes, sur deux niveaux.",
+     "Quand la Map est allumée, tire-la : les diamants se rallument."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Map",
+      "Tire-la quand elle est allumée pour empocher ses récompenses."
+     ],
+     [
+      "Mystery",
+      "Complète les couloirs Z-I-N-J pour l’allumer."
+     ],
+     [
+      "Lower Level",
+      "Termine la séquence G-R-A-Y. La bille est capturée et le jeu du niveau inférieur démarre."
+     ],
+     [
+      "Hippo Bonus",
+      "Les bumpers allument H-I-P-P-O. Une fois Hippo allumé, tire Collect ou 3X Collect pour marquer."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Skill Shot",
+      "Quand son voyant clignote, touche la cible allumée."
+     ],
+     [
+      "Extra Ball",
+      "Pour l’allumer, explore la Map, tente le Mystery ou tire la Volcano Ramp."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

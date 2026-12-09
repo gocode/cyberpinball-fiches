@@ -1,0 +1,68 @@
+{
+ "guide": {
+  "id": "bram-stoker-s-dracula",
+  "vps": [
+   "F4ma5afn"
+  ],
+  "title": "Bram Stoker's Dracula",
+  "sub": "Williams · 1993",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Lance les multiballs *Castle*, *Coffin* et *Mist*, puis va chercher les jackpots. *Cumule les multiballs* pour les multiplier.",
+    "note": "Pour commencer : allume les cinq fenêtres du château, ou travaille la rampe gauche pour Mist."
+   },
+   {
+    "title": "Castle et Coffin Multiball",
+    "steps": [
+     "Castle : allume les cinq fenêtres, puis bloque trois billes dans le Castle.",
+     "Pendant Castle Multiball, rebloque une bille puis réussis le tir du Jackpot.",
+     "Rebloques-en deux avant ce tir : le Jackpot est doublé.",
+     "Coffin : bloque trois billes dans le cercueil (coffin).",
+     "Épelle D-R-A-C-U-L-A pour le Jackpot. Le tir du cercueil te donne des lettres."
+    ]
+   },
+   {
+    "title": "Mist et Multi-Multiball",
+    "steps": [
+     "Tire dans la rampe gauche pour allumer le Tunnel gauche.",
+     "Tire dans ce Tunnel pour libérer la Mist.",
+     "Frappe la bille prise dans la Mist pour la délivrer.",
+     "Vise ensuite les rampes et les tunnels : 10 millions chacun.",
+     "Deux multiballs en même temps : tous les Jackpots comptent double.",
+     "Trois multiballs en même temps : tous les Jackpots comptent triple."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Video Mode",
+      "Abats les Werewolves avec les boutons de flipper. Le gauche tire à gauche, le droit tire à droite."
+     ],
+     [
+      "Rat Mode",
+      "Tire vers les Dungeons pour le lancer. Les couloirs extérieurs s’allument alors pour Special ou Extra Ball."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Skill Shot",
+      "Touche la cible tombante quand la gargouille du centre est allumée : 1 million et une avancée du Right Alleyway."
+     ],
+     [
+      "Extra Ball",
+      "Réussis le nombre demandé de tirs dans la rampe gauche."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

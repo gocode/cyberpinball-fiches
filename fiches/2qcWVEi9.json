@@ -1,0 +1,82 @@
+{
+ "guide": {
+  "id": "diner",
+  "vps": [
+   "2qcWVEi9"
+  ],
+  "title": "Diner",
+  "sub": "Williams · 1990",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {},
+    "intro": "Sers les *5 clients du comptoir* pour allumer *DINE TIME*, le jackpot. Complète aussi *D-I-N-E-R* pour préparer le multiball.",
+    "note": "Commence par les deux séries de cibles tombantes et par la rampe droite."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Complète les lettres D-I-N-E-R avec la rampe droite pour allumer LOCK.",
+     "Bloque la bille sous la rampe gauche.",
+     "Réussis le tir Release pour lancer le multiball.",
+     "Pendant le multiball, réussis RUSH 1 pour allumer RUSH 2.",
+     "Avec 2 billes en jeu, vise ensuite les rampes gauche et droite : 500 000."
+    ]
+   },
+   {
+    "title": "Dine Time",
+    "steps": [
+     "Sers leur commande aux 5 clients grâce aux deux séries de cibles tombantes.",
+     "DINE TIME s’allume alors.",
+     "Réussis le tir Release et empoche la valeur affichée sur l’horloge du fronton, jusqu’à 12 millions."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Grill Bonus",
+      "Termine une série de cibles tombantes, puis touche la cible en haut à gauche. La valeur monte ensuite, de 100 000 à 1 million."
+     ],
+     [
+      "Today’s Special",
+      "Passe par le couloir de retour gauche, puis vise l’éjecteur en bas à droite."
+     ],
+     [
+      "Lots du Special",
+      "Mystery Score, Extra Ball, Spot Customer, Adv. Dine Time 1 Million ou Instant Multi-Ball."
+     ],
+     [
+      "The Cup",
+      "Épelle D-I-N-E-R, puis tire la rampe droite. Le score monte tant que la bille tourne dans la tasse."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Jukebox Skill Shot",
+      "Dose ton lancement pour marquer la valeur allumée sur le jukebox."
+     ],
+     [
+      "Couloirs E-A-T",
+      "Ils font monter le multiplicateur de bonus. Ils allument aussi Advance Dine Time, la cible tournante et Spot Food."
+     ],
+     [
+      "Cash Register",
+      "Chaque rampe gauche fait avancer la caisse : de 20 000 à 100 000, puis Extra Ball."
+     ],
+     [
+      "Extra Ball",
+      "Le tir Grill Bonus peut aussi donner une Extra Ball."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

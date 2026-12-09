@@ -1,0 +1,61 @@
+{
+ "guide": {
+  "id": "black-rose",
+  "vps": [
+   "qQNywC8u"
+  ],
+  "title": "Black Rose",
+  "sub": "Bally · 1992",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Load the cannon, shoot at the treasures and *sink ships*.",
+    "note": "To start, make the skill shot at launch: it opens Davy Jones' Locker and puts you on the path to the cannon."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Complete the L-O-C-K lanes: the LOCK 1 light turns on at Pirates' Cove.",
+     "During multiball, aim for the flashing ramps: they add letters to SINKSHIP."
+    ]
+   },
+   {
+    "title": "Sinking a Ship",
+    "steps": [
+     "Open Davy Jones' Locker to go load the cannon.",
+     "At the cannon, aim for a flashing gem or treasure: you win the displayed prize and a letter of SINKSHIP.",
+     "Once SINKSHIP is complete, fire the Broadside at the cannon to send the ship to the bottom."
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Opening the Locker",
+      "Three ways: the starting skill shot, the three sets of 3 targets (low, middle, high), or the ramp chained with the side flipper."
+     ],
+     [
+      "Multiplied Bonus",
+      "After the first L-O-C-K set, each new completed set gives you the bonus multiplier."
+     ],
+     [
+      "EXTRA BALL",
+      "Finish the Whirlpool ramp sequence before time runs out."
+     ],
+     [
+      "JACKPOT",
+      "Complete all the Broadside values on the central mast to light it."
+     ],
+     [
+      "SPECIAL",
+      "Sink several ships with the cannon to light it."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

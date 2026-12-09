@@ -1,0 +1,54 @@
+{
+ "guide": {
+  "id": "teenage-mutant-ninja-turtles",
+  "vps": [
+   "Bl366m1T"
+  ],
+  "title": "Teenage Mutant Ninja Turtles",
+  "sub": "Data East · 1991",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "shots": {},
+    "intro": "Complete the Turtles targets to start *multiball*, then go for the jackpots on the ramps. In single-player, the ramps also lead to *millions*.",
+    "note": "Start with the Turtles target banks."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Complete 3 Turtles target banks.",
+     "Shoot into the flashing Sewer entrance: multiball starts with 3 balls.",
+     "During multiball, send a ball into the flashing Sewer entrance to open TWIN JACKPOT.",
+     "Collect it on one ramp, or on both.",
+     "For the next multiballs, this time complete all 4 Turtles."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "TWIN MILLION",
+      "With a single ball, light all the TURTLES letters using the ramps. Then go back to the ramps to collect the millions."
+     ],
+     [
+      "TEN MILLION",
+      "Once the million is collected on both ramps, aim for the Sewer entrance: 10 million."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "BODACIOUS SKILL SHOT",
+      "Right at launch, chain into a ramp: 250,000 points multiplied by the current ball number."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

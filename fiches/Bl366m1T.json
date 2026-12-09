@@ -1,0 +1,54 @@
+{
+ "guide": {
+  "id": "teenage-mutant-ninja-turtles",
+  "vps": [
+   "Bl366m1T"
+  ],
+  "title": "Teenage Mutant Ninja Turtles",
+  "sub": "Data East · 1991",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {},
+    "intro": "Complète les cibles des Tortues pour lancer le *multiball*, puis va chercher les jackpots sur les rampes. En solo, les rampes mènent aussi aux *millions*.",
+    "note": "Commence par les bancs de cibles des Tortues."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Complète 3 bancs de cibles des Tortues.",
+     "Tire dans l’entrée des égouts (Sewer) qui clignote : le multiball démarre à 3 billes.",
+     "Pendant le multiball, envoie une bille dans l’entrée des égouts clignotante pour ouvrir le TWIN JACKPOT.",
+     "Encaisse sur une rampe, ou sur les deux.",
+     "Pour les multiballs suivants, complète cette fois les 4 Tortues."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "TWIN MILLION",
+      "Avec une seule bille, allume toutes les lettres TURTLES grâce aux rampes. Retourne ensuite sur les rampes pour prendre les millions."
+     ],
+     [
+      "TEN MILLION",
+      "Une fois le million pris sur les deux rampes, vise l’entrée des égouts : 10 millions."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "BODACIOUS SKILL SHOT",
+      "Dès le lancement, enchaîne sur une rampe : 250 000 points multipliés par le numéro de la bille en cours."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

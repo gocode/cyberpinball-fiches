@@ -1,0 +1,82 @@
+{
+ "guide": {
+  "id": "diner",
+  "vps": [
+   "2qcWVEi9"
+  ],
+  "title": "Diner",
+  "sub": "Williams · 1990",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "shots": {},
+    "intro": "Serve the *5 counter customers* to light *DINE TIME*, the jackpot. Also complete *D-I-N-E-R* to prepare the multiball.",
+    "note": "Start with the two drop target banks and the right ramp."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Complete the letters D-I-N-E-R with the right ramp to light LOCK.",
+     "Lock the ball under the left ramp.",
+     "Make the Release shot to start the multiball.",
+     "During the multiball, make RUSH 1 to light RUSH 2.",
+     "With 2 balls in play, then aim for the left and right ramps: 500,000."
+    ]
+   },
+   {
+    "title": "Dine Time",
+    "steps": [
+     "Serve the 5 customers their orders using the two drop target banks.",
+     "DINE TIME then lights up.",
+     "Make the Release shot and collect the value shown on the pediment clock, up to 12 million."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Grill Bonus",
+      "Finish a drop target bank, then hit the top left target. The value then rises, from 100,000 to 1 million."
+     ],
+     [
+      "Today's Special",
+      "Go through the left return lane, then aim for the bottom right eject."
+     ],
+     [
+      "Special Prizes",
+      "Mystery Score, Extra Ball, Spot Customer, Adv. Dine Time 1 Million, or Instant Multi-Ball."
+     ],
+     [
+      "The Cup",
+      "Spell D-I-N-E-R, then shoot the right ramp. The score climbs as long as the ball spins in the cup."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Jukebox Skill Shot",
+      "Time your launch to score the value lit on the jukebox."
+     ],
+     [
+      "E-A-T Lanes",
+      "They raise the bonus multiplier. They also light Advance Dine Time, the spinning target, and Spot Food."
+     ],
+     [
+      "Cash Register",
+      "Each left ramp advances the register: from 20,000 to 100,000, then Extra Ball."
+     ],
+     [
+      "Extra Ball",
+      "The Grill Bonus shot can also give an Extra Ball."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

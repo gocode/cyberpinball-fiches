@@ -1,0 +1,64 @@
+{
+ "guide": {
+  "id": "congo",
+  "vps": [
+   "0-GeiE03"
+  ],
+  "title": "Congo",
+  "sub": "Williams · 1995",
+  "source": "Written for Cyber Pinball from the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Collect the *diamonds*. They open the way to *Volcano Multi-Ball*, then *Super Multi-Ball*.",
+    "note": "First aim for four diamonds to light the lock."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "*Volcano Multi-Ball*: collect four diamonds. The Lock lights up.",
+     "Lock three balls to start this 3-ball multiball.",
+     "*Super Multi-Ball*: reach 100 diamonds. It is played with 5 balls, over two levels.",
+     "When the Map is lit, shoot it: the diamonds light up again."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Map",
+      "Shoot it when it is lit to collect its rewards."
+     ],
+     [
+      "Mystery",
+      "Complete the Z-I-N-J lanes to light it."
+     ],
+     [
+      "Lower Level",
+      "Complete the G-R-A-Y sequence. The ball is captured and the lower level game starts."
+     ],
+     [
+      "Hippo Bonus",
+      "The bumpers light H-I-P-P-O. Once Hippo is lit, shoot Collect or 3X Collect to score."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Skill Shot",
+      "When its light flashes, hit the lit target."
+     ],
+     [
+      "Extra Ball",
+      "To light it, explore the Map, try the Mystery, or shoot the Volcano Ramp."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

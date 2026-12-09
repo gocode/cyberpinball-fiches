@@ -1,0 +1,61 @@
+{
+ "guide": {
+  "id": "black-rose",
+  "vps": [
+   "qQNywC8u"
+  ],
+  "title": "Black Rose",
+  "sub": "Bally · 1992",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Charge le canon, tire sur les trésors et *coule des navires*.",
+    "note": "Pour commencer, réussis le skill shot au lancement : il ouvre Davy Jones' Locker et te met sur la voie du canon."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Complète les couloirs L-O-C-K : la lampe LOCK 1 s'active à Pirates' Cove.",
+     "Pendant le multiball, vise les rampes qui clignotent : elles ajoutent des lettres à SINKSHIP."
+    ]
+   },
+   {
+    "title": "Couler un navire",
+    "steps": [
+     "Ouvre Davy Jones' Locker pour aller charger le canon.",
+     "Au canon, vise un joyau ou un trésor clignotant : tu gagnes le prix affiché et une lettre de SINKSHIP.",
+     "Une fois SINKSHIP complet, tire la Broadside au canon pour envoyer le navire par le fond."
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Ouvrir le Locker",
+      "Trois moyens : le skill shot de départ, les trois séries de 3 cibles (basse, milieu, haute), ou la rampe enchaînée avec le flipper latéral."
+     ],
+     [
+      "Bonus multiplié",
+      "Après la première série L-O-C-K, chaque nouvelle série complète te donne le multiplicateur de bonus."
+     ],
+     [
+      "EXTRA BALL",
+      "Termine la séquence de la rampe Whirlpool avant la fin du temps."
+     ],
+     [
+      "JACKPOT",
+      "Complète toutes les valeurs Broadside du mât central pour l'allumer."
+     ],
+     [
+      "SPECIAL",
+      "Coule plusieurs navires au canon pour l'allumer."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

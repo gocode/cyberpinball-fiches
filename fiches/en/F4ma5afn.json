@@ -1,0 +1,68 @@
+{
+ "guide": {
+  "id": "bram-stoker-s-dracula",
+  "vps": [
+   "F4ma5afn"
+  ],
+  "title": "Bram Stoker's Dracula",
+  "sub": "Williams · 1993",
+  "source": "Written for Cyber Pinball from the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Start the *Castle*, *Coffin* and *Mist* multiballs, then go for the jackpots. *Stack multiballs* to multiply them.",
+    "note": "To start: light all five castle windows, or work the left ramp for Mist."
+   },
+   {
+    "title": "Castle and Coffin Multiball",
+    "steps": [
+     "Castle: light all five windows, then lock three balls in the Castle.",
+     "During Castle Multiball, relock one ball, then make the Jackpot shot.",
+     "Relock two before that shot: the Jackpot is doubled.",
+     "Coffin: lock three balls in the coffin.",
+     "Spell D-R-A-C-U-L-A for the Jackpot. Shots into the coffin give you letters."
+    ]
+   },
+   {
+    "title": "Mist and Multi-Multiball",
+    "steps": [
+     "Shoot the left ramp to light the left Tunnel.",
+     "Shoot into that Tunnel to release the Mist.",
+     "Hit the ball trapped in the Mist to free it.",
+     "Then aim for the ramps and tunnels: 10 million each.",
+     "Two multiballs at once: all Jackpots count double.",
+     "Three multiballs at once: all Jackpots count triple."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Video Mode",
+      "Take out the Werewolves with the flipper buttons. The left button shoots left, the right button shoots right."
+     ],
+     [
+      "Rat Mode",
+      "Shoot toward the Dungeons to start it. The outer lanes then light for Special or Extra Ball."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Skill Shot",
+      "Hit the drop target when the center gargoyle is lit: 1 million and one step on the Right Alleyway."
+     ],
+     [
+      "Extra Ball",
+      "Make the required number of shots in the left ramp."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}
