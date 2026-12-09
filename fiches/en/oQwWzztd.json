@@ -1,0 +1,72 @@
+{
+ "guide": {
+  "id": "metallica-premium-monsters",
+  "vps": [
+   "oQwWzztd"
+  ],
+  "title": "Metallica (Premium Monsters)",
+  "sub": "Stern · 2013",
+  "source": "Written for Cyber Pinball from an instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "shots": {},
+    "intro": "Collect items around *four themes*: Grave Marker, Electric Chair, Coffin and Snake. Start their multiballs and aim for the final mode *End of the Line*.",
+    "note": "To start, hit the Grave Markers, the electric chair, the coffin or the snake. A major shot also scores when its item light is lit."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Grave Marker: knock down the three targets in a row, then shoot the lit Grave Marker. 2 balls. Major shots give jackpots. Make them all, then the Grave Marker, for the super jackpot.",
+     "Electric Chair: hit the chair 10 times. 3 balls. Jackpots at the chair. Fill Sparky's meter for the super jackpot.",
+     "Coffin: the captive ball lights the coffin lock (5 hits for the first, 10 for the next ones). Lock 3 balls to play with 3.",
+     "During Coffin: alternate ramps and the captive ball for jackpots. After 5, take the super jackpot.",
+     "Snake: shoot the snake for a letter of S-N-A-K-E. Relight it with the Snake light lit. Full word, hit it once more: 2 balls.",
+     "During Snake: aim for the major shots and the snake for jackpots."
+    ]
+   },
+   {
+    "title": "Final Mode",
+    "steps": [
+     "Light all four multiballs (Grave Marker, Electric Chair, Coffin, Snake) to activate Crank It Up.",
+     "Collect 12 items of the same type to start its Crank It Up mode.",
+     "Play all four to reach End of the Line, a 2-ball multiball.",
+     "In End of the Line, complete the super jackpots to earn one extra ball and a ball save."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Coffin Hurry-Up",
+      "When the three lights of a major shot flash, the next shot starts the countdown. Make it into the coffin."
+     ],
+     [
+      "Fuel",
+      "Hit all the Fuel targets to light the Dead End target: it opens 20 seconds of doubled points."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Skill Shot",
+      "At launch, go through the lit lane at the top."
+     ],
+     [
+      "Super Skill Shot",
+      "Launch the ball to the left flipper, then make any major shot."
+     ],
+     [
+      "Extra Ball",
+      "Hit the captive ball 10, 40, then 70 times to light it. Go get it from the scoop."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

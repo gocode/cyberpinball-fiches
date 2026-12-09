@@ -1,0 +1,100 @@
+{
+ "guide": {
+  "id": "jurassic-park",
+  "vps": [
+   "i47o-Nvr"
+  ],
+  "title": "Jurassic Park",
+  "sub": "Data East · 1993",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {},
+    "intro": "Abats les cibles Dino pour ouvrir le *Tri-Ball*, puis vise le *CHAOS 6-Ball*. En parallèle, lance les modes de la *Control Room* pour atteindre *System Failure*.",
+    "note": "Commence par le scoop central : la Control Room est allumée à chaque nouvelle bille."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Touche toutes les cibles Dino, puis démarre le Tri-Ball au T-Rex ou au Raptor Pit. Le Raptor Pit exige plus de coups d'un Tri-Ball à l'autre.",
+     "En Tri-Ball, vise la rampe et la boucle pour obtenir les lettres C-H-A-O-S. Le mot complet lance le CHAOS 6-Ball.",
+     "Aucun jackpot pris ? Tu as 10 secondes pour relancer au T-Rex ou au Raptor Pit.",
+     "À six billes, épelle encore CHAOS (10M la lettre), puis frappe le T-Rex pour 50M.",
+     "Prends ensuite les Super Jackpots à la rampe et à la boucle. Leur valeur est multipliée par le nombre de billes en jeu.",
+     "Recommence : CHAOS, T-Rex, Super Jackpots."
+    ]
+   },
+   {
+    "title": "Mode final",
+    "steps": [
+     "Allume la Control Room au besoin : par la Power Shed (scoop droit) ou par un tir chronométré depuis les couloirs intérieurs.",
+     "Entre dans le scoop central pour démarrer un mode. Les modes se cumulent, mais s'arrêtent pendant les multiballs.",
+     "Lance les 11 modes pour déclencher System Failure."
+    ],
+    "final": "System Failure : frénésie à six billes pendant 45 secondes, avec sauvegarde de bille. Chaque contact rapporte 1M."
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Raptor 2-Ball et Rampage",
+      "2-Ball : va au Boat Dock pour deux billes, puis encaisse au Raptor Pit dès 3M, en hausse. Raptor Rampage : jackpots au Raptor Pit, 5 à 10M selon la valeur qui tourne à l'écran."
+     ],
+     [
+      "Feed T-Rex et Bone Busting",
+      "Feed T-Rex : atteins le T-Rex en 30 secondes pour 30M. Bone Busting : réussis 3 fois la rampe pour 20M."
+     ],
+     [
+      "Spitter Attack et System Boot",
+      "Spitter Attack : les cibles Spitter valent 5M, 10M, 15M. System Boot : les 3 scoops donnent les mêmes montants, en jackpots croissants."
+     ],
+     [
+      "Stampede et Electric Fence",
+      "Stampede : chaque contact vaut 300k et plus. Electric Fence : bumpers et slingshots boostés, avec un jackpot vers 15 coups."
+     ],
+     [
+      "Mosquito et Extra Ball",
+      "Mosquito Millions : frappe la bille captive pour des jackpots dès 5M. Lite Extra Ball : va chercher la bille supplémentaire au Boat Dock."
+     ],
+     [
+      "Escape Isla Nubar",
+      "Trois hurry-ups à 20M chacun : orbite gauche, boucle et Boat Dock (soucoupe en haut à droite)."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Skill Shot",
+      "Tire à la gâchette quand le raptor passe dans le viseur : points et Super Pops."
+     ],
+     [
+      "Shoot Out",
+      "Un raptor traverse l'écran ? Mitraille la gâchette : 10M, une cible Dino offerte et les Super Pops."
+     ],
+     [
+      "Smart Missile",
+      "Le bouton rouge du pistolet encaisse tout ce qui est allumé. Un seul par partie : garde-le pour un gros moment."
+     ],
+     [
+      "Mr. DNA",
+      "Trois rampes allument Mr. DNA au Bunker (scoop gauche) : choisis ta récompense mystère."
+     ],
+     [
+      "Œuf (bille captive)",
+      "Chaque coup vaut au moins 5M, peut offrir un Dino et mène à Super Egg Mania. Là, chaque coup donne 5M et ajoute une bille."
+     ],
+     [
+      "Raptor Pit",
+      "Ses points grimpent. En simple bille, il active une sauvegarde, sans délai de grâce."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

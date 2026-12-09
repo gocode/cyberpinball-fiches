@@ -1,0 +1,100 @@
+{
+ "guide": {
+  "id": "jurassic-park",
+  "vps": [
+   "i47o-Nvr"
+  ],
+  "title": "Jurassic Park",
+  "sub": "Data East · 1993",
+  "source": "Written for Cyber Pinball from the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "shots": {},
+    "intro": "Hit the Dino targets to open the *Tri-Ball*, then aim for the *CHAOS 6-Ball*. At the same time, start the *Control Room* modes to reach *System Failure*.",
+    "note": "Start with the central scoop: the Control Room is lit at every new ball."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Hit all the Dino targets, then start the Tri-Ball at the T-Rex or the Raptor Pit. The Raptor Pit needs more shots from one Tri-Ball to the next.",
+     "In Tri-Ball, aim for the ramp and the loop to collect the letters C-H-A-O-S. Spelling the full word starts the CHAOS 6-Ball.",
+     "No jackpot collected? You have 10 seconds to relaunch at the T-Rex or the Raptor Pit.",
+     "At six balls, spell CHAOS again (10M per letter), then hit the T-Rex for 50M.",
+     "Then take the Super Jackpots at the ramp and the loop. Their value is multiplied by the number of balls in play.",
+     "Repeat: CHAOS, T-Rex, Super Jackpots."
+    ]
+   },
+   {
+    "title": "Final Mode",
+    "steps": [
+     "Light the Control Room if needed: via the Power Shed (right scoop) or with a timed shot from the inner lanes.",
+     "Enter the central scoop to start a mode. Modes stack, but pause during multiballs.",
+     "Complete all 11 modes to trigger System Failure."
+    ],
+    "final": "System Failure: six-ball frenzy for 45 seconds, with ball save. Each hit scores 1M."
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Raptor 2-Ball and Rampage",
+      "2-Ball: go to the Boat Dock for two balls, then cash in at the Raptor Pit from 3M, rising. Raptor Rampage: jackpots at the Raptor Pit, 5 to 10M depending on the value shown on screen."
+     ],
+     [
+      "Feed T-Rex and Bone Busting",
+      "Feed T-Rex: reach the T-Rex within 30 seconds for 30M. Bone Busting: hit the ramp 3 times for 20M."
+     ],
+     [
+      "Spitter Attack and System Boot",
+      "Spitter Attack: Spitter targets are worth 5M, 10M, 15M. System Boot: the 3 scoops give the same amounts, as increasing jackpots."
+     ],
+     [
+      "Stampede and Electric Fence",
+      "Stampede: each hit is worth 300k and up. Electric Fence: bumpers and slingshots boosted, with a jackpot around 15 hits."
+     ],
+     [
+      "Mosquito and Extra Ball",
+      "Mosquito Millions: hit the captive ball for jackpots from 5M. Lite Extra Ball: go get the extra ball at the Boat Dock."
+     ],
+     [
+      "Escape Isla Nubar",
+      "Three hurry-ups at 20M each: left orbit, loop and Boat Dock (top-right saucer)."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Skill Shot",
+      "Pull the trigger when the raptor crosses the crosshair: points and Super Pops."
+     ],
+     [
+      "Shoot Out",
+      "A raptor crosses the screen? Blast the trigger: 10M, a free Dino target and the Super Pops."
+     ],
+     [
+      "Smart Missile",
+      "The gun's red button collects everything that is lit. Only one per game: save it for a big moment."
+     ],
+     [
+      "Mr. DNA",
+      "Three ramps light Mr. DNA at the Bunker (left scoop): choose your mystery reward."
+     ],
+     [
+      "Egg (captive ball)",
+      "Each hit is worth at least 5M, can award a Dino and leads to Super Egg Mania. There, each hit gives 5M and adds a ball."
+     ],
+     [
+      "Raptor Pit",
+      "Its points go up. In single-ball play, it lights a ball save, with no grace period."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

@@ -1,0 +1,71 @@
+{
+ "guide": {
+  "id": "the-lord-of-the-rings",
+  "vps": [
+   "5RybGX4Q"
+  ],
+  "title": "The Lord of the Rings",
+  "sub": "Stern · 2003",
+  "source": "Written for Cyber Pinball from the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Chain the *three Movie Multiballs* to light *Destroy the Ring*. Along the way, collect the Rings of Power.",
+    "note": "To start, aim for the 4 Ring Shots: their rings open modes, mystery and multiball."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Fellowship of the Ring: vary your shots, hit them all, and gather the 9 members of the Fellowship.",
+     "The Two Towers: complete K-E-E-P in the lower lanes. Sword Lock lights up.",
+     "Then lock 3 balls on the sword.",
+     "The Return of the King: on the Paths of the Dead mini-playfield, collect 5,000 souls.",
+     "Gollum Multiball: earn the 9 Rings of Men, then aim for the right cup."
+    ]
+   },
+   {
+    "title": "Final Mode",
+    "steps": [
+     "Play Fellowship of the Ring.",
+     "Also play The Two Towers.",
+     "Finally, play The Return of the King.",
+     "Destroy the Ring lights up: it's up to you to destroy the ring!"
+    ],
+    "final": "Destroy the Ring"
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Rings of Elves",
+      "Gather 3 of them, then shoot the center Ring Shot to start a mode."
+     ],
+     [
+      "Rings of Dwarves",
+      "With 7 rings, the mystery reward awaits you at Hobbiton."
+     ],
+     [
+      "Gifts of the Elves",
+      "Complete a Ring Mode or a Movie Multiball: the elves give you a gift."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Skill shot",
+      "Watch the launch lane and adjust your plunge strength to choose your target."
+     ],
+     [
+      "Palantir",
+      "Hit Barad-dûr first to light it. Then aim for the Palantir: it helps you on your quest."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

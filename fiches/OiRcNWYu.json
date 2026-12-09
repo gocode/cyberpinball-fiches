@@ -1,0 +1,63 @@
+{
+ "guide": {
+  "id": "creature-from-the-black-lagoon",
+  "vps": [
+   "OiRcNWYu"
+  ],
+  "title": "Creature from the Black Lagoon",
+  "sub": "Bally · 1992",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {},
+    "intro": "Allume les quatre lettres de *F-I-L-M* pour lancer la séquence Multiball. Ton objectif ensuite : trouver la créature, sauver la fille et décrocher le *Super Jackpot*.",
+    "note": "Commence au lanceur : ses skill shots peuvent t’offrir le F ou le L."
+   },
+   {
+    "title": "Les lettres F-I-L-M",
+    "steps": [
+     "F : termine la série K-I-S-S.",
+     "I : abats les 4 cibles Menu.",
+     "L : allume les quatre lettres P-A-I-D.",
+     "M : fais un tour sur le Slide."
+    ]
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Complète F-I-L-M pour ouvrir la séquence.",
+     "Cherche la créature : trois endroits sont possibles.",
+     "Une fois trouvée, vise le trou central (Rescue).",
+     "Retourne au trou central pour le Jackpot.",
+     "Frappe les bumpers jusqu’à mettre à zéro le compte à rebours du Super Jackpot.",
+     "Encaisse alors le Super Jackpot au trou central."
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Skill shot P-A-I-D",
+      "Vise le couloir P-A-I-D qui clignote. Tu termines la série, allumes le L de F-I-L-M et montes le multiplicateur de bonus."
+     ],
+     [
+      "Skill shot K-I-S-S",
+      "Tire le lanceur à fond et choisis bien ton moment selon les lampes. Avec le maximum de lettres, K-I-S-S se termine : F allumé et progression vers l’Extra Ball."
+     ],
+     [
+      "Multiplicateur Multiball",
+      "La rampe gauche mène au bol tourbillon. Complètes-y C-R-E-A-T-U-R-E pour faire monter le multiplicateur."
+     ],
+     [
+      "Fast Forward",
+      "En fin de bille, appuie sur un bouton de flipper pour accélérer le décompte du bonus."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

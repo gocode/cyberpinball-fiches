@@ -1,0 +1,82 @@
+{
+ "guide": {
+  "id": "monster-bash",
+  "vps": [
+   "F1Skyh5h"
+  ],
+  "title": "Monster Bash",
+  "sub": "Williams · 1998",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Lance les modes des monstres pour *réunir les six* et allumer MONSTER BASH. Termine-les pour gagner des *instruments de musique*.",
+    "note": "Pour commencer, vise le couloir du haut qui clignote, puis choisis un monstre à réveiller."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "FRANK COMES ALIVE : touche les cibles Frank pour réunir les morceaux du corps.",
+     "Monte ensuite la rampe de Frank : le multiball démarre.",
+     "MOSH PIT MULTIBALL : vise le Mosh Pit (tir du spinner) à répétition, 6 fois, pour l’allumer."
+    ]
+   },
+   {
+    "title": "Mode final",
+    "steps": [
+     "MONSTER BASH : lance le mode de chacun des monstres. Les six réunis, il s’allume.",
+     "MONSTERS OF ROCK : finis les modes pour amasser les instruments. Il en faut six pour l’allumer."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "CREATURE FEATURE",
+      "Vise le lagon pour empocher les récompenses."
+     ],
+     [
+      "BALL & CHAIN",
+      "Réussis la rampe gauche et la rampe droite."
+     ],
+     [
+      "MUMMY MAYHEM",
+      "Fais travailler les bumpers pour l’allumer."
+     ],
+     [
+      "FULL MOON FEVER",
+      "Enchaîne les boucles : chaque phase de lune te rapproche du départ."
+     ],
+     [
+      "DRAC ATTACK",
+      "Frappe ses cibles et complète le mot DRACULA."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Skill shot",
+      "Au lancement, attrape la lumière clignotante des couloirs D-I-G : points et objet de monstre au hasard."
+     ],
+     [
+      "Objets",
+      "Gagne-les au Mosh Pit. Pendant un mode, appuie sur le bouton de lancement pour t’en servir et marquer plus facilement."
+     ],
+     [
+      "Extra ball",
+      "Réunis des monstres ou vise le Mosh Pit pour l’allumer."
+     ],
+     [
+      "Special",
+      "Les instruments de musique finissent par l’allumer."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

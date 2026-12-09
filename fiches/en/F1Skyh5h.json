@@ -1,0 +1,82 @@
+{
+ "guide": {
+  "id": "monster-bash",
+  "vps": [
+   "F1Skyh5h"
+  ],
+  "title": "Monster Bash",
+  "sub": "Williams · 1998",
+  "source": "Written for Cyber Pinball from an instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Start the monster modes to *collect all six* and light MONSTER BASH. Finish them to earn *musical instruments*.",
+    "note": "To start, aim for the flashing top lane, then pick a monster to wake up."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "FRANK COMES ALIVE: hit the Frank targets to collect the body parts.",
+     "Then climb Frank's ramp: multiball starts.",
+     "MOSH PIT MULTIBALL: repeatedly shoot the Mosh Pit (spinner shot) 6 times to light it."
+    ]
+   },
+   {
+    "title": "Final Mode",
+    "steps": [
+     "MONSTER BASH: start each monster's mode. Once all six are collected, it lights up.",
+     "MONSTERS OF ROCK: finish the modes to collect instruments. You need six to light it."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "CREATURE FEATURE",
+      "Aim for the lagoon to collect the rewards."
+     ],
+     [
+      "BALL & CHAIN",
+      "Complete the left ramp and the right ramp."
+     ],
+     [
+      "MUMMY MAYHEM",
+      "Work the bumpers to light it."
+     ],
+     [
+      "FULL MOON FEVER",
+      "Chain the loops: each moon phase brings you closer to the start."
+     ],
+     [
+      "DRAC ATTACK",
+      "Hit its targets and spell the word DRACULA."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Skill shot",
+      "On launch, catch the flashing D-I-G lanes light: points and a random monster item."
+     ],
+     [
+      "Items",
+      "Earn them at the Mosh Pit. During a mode, press the launch button to use one and score more easily."
+     ],
+     [
+      "Extra ball",
+      "Collect monsters or aim for the Mosh Pit to light it."
+     ],
+     [
+      "Special",
+      "Musical instruments eventually light it."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

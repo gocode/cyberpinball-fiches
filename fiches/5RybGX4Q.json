@@ -1,0 +1,71 @@
+{
+ "guide": {
+  "id": "the-lord-of-the-rings",
+  "vps": [
+   "5RybGX4Q"
+  ],
+  "title": "The Lord of the Rings",
+  "sub": "Stern · 2003",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Enchaîne les *trois Movie Multiballs* pour allumer *Destroy the Ring*. En chemin, amasse les Rings of Power.",
+    "note": "Pour commencer, vise les 4 Ring Shots : leurs anneaux ouvrent modes, mystère et multiball."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Fellowship of the Ring : varie tes tirs, touche-les tous et réunis les 9 membres de la communauté.",
+     "The Two Towers : complète K-E-E-P dans les couloirs du bas. Sword Lock s’allume.",
+     "Ensuite, bloque 3 billes sur l’épée.",
+     "The Return of the King : sur le mini-plateau Paths of the Dead, récolte 5 000 âmes.",
+     "Gollum Multiball : obtiens les 9 Rings of Men, puis vise la coupelle de droite."
+    ]
+   },
+   {
+    "title": "Mode final",
+    "steps": [
+     "Joue Fellowship of the Ring.",
+     "Joue aussi The Two Towers.",
+     "Joue enfin The Return of the King.",
+     "Destroy the Ring s’allume : à toi de détruire l’anneau !"
+    ],
+    "final": "Destroy the Ring"
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Rings of Elves",
+      "Réunis-en 3, puis tire le Ring Shot central pour lancer un mode."
+     ],
+     [
+      "Rings of Dwarves",
+      "Avec 7 anneaux, la récompense mystère t’attend à Hobbiton."
+     ],
+     [
+      "Gifts of the Elves",
+      "Réussis un Ring Mode ou un Movie Multiball : les elfes te font un cadeau."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Skill shot",
+      "Regarde le couloir de lancement et dose ton lancer pour choisir ta cible."
+     ],
+     [
+      "Palantir",
+      "Frappe d’abord Barad-dûr pour l’allumer. Vise ensuite le Palantir : il t’aide dans ta quête."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

@@ -1,0 +1,72 @@
+{
+ "guide": {
+  "id": "metallica-premium-monsters",
+  "vps": [
+   "oQwWzztd"
+  ],
+  "title": "Metallica (Premium Monsters)",
+  "sub": "Stern · 2013",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {},
+    "intro": "Ramasse des objets autour de *quatre thèmes* : Grave Marker, Electric Chair, Coffin et Snake. Lance leurs multiballs et vise le mode final *End of the Line*.",
+    "note": "Pour commencer, frappe les Grave Markers, la chaise électrique, le cercueil ou le serpent. Un tir majeur compte aussi quand le voyant de l’objet y est allumé."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Grave Marker : abats les trois cibles en ligne, puis tire le Grave Marker allumé. 2 billes. Les tirs majeurs donnent les jackpots. Fais-les tous, puis le Grave Marker, pour le super jackpot.",
+     "Electric Chair : touche la chaise 10 fois. 3 billes. Jackpots à la chaise. Remplis la jauge de Sparky pour le super jackpot.",
+     "Coffin : la bille captive allume le lock au cercueil (5 coups pour le premier, 10 pour les suivants). Bloque 3 billes pour jouer à 3.",
+     "Pendant Coffin : alterne rampes et bille captive pour les jackpots. Au bout de 5, prends le super jackpot.",
+     "Snake : tire le serpent pour une lettre de S-N-A-K-E. Rallume-le avec le voyant Snake allumé. Mot complet, frappe encore une fois : 2 billes.",
+     "Pendant Snake : vise les tirs majeurs et le serpent pour les jackpots."
+    ]
+   },
+   {
+    "title": "Mode final",
+    "steps": [
+     "Allume les quatre multiballs (Grave Marker, Electric Chair, Coffin, Snake) pour activer Crank It Up.",
+     "Ramasse 12 objets d’un même type pour lancer son mode Crank It Up.",
+     "Joue les quatre pour atteindre End of the Line, un multiball à 2 billes.",
+     "Dans End of the Line, complète les super jackpots pour gagner une bille en plus et un ball save."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Coffin Hurry-Up",
+      "Quand les trois voyants d’un tir majeur clignotent, le prochain tir lance le compte à rebours. Encaisse-le au cercueil."
+     ],
+     [
+      "Fuel",
+      "Touche toutes les cibles Fuel pour allumer la cible Dead End : elle ouvre 20 secondes de points doublés."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Skill Shot",
+      "Au lancement, passe par le couloir allumé en haut."
+     ],
+     [
+      "Super Skill Shot",
+      "Lance la bille jusqu’au flipper gauche, puis réussis n’importe quel tir majeur."
+     ],
+     [
+      "Extra Ball",
+      "Touche la bille captive 10, 40 puis 70 fois pour l’allumer. Va la chercher au scoop."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

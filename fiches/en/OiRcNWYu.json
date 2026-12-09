@@ -1,0 +1,63 @@
+{
+ "guide": {
+  "id": "creature-from-the-black-lagoon",
+  "vps": [
+   "OiRcNWYu"
+  ],
+  "title": "Creature from the Black Lagoon",
+  "sub": "Bally · 1992",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "shots": {},
+    "intro": "Light the four letters of *F-I-L-M* to start the Multiball sequence. Then your goal is to find the creature, rescue the girl and claim the *Super Jackpot*.",
+    "note": "Start at the plunger: its skill shots can give you the F or the L."
+   },
+   {
+    "title": "The F-I-L-M Letters",
+    "steps": [
+     "F: complete the K-I-S-S series.",
+     "I: drop all 4 Menu targets.",
+     "L: light the four letters of P-A-I-D.",
+     "M: make one lap of the Slide."
+    ]
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Complete F-I-L-M to open the sequence.",
+     "Search for the creature: it can be in three places.",
+     "Once found, aim for the center hole (Rescue).",
+     "Return to the center hole for the Jackpot.",
+     "Hit the bumpers until the Super Jackpot countdown reaches zero.",
+     "Then collect the Super Jackpot at the center hole."
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "P-A-I-D Skill Shot",
+      "Aim for the flashing P-A-I-D lane. You complete the series, light the L of F-I-L-M and raise the bonus multiplier."
+     ],
+     [
+      "K-I-S-S Skill Shot",
+      "Pull the plunger all the way and time your shot by the lamps. With the maximum letters, K-I-S-S completes: F lights up and you progress toward the Extra Ball."
+     ],
+     [
+      "Multiball Multiplier",
+      "The left ramp leads to the whirlpool bowl. Complete C-R-E-A-T-U-R-E there to raise the multiplier."
+     ],
+     [
+      "Fast Forward",
+      "At the end of the ball, press a flipper button to speed up the bonus countdown."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}
