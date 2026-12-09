@@ -1,0 +1,83 @@
+{
+ "guide": {
+  "id": "time-lord",
+  "vps": [
+   "jeV03l4H3j"
+  ],
+  "title": "Time Lord",
+  "sub": "Original · 2022",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Allume toutes les lettres de *TIME LORD* pour lancer la *Glory Table* et viser les milliards.",
+    "note": "Commence par le prix Slay Dragon : il sert aux lettres T, I, M et E."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Lance Meteor Shower : tu joues à 3 billes, les Worm Hole Jackpots s’allument et tu gagnes le L.",
+     "Réussis un Worm Hole Jackpot pour allumer le R.",
+     "Vise le Worm Hole Super Jackpot : 350 millions.",
+     "Termine Reverse Time : tu joues à 2 billes et tu gagnes le O.",
+     "Profite alors des Time Warp Jackpots pendant 60 secondes : 300 et 400 millions."
+    ]
+   },
+   {
+    "title": "Glory Table",
+    "steps": [
+     "Réunis T, I, M, E grâce au prix Slay Dragon.",
+     "Gagne L avec Meteor Shower et O avec Reverse Time.",
+     "Gagne R avec un Worm Hole Jackpot et D avec les Super Loops.",
+     "TIME LORD complet : la Glory Table démarre pour 60 secondes.",
+     "Enchaîne les tirs : chacun vaut 1, 2 ou 3 milliards."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Super Loops",
+      "Ils rapportent 50 millions et allument le D."
+     ],
+     [
+      "Super Jets",
+      "Chaque coup de bumper vaut 10 millions."
+     ],
+     [
+      "Chained Lightning",
+      "Son jackpot vaut 100 millions."
+     ],
+     [
+      "Wheel Award",
+      "Quand le kicker de la roue est allumé, envoie la bille dedans pour prendre le prix."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Skill shot",
+      "Réussis-le pour empocher 50 millions."
+     ],
+     [
+      "Ball save",
+      "Tu es protégé pendant 20 secondes."
+     ],
+     [
+      "Extra ball",
+      "Tu ne peux en gagner qu’une au maximum par bille."
+     ],
+     [
+      "Easy ou Hard",
+      "Choisis ta partie : Easy en 3 billes, Hard en 5 billes."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

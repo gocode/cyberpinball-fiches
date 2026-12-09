@@ -1,0 +1,85 @@
+{
+ "guide": {
+  "id": "fireball-ii",
+  "vps": [
+   "kbcU3ghD"
+  ],
+  "title": "Fireball II",
+  "sub": "Bally · 1981",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {},
+    "intro": "*Capture des billes* dans les repaires Odin et Wotan, puis libère-les. Fais aussi grimper tes multiplicateurs de bonus.",
+    "note": "Commence par les 3 cibles qualificatives du haut."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Réussis les 3 cibles du haut : le repaire Odin ou Wotan s’allume. Envoies-y une bille pour la capturer.",
+     "Réussis les cibles une 2e fois : l’autre repaire s’allume à son tour.",
+     "Complète les cibles une 3e fois ou plus pour libérer les billes.",
+     "Une fois les deux billes captives éjectées, refais les cibles : le Special s’allume en haut."
+    ]
+   },
+   {
+    "title": "Bonus et Special",
+    "tips": [
+     [
+      "Fireball Bonus",
+      "Complète A-B-C-D pour avancer son multiplicateur."
+     ],
+     [
+      "Doomsday Bonus",
+      "Abats les 3 cibles tombantes du centre pour avancer son multiplicateur."
+     ],
+     [
+      "Special du haut",
+      "Quand il est allumé, réussis les cibles du haut pour gagner 1 partie gratuite."
+     ],
+     [
+      "Seuil des 39 000",
+      "À 39 000 points, le Special du Doomsday Bonus et ceux des couloirs de sortie s’allument."
+     ],
+     [
+      "Cibles tombantes",
+      "Special du bonus allumé : touche la cible tombante centrale ou droite pour 1 partie gratuite."
+     ],
+     [
+      "Couloirs de sortie",
+      "Special allumé : une bille qui y passe rapporte 1 partie gratuite."
+     ]
+    ]
+   },
+   {
+    "title": "Demon Post",
+    "tips": [
+     [
+      "Activation",
+      "Appuie sur le bouton du côté droit de la borne pour actionner le Demon Post."
+     ],
+     [
+      "Réserve",
+      "Tu démarres avec 5 crédits Demon Post, affichés sur le fronton."
+     ],
+     [
+      "Recharge",
+      "Abats les 3 cibles du centre : tu gagnes 2 crédits de plus."
+     ],
+     [
+      "Économie",
+      "En fin de partie, chaque crédit non utilisé vaut 10 000 points."
+     ],
+     [
+      "Tilt",
+      "Un tilt te coûte la bille en jeu."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

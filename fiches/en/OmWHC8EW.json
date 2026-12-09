@@ -1,0 +1,63 @@
+{
+ "guide": {
+  "id": "abra-ca-dabra",
+  "vps": [
+   "OmWHC8EW"
+  ],
+  "title": "Abra Ca Dabra",
+  "sub": "Gottlieb · 1975",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Complete the *1-2-3-4 sequence* to score the bonus and raise it. When it reaches *5000*, go for the *Special*.",
+    "note": "Start with the 1-2-3-4 sequence. The drop targets offer another way to raise the bonus."
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "1-2-3-4 Sequence",
+      "Complete it: you score the bonus, its value goes up, and the sequence starts again."
+     ],
+     [
+      "Center Target (3 balls)",
+      "Knock down one of the two drop target banks to light it. Hit it: the bonus goes up and the completed bank rises again."
+     ],
+     [
+      "Center Target (5 balls)",
+      "Knock down both drop target banks to light it. Hit it: the bonus goes up and the targets rise again."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "2 and 3 linked (3 balls)",
+      "Hit the 2 or the 3: you get both at once."
+     ],
+     [
+      "Special through the sequence",
+      "With the bonus at 5000, complete the 1-2-3-4 sequence."
+     ],
+     [
+      "Center Special (3 balls)",
+      "Bonus at 5000 and one drop target bank knocked down: the center target lights for the Special."
+     ],
+     [
+      "Center Special (5 balls)",
+      "Bonus at 5000 and all drop targets knocked down: the center target lights for the Special."
+     ],
+     [
+      "Free Games",
+      "On the 5-ball setting, the Special gives a free game. At the end of a game, you also win one if the last two digits of your score come up on the backglass."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

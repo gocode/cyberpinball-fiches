@@ -1,0 +1,55 @@
+{
+ "guide": {
+  "id": "blood-machines",
+  "vps": [
+   "Iox4EmTcwu"
+  ],
+  "title": "Blood Machines",
+  "sub": "Original · 2022",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Réussis *les sept missions et les trois multiballs* pour débloquer le FINAL CHAPTER. Tu as 3 billes par partie.",
+    "note": "Commence par viser la flèche qui clignote pour allumer MISSION."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "MIMA : frappe la bille captive sous le vaisseau. Le trou de gravité s’ouvre.",
+     "MIMA : bloque ensuite 3 billes pour le préparer.",
+     "COREY : boucle les skyloops au flipper du haut. Les pentagones s’allument.",
+     "COREY : tire les pentagones allumés pour le préparer.",
+     "TRACY : touche les pop bumpers pour allumer les croix, puis tire ces croix.",
+     "TRACY prêt : tire dans le couloir central pour le lancer."
+    ]
+   },
+   {
+    "title": "Mode final",
+    "steps": [
+     "Tire la flèche clignotante pour allumer MISSION.",
+     "Termine la mission avant la fin du chrono pour toucher sa récompense.",
+     "Réussis les sept missions.",
+     "Joue aussi les trois multiballs : MIMA, COREY et TRACY.",
+     "Tout est fait ? Le FINAL CHAPTER se débloque."
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "SCAVENGE",
+      "Abats les trois cibles tombantes pour l’allumer. Tire ensuite dans le scoop : les récompenses sont puissantes."
+     ],
+     [
+      "Multiplicateur",
+      "Fais tomber tôt le mur de la boucle, puis frappe le SHIELD. Le multiplicateur du plateau monte."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

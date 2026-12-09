@@ -1,0 +1,71 @@
+{
+ "guide": {
+  "id": "jokerz",
+  "vps": [
+   "DCyesFPl"
+  ],
+  "title": "Jokerz!",
+  "sub": "Williams · 1988",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Marque gros avec *les mains de cartes*, *les cibles tombantes*, les rampes et le Multiball et son *Jackpot*.",
+    "note": "Au lancement, vise le couloir qui clignote : il paie la valeur WILD CARD."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Touche la cible centrale : elle lève la rampe pour le LOCK.",
+     "Pendant le Multiball, passe par la rampe pour allumer des couleurs de cartes.",
+     "Allume les 4 couleurs pour marquer le Jackpot."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Mains de cartes",
+      "Complète A, K, Q, J, 10 : 100 000 points et le TABLE BONUS. La 5e cloche allume le Special."
+     ],
+     [
+      "MILLION",
+      "Termine les 3 rangées de cibles tombantes pour l’allumer. Complète ensuite une autre rangée quand il clignote."
+     ],
+     [
+      "Ramp Bonus",
+      "La rampe gauche le fait monter. La rampe droite l’encaisse."
+     ],
+     [
+      "DOUBLE YOUR SCORE",
+      "À la dernière bille, réussis les deux rampes dans le temps imparti pour doubler ton score."
+     ],
+     [
+      "Draw Poker",
+      "Le trou éjecteur change ta main sur le fronton. À gagner : Special, Extra Ball ou points."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "WILD CARD",
+      "Dose ton lancement pour atteindre le couloir clignotant."
+     ],
+     [
+      "B-E-T",
+      "Complète ces trois lettres pour faire avancer le multiplicateur X."
+     ],
+     [
+      "Extra Ball",
+      "Surveille le X : quand il clignote, l’Extra Ball est en jeu."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

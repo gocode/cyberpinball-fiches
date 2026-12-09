@@ -1,0 +1,87 @@
+{
+ "guide": {
+  "id": "john-rambo",
+  "vps": [
+   "4QCUJ9D3l7"
+  ],
+  "title": "John Rambo",
+  "sub": "Original · 2024",
+  "source": "Written for Cyber Pinball from the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Chain the missions: *12 to complete*, plus 3 intermediate missions and 1 final mission.",
+    "note": "Start by aiming for the cup (Cup) to launch a mission. Follow the DMD instructions."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Hit the target next to the bumpers and go through the left lane to light Light Lock and the locks.",
+     "RAMBO FIRST BLOOD and RAMBO ATTACK also start a multiball."
+    ]
+   },
+   {
+    "title": "Special Missions",
+    "tips": [
+     [
+      "RAMBO FIRST BLOOD",
+      "Hit the 5 RAMBO targets: a passage opens under the ramp. Via the bridge, head to the mountain and the police station."
+     ],
+     [
+      "At the police station",
+      "Eliminate the soldiers, then enter: 1,000,000 bonus and multiball. Very hard!"
+     ],
+     [
+      "RAMBO ATTACK",
+      "Spell JOHN to activate the 3 war targets. Shoot them to open the armored bunker door."
+     ],
+     [
+      "Inside the bunker",
+      "Destroy the 4 targets: Super Bonus and multiball."
+     ]
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Mystery",
+      "Hit the 5 blue targets. When Mystery is lit, shoot the Mystery Kicker to take the bonus."
+     ],
+     [
+      "RAMBO Item",
+      "Lighting the 5 blue targets also gives a RAMBO item worth 25,000."
+     ],
+     [
+      "RAMBO Target",
+      "It advances the mission choice and qualifies playfield multiplier, jackpot and super jackpot."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Skill shot",
+      "Hit the RAMBO target."
+     ],
+     [
+      "Super skill shot",
+      "Aim for the right X lamp, at the top of the playfield."
+     ],
+     [
+      "Playfield Multiplier",
+      "Light all the blue lamps, then hit the RAMBO target. You also activate Ball Save."
+     ],
+     [
+      "Bonus Multiplier",
+      "Light the 4 X lamps: left lane, right lane and the two lanes above the bumpers."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

@@ -1,0 +1,51 @@
+{
+ "guide": {
+  "id": "big-valley",
+  "vps": [
+   "XuJjquBx"
+  ],
+  "title": "Big Valley",
+  "sub": "Bally · 1970",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {},
+    "intro": "Marque un maximum de points. Vise les trous *Fox* et *Gopher* pour *ouvrir les portillons*."
+   },
+   {
+    "title": "Fox et Gopher",
+    "tips": [
+     [
+      "Ouvrir les portillons",
+      "Envoie la bille dans les trous Fox et Gopher."
+     ],
+     [
+      "Libérer les billes",
+      "Fais passer une bille par le couloir central. Les trous Fox et Gopher éjectent alors les billes qu’ils retiennent."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Tilt",
+      "Ne secoue pas trop la table. Après un tilt, la bille en jeu ne marque plus rien."
+     ],
+     [
+      "Match",
+      "En fin de partie, un numéro s’allume au fronton. S’il correspond au dernier chiffre de ton score, tu gagnes 1 REPLAY."
+     ],
+     [
+      "À plusieurs",
+      "La partie se joue de 1 à 4 joueurs."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

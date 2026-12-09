@@ -1,0 +1,55 @@
+{
+ "guide": {
+  "id": "dragon-s-lair",
+  "vps": [
+   "IS9JONzlC9"
+  ],
+  "title": "Dragon's Lair",
+  "sub": "Original · 2023",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Enchaîne les quêtes. *Réussis la 10e* pour délivrer Daphne et obtenir le Grail.",
+    "note": "Pour lancer ta quête, vise le pont-levis."
+   },
+   {
+    "title": "Super Multiball",
+    "steps": [
+     "Tire deux fois la rampe droite pour verrouiller une bille.",
+     "Tire la rampe gauche pour en verrouiller une autre.",
+     "Verrouille ensuite la bille au centre : le multiball démarre."
+    ]
+   },
+   {
+    "title": "Quêtes et Final Quest",
+    "steps": [
+     "Frappe le pont-levis, puis traverse le pont de bois.",
+     "Prends la bonne direction pour réussir la quête.",
+     "Termine la 6e quête (Super Quest) : tu gagnes le Super Bonus.",
+     "Termine la 10e (Final Quest) : Daphne est libre et le Grail est à toi."
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Extra Ball",
+      "Touche les cibles de gauche, puis la cible Extra Ball."
+     ],
+     [
+      "Multiplicateurs",
+      "Vise les cibles de droite pour multiplier ton score."
+     ],
+     [
+      "Bonus",
+      "Allume DAPHNE et DIRK avec les cibles à l’entrée de la rampe."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

@@ -1,0 +1,71 @@
+{
+ "guide": {
+  "id": "the-shining",
+  "vps": [
+   "gcxOqj6szM"
+  ],
+  "title": "The Shining",
+  "sub": "Original · 2025",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Aim for the *central kicker* to advance: first Hallorann, then Danny, and finally *Wendy*.",
+    "note": "Start with 4 shots into the central kicker: they activate the kickbacks."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Send 4 balls into the Left Multiball Chamber, on the left. You start a multiball with 5 balls or more, depending on how many you already have.",
+     "Look for the green arrows: they mark the right ramp, for a 2-ball multiball.",
+     "During a multiball, \"fix\" Wendy to get even more balls: this is the Special Multiball."
+    ]
+   },
+   {
+    "title": "Final Mode",
+    "steps": [
+     "Hit the central kicker 4 times: Hallorann is neutralized and the kickbacks activate.",
+     "Hit it 4 more times to deal with Danny.",
+     "Then face your ultimate opponent: Wendy."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Bumpers",
+      "Accumulate 100 bumper hits for 32,000 points. The circle of lights on the playfield shows your progress."
+     ],
+     [
+      "Overlook Hotel",
+      "When the hotel image flashes, hit it: 10,000, then 25,000, then 75,000 points."
+     ],
+     [
+      "Bottom-left room",
+      "Aim for it for a random reward."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Extra ball",
+      "Reach 400,000 points to earn it."
+     ],
+     [
+      "Drop targets",
+      "Clear the whole row: the targets are worth more each time."
+     ],
+     [
+      "Bat",
+      "When the bat hits the ball, you score 10,000 points."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

@@ -1,0 +1,60 @@
+{
+ "guide": {
+  "id": "tee-d-off",
+  "vps": [
+   "C_hjfS6C"
+  ],
+  "title": "Tee'd Off",
+  "sub": "Gottlieb · 1993",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "*Complete all the golf holes* to start multiball. Each game is played with 3 balls.",
+    "note": "To advance one hole, you can also make a hole in one or enter a round."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Complete all holes to start it.",
+     "Aim for the shots flashing with the strobe: each one gives a Jackpot.",
+     "Hit the captive balls to raise the Jackpot value.",
+     "Hit all the strobe shots to get the Super Jackpot: 300 million."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Rounds",
+      "When the volcano flashes, shoot into it to enter the indicated round."
+     ],
+     [
+      "Advance the course",
+      "Each round entry also advances you to the next hole."
+     ],
+     [
+      "Round scores",
+      "Check the \"billboard\" panel to see what the rounds are worth."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Hole in one",
+      "It advances you to the next hole."
+     ],
+     [
+      "Help screens",
+      "At the end of a game, hold the right flipper button. Turn the pages with the left button."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

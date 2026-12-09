@@ -1,0 +1,63 @@
+{
+ "guide": {
+  "id": "queen-of-hearts",
+  "vps": [
+   "6NH_fHHE"
+  ],
+  "title": "Queen of Hearts",
+  "sub": "Gottlieb · 1952",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Tu as 5 billes pour gagner des *replays*. Vise les *specials*, compose une *main de poker* avec les trous et fais monter ton score.",
+    "note": "Commence par les numéros 1 à 6, dans l’ordre."
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Numéros 1 à 6",
+      "Touche-les dans l’ordre, de 1 à 6. Les portillons à passage par-dessous (rollunder gates) s’allument alors pour le Special."
+     ],
+     [
+      "Rollovers du haut",
+      "Valide les quatre couloirs du haut. Un rollover s’allume alors pour le Special."
+     ],
+     [
+      "Special",
+      "Passe sur le rollover allumé ou sous un portillon allumé : tu gagnes 1 replay."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Straight",
+      "Place une bille dans chaque trou : 2 replays."
+     ],
+     [
+      "Full House",
+      "Mets 3 billes dans un trou et 2 dans un autre : 1 replay."
+     ],
+     [
+      "Four of a Kind",
+      "Réunis 4 billes dans le même trou : 2 replays."
+     ],
+     [
+      "Five of a Kind",
+      "Loge tes 5 billes dans un seul trou : 5 replays."
+     ],
+     [
+      "Score",
+      "Certains scores donnent 1 replay. La carte liste des paliers de 22 à 45 points, et d’autres de 5 700 000 à 7 500 000."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

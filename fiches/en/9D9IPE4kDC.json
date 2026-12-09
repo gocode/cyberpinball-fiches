@@ -1,0 +1,68 @@
+{
+ "guide": {
+  "id": "atari-2600",
+  "vps": [
+   "9D9IPE4kDC"
+  ],
+  "title": "Atari 2600",
+  "sub": "Original · 2022",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "shots": {},
+    "intro": "Score as many points as you can: *finish the modes*, *collect the cartridges* and *play the Multiball*. Beating the table's high score earns a special bonus.",
+    "note": "Start with the GAME SELECT targets: choose a game and start its mode."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Aim for the cartridge lanes: left, center and right.",
+     "Collect all three cartridges to unlock the Multiball.",
+     "Use the extra balls: you score more and your modes advance faster."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Starting a mode",
+      "Hit the GAME SELECT targets, or make the requested shots and targets to light it."
+     ],
+     [
+      "Adventure",
+      "Take the key, find the chalice and escape the dragon. Big points on the key."
+     ],
+     [
+      "Asteroids",
+      "Hit the orbit target series to destroy the waves and finish the mode."
+     ],
+     [
+      "Cartridges",
+      "The cartridge lanes also advance the modes."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Extra Ball",
+      "Light it with a big objective: a mode, a cartridge set or a special combo."
+     ],
+     [
+      "Collecting it",
+      "Once it's lit, shoot at the lit target."
+     ],
+     [
+      "High Score",
+      "Beat the table's record to earn a special bonus."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

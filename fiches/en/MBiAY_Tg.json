@@ -1,0 +1,53 @@
+{
+ "guide": {
+  "id": "ripley-s-believe-it-or-not",
+  "vps": [
+   "MBiAY_Tg"
+  ],
+  "title": "Ripley's Believe it or Not!",
+  "sub": "Stern · 2004",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Travel through *the seven continents* and collect strange objects. Each object helps you earn the letters R-I-P-L-E-Y-S.",
+    "note": "Start by aiming for the Variable Push Target to begin your journey."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Aim for the Shrunken Head until LOCK lights up on the right ramp.",
+     "Lock 2 balls with the right ramp.",
+     "Then aim for the Shrunken Head to start the multiball.",
+     "During the multiball, collect Jackpots from the ramps and the side loop.",
+     "After 2 Jackpots, go for the Super Jackpot at the upper side shot."
+    ]
+   },
+   {
+    "title": "Final Mode",
+    "steps": [
+     "Send the ball into the Variable Push Target to visit a continent.",
+     "Follow the on-screen instructions to pick up the objects.",
+     "Earn all 7 letters R-I-P-L-E-Y-S by collecting these objects.",
+     "With the 7 letters, head for the *Mystery 8th Continent*."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Temple Code",
+      "Shoot into the Temple, the center ramp, to light squares on the tic-tac-toe grid."
+     ],
+     [
+      "Three in a Row",
+      "Line up 3 lit squares, in any row, to collect the reward."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

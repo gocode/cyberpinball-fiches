@@ -1,0 +1,68 @@
+{
+ "guide": {
+  "id": "cirqus-voltaire",
+  "vps": [
+   "amqQVZGq"
+  ],
+  "title": "Cirqus Voltaire",
+  "sub": "Bally · 1997",
+  "source": "Written for Cyber Pinball from an instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Complete the *nine MARVELS* to light CIRQUS and join the Troupe Voltaire.",
+    "note": "Line up MARVELS: each row helps you light the letters of CIRQUS."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Climb the HIGHWIRE ramp to lock balls (LOCK).",
+     "Then start the HW Multiball.",
+     "During multiball, aim for the lit arrows for the Jackpot.",
+     "The Jackpot can also be collected inside the RINGMASTER."
+    ]
+   },
+   {
+    "title": "Final Mode",
+    "steps": [
+     "Complete MARVELS in a row to light letters of CIRQUS.",
+     "Collect all six letters of CIRQUS.",
+     "The CIRQUS CHALLENGE then starts."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "RINGMASTER",
+      "Spell WOW, then shoot at him while he is raised."
+     ],
+     [
+      "BALLYHOO SIDESHOW",
+      "Hit both targets on the sides of the RINGMASTER to light it."
+     ],
+     [
+      "BOOM BALLOON",
+      "Charge it using the pass buttons and VOLTAGE."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Skill shot",
+      "When the ball launches, hit the ring (RING) on the Ringmaster."
+     ],
+     [
+      "Extra ball",
+      "When it is lit, shoot into the left lane."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

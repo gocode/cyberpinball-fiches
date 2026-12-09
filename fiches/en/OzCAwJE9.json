@@ -1,0 +1,67 @@
+{
+ "guide": {
+  "id": "star-gazer",
+  "vps": [
+   "OzCAwJE9"
+  ],
+  "title": "Star Gazer",
+  "sub": "Stern · 1980",
+  "source": "Written for Cyber Pinball from an instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Goal",
+    "all": true,
+    "intro": "Complete the *12 zodiac targets*. They unlock the Extra Ball and the Special.",
+    "note": "Start with the zodiac signs you still need."
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Zodiac",
+      "Hit a lit target for 1,000. Each full set of 12 adds 1,000 to that value, up to 4,000."
+     ],
+     [
+      "Extra Ball",
+      "Complete the zodiac. Then hit the center bottom drop target when it is lit."
+     ],
+     [
+      "Special",
+      "Light the whole zodiac a second time. The Special then lights up at the top and in the exit lanes."
+     ],
+     [
+      "Top 3 Bank",
+      "Hit one of its targets to freeze the flashing light. It sets the price of the three cleared targets and the value of the top spinner."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Bonus Multiplier",
+      "Clear all targets in one of the two bottom banks to raise it."
+     ],
+     [
+      "Bonus",
+      "A zodiac target advances the bonus only when it is off."
+     ],
+     [
+      "Bottom Spinners",
+      "Pass over the lane switch when its light is lit: the spinners score more."
+     ],
+     [
+      "Bumpers",
+      "Each bumper hit is worth 100."
+     ],
+     [
+      "Tilt",
+      "A tilt only costs you the current ball."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

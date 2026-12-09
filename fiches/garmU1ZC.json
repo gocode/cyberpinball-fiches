@@ -1,0 +1,64 @@
+{
+ "guide": {
+  "id": "godzilla-remix-limited-edition",
+  "vps": [
+   "garmU1ZC"
+  ],
+  "title": "Godzilla Remix (Limited Edition) ",
+  "sub": "Original · 2021",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Tu incarnes Godzilla face aux Xiliens, qui contrôlent des monstres. *Chasse l’envahisseur* et deviens King of the Monsters.",
+    "note": "Pour commencer, frappe le bâtiment : tu avances vers Godzilla Multiball."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Godzilla Multiball : frappe le bas du bâtiment et ses étages par les rampes pour remplir la jauge de dégâts.",
+     "Jauge pleine : tire à travers le bâtiment. Bloque 3 billes pour lancer le multiball.",
+     "Mecha-Godzilla Multiball : active-le au spinner droit, abats son bouclier sur les cibles rotatives, puis frappe-le.",
+     "Bridge Attack Multiball : les contacts allument la bille captive aimantée. Sers-t’en pour attaquer le pont.",
+     "Pont à zéro de résistance : tire-le par la rampe pour démarrer.",
+     "Tank Attack : réussis les tirs de char allumés pour obtenir ce multiball."
+    ]
+   },
+   {
+    "title": "Mode final",
+    "steps": [
+     "Débarrasse les 4 villes des monstres qui les pillent. Tu ouvres alors Planet X, le mini wizard mode.",
+     "Pour le titre King of the Monsters, chasse les Xiliens de la Terre et bats les monstres envahisseurs."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Tesla Strike",
+      "Complète les cibles Powerline, puis vise le spinner central."
+     ],
+     [
+      "Kaiju Battle",
+      "Tire les rampes gauche et droite, puis va au scoop."
+     ],
+     [
+      "Monster Rampage",
+      "Avance Rampage par le couloir du spinner gauche, jusqu’au bout."
+     ],
+     [
+      "Fighter Attack",
+      "Passe dans les couloirs intérieurs allumés. Réunis les 6 missiles pour attaquer."
+     ],
+     [
+      "Godzilla Power-Up",
+      "Accomplis des tâches pour gagner en puissance. Choisis ta récompense au scoop."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

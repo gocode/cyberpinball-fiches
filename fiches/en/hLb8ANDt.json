@@ -1,0 +1,75 @@
+{
+ "guide": {
+  "id": "jack-bot",
+  "vps": [
+   "hLb8ANDt"
+  ],
+  "title": "Jack-Bot",
+  "sub": "Williams · 1995",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Play the four games in the Game Saucer: Poker, Slots, Dice and Keno. *Finish them all to light Casino Run.* Also aim for multiball by opening Pin-Bot's visor.",
+    "note": "Start with the Game Saucer. The ramp then starts the next game."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Light all the lamps on Pin-Bot's chest to open the visor.",
+     "Shoot into both eyes to start multiball.",
+     "Aim for Pin-Bot's eyes and the Jack-Bot shots when they are lit.",
+     "Send the ball into the Game Saucer to relight the Jack-Bot shots."
+    ]
+   },
+   {
+    "title": "Casino Run",
+    "steps": [
+     "Finish the four games to light Casino Run.",
+     "Launch it into the Game Saucer.",
+     "Aim for the holes to fill your prize bank.",
+     "Left flipper: collect the bank. Right flipper: put it back in play.",
+     "Collect before the timer runs out.",
+     "Watch out for the bombs: they end the round."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Double or Nothing",
+      "At the Game Saucer, take your points with the left flipper or try the bet with the right flipper."
+     ],
+     [
+      "Double the Bet",
+      "During the bet, shoot under the ramp before the timer runs out to double the points."
+     ],
+     [
+      "Keno Arrow",
+      "The arrow moves. Hit the visor target placed in front of it to win its prize."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Bonus X",
+      "Hit the drop target marked by the moving light to raise the multiplier."
+     ],
+     [
+      "Billboard",
+      "Make a ramp that returns to the right flipper lane: you win the displayed value, which keeps changing."
+     ],
+     [
+      "Cheat",
+      "On a game's title screen, quickly press the Extra Ball button several times to try to cheat."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

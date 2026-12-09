@@ -1,0 +1,52 @@
+{
+ "guide": {
+  "id": "4-aces",
+  "vps": [
+   "pt56BoJ9UJ"
+  ],
+  "title": "4 Aces",
+  "sub": "Williams · 1970",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {},
+    "intro": "Fais avancer la suite de cœurs en haut du fronton. *Décroche l’As de cœur* pour gagner un Special.",
+    "note": "Lance la bille avec le bouton central du haut. Vise ensuite les cibles A et B."
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Suite de cœurs",
+      "Réussis les cibles A et B. Les deux couloirs du bas s’allument alors pour la carte suivante à cœur."
+     ],
+     [
+      "Bonus gauche",
+      "Allume les deux as noirs. Touche ensuite la cible blanche de gauche pour encaisser le bonus."
+     ],
+     [
+      "Bonus droit",
+      "Allume les deux as rouges. Touche ensuite la cible blanche de droite pour encaisser le bonus."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Special à gauche",
+      "Quand la cible A et le 2000 du bonus gauche sont allumés ensemble, le couloir du bas à gauche propose le Special."
+     ],
+     [
+      "Special à droite",
+      "Quand la cible B et le 2000 du bonus droit sont allumés ensemble, le couloir du bas à droite propose le Special."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

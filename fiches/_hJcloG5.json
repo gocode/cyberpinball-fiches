@@ -1,0 +1,80 @@
+{
+ "guide": {
+  "id": "time-fantasy",
+  "vps": [
+   "_hJcloG5"
+  ],
+  "title": "Time Fantasy",
+  "sub": "Williams · 1983",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Épelle *T-I-M-E* pour lancer *Time Ball*. Fais aussi grimper tes multiplicateurs avec les couloirs 1 à 5 et F-A-N-T-A-S-Y.",
+    "note": "Commence par le Time Tube et les couloirs qui clignotent."
+   },
+   {
+    "title": "Time Ball",
+    "tips": [
+     [
+      "T-I-M-E",
+      "Passe par le Time Tube pour allumer la lettre qui clignote. Les couloirs 1 à 5 clignotants servent aussi à épeler le mot."
+     ],
+     [
+      "Time Ball",
+      "Complète T-I-M-E pour le lancer."
+     ],
+     [
+      "Plus de temps",
+      "Couloir de flipper allumé : +5 secondes. Couloir 1 : +10 secondes."
+     ],
+     [
+      "F-A-N-T-A-S-Y",
+      "Épelle-le : +5 secondes pour Time Ball et Bonus X supérieur (2X, 3X, 5X, 10X)."
+     ]
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Couloirs 1 à 5",
+      "Complète-les pour monter les Time Ball Multipliers. Tu marques 10,000 ou la plus haute valeur allumée."
+     ],
+     [
+      "Mushroom Jump",
+      "Le contacteur en haut à gauche fait monter sa valeur."
+     ],
+     [
+      "Bon sens",
+      "Fais le Mushroom Jump dans le sens de la flèche allumée : tu marques et passes à la valeur suivante."
+     ],
+     [
+      "Mauvais sens",
+      "La valeur baisse. Regarde la flèche avant de tirer."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Special par le saut",
+      "Réussis le Mushroom Jump quand 100,000 est allumé : le Special s’allume à l’outlane."
+     ],
+     [
+      "Special par T-I-M-E",
+      "Épelle T-I-M-E pendant Time Ball : cela allume aussi le Special à l’outlane."
+     ],
+     [
+      "Crédits",
+      "Special : 1 crédit. Meilleur score battu : 3 crédits. Match : 1 crédit."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

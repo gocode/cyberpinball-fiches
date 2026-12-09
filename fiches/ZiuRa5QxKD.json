@@ -1,0 +1,52 @@
+{
+ "guide": {
+  "id": "thundercats-pinball",
+  "vps": [
+   "ZiuRa5QxKD"
+  ],
+  "title": "Thundercats Pinball",
+  "sub": "Original · 2023",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Entre dans le repaire (lair) pour lancer *les épreuves* et *les combats de boss*. Bats les mutants, puis les chefs.",
+    "note": "Commence par viser le repaire."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Entre dans le repaire pour lancer un combat de boss.",
+     "Touche ce qui est allumé : cibles, rampes et bumpers. C’est ainsi que tu bats le boss.",
+     "D’un combat de boss à l’autre, le nombre de billes monte : 2, 3, 4, puis 5.",
+     "Allume toutes les lettres T-R-I-A-L dans les couloirs : une bille de plus arrive sur le plateau."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Les épreuves (trials)",
+      "Entre dans le repaire pour les lancer. Tire ensuite dans les rampes allumées pour vaincre les mutants et terminer les épreuves."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "S-N-A-R-F",
+      "Complète le mot pour toucher un bonus."
+     ],
+     [
+      "J-A-G-A",
+      "Complète le mot pour allumer l’extra ball."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

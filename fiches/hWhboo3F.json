@@ -1,0 +1,59 @@
+{
+ "guide": {
+  "id": "star-race",
+  "vps": [
+   "hWhboo3F"
+  ],
+  "title": "Star Race",
+  "sub": "Gottlieb · 1980",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Tu as 3 billes. Marque un maximum de points et va chercher *l’Extra Ball* et *le Special*.",
+    "note": "Commence par les couloirs 1-2-3-4 du haut."
+   },
+   {
+    "title": "Extra Ball et Special",
+    "tips": [
+     [
+      "Extra Ball par le haut",
+      "Valide les passages 1, 2, 3 et 4 en haut du plateau. La série de cibles en haut à gauche s’allume alors pour l’Extra Ball."
+     ],
+     [
+      "Extra Ball par répétition",
+      "Termine deux fois la boucle, ou deux fois la série de cibles en haut à gauche, pour allumer l’Extra Ball sur la série."
+     ],
+     [
+      "Special",
+      "Choisis l’une des deux Vari-Target. Allume ses quatre positions pour décrocher le Special."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Drop targets",
+      "Abats-les : chacune vaut 5000 points et fait monter ton bonus."
+     ],
+     [
+      "Pop bumpers",
+      "Chaque coup rapporte 1000 points."
+     ],
+     [
+      "Tilt",
+      "Un tilt ne t’élimine pas de la partie."
+     ],
+     [
+      "Loterie finale",
+      "En fin de partie, un numéro s’affiche au fronton. S’il correspond aux deux derniers chiffres de ton score, tu gagnes une partie gratuite."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

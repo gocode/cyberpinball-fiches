@@ -1,0 +1,67 @@
+{
+ "guide": {
+  "id": "lost-in-space",
+  "vps": [
+   "jCico0Uk"
+  ],
+  "title": "Lost in Space",
+  "sub": "Sega · 1998",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Start all three multiballs: *Robot*, *Condition Red* and *Fighter*. Get them all on the same ball for the *3-IN-1 BONUS*, worth 25M.",
+    "note": "To start, aim for the shots that are flashing."
+   },
+   {
+    "title": "Robot Multiball",
+    "steps": [
+     "Spell R-O-B-O-T to light the multiball.",
+     "Then shoot into the Robot to start it.",
+     "During the multiball, hit the lit shots: each one is worth 5M and gives a letter of WARNING.",
+     "Complete WARNING to light the Robot.",
+     "Then shoot into the Robot: the 20M Super Jackpots are unlimited."
+    ]
+   },
+   {
+    "title": "Condition Red and Fighter",
+    "steps": [
+     "*Condition Red*: hit the green target, then the yellow, then the red.",
+     "After 3 hits on the red, shoot the right orbit to start.",
+     "Collect the Jackpots at the ramp. Complete all three colors to add 10M to the Jackpot.",
+     "*Fighter*: complete the upper lanes to advance the countdown. The lit spinner counts as a lane.",
+     "During Fighter, aim for the orbits or the spinner for the Jackpots.",
+     "Hit the bumpers to raise this Jackpot."
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Planets",
+      "Shoot the ramp to advance from planet to planet and score points."
+     ],
+     [
+      "Extra Ball",
+      "45 ramp shots light it. Shoot the ramp again to take it."
+     ],
+     [
+      "Mystery",
+      "Light the Mystery hole with the right inlane or the lit spinner. Shoot into it for a random prize."
+     ],
+     [
+      "Bumpers",
+      "Complete the upper lanes to increase their value."
+     ],
+     [
+      "3-IN-1 BONUS",
+      "Play all three multiballs during a single ball: 25M."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

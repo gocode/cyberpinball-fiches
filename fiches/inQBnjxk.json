@@ -1,0 +1,71 @@
+{
+ "guide": {
+  "id": "skateball",
+  "vps": [
+   "inQBnjxk"
+  ],
+  "title": "Skateball",
+  "sub": "Bally · 1980",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Marque des points en complétant *1-2-3*, les *cibles tombantes*, *S-K-A-T-E* et *A-B*. Ils font monter le bonus et allument les récompenses.",
+    "note": "Commence par les couloirs 1-2-3 pour faire monter le multiplicateur de bonus."
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "1-2-3",
+      "Complète les trois couloirs : le multiplicateur de bonus avance et le 1-2-3 Special s’allume."
+     ],
+     [
+      "Cibles tombantes",
+      "En haut, abats les cibles quand leur flèche clignote pour l’allumer."
+     ],
+     [
+      "Trois flèches",
+      "Allume-les toutes les trois pour activer la soucoupe : Collect Bonus, Spot X et multiplicateur de bonus suivant."
+     ],
+     [
+      "S-K-A-T-E",
+      "Complète le mot : la soucoupe vaut plus et les boutons au sol s’allument."
+     ],
+     [
+      "A-B",
+      "Complète A-B pour allumer les spinners."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Lane control",
+      "Appuie sur le bouton de flipper droit pour déplacer les couloirs 1-2-3 allumés."
+     ],
+     [
+      "Extra Ball",
+      "Réussis S-K-A-T-E et A-B, puis vise la soucoupe. Une seule Extra Ball par bille en jeu."
+     ],
+     [
+      "Outlanes",
+      "Au quatrième S-K-A-T-E, les couloirs de sortie s’allument pour le Special."
+     ],
+     [
+      "Bonus Special",
+      "Fais monter le bonus jusqu’à 70 000 pour le décrocher."
+     ],
+     [
+      "Tilt",
+      "Secoue avec mesure : un tilt te coûte la bille en cours."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

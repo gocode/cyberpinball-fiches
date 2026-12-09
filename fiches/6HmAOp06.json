@@ -1,0 +1,89 @@
+{
+ "guide": {
+  "id": "tiki-bob-s-atomic-beach-party",
+  "vps": [
+   "6HmAOp06"
+  ],
+  "title": "Tiki Bob's Atomic Beach Party",
+  "sub": "Original · 2021",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {},
+    "intro": "Marque des points, monte ton bonus et vise l’extra ball et le special. *La clé : les cibles tombantes 1 à 5, dans l’ordre.*",
+    "note": "Commence par la suite 1 à 5 : elle allume le couloir qui encaisse le bonus."
+   },
+   {
+    "title": "Suite 1 à 5",
+    "tips": [
+     [
+      "1 à 5 dans l’ordre",
+      "Réussis la suite pour allumer le couloir Collect Bonus."
+     ],
+     [
+      "Troisième suite",
+      "Elle allume l’Extra Ball au couloir de retour."
+     ],
+     [
+      "Quatrième suite",
+      "Elle allume le Special à l’outlane."
+     ]
+    ]
+   },
+   {
+    "title": "Bonus",
+    "tips": [
+     [
+      "Multiplicateur, en haut",
+      "Abats les trois cibles du banc supérieur pour l’augmenter."
+     ],
+     [
+      "Multiplicateur, au milieu",
+      "Quand la lampe du banc central est allumée, abats ses trois cibles."
+     ],
+     [
+      "Gros avancement",
+      "L’outlane fait avancer le bonus de 30 000."
+     ],
+     [
+      "Petits avancements",
+      "Le couloir de retour du milieu donne 10 000 de bonus. Chaque cible tombante du milieu droit aussi."
+     ],
+     [
+      "Plafond",
+      "Le bonus s’arrête à 100 000."
+     ]
+    ]
+   },
+   {
+    "title": "Lampes de couleur",
+    "tips": [
+     [
+      "3 rouges",
+      "Elles allument le Special au couloir du kicker latéral."
+     ],
+     [
+      "3 ambre",
+      "Elles allument l’Extra Ball au spinner du demi-tour."
+     ],
+     [
+      "3 bleues",
+      "Le spinner gauche rapporte davantage."
+     ],
+     [
+      "3 jaunes",
+      "Le spinner droit rapporte davantage."
+     ],
+     [
+      "Bumpers et tilt",
+      "Chaque pop bumper vaut 1 000 points. Un tilt ne pénalise que la bille en cours."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

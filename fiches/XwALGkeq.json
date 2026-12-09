@@ -1,0 +1,55 @@
+{
+ "guide": {
+  "id": "logan-s-run",
+  "vps": [
+   "XwALGkeq"
+  ],
+  "title": "Logan's Run",
+  "sub": "Original · 2021",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Marque un maximum en 3 billes. Vise le *Box Multiball* et fais monter ton *multiplicateur* : il gonfle tous les points pendant le multiball.",
+    "note": "Commence par la séquence BOX et par les lettres NEW et YOU."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Termine la séquence de rollovers BOX pour faire capturer une bille.",
+     "Quand deux billes sont capturées, termine encore la séquence : toutes les billes sont lancées.",
+     "Pendant le multiball, chaque score est multiplié par la valeur du multiplicateur.",
+     "Complète NEW ou YOU pour augmenter ce multiplicateur."
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Million",
+      "Réussis le skill shot jaune du carrousel pour empocher un million de points."
+     ],
+     [
+      "Renewal Extra Ball",
+      "Abats les cibles tombantes ANKH et touche les trois cibles Escape. L’extra ball s’allume alors sur le plateau supérieur."
+     ],
+     [
+      "Special",
+      "Vérifie que « Light Special » est allumé sur le plateau inférieur. Complète alors NEW YOU pour allumer le Special en haut."
+     ],
+     [
+      "Bonus : en haut et au retour",
+      "Nourris-le avec les rollovers du haut, les rollovers de retour et les rollovers R.U.N."
+     ],
+     [
+      "Bonus : les cibles",
+      "Les cibles ANKH, les cibles Escape et les cibles latérales allumées, à gauche et à droite, l’augmentent aussi."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

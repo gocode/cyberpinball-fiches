@@ -1,0 +1,59 @@
+{
+ "guide": {
+  "id": "bad-cats-in-space",
+  "vps": [
+   "R6d_6FN_T7"
+  ],
+  "title": "Bad Cats In Space",
+  "sub": "Original · 2026",
+  "source": "Written for Cyber Pinball from instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Fill the Fish Bowl to light the *Galaxy Jackpot*, and launch the *Rocket Multiball* to score big.",
+    "note": "Start with the lit targets and orbits: they move the game forward."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Shoot the left or right orbit to advance toward the Rocket Multiball.",
+     "Complete the Rocket lanes to start the multiball.",
+     "Use the balls in play to push your score up."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Cosmic Targets",
+      "Aim for series of lit targets: you advance modes, light features and raise your Bonus."
+     ],
+     [
+      "Galaxy Jackpot",
+      "Collect Laser Fish until you fill the Fish Bowl. Then shoot the lit Jackpot for a huge payout."
+     ],
+     [
+      "Moon Hop",
+      "An orbit lights it. Hit the Moon targets in order to build a combo. Finish the sequence for the big prize."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Bonus X",
+      "Targets, orbits and combos raise your Bonus multiplier, up to 5X."
+     ],
+     [
+      "Extra Ball",
+      "Make key shots and modes to light it, then shoot it to win a ball."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

@@ -1,0 +1,51 @@
+{
+ "guide": {
+  "id": "junk-yard",
+  "vps": [
+   "WX9RToIR"
+  ],
+  "title": "Junk Yard",
+  "sub": "Williams · 1996",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Ton objectif : *battre Crazy Bob dans l’espace* (Outer Space).",
+    "note": "Commence par ramasser de la ferraille pour monter ton tacot."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Frappe la grue pour épeler MULTIBALL.",
+     "Tire ensuite au centre pour lancer le multiball.",
+     "Quand le Jackpot est allumé, vise au-delà de la grue pour l’encaisser."
+    ]
+   },
+   {
+    "title": "Mode final : Outer Space",
+    "steps": [
+     "Ramasse la ferraille (junk) et assemble ton tacot.",
+     "Joue les aventures pour gagner des feux d’artifice (fireworks).",
+     "Sers-toi des feux d’artifice pour décoller vers Outer Space.",
+     "Là-haut, bats Crazy Bob."
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Extra Ball",
+      "Ramasse de la ferraille pour allumer l’Extra Ball."
+     ],
+     [
+      "Écran",
+      "Garde un œil sur l’afficheur : il donne d’autres consignes."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

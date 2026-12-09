@@ -1,0 +1,72 @@
+{
+ "guide": {
+  "id": "star-wars-bounty-hunter",
+  "vps": [
+   "YflY_c7T"
+  ],
+  "title": "Star Wars - Bounty Hunter",
+  "sub": "Original · 2021",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {},
+    "intro": "Enchaîne les *missions* et déclenche les *multiballs*. Complète les mots BOUNTY et HUNTER pour faire grimper tes points.",
+    "note": "Pour commencer : fais tourner le spinner et vise la rampe."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Passe par la rampe pour allumer le lock.",
+     "Bloque 3 billes pour lancer le multiball.",
+     "Autre voie : épelle BOUNTYHUNTER pour un *Quick Multiball*."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Missions",
+      "Fais 8 tours de spinner pour allumer la mission."
+     ],
+     [
+      "Bonus Game",
+      "Termine 3 missions pour l’obtenir."
+     ],
+     [
+      "Extra Ball",
+      "5 missions l’allument. Une seule au maximum par bille en jeu."
+     ],
+     [
+      "Mystery",
+      "Touche 8 fois les bumpers pour l’obtenir."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Kickback",
+      "Il se rallume à chaque début de mission."
+     ],
+     [
+      "Double Scoring",
+      "Complète BOUNTY ou HUNTER : tes points comptent double."
+     ],
+     [
+      "Triple Scoring",
+      "Complète BOUNTY et HUNTER : tes points comptent triple."
+     ],
+     [
+      "Magnasaves",
+      "Ils servent à changer la musique et les flippers."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

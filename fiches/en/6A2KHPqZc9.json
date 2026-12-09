@@ -1,0 +1,60 @@
+{
+ "guide": {
+  "id": "mf-doom",
+  "vps": [
+   "6A2KHPqZc9"
+  ],
+  "title": "MF Doom",
+  "sub": "Original · 2024",
+  "source": "Written for Cyber Pinball from the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Score as many points as you can and start the *three multiballs*: GAS DRAWLS, MOST BLUNTED and GAZZILLION EAR.",
+    "note": "Start with the mask targets on the sides: they light up the METAL FACE SHOTS."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "GAS DRAWLS: release the trapped ball.",
+     "Hit the target above the trapped ball to add a ball.",
+     "MOST BLUNTED: hit the DOOM mask 3 times.",
+     "GAZZILLION EAR: light up 4 elements."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "METAL FACE SHOTS",
+      "Hit the side mask targets to light them. Then make these shots to build up points."
+     ],
+     [
+      "Double score",
+      "Light all 3 masks in the upper lanes: points count double for a limited time."
+     ],
+     [
+      "Pop bumpers",
+      "Make them work: they raise values that pay out more."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Bonus",
+      "Light all 7 lane masks to increase the bonus multiplier."
+     ],
+     [
+      "Extra ball",
+      "Complete any 3 hip-hop elements to light the extra ball."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

@@ -1,0 +1,47 @@
+{
+ "guide": {
+  "id": "asterix-the-twelve-tasks",
+  "vps": [
+   "Yb7wHXAcQV"
+  ],
+  "title": "Asterix the Twelve Tasks",
+  "sub": "Original · 2022",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {},
+    "intro": "Bats César et ses légions romaines en *réussissant les 12 tasks*. Chaque task terminée te rapproche de la victoire.",
+    "note": "Commence par viser la bille captive : c'est elle qui choisit la task à jouer."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Verrouille des billes jusqu'à en avoir *3* en réserve.",
+     "Le troisième verrouillage lance le multiball.",
+     "Certaines tasks lancent aussi un multiball à *2 billes*."
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Bille captive",
+      "Touche-la pour choisir ta prochaine task au lieu de la subir."
+     ],
+     [
+      "Mystery",
+      "Les tasks peuvent donner des récompenses surprises (mystery awards)."
+     ],
+     [
+      "Rampes",
+      "Enchaîne les rampes en combo : tes multiplicateurs montent."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

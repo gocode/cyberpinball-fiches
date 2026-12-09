@@ -1,0 +1,109 @@
+{
+ "guide": {
+  "id": "wacky-races",
+  "vps": [
+   "E4h4Am76wV"
+  ],
+  "title": "Wacky Races",
+  "sub": "Original · 2022",
+  "source": "Written for Cyber Pinball from an instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Chain the *Wacky Mission* challenges and beat the *Position Overtake* bosses. At the start, the boss gas station and the multiplier mine are *locked*.",
+    "note": "Play Detour 3 times to open the gas station. Play Highway 3 times to open the mine."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "*Bomb Multiball* (Wacky 11): shoot into the Wacky Mission kicker 11 times.",
+     "During this multiball, shoot Detour and Highway for 1 million. Be quick before it goes away.",
+     "*Burnout Multiball*: go through the U-turn 20 times to play with 5 balls.",
+     "*1 Ton Multiball*: shoot into the 1 Ton kicker 3 times to play with 2 balls."
+    ]
+   },
+   {
+    "title": "Wacky Mission",
+    "tips": [
+     [
+      "Mud and Oil Challenge",
+      "Hit the mud 5 times to complete each of these challenges."
+     ],
+     [
+      "Cone's, Pigeon, Gas",
+      "Hit 5 cones, 5 pigeons or 5 gas boosters, depending on the challenge."
+     ],
+     [
+      "Trophy Mania 1 to 3",
+      "Hit 3 trophies."
+     ],
+     [
+      "Road Closure 1 to 3",
+      "Avoid the roadblock to complete the challenge."
+     ],
+     [
+      "Smokescreen 1 to 3",
+      "Survive 20 seconds in the smokescreen."
+     ]
+    ]
+   },
+   {
+    "title": "Position Overtake",
+    "tips": [
+     [
+      "Starting a boss",
+      "Gas station open, go for it 3 times. For each boss, complete the sequence 5 times: the requested target, then its car."
+     ],
+     [
+      "Bosses 1 to 3",
+      "1: 3 rocks. 2: a bat. 3: 2 tools. Then hit the car."
+     ],
+     [
+      "Bosses 4 to 6",
+      "4: a paper plane. 5: a lipstick. 6: the ammo. Then the car."
+     ],
+     [
+      "Bosses 7 and 8",
+      "7: 7 walls in the U-turn, then the car. 8: the honey and the beer, then the car."
+     ],
+     [
+      "Boss 9",
+      "Shoot Detour or the Highway loop to make the car appear, then hit it."
+     ],
+     [
+      "Bosses 10 and 11",
+      "10: a moving beaver, then the car. A chainsaw blocks your view. 11: defuse a bomb by hitting it, then aim for the car."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "G-O",
+      "Complete the two letters for 100,000 points."
+     ],
+     [
+      "D-R-A-T",
+      "300,000 points, multiplied by the table multiplier and by DRAT's multiplier (4 max)."
+     ],
+     [
+      "W-A-C-K-Y-R-A-C-E-S",
+      "500,000 points, multiplied by the table multiplier and by the Wacky Multiplier, no limit."
+     ],
+     [
+      "Stolen multiplier",
+      "After 30 seconds, your multiplier gets stolen: 8x drops to 6x, 6x to 4x, 4x to 2x, and 2x is lost."
+     ],
+     [
+      "Bonus",
+      "On every turn, keep an eye on the loop bonus and the target bonus."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

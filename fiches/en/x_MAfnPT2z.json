@@ -1,0 +1,78 @@
+{
+ "guide": {
+  "id": "star-craft-pinball",
+  "vps": [
+   "x_MAfnPT2z"
+  ],
+  "title": "Star Craft Pinball",
+  "sub": "Original · 2026",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Clear the maps of their enemies and start the *three multiballs*: Warrior, Map and Orbit.",
+    "note": "Start by eliminating the enemies on the map, or hit the Warrior to light its multiball."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Warrior Multiball: hit the Warrior to light this 4-ball multiball.",
+     "Then aim for the two ramps for jackpots. Finish shots on the Warrior or collect jackpots, then take the Super Jackpot from the Warrior.",
+     "Map Multiball: shoot into ARM NUKES (left hole), once lit, to play with 2 balls.",
+     "Make all nuke shots and the Double Nuke to qualify the Live Fire Assault Range.",
+     "Orbit Multiball: the inner lanes light the opposite orbit. Make 4 orbits on one side to lock a ball.",
+     "Lock 2 balls to start the multiball. The orbits give 5M jackpots and up to 2 extra balls."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Maps",
+      "Eliminate all enemies to light ARM NUKES (left hole) and ADVANCE MAP (center). Shoot one of the two: collect the hurry-up and move to the next map."
+     ],
+     [
+      "ADVANCE MAP",
+      "Choose it to increase the nuke values of the next Map Multiball. The more maps you finish, the higher they go."
+     ],
+     [
+      "Recon",
+      "Pass through both ramps to light the Recon hole in the center. Shoot into it for a mystery prize. Qualify it again to improve the possible prizes."
+     ],
+     [
+      "Rank Up",
+      "Shoot into the ARM NUKES hole to rank up: Squad Leader at 4 shots, Corporal at 10."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Skill Shot",
+      "Aim for the lit rollover."
+     ],
+     [
+      "Hidden Skill Shot",
+      "Keep the left flipper raised to cut the magnet. Then shoot the left ramp (5M) or the Orbit Multiball hole."
+     ],
+     [
+      "Random Extra Ball",
+      "Recon can award it to you."
+     ],
+     [
+      "Extra Ball to Earn",
+      "Make 15 unlit Nuke Capture shots, or 50 ramps, or all enemy targets during a multiball."
+     ],
+     [
+      "Catch-Up Extra Ball",
+      "You also get it if you start ball 3 with less than 25M."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

@@ -1,0 +1,70 @@
+{
+ "guide": {
+  "id": "jolly-park",
+  "vps": [
+   "hWUnetMt"
+  ],
+  "title": "Jolly Park",
+  "sub": "Spinball S.A.L. · 1996",
+  "source": "Written for Cyber Pinball from the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Goal",
+    "all": true,
+    "intro": "Start the *multiballs* and light the *Extra Ball* and *Special*. Drop targets, letters, the wheel and the loop lead you there."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Three-Ball Multiball: lock one ball in each of the platform holes.",
+     "Two-Ball Multiball: go through the loop and hold the ball on the ramp.",
+     "Then hit the captive ball to start this Two-Ball Multiball."
+    ]
+   },
+   {
+    "title": "Other modes",
+    "tips": [
+     [
+      "Wheel of Fortune",
+      "Hit both wheel targets once to activate it. Hit them again to win a prize: Extra Ball, Special, bonus or other."
+     ],
+     [
+      "Magnetic House",
+      "Use the bottom buttons to steer the ball to the requested target."
+     ],
+     [
+      "Shooting Gallery: bottom",
+      "Knock down the 2 bottom drop targets to increase the bumper value."
+     ],
+     [
+      "Shooting Gallery: Extra Ball",
+      "The 2 center targets light it at the top lane. The 2 top targets light it at the bottom lane."
+     ],
+     [
+      "Shooting Gallery: all 4",
+      "Knock down all 4 targets to light the Extra Ball at the back target."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Lane letters",
+      "Complete J-O-L-L-Y-P-A-R-K to light the Special."
+     ],
+     [
+      "Platform contacts",
+      "Light all three to light the Special."
+     ],
+     [
+      "Extra Ball Loop",
+      "Chain several passes through the loop to win an Extra Ball."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

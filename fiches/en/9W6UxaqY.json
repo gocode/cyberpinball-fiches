@@ -1,0 +1,71 @@
+{
+ "guide": {
+  "id": "the-simpsons-treehouse-of-horror",
+  "vps": [
+   "9W6UxaqY"
+  ],
+  "title": "The Simpsons Treehouse of Horror",
+  "sub": "Original · 2020",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The goal",
+    "all": true,
+    "intro": "Score big with *multiballs* and *modes*. The couch (Couch), the TV (TV) and Moe’s are your landmarks.",
+    "note": "To start, aim under the TV and launch a mode."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Lock balls in the couch (Couch) to start the Multiball.",
+     "Aim for the couch for the Super Jackpot.",
+     "For the Itchy and Scratchy Multiball, shoot past the drop targets."
+    ]
+   },
+   {
+    "title": "Other modes",
+    "tips": [
+     [
+      "Modes",
+      "Shoot under the TV to start them."
+     ],
+     [
+      "Treehouse of Horror",
+      "Shoot Moe’s to light it."
+     ],
+     [
+      "Hurry-Ups",
+      "Hit Comic Book Guy to light them."
+     ],
+     [
+      "Upper playfield",
+      "Go through the Garage or the Treehouse to get up there."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Extra Ball",
+      "Shoot Moe’s to light it."
+     ],
+     [
+      "Double scoring",
+      "Shoot Otto to activate shots that score double."
+     ],
+     [
+      "Big points",
+      "Hit the Captive Ball to light up high-scoring shots."
+     ],
+     [
+      "Shared timer",
+      "Timed challenges share the same clock. Starting one resets it for all of them."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

@@ -1,0 +1,59 @@
+{
+ "guide": {
+  "id": "slugfest",
+  "vps": [
+   "wvQOuyNftE"
+  ],
+  "title": "SlugFest",
+  "sub": "Williams · 1991",
+  "source": "Written for Cyber Pinball from the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Play baseball: hit the ball with the BAT button and advance your runners. When the bases fill up, *aim for the Heckler* for a grand slam.",
+    "note": "Start by getting your batting swing right."
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Hit the Heckler",
+      "Bases loaded, a heckler appears. Send the ball up the ramp into the stands to hit it and score a grand slam."
+     ],
+     [
+      "Steal a Base",
+      "Is a base flashing? Tap STEAL BASE to advance your runner to the next base."
+     ],
+     [
+      "Pinch Hit",
+      "Press PINCH HIT to turn off all OUT lights and raise the ramp. You get one per credit paid."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Solo Pitching",
+      "Press any pitch button. The machine picks the pitch type at random."
+     ],
+     [
+      "Two-Player Pitching",
+      "When pitching, choose each of your pitches yourself."
+     ],
+     [
+      "Throw Out Runner",
+      "Two players, and your opponent tries to steal a base? Tap THROW OUT RUNNER to stop them."
+     ],
+     [
+      "Boo",
+      "While you're pitching, press the BOO button to taunt the batter."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

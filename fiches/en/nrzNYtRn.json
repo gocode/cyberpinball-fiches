@@ -1,0 +1,70 @@
+{
+ "guide": {
+  "id": "space-jam",
+  "vps": [
+   "nrzNYtRn"
+  ],
+  "title": "Space Jam",
+  "sub": "Sega · 1996",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Light the *7 planets* to advance to *Final Jam Mode*. Along the way, start *Multiball* and score basketball points.",
+    "note": "To get started, aim for the flashing shots and check the display whenever you can."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Shoot the JUMP BALL to light the locks and advance to *Multiball*.",
+     "During Multiball, aim for the flashing shots to score *Jackpots*.",
+     "Then advance to the *Super Jackpot*, then the *Super Duper Jackpot*."
+    ]
+   },
+   {
+    "title": "Final Jam Mode",
+    "steps": [
+     "SPACE JAM: complete the S-P-A-C-E J-A-M targets.",
+     "FIRE: complete the right ramp. IN YER FACE: complete the captive ball.",
+     "SUPER JACKPOT: score a Super Jackpot during Multiball.",
+     "REBOUNDS: reach the required level on the pop bumpers.",
+     "FASTBREAK: complete the Taz and Roadrunner orbits.",
+     "SLAM: complete the 4 bottom S-L-A-M lanes."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Basketball Points",
+      "The basket on the left ramp is worth 3 basketball points, the captive ball 2."
+     ],
+     [
+      "Bonus Features",
+      "Reach the displayed point levels to earn bonuses, such as lighting the Extra Ball."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Skill Shot",
+      "Choose your reward with the flippers, then launch the ball through the basket in the plunger lane."
+     ],
+     [
+      "Bonus Multiplier",
+      "Completing S-L-A-M increases the bonus multiplier."
+     ],
+     [
+      "S-L-A-M Lanes",
+      "Use the flipper buttons to shift the lit lanes."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

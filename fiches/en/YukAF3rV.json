@@ -1,0 +1,70 @@
+{
+ "guide": {
+  "id": "solar-fire",
+  "vps": [
+   "YukAF3rV"
+  ],
+  "title": "Solar Fire",
+  "sub": "Williams · 1981",
+  "source": "Written for Cyber Pinball from the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "shots": {},
+    "intro": "Knock down the *3-target banks* to prepare Multi-Ball and fill F-I-R-E. Aim for the *ramp targets* to spell S-O-L-A-R.",
+    "note": "Start with the bottom banks: they light the locks."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Complete a bottom 3-bank at any time to light a lock lamp at an eject hole.",
+     "With two lock lamps lit, a 2-ball Multi-Ball becomes possible.",
+     "With three lamps lit, you can aim for the 3-ball Multi-Ball.",
+     "During Multi-Ball, build up the Multi-Ball bonus.",
+     "Win the 4-Bank bonus during Multi-Ball: it can be doubled or tripled."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "S-O-L-A-R",
+      "The ramp targets give the letters for the bonus multiplier (up to 6X). Full word: Extra Ball or 200,000 points."
+     ],
+     [
+      "F-I-R-E",
+      "Complete the top 3-bank when it flashes: double score for a while, plus one letter."
+     ],
+     [
+      "Special",
+      "Spell F-I-R-E to light the right Bull's-Eye target, then hit it."
+     ],
+     [
+      "Solar Gun",
+      "Complete a bottom 3-bank when it flashes to advance the Solar Gun timing."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Magna-Save",
+      "Each completed 3-bank advances its lamp. To activate it, use the red button on the side of the cabinet."
+     ],
+     [
+      "Drain Shield",
+      "When it is lit, your ball is returned to you."
+     ],
+     [
+      "Horseshoe",
+      "Complete the top bank, even when not flashing, to advance the horseshoe lamps."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

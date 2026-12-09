@@ -1,0 +1,68 @@
+{
+ "guide": {
+  "id": "cheech-chong-road-trip-pin",
+  "vps": [
+   "gjAm6Euf"
+  ],
+  "title": "Cheech & Chong - Road-Trip'pin",
+  "sub": "Original · 2021",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Go on a Road Trip: *advance from step to step* and visit every location to light the *JACKPOT*.",
+    "note": "Start by spelling B-U-D-S or by hitting the drop targets, which light the loops."
+   },
+   {
+    "title": "Road Trip and Jackpot",
+    "steps": [
+     "Complete the T-H-E and M-A-N drop targets to light the loops.",
+     "Spell B-U-D-S or shoot the lit loops to advance one location.",
+     "Finish all locations to light the JACKPOT.",
+     "Hit the Cul-de-sac ramp to increase the JACKPOT value."
+    ]
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Lock balls at Strawberry's House and the Crosstown ramp.",
+     "You then start the Rollin' Madness multiball.",
+     "Watch out for the Road Closure!"
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "The Man Bonus",
+      "Complete the T-H-E and M-A-N drop targets to raise it."
+     ],
+     [
+      "Pick-Up Bonus",
+      "Complete the P-E-D-R-O-A-N-D standup targets to earn it."
+     ],
+     [
+      "Checkpoint",
+      "Shoot the Checkpoint hole for a mystery value. Avoid getting caught!"
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Bonus Multiplier",
+      "The C-&-C lanes raise it, up to 6X. This lights the EXTRA BALL."
+     ],
+     [
+      "Target Extra Ball",
+      "Complete P-E-D-R-O-A-N-D twice to earn an EXTRA BALL."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

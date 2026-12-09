@@ -1,0 +1,51 @@
+{
+ "guide": {
+  "id": "world-cup",
+  "vps": [
+   "A3k5toHc"
+  ],
+  "title": "World Cup",
+  "sub": "Williams · 1978",
+  "source": "Written for Cyber Pinball from the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Complete *S-T-A-R*, again and again. Each completed series brings you closer to the multiplied bonus, the extra ball and the special.",
+    "note": "Start by collecting the four letters S-T-A-R."
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Bonus",
+      "Each completed S-T-A-R raises the end-of-ball bonus multiplier: 2x, then 3x, then 5x."
+     ],
+     [
+      "World Cup",
+      "Complete S-T-A-R 3 times: the World Cup light turns on. Then aim for the top center lane for the extra ball."
+     ],
+     [
+      "Super Star",
+      "Complete S-T-A-R a 4th time: the Super Star light turns on. The special also lights at the outlane lanes, alternating."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Special",
+      "It gives you an extra ball. Watch which outlane is lit."
+     ],
+     [
+      "Tilt",
+      "Nudge with care: a tilt penalizes the current ball, but does not eliminate you from the game."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

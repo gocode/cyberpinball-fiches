@@ -1,0 +1,69 @@
+{
+ "guide": {
+  "id": "star-trek",
+  "vps": [
+   "P12wTlyY"
+  ],
+  "title": "Star Trek",
+  "sub": "Data East · 1991",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {},
+    "intro": "Ramasse les cristaux pour ouvrir le Transporter et lancer le *multiball à 3 billes*. Va ensuite chercher les *Jackpots*.",
+    "note": "Commence par viser le Primary Crystal, la cible mobile."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Collecte les cristaux pour ouvrir le Transporter. Un Primary Crystal vert l’ouvre aussi.",
+     "Envoie la bille dans le Transporter : l’équipage est téléporté et le multiball à 3 billes démarre.",
+     "Pendant le multiball, touche le Primary Crystal mobile pour rouvrir le Transporter.",
+     "Tire alors dans le Transporter pour le Jackpot. Valeurs annoncées : 10, 15, 20, 25, 50 et 100 millions."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Primary Crystal",
+      "Jaune, il fait avancer les Phasers. Vert, il ouvre le Transporter pour le multiball ou le Jackpot."
+     ],
+     [
+      "Million Plus",
+      "Monte les Phasers avec les rampes gauche et droite ou le Primary Crystal. Une fois complets, touche le Primary Crystal."
+     ],
+     [
+      "Ice Planet",
+      "Quand il est allumé, abats les cibles tombantes restantes : tu gagnes une Extra Ball ou 10 millions."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Skill shot",
+      "Quand le bouton Launch clignote, tire sur les vaisseaux de guerre à l’écran. Vise le centre pour marquer le maximum."
+     ],
+     [
+      "Multiplier",
+      "Les 3 couloirs du haut font monter le multiplicateur."
+     ],
+     [
+      "Laser Kick",
+      "Passe dans le couloir haut de droite pour l’allumer."
+     ],
+     [
+      "Infos en jeu",
+      "Maintiens les flippers pour afficher les informations. La valeur du replay est indiquée à l’écran."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

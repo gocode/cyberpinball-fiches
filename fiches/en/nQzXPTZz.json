@@ -1,0 +1,72 @@
+{
+ "guide": {
+  "id": "batman-forever",
+  "vps": [
+   "nQzXPTZz"
+  ],
+  "title": "Batman Forever",
+  "sub": "Sega · 1995",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Aim for the *FOREVER GOTHAM EVENT*. Play all 7 *GOTHAM EVENTS*, complete both pairs of *Coins* and finish the *ROVING BATS*.",
+    "note": "Start with the « ? » targets to light a *GOTHAM EVENT*, then lock it in with the flipper button."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Complete the *CAVE* targets to light the lock.",
+     "Send the ball into the vertical kicker, next to the « U-Turn » mini ramp.",
+     "Lock 3 balls to start the *Multiball*."
+    ]
+   },
+   {
+    "title": "Final Mode",
+    "steps": [
+     "Complete the « ? » targets to light *GOTHAM EVENT*. Press the flipper button to validate the event.",
+     "Play all 7 *GOTHAM EVENTS*.",
+     "Complete both pairs of *TWO FACE COINS*.",
+     "Finish the *ROVING BATS* to meet the last condition of the *FOREVER GOTHAM EVENT*."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "BATWING",
+      "Shoot the middle ramps, the right ramp and « U-Turn » to prepare the *BATWING CANNON*. Then take the lit left ramp, and use the flipper button to shoot the lit targets."
+     ],
+     [
+      "ROVING BATS",
+      "In single-ball play, aim for the flashing *Bat Shots*. Hit them all to start the *CIRCUS COUNTDOWN*."
+     ],
+     [
+      "TWO FACE COINS",
+      "Good Heads pair: *Hold Bonus*. Bad Heads pair: 22 million."
+     ],
+     [
+      "Mismatched Coins",
+      "After a missed pair, match the Good Heads and Bad Heads again: *Laser Kick* relights and you score 10 million."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Skill shot",
+      "Press the flipper button to win the prize shown on screen."
+     ],
+     [
+      "Upper lanes",
+      "Complete *BAT* to increase the *Bonus X*."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

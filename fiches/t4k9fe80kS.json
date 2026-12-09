@@ -1,0 +1,93 @@
+{
+ "guide": {
+  "id": "pirates-life-the-revenge-of-cecil-hoggleston",
+  "vps": [
+   "t4k9fe80kS"
+  ],
+  "title": "Pirates Life - The Revenge of Cecil Hogg",
+  "sub": "Original · 2024",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "*Coule les 8 navires pirates* pour toucher les primes. Tu ouvres alors la bataille finale contre Scurvy Dick.",
+    "note": "Commence par les 3 cibles ATC (Arm The Cannon) : elles chargent le canon."
+   },
+   {
+    "title": "Multiball et trésors",
+    "steps": [
+     "Dirty Creature Multiball : tire dans le kicker pour libérer la créature.",
+     "Frappe ensuite la créature pour lancer le multiball.",
+     "Davey Jones Locker : envoie des billes dans le lock du haut. Tu cumules des Jackpots et ouvres Pickles Treasure.",
+     "Treasure Bonus : abats les cibles de gauche, brise le mur Hidden Treasure, puis bloque des billes."
+    ]
+   },
+   {
+    "title": "Bataille finale",
+    "steps": [
+     "Abats les 3 cibles ATC pour charger le canon.",
+     "Tire sur la Vari-Target pour couler le navire.",
+     "Sans canon chargé, plusieurs coups sur la Vari-Target en jeu normal coulent aussi un navire.",
+     "Coule les 8 navires pour affronter Scurvy Dick et viser le Super Bonus."
+    ]
+   },
+   {
+    "title": "Les modes Golden Reef",
+    "tips": [
+     [
+      "Choisir",
+      "Tire dans le Golden Reef Kicker allumé. Change de mode aux flippers, valide au Magna Save."
+     ],
+     [
+      "Shark Attack",
+      "Frappe la cible requin qui surgit : plusieurs millions à prendre vite."
+     ],
+     [
+      "Wild Seas",
+      "Complète les cibles coffres allumées pour des Super Jackpots."
+     ],
+     [
+      "The Tavern",
+      "Frappe les squelettes ivres pour vider la taverne."
+     ],
+     [
+      "Hello Polly",
+      "Tire dans la boucle gauche pour faire tomber Polly de son perchoir."
+     ],
+     [
+      "Raise The Sails",
+      "3 tirs, ordre libre : Patch, Hook, Leg. Easy : 2 000 000 chacun, puis 3 000 000. Hard : 1 000 000 chacun, puis 2 500 000."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Skill shot",
+      "Lance la bille puis touche la rampe centrale : canon armé et multiplicateur de bonus en hausse."
+     ],
+     [
+      "Bonus",
+      "Chaque série des 3 cibles ATC monte le multiplicateur, jusqu’à 20x."
+     ],
+     [
+      "Kickbacks",
+      "Complète les inlanes pour allumer les kickbacks gauche et droit."
+     ],
+     [
+      "Walk The Plank",
+      "Complète la sirène, puis monte la rampe centrale. Trois valeurs : 500 000, 750 000, 1 000 000."
+     ],
+     [
+      "Après la planche",
+      "La bille revient à l’inlane gauche, spinner Ball Saver activé. Tu gagnes une lampe sur la roue extérieure."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

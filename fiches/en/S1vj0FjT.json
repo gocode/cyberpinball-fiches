@@ -1,0 +1,65 @@
+{
+ "guide": {
+  "id": "knight-rider",
+  "vps": [
+   "S1vj0FjT"
+  ],
+  "title": "Knight Rider",
+  "sub": "Original · 2021",
+  "source": "Written for Cyber Pinball from the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The goal",
+    "all": true,
+    "intro": "Go up to the mini-playfield and aim for the targets on the control panel. *Three lights of the same color* start a mode.",
+    "note": "Start by choosing your color: red for multiball, green for K.I.T.T., yellow for K.A.R.R."
+   },
+   {
+    "title": "Multiball Superpursuit",
+    "steps": [
+     "Complete the reds on the mini-playfield to light the lock.",
+     "Hit the kicker under the truck: the ramp goes down.",
+     "Send the ball into the truck to lock it.",
+     "The ramp goes back up: hit the kicker again before the next lock.",
+     "Lock 3 balls to start multiball and its jackpots."
+    ]
+   },
+   {
+    "title": "Other modes",
+    "tips": [
+     [
+      "K.I.T.T. ramp",
+      "Light the 3 greens, then shoot the ramp. After each success, restart the mode at the mini-playfield to score more."
+     ],
+     [
+      "Defeat K.A.R.R.",
+      "Light the 3 yellows. You have 60 seconds to make all the shots."
+     ],
+     [
+      "Failed K.A.R.R.",
+      "Return to the mini-playfield and restart the mode."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Kickback",
+      "Hit the 3 red targets on the playfield to arm the kickback of the left exit lane."
+     ],
+     [
+      "Special",
+      "It lights with the kickback. Then collect it from a lit exit lane."
+     ],
+     [
+      "Extra ball",
+      "Beat K.A.R.R. to light it, then go get it at the kicker that leads to the mini-playfield."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

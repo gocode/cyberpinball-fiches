@@ -1,0 +1,59 @@
+{
+ "guide": {
+  "id": "iron-maiden-virtual-time",
+  "vps": [
+   "ekhMJiLO"
+  ],
+  "title": "Iron Maiden Virtual Time",
+  "sub": "Original · 2020",
+  "source": "Written for Cyber Pinball based on an instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Complete the E-D-W-A-R-D targets, then lock *three balls* to start multiball. Also work on I-R-O-N and MAIDEN to raise your bonus.",
+    "note": "Start with the E-D-W-A-R-D targets."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Hit all the E-D-W-A-R-D targets. This lights the Prisoner locks, the spinner and the bumpers.",
+     "When the Prisoner hole flashes, send the ball into it to lock it.",
+     "Lock *three balls*: multiball starts."
+    ]
+   },
+   {
+    "title": "Other Objectives",
+    "tips": [
+     [
+      "I-R-O-N",
+      "Complete I-R-O-N to increase the bonus multiplier. The right flipper button moves the lit lanes."
+     ],
+     [
+      "MAIDEN",
+      "Complete the targets: you score 10,000 and light the return lanes to the flippers."
+     ],
+     [
+      "PEACE OF MIND",
+      "Light IRON and MAIDEN: you score, the Peace of Mind bonus value goes up, and the outer lanes light for the Special."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Extra Ball",
+      "Reach the 5x bonus multiplier. The Extra Ball then lights on I-R-O-N."
+     ],
+     [
+      "Tilt",
+      "Nudge with care: tilt penalizes the current ball, but does not eliminate you from the game."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

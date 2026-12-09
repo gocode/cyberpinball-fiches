@@ -1,0 +1,67 @@
+{
+ "guide": {
+  "id": "spectrum",
+  "vps": [
+   "hTVKuTdx"
+  ],
+  "title": "Spectrum",
+  "sub": "Bally · 1982",
+  "source": "Written for Cyber Pinball from an instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The goal",
+    "all": true,
+    "intro": "Find the colors chosen by the Computor. *Line up 4 flashing colors in a column* to earn a star. Each lit star is worth 100,000 points at the end of the game.",
+    "note": "Start with the colored targets and the lit or flashing holes."
+   },
+   {
+    "title": "Other modes",
+    "tips": [
+     [
+      "Color Match",
+      "Hit a lit or flashing colored target, or get the ball into a flashing hole. The color lights up in the Computor's column."
+     ],
+     [
+      "Right or wrong color",
+      "In the column, a flashing light means the color is right. A steady light means the color does not match."
+     ],
+     [
+      "Computor's Clues",
+      "Spinners change the color of the side holes. In a hole, a right color makes its lamps flash at the targets and holes. A wrong one turns them off there."
+     ],
+     [
+      "Spectrum Stars",
+      "With 2 stars, the right SPECIAL lane lights up. Get 3 for the left one."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Bonus",
+      "When the ball drains, each steady or flashing lamp scores points. Pass through the 4 center rollovers to raise the multiplier."
+     ],
+     [
+      "Spectral Curve",
+      "Pass through the curve in the right direction to light a lamp. With 4 lamps, you earn an extra ball."
+     ],
+     [
+      "Yellow lamps",
+      "In the same column: 3 flashing yellows give 1 extra ball, 4 give 3."
+     ],
+     [
+      "Red lamps",
+      "In the same column: 3 flashing reds give 1 free game, 4 give 3."
+     ],
+     [
+      "Tilt",
+      "Don't shake the table too much: a tilt costs you the current ball."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

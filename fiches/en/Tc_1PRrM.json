@@ -1,0 +1,70 @@
+{
+ "guide": {
+  "id": "theatre-of-magic",
+  "vps": [
+   "Tc_1PRrM"
+  ],
+  "title": "Theatre of Magic",
+  "sub": "Bally · 1995",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Complete all Magicianship levels to *reach the Grand Finale*.",
+    "note": "At launch, a Skill Award is selected. Hit the trunk to collect it."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Aim for the staircase when it is lit.",
+     "Complete the word MAGIC: the Lock then lights up.",
+     "Once in multiball, put the ball in the trunk's hole: *Jackpot*!"
+    ]
+   },
+   {
+    "title": "Grand Finale",
+    "steps": [
+     "Level up all your Magicianship levels.",
+     "Hit all the table's shots to spell *MAGIC THEATRE*."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Illusions",
+      "Hit the trunk to light Start Illusion. Then send the ball into it to start the challenge."
+     ],
+     [
+      "Theatre",
+      "Left lane lit? Go for it to advance in the word THEATRE."
+     ],
+     [
+      "Clock",
+      "Each pass through the right lane brings the clock closer to midnight."
+     ],
+     [
+      "Basement",
+      "Make the lit center staircase: the trapdoor rises."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Skill shot",
+      "After launch, think about the trunk: without hitting it, no prize."
+     ],
+     [
+      "Extra Ball",
+      "Go for the clock and Basement rewards: they light the Extra Ball."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

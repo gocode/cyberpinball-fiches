@@ -1,0 +1,73 @@
+{
+ "guide": {
+  "id": "the-party-zone",
+  "vps": [
+   "d4FUrVlu"
+  ],
+  "title": "The Party Zone",
+  "sub": "Bally · 1991",
+  "source": "Written for Cyber Pinball from the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Join the party at the Cosmic Cottage and *start Happy Hour*, the multiball.",
+    "note": "Start by sending balls into the Cosmic Cottage."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Get 3 balls into the Cosmic Cottage: Happy Hour starts.",
+     "Fill the Rock-it Meter with Rock-it Fuel.",
+     "Hop aboard the Rock-it to collect the value shown on the Rock-it Meter.",
+     "Meter full: Big Bang lights up.",
+     "Then send 2 balls up the ramp for the *Super Jackpot*."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Request Time",
+      "Hit the center targets and the ejector to request a song. Do it during a D.J. favorite: Party Saver Bonus."
+     ],
+     [
+      "Way Out of Control",
+      "The fixed targets light the lane. Win: 5 million, Boppers at 1 million, 10X Playfield or Special."
+     ],
+     [
+      "Supersonic Robotic Comic",
+      "The 3 HA-HA-HA targets light the Comic: Extra Ball, Score Increase, Bonus Booster, Laff Attack or Surprise Party."
+     ],
+     [
+      "Eat, Drink & Be Merry",
+      "The targets of the same name light: Eat ramp 1 million, Drink popper 2 million, Be Merry ejector 3 million."
+     ],
+     [
+      "Dance Contest",
+      "The B-O-P lanes light it. Then go through its lane: each Jumper Bumper is worth 100,000 for a limited time."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Ozone Bonus",
+      "Aim for the Rock-it ramp: it adds 100,000 to the Ozone Bonus and awards its value."
+     ],
+     [
+      "End Zone Bonus",
+      "The return lanes light the football player target. Hit it: the bonus goes up by 100,000."
+     ],
+     [
+      "Side Exits",
+      "A ball down an outer lane collects the End Zone Bonus."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

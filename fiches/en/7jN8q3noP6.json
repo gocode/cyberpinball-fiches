@@ -1,0 +1,85 @@
+{
+ "guide": {
+  "id": "nightmare-before-christmas",
+  "vps": [
+   "7jN8q3noP6"
+  ],
+  "title": "Nightmare Before Christmas",
+  "sub": "Original · 2024",
+  "source": "Written for Cyber Pinball from the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Complete missions to light the letters of *NIGHTMARE BEFORE CHRISTMAS*. The full name opens *Wizard Mode*.",
+    "note": "Start by following the blue lights: they prepare a gift. Then carry it to the scoop."
+   },
+   {
+    "title": "Jack Multiball",
+    "steps": [
+     "Light *J-A-C-K* in the return lanes to enable the locks.",
+     "Lock 3 balls to start the multiball.",
+     "When J-A-C-K flashes, turn off its letters to win random rewards.",
+     "To restart this multiball, first deliver a few gifts."
+    ]
+   },
+   {
+    "title": "Wizard Mode",
+    "steps": [
+     "Finish all the missions: each one lights you a letter.",
+     "Complete *NIGHTMARE BEFORE CHRISTMAS* to reach the mode.",
+     "Play it with 3 balls, through 8 steps.",
+     "Use the 60-second ball save at the start."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Missions",
+      "Aim for what the blue lights indicate. At the scoop, deliver the gift to collect it and start the missions."
+     ],
+     [
+      "Nightmare Mode",
+      "Light the word NIGHTMARE to start this 3-ball multiball."
+     ],
+     [
+      "Wake the Dead",
+      "Hit all 6 tombstones to earn a reward."
+     ],
+     [
+      "Revive",
+      "Your ball is saved if you lose it down the lane whose light is on."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Skill shot",
+      "Launch gently, without hitting the pop bumper."
+     ],
+     [
+      "Super Skill",
+      "Launch at medium strength to send the ball over the upper left flipper."
+     ],
+     [
+      "Multipliers",
+      "Light BOOGIE to increase the multiplier."
+     ],
+     [
+      "Spinner Bonus",
+      "Make 30 turns at the upper spinner to start the bonus. Each additional series of 5 turns raises its multiplier."
+     ],
+     [
+      "Extra Ball",
+      "Three routes: turn off J-A-C-K 5 times, play with the tombstones, or deliver 15 gifts then go to the captive ball."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

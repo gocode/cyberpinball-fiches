@@ -1,0 +1,65 @@
+{
+ "guide": {
+  "id": "black-knight-2000",
+  "vps": [
+   "8ND2ag4u"
+  ],
+  "title": "Black Knight 2000",
+  "sub": "Williams · 1989",
+  "source": "Written for Cyber Pinball from the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The goal",
+    "all": true,
+    "shots": {},
+    "intro": "Collect the king's ransom: *spell RANSOM* to light EXTRA BALL, JACKPOT and HURRY UP.",
+    "note": "Start with the DRAWBRIDGE ramp. It advances RANSOM."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Chain U-TURN shots: their value goes up.",
+     "This series also lights MULTI-BALL. Be quick, it's for a limited time.",
+     "Aim for the DRAWBRIDGE ramp for the LOCKS.",
+     "The DRAWBRIDGE ramp also gives the JACKPOT. Spelling RANSOM lights it."
+    ]
+   },
+   {
+    "title": "Other modes",
+    "tips": [
+     [
+      "HURRY UP",
+      "Complete W-A-R: a countdown starts. It applies to the value shown."
+     ],
+     [
+      "LIGHTING WHEEL",
+      "Hit the SPIN shot: the wheel spins and awards a random prize."
+     ],
+     [
+      "SKYWAY",
+      "When it's lit, the SKYWAY ramp gives EXTRA BALL, HURRY UP or the SKYWAY Bonus."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "W-I-N",
+      "Complete it to raise the bonus multiplier and light the RANSOM arrow."
+     ],
+     [
+      "K-N-I-G-H-T",
+      "Complete it to advance through B-L-A-C-K."
+     ],
+     [
+      "Saves",
+      "K-N-I-G-H-T also lights MAGNA SAVE and KICKBACK."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

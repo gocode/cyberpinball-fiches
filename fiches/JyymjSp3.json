@@ -1,0 +1,76 @@
+{
+ "guide": {
+  "id": "gargamel-park",
+  "vps": [
+   "JyymjSp3"
+  ],
+  "title": "Gargamel Park",
+  "sub": "Original · 2016",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Gargamel a bâti un parc pour piéger les Schtroumpfs. À toi de *devenir maître des grandes attractions*.",
+    "tips": [
+     [
+      "Jackpot",
+      "Une fois maître d’une attraction, termine-la encore : chaque réussite paie un jackpot."
+     ],
+     [
+      "Jackpot croissant",
+      "Chaque jackpot encaissé fait monter la valeur du jackpot."
+     ]
+    ]
+   },
+   {
+    "title": "Les attractions",
+    "tips": [
+     [
+      "Mirror Maze",
+      "Entre dans le labyrinthe. Tu peux sortir au stand de tir, aux autos tamponneuses ou revenir à l’entrée."
+     ],
+     [
+      "Azrael Shooting Gallery",
+      "Fais tomber toutes les cibles. Pense à secouer la table."
+     ],
+     [
+      "Haunted House",
+      "Touche toutes les cibles. Méfie-toi des fantômes."
+     ],
+     [
+      "Bumper Cars",
+      "Frappe les bumpers cent fois pour faire avancer ton statut."
+     ],
+     [
+      "Freefall",
+      "Vise les spinners pour aider tes amis Schtroumpfs à monter dans la chute libre."
+     ]
+    ]
+   },
+   {
+    "title": "En haut du parc",
+    "tips": [
+     [
+      "Ferris Wheel",
+      "Papa Schtroumpf t’aide à rejoindre le plateau supérieur par la grande roue."
+     ],
+     [
+      "Plateau supérieur",
+      "Là-haut, tente le Main Center Ride ou l’Insane Ride."
+     ],
+     [
+      "Insane Ride",
+      "Touche les cibles pour augmenter la valeur du manège."
+     ],
+     [
+      "Insane Ride : le tour",
+      "Réunis tes trois amis Schtroumpfs, puis fais ton tour."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

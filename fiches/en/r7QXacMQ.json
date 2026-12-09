@@ -1,0 +1,46 @@
+{
+ "guide": {
+  "id": "surf-champ",
+  "vps": [
+   "r7QXacMQ"
+  ],
+  "title": "Surf Champ",
+  "sub": "Gottlieb · 1976",
+  "source": "Written for Cyber Pinball from an instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Score as many points as you can in 3 balls. *Complete the 5 passage buttons* to light the side passage bonuses.",
+    "note": "Start with the passage buttons: each one gives 100 points and raises the hole's value."
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Double bonus",
+      "After the 5 buttons, pass through a lit side passage to double the bonus. On the last ball, it is doubled automatically."
+     ],
+     [
+      "Triple bonus",
+      "When double is lit, a side passage raises the bonus to triple."
+     ],
+     [
+      "Every ball",
+      "The bonus is counted after each ball, then the items reset to zero."
+     ],
+     [
+      "Pop bumpers",
+      "Each pop bumper scores 1,000 points."
+     ],
+     [
+      "Tilt and lottery",
+      "Tilt does not eliminate you. At the end of the game, if your last two digits match the number shown on the backbox, you win 1 free game."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

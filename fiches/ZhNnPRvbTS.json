@@ -1,0 +1,78 @@
+{
+ "guide": {
+  "id": "iron-maiden-legacy-of-the-beast",
+  "vps": [
+   "ZhNnPRvbTS"
+  ],
+  "title": "Iron Maiden Legacy of the Beast",
+  "sub": "Stern · 2018",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Réunis les Eddies *Cyborg, Mummy, Soldier et Trooper* pour allumer le mode final *Number of the Beast*.",
+    "note": "Au lancement, choisis ta musique avec les flippers."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Mummy Multiball : frappe la bille captive du sarcophage pour avancer vers lui.",
+     "Trooper Multiball : vise les cibles tombantes pour allumer le Trooper Lock sur les orbites.",
+     "Bloque ensuite 3 billes pour lancer Trooper Multiball."
+    ]
+   },
+   {
+    "title": "Mode final",
+    "steps": [
+     "Décroche les quatre Eddies : Cyborg, Mummy, Soldier et Trooper.",
+     "Tu allumes alors le mode Number of the Beast."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Summon Eddie",
+      "Tire les flèches blanches pour épeler EDDIE. Vise ensuite The Underworld pour lancer le combat."
+     ],
+     [
+      "Power Pyramid",
+      "Charge la pyramide avec les bumpers, spinners, rampes, cibles et orbites."
+     ],
+     [
+      "Power Jackpot",
+      "Sa valeur monte avec les éléments de la Power Pyramid. Tire l’Orb pour l’encaisser."
+     ],
+     [
+      "Loop Jackpot",
+      "Enchaîne les boucles avec les flippers du haut pour le faire grimper et l’allumer."
+     ],
+     [
+      "Mystery Orb",
+      "Vise les cibles tombantes pour allumer le Clairvoyant’s Mystery Orb."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Extra Ball",
+      "Complète des segments de la Power Pyramid pour l’allumer."
+     ],
+     [
+      "Revive",
+      "Le spinner gauche fait avancer le mot REVIVE. Complète-le pour allumer une sauvegarde aux couloirs extérieurs."
+     ],
+     [
+      "Pharaoh’s Bullseye",
+      "Quand le jeu te le demande, tire au centre. En plein centre : 3X. Anneau intérieur : 2X. Anneau extérieur : 1X."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

@@ -1,0 +1,71 @@
+{
+ "guide": {
+  "id": "jp-s-transformers",
+  "vps": [
+   "tQwyafuX"
+  ],
+  "title": "JP's Transformers",
+  "sub": "Original · 2018",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Choose your side, Autobots or Decepticons. Complete *the modes and both multiballs* to unlock the Battle of Cybertron.",
+    "note": "Choose with the flipper buttons, then launch the ball to confirm."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Optimus Prime Multiball: shoot the TF ramp several times to raise the attack ramp.",
+     "Then hit the Optimus Prime target.",
+     "Megatron Multiball: lock balls in Megatron's cannon."
+    ]
+   },
+   {
+    "title": "Final Mode",
+    "steps": [
+     "Complete all Transformer Modes.",
+     "Play Optimus Prime Multiball and Megatron Multiball.",
+     "You then qualify for the Battle of Cybertron."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Transformer Modes",
+      "Aim for the lit triangular Autobot or Decepticon targets. They advance and start the modes for that side."
+     ],
+     [
+      "Bumblebee Laptime",
+      "Hit the captive Camaro to spell BUMBLEBEE and start the 2X score."
+     ],
+     [
+      "Allspark",
+      "Complete the blue Energon targets, then shoot the left ejector for the Allspark Mystery Award."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Skill Shot",
+      "Adjust your launch to send the ball into the lit upper lanes."
+     ],
+     [
+      "Cyber Multiplier",
+      "Collect 4 Autobot/Decepticon icons in the upper and side lanes."
+     ],
+     [
+      "Placing the Multiplier",
+      "Then shoot a lit \"X\" triangle: the multiplier stays earned for that shot."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

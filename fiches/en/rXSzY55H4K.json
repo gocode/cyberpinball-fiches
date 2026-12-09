@@ -1,0 +1,55 @@
+{
+ "guide": {
+  "id": "forrest-gump",
+  "vps": [
+   "rXSzY55H4K"
+  ],
+  "title": "Forrest Gump",
+  "sub": "Original · 2023",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "shots": {},
+    "intro": "Score points and *complete the objectives*: shrimp quotas, Lieutenant's Challenge, Box of Chocolates and Ping Pong Multiball.",
+    "note": "At launch, adjust your force to make the skill shot."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Light the \"Ping Pong\" targets, then shoot at them.",
+     "Push your paddle score to the maximum to start Ping Pong Multiball."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Bubba Gump Shrimp Co.",
+      "Aim for the left ramp and the targets to fill the shrimp quotas. Fill them all to activate the Running Multiplier."
+     ],
+     [
+      "Lieutenant Dan's Challenge",
+      "Survive the storm: complete the lanes and the center targets to score big."
+     ],
+     [
+      "Box of Chocolates Mystery",
+      "Light all the chocolate targets on the box shot to get a surprise Mystery Award."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Skill shot",
+      "Launch the ball at the right speed and hit the highlighted target: you earn points and a Mystery item."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

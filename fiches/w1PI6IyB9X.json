@@ -1,0 +1,90 @@
+{
+ "guide": {
+  "id": "the-great-gatsby",
+  "vps": [
+   "w1PI6IyB9X"
+  ],
+  "title": "The Great Gatsby",
+  "sub": "Original · 2026",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {},
+    "intro": "Remplis les *5 missions* pour lancer le *Wizard Mode*. En route, verrouille des billes pour le Gatsby Multiball, vise la cible Desire pour le Daisy Multiball et fais monter le multiplicateur aux bumpers.",
+    "note": "Commence par les rampes : elles allument les verrous et la fête."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Gatsby Multiball : tire les deux rampes allumées pour allumer Ball Lock.",
+     "Verrouille 3 billes pour lancer le Gatsby Multiball.",
+     "Daisy Multiball : touche la cible Desire 6 fois pour le déclencher."
+    ],
+    "paths": [],
+    "phases": []
+   },
+   {
+    "title": "Mode final",
+    "steps": [
+     "Termine les 5 missions : Daisy's Drive, Find Gatsby, The Green Light, Gatsby's Party et The Plaza Confrontation.",
+     "Le Wizard Mode démarre ensuite."
+    ],
+    "final": "Wizard Mode"
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Daisy's Drive",
+      "Alterne les rampes 4 fois, puis touche la cible Billboard."
+     ],
+     [
+      "Find Gatsby",
+      "Touche 5 coups allumés."
+     ],
+     [
+      "The Green Light",
+      "Touche l'orbite gauche, l'orbite droite, puis la cible Desire."
+     ],
+     [
+      "Gatsby's Party",
+      "Fais 25 touches de bumpers."
+     ],
+     [
+      "The Plaza Confrontation",
+      "Épelle GATSBY, puis touche la cible Desire."
+     ],
+     [
+      "Video Mode",
+      "Récupère 8 invitations pour l'allumer, puis le kicker le lance."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "GATSBY",
+      "Épelle GATSBY pour allumer Mystery."
+     ],
+     [
+      "NICK",
+      "Complète NICK pour allumer Extra Ball."
+     ],
+     [
+      "Fête",
+      "Touche les cibles d'entrée de rampe pour allumer les Egg lights. Une rampe allumée lance ensuite la fête, et le kicker la démarre."
+     ],
+     [
+      "Multiplicateur",
+      "25 touches de bumpers font monter le multiplicateur (2X, 3X)."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

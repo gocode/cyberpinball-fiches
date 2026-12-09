@@ -1,0 +1,95 @@
+{
+ "guide": {
+  "id": "jp-s-deadpool",
+  "vps": [
+   "nu50f2Mg"
+  ],
+  "title": "JP's Deadpool",
+  "sub": "Original · 2021",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Start Battles and Quests, lock multiballs, then finish *all the table's challenges* to light the final mode *Mr. Sinister*.",
+    "note": "Start with the D-E-A-D targets, above the left inlane. Then go to the Hellhouse scoop to launch your Battle."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Ninja: complete the P-O-O-L targets, bottom right, to light the lock.",
+     "Lock 3 balls in the katana via the right ramp. Use a powerful Cross Shot or bounce off the SNIKT! target.",
+     "Lil' Deadpool: knock down the O-O-F targets guarding him if needed, then hit him several times. His light goes from blue to green.",
+     "Sauron: finish the Battle modes to light him."
+    ]
+   },
+   {
+    "title": "Final Mode",
+    "steps": [
+     "Finish all the table's challenges.",
+     "The final mode *Mr. Sinister* then lights up."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Battles and Quests",
+      "D-E-A-D lights a Battle. The Chimichangas light a Quest. Launch them from the scoop."
+     ],
+     [
+      "Chimichangas",
+      "When the truck light flashes, shoot the right orbit. Then collect the Chimichangas on the main shots."
+     ],
+     [
+      "Katana-Rama",
+      "Shoot the ramps to collect diamonds and start Katana-Rama Time."
+     ],
+     [
+      "Disco",
+      "Shoot the Dazzler spinner, in front of the left orbit, to light the Disco modes."
+     ],
+     [
+      "Weapons",
+      "Make the lit Weapon shots, then cash in the Weapon Jackpot at the scoop."
+     ],
+     [
+      "Ninjas",
+      "Bumpers make blue ninjas pop up. Beat them to build up the Ninja Multiball jackpot."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "SNIKT!",
+      "From the left flipper, aim for the SNIKT! target. If the ball bounces into the right ramp, the playfield multiplier goes up 1x for 30 seconds."
+     ],
+     [
+      "Colossal Jackpot",
+      "Chain U-Turns to light it. Then shoot hard into the U-Turn to hit its target."
+     ],
+     [
+      "D-E-A-D-P-O-O-L",
+      "Spell the whole word to light Mystery and Regeneration."
+     ],
+     [
+      "BOOM and BAM!",
+      "The bottom BOOM lanes light the BOOM button: press it. The top BAM! lanes raise the bonus multiplier."
+     ],
+     [
+      "Ninjapocalypse",
+      "Shoot the right orbit, then immediately the right ramp."
+     ],
+     [
+      "Team-Ups",
+      "Make the Dazzler, Colossus, Wolverine and Domino shots: left orbit, U-Turn, center loop, right orbit."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

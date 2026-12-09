@@ -1,0 +1,59 @@
+{
+ "guide": {
+  "id": "wild-card",
+  "vps": [
+   "AI75SYUz"
+  ],
+  "title": "Wild Card",
+  "sub": "Williams · 1977",
+  "source": "Written for Cyber Pinball from the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The goal",
+    "all": true,
+    "intro": "Collect *all 4 aces and all 4 twos* to light the Jokers. They open the Specials, which give *extra balls*.",
+    "note": "Start by completing the aces and twos."
+   },
+   {
+    "title": "The two Jokers",
+    "tips": [
+     [
+      "Joker 1",
+      "Complete the 4 aces and 4 twos. Joker 1 lights up, with the top Special."
+     ],
+     [
+      "Top Special",
+      "Hit it while it's lit: you get an extra ball."
+     ],
+     [
+      "Joker 2",
+      "Complete the aces and twos once more. The Special then alternates between the two bottom lanes."
+     ],
+     [
+      "Bottom Special",
+      "Go through the bottom lane while it's lit. You get an extra ball and both Jokers reset to zero."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Free games",
+      "Reach 410 000, 620 000 then 740 000 points: each milestone gives a credit."
+     ],
+     [
+      "Tilt",
+      "Shake with care. A tilt costs you the current ball, but you stay in the game."
+     ],
+     [
+      "Length",
+      "A game is played with 5 balls."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

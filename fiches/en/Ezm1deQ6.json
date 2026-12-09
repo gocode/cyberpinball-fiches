@@ -1,0 +1,57 @@
+{
+ "guide": {
+  "id": "dark-princess",
+  "vps": [
+   "Ezm1deQ6"
+  ],
+  "title": "Dark Princess",
+  "sub": "Original · 2020",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Break the curse: *rally the 5 Corrupted Princesses* to restore the fairy tales.",
+    "note": "Follow your mission live on the FullDMD."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Hit the lit targets to light the Locks.",
+     "Shoot the Locks to start the Multiball."
+    ]
+   },
+   {
+    "title": "Final Mode",
+    "steps": [
+     "Unlock the Final Ritual, the wizard mode.",
+     "Once inside, hold on: you have to survive it."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Side Quests",
+      "Complete the 4 side quests to gain power and bonuses."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Ball Save",
+      "After a Lock, a ball save protects you if you lose the ball. It turns on or off in the options (F12)."
+     ],
+     [
+      "Language and Sound",
+      "Use F12 to choose English or French for the voice and the FullDMD. You can also adjust the volume of the voice and the music."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

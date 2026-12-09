@@ -1,0 +1,60 @@
+{
+ "guide": {
+  "id": "hook",
+  "vps": [
+   "1IlVLynt"
+  ],
+  "title": "Hook",
+  "sub": "Data East · 1992",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Lance le *multiball* et va chercher le *Jackpot* sur les rampes. Vise aussi *Bangerang* et ses 50 millions. Commence par les cibles : elles allument le lock."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Touche toutes les cibles pour allumer le lock. Le Clock Shop, en haut à gauche, t’aide à en valider.",
+     "Bloque une bille : le skill shot du lanceur s’allume.",
+     "Avec le lanceur, envoie la bille dans un trou allumé : tu joues à 3 billes.",
+     "Prends le Jackpot sur la rampe allumée : Baseball ou Windcoaster.",
+     "Touche les Weapon Targets pour faire monter le Jackpot."
+    ]
+   },
+   {
+    "title": "Bangerang",
+    "steps": [
+     "Tire dans le crâne (Skull) pour allumer une valeur.",
+     "Tire ensuite dans le Scoop pour l’empocher.",
+     "Réunis les six valeurs : Bangerang s’allume.",
+     "Termine Bangerang : tu marques 50 millions et tout s’allume sur la table."
+    ]
+   },
+   {
+    "title": "Rampes et astuces",
+    "tips": [
+     [
+      "Skill shot",
+      "Au lancement, vise le trou qui clignote pour gagner son prix."
+     ],
+     [
+      "Baseball Ramp",
+      "Passe-la deux fois pour allumer un prix de 5 millions."
+     ],
+     [
+      "Windcoaster",
+      "Chaque passage donne la valeur allumée et te rapproche de 3 Million Plus."
+     ],
+     [
+      "Pirate Town",
+      "Quand c’est allumé, abats toutes les cibles tombantes pour encaisser. Un Special est lié à cette fonction."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

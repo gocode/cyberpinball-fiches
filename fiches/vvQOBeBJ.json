@@ -1,0 +1,82 @@
+{
+ "guide": {
+  "id": "queen-the-game",
+  "vps": [
+   "vvQOBeBJ"
+  ],
+  "title": "Queen - The Game",
+  "sub": "Original · 2021",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Joue les modes de chaque *bannière d’album* pour allumer les *wizard modes*. En chemin, prépare le *multiball*.",
+    "note": "Pour commencer, vise la rampe gauche : elle allume et lance les modes Magic."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Tire dans les boucles éclairées en vert pour allumer le lock.",
+     "Monte ensuite dans les rampes pour bloquer des billes.",
+     "Pendant le multiball, vise les lumières vertes."
+    ]
+   },
+   {
+    "title": "Mode final",
+    "steps": [
+     "Termine les modes de toutes les bannières d’album.",
+     "Les wizard modes s’allument alors."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "The Game",
+      "Abats les cibles tombantes de gauche, puis tire dans la coupelle centrale. Vise ensuite l’orange."
+     ],
+     [
+      "Magic",
+      "La rampe gauche l’allume et le lance. Vise ensuite le blanc."
+     ],
+     [
+      "Miracle",
+      "Le spinner l’allume et le lance. Vise ensuite le violet."
+     ],
+     [
+      "Opera",
+      "La rampe droite l’allume et le lance. Vise ensuite le jaune."
+     ],
+     [
+      "Classic Queen",
+      "Vise la coupelle droite, derrière les cibles tombantes, pour l’allumer et le lancer. Vise ensuite le bleu."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Music notes",
+      "Ramasse-les pour allumer l’extra ball, le mystery et le X des couloirs intérieurs."
+     ],
+     [
+      "X",
+      "Passe dans le couloir intérieur où le X est allumé : ton prochain tir est multiplié."
+     ],
+     [
+      "Mystery",
+      "Sur le plateau supérieur, touche les flèches rouges. Prends le prix à la coupelle centrale."
+     ],
+     [
+      "Double scoring",
+      "En haut, touche les cibles turquoise, puis vise le trou du plateau supérieur."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

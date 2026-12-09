@@ -1,0 +1,51 @@
+{
+ "guide": {
+  "id": "astronaut",
+  "vps": [
+   "86GS80ltqf"
+  ],
+  "title": "Astronaut",
+  "sub": "Chicago Coin · 1969",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Associe les couleurs des fusées pour *allumer les cibles* de même couleur. Touche ensuite les cibles allumées pour *ouvrir les portillons*.",
+    "note": "Commence par les couleurs des fusées."
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Rocket colors",
+      "Réunis les couleurs des fusées : les cibles de la couleur correspondante s’allument."
+     ],
+     [
+      "Portillon gauche",
+      "Vise une cible de gauche quand elle est allumée : le portillon gauche s’ouvre."
+     ],
+     [
+      "Portillon droit",
+      "Vise une cible de droite quand elle est allumée : le portillon droit s’ouvre."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Tilt",
+      "Secoue avec retenue. Un tilt te coûte la bille en cours, pas le reste de la partie."
+     ],
+     [
+      "À deux",
+      "Mets une pièce et attends la remise à zéro de la machine. Ajoute ensuite celle du second joueur."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

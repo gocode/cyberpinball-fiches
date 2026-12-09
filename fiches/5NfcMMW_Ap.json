@@ -1,0 +1,48 @@
+{
+ "guide": {
+  "id": "the-x-files",
+  "vps": [
+   "5NfcMMW_Ap"
+  ],
+  "title": "The X Files",
+  "sub": "Original · 2021",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Mène l’enquête : lance les *multiballs* File Cabinet et The Truth, et joue les *épisodes* grâce aux lettres F-B-I.",
+    "note": "Au début de la partie, choisis Mulder ou Scully."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "File Cabinet Multiball : frappe le classeur (File Cabinet) à plusieurs reprises.",
+     "Envoie ensuite la bille dans le classeur.",
+     "The Truth Multiball : vise les tirs où un X est allumé.",
+     "Complète le grand X pour lancer The Truth Multiball."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "FBI Episodes",
+      "Tire dans la rampe droite pour épeler F-B-I. Complète le mot pour jouer un épisode."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Secret Power Ups",
+      "Choisis ton agent au lancement de la partie, Mulder ou Scully, pour les Secret Power Ups."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

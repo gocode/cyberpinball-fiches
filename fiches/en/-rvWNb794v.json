@@ -1,0 +1,69 @@
+{
+ "guide": {
+  "id": "aquaman",
+  "vps": [
+   "-rvWNb794v"
+  ],
+  "title": "Aquaman",
+  "sub": "Original · 2024",
+  "source": "Written for Cyber Pinball from the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "shots": {},
+    "intro": "Hit the Atlantis targets to light an *Ocean Mode*. Then climb toward *Trident Multiball* and the *Lost City Jackpot*. At the end of each ball, your progress earns an *Atlantis Bonus*.",
+    "note": "Start with the Atlantis targets: they open the Ocean Modes."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Complete the Trident inserts (for example left, center, right) to light *Trident Multiball*.",
+     "Start the multiball to lock balls, then play it.",
+     "During the multiball, aim for the flashing Jackpot shot: that's the *Lost City Jackpot*.",
+     "Each Jackpot pays big, and its value goes up."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Atlantean Targets",
+      "Hit the standup or drop targets to earn Atlantean Runes. Once all targets are complete, an Ocean Mode lights up."
+     ],
+     [
+      "Ocean Modes",
+      "Start one at the lit mode shot. Complete its objectives to earn big points and rewards, and to advance toward the Lost City Jackpot."
+     ],
+     [
+      "Lost City Jackpot",
+      "During an Ocean Mode or Trident Multiball, hit the flashing Jackpot shot to collect it."
+     ],
+     [
+      "Trench Attack",
+      "Start it at the Trench shot when it's lit. Hit the flashing shots to survive. If you finish it, you earn a big reward and other features light up."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Extra Ball",
+      "Complete the Extra Ball insert series (for example 1-2-3) or earn certain special rewards. Then hit the lit Extra Ball shot."
+     ],
+     [
+      "Special",
+      "Complete the Special insert series or certain feature rewards. Hit the lit Special shot for a high-value reward."
+     ],
+     [
+      "Atlantis Bonus",
+      "At the end of the ball, it counts the Atlantis targets completed, Ocean Modes finished, multiball Jackpots collected, and other big rewards."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

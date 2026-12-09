@@ -1,0 +1,59 @@
+{
+ "guide": {
+  "id": "heavy-metal-remastered",
+  "vps": [
+   "FoV04dro_z"
+  ],
+  "title": "Heavy Metal Remastered ",
+  "sub": "Original · 2026",
+  "source": "Written for Cyber Pinball from the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Hit the targets to light the prizes. Aim for *SPECIAL* at the outer lanes and *EXTRA BALL* at the kicker.",
+    "note": "Start with the target banks: each one advances a goal."
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "SIDE SPECIAL",
+      "Hit the center and right targets until the entire left orbit is lit. Hit them once more: SPECIAL lights at the outer lanes."
+     ],
+     [
+      "Kicker Prizes",
+      "Hit the left bank to advance the kicker lights. EXTRA BALL lights first, then SPECIAL."
+     ],
+     [
+      "Collect",
+      "Send the ball into the kicker to take the lit prize. It also resets the left bank."
+     ],
+     [
+      "Orbit and Tunnel",
+      "Hit the left and center banks to light the left orbit and the tunnel."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Left Bank Value",
+      "Shoot the left and right orbits to increase its value."
+     ],
+     [
+      "Lit Targets",
+      "A lit, unprotected target gives bonus and 1,000 points."
+     ],
+     [
+      "Bonus Multiplier",
+      "Turn off lights 1, 2 and 3 to multiply your bonus."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

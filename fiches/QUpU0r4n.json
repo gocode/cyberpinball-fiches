@@ -1,0 +1,71 @@
+{
+ "guide": {
+  "id": "harley-davidson",
+  "vps": [
+   "QUpU0r4n"
+  ],
+  "title": "Harley-Davidson",
+  "sub": "Bally · 1991",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Fais voyager la moto de ville en ville. Vise le *Million* à la boucle Screamin’ Eagle, puis le *Jackpot*.",
+    "note": "Commence par allumer B-I-K-E : la moto avance d’une ville."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Fais monter la valeur de l’éjecteur gauche pour allumer le lock.",
+     "En multiball, épelle HARLEY-DAVIDSON : tu marques *5 Million*.",
+     "Cela allume aussi Screamin’ Eagle pour le Million."
+    ]
+   },
+   {
+    "title": "Villes et Jackpot",
+    "tips": [
+     [
+      "B-I-K-E",
+      "Allume les quatre lettres : la moto gagne la ville suivante et tu marques le Bike Bonus."
+     ],
+     [
+      "Million",
+      "Fais avancer une ville, puis tire la boucle Screamin’ Eagle."
+     ],
+     [
+      "Jackpot",
+      "Au retour, atteins Laconia, N.H., ou Los Angeles. Vise alors l’éjecteur en haut à droite."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "HARLEY",
+      "H-A-R allume le spinner gauche, L-E-Y le droit. Le mot complet rapporte 50K, puis 100K, 200K, 300K et 500K."
+     ],
+     [
+      "DAVIDSON",
+      "Complète le mot et vise l’éjecteur droit pour le Speed Bonus."
+     ],
+     [
+      "Extra Ball",
+      "Complète DAVIDSON une seconde fois pour l’allumer à l’éjecteur."
+     ],
+     [
+      "Couloirs U.S.A.",
+      "Ils font avancer le « X » et allument l’Extra Ball."
+     ],
+     [
+      "Speed Trap",
+      "L’éjecteur du côté droit donne une Mystery Value."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

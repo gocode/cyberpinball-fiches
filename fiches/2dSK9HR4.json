@@ -1,0 +1,63 @@
+{
+ "guide": {
+  "id": "q-bert-s-quest",
+  "vps": [
+   "2dSK9HR4"
+  ],
+  "title": "Q-Bert's Quest",
+  "sub": "Gottlieb · 1983",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "*Allume tous les cubes de la pyramide* et repousse les méchants qui viennent te les reprendre.",
+    "note": "Commence par les cibles « cube » et les couloirs allumés."
+   },
+   {
+    "title": "Les méchants",
+    "tips": [
+     [
+      "Pyramide",
+      "Touche les cibles « cube » et passe dans les couloirs allumés. Une pyramide complète vaut 20 000 points, comptés à la fin de la bille."
+     ],
+     [
+      "Villains",
+      "Ils attaquent pour t’enlever des cubes. Frappe leurs cibles pour les arrêter."
+     ],
+     [
+      "Réagis vite",
+      "Plus un méchant avance, moins il rapporte."
+     ],
+     [
+      "Cible jaune",
+      "Une cible ronde jaune fait reculer un méchant d’un cran."
+     ],
+     [
+      "Loop shot",
+      "Boucle le couloir jaune : tu stoppes une attaque et tu allumes un méchant au centre du plateau."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Extra Ball",
+      "Allume les images des trois méchants au centre du plateau pour gagner une bille supplémentaire."
+     ],
+     [
+      "Allumer un méchant",
+      "Touche sa cible dès le premier stade de son attaque, ou réussis le loop shot."
+     ],
+     [
+      "Special",
+      "Termine 7 pyramides pour allumer le Special. Complètes-en encore une pour le décrocher."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

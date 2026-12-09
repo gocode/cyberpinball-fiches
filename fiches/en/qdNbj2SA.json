@@ -1,0 +1,62 @@
+{
+ "guide": {
+  "id": "family-guy",
+  "vps": [
+   "qdNbj2SA"
+  ],
+  "title": "Family Guy",
+  "sub": "Stern · 2007",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Launch *Stewie Pinball* on the mini-playfield and light the family faces to unlock *Stewie Multiball*. Also aim for *Fart Multiball* and *Crazy Chris*.",
+    "note": "Start by hitting the captive balls to spell PINBALL."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Hit the captive balls until you spell PINBALL.",
+     "Then shoot into the TV hole: *Stewie Pinball* starts on the mini-playfield.",
+     "Up there, each successful shot adds a letter to a family member's name.",
+     "Complete a name to light that character's face on the playfield.",
+     "Collect all the faces to start *Stewie Multiball*.",
+     "For *Fart Multiball*, knock down the 4 drop targets F-A-R-T and advance toward its start."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Evil Monkey",
+      "Hit the Chris target, top left. The monkey target drops and your Evil Monkey award advances."
+     ],
+     [
+      "Crazy Chris",
+      "Collect the 5 Evil Monkey awards to start it."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Death",
+      "Knock down the Death drop target, alone on its bank. A ball save post rises."
+     ],
+     [
+      "Extra Ball",
+      "Hit the left ramp several times in a row to light the Extra Ball shot."
+     ],
+     [
+      "TV",
+      "Pass through the right orbit spinner to light the TV."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

@@ -1,0 +1,67 @@
+{
+ "guide": {
+  "id": "police-force",
+  "vps": [
+   "pIYCtQ5t"
+  ],
+  "title": "Police Force",
+  "sub": "Williams · 1989",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Joue les policiers : *arrête 4 criminels* pour allumer le Jackpot sur la rampe droite. Vise aussi le Multiball et le Top Cop Bonus.",
+    "note": "Pour commencer, soigne ton skill shot, puis cherche à bloquer des billes dans la voiture de police."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Envoie une bille dans la voiture de police pour la bloquer.",
+     "Bloques-en *2* pour lancer le Multiball.",
+     "Pour le Jackpot, arrête 4 criminels, puis tire dans la rampe droite."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Top Cop",
+      "Complète P-O-L-I-C-E. Vise ensuite la cible en haut à gauche : elle vaut *3 000 000*."
+     ],
+     [
+      "Unlimited Million Ramp",
+      "Enchaîne les tirs de rampe pour faire monter sa valeur. Passé 150 000, la rampe rapporte le million."
+     ],
+     [
+      "Hot Sheet",
+      "Passe par le couloir de retour droit, puis tire dans l'éjecteur gauche. La valeur s'affiche au fronton."
+     ],
+     [
+      "Handcuff Bonus",
+      "Tire dans l'éjecteur droit : tu marques et la valeur grimpe."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Firing Range",
+      "Au skill shot, tu marques la valeur allumée."
+     ],
+     [
+      "Couloirs G-U-N",
+      "Passe dans ces 3 couloirs pour faire monter la valeur « X »."
+     ],
+     [
+      "Take Highest Score",
+      "À la dernière bille, réussis 2 rampes droites de suite. Le meilleur score de la partie s'ajoute au tien."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

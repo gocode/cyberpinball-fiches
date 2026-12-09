@@ -1,0 +1,42 @@
+{
+ "guide": {
+  "id": "cavalcade",
+  "vps": [
+   "eirsoEov"
+  ],
+  "title": "Cavalcade",
+  "sub": "Stoner · 1935",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "You have 10 balls. First, fill the *200 tank* at the top of the playfield, then send those balls down to aim for the big scores at the bottom.",
+    "note": "Start by aiming for the top tank."
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Top Tank",
+      "Control your shot to land balls in the tank marked 200."
+     ],
+     [
+      "Transfer",
+      "Then send a ball into the \"starter\" hole. The balls in the tank then move to the lower part of the playfield."
+     ],
+     [
+      "Bottom Tank",
+      "The first three balls that enter it score 1000, 2000, then 3000."
+     ],
+     [
+      "5000 Pocket",
+      "After these three balls, each new ball that enters the bottom tank automatically drains to the 5000 pocket."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

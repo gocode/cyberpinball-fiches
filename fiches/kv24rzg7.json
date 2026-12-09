@@ -1,0 +1,64 @@
+{
+ "guide": {
+  "id": "boomerang",
+  "vps": [
+   "kv24rzg7"
+  ],
+  "title": "Boomerang",
+  "sub": "Bally · 1974",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {},
+    "intro": "Marque un maximum de points et *fais monter ton bonus*. Il allume l’extra ball et le special, puis il t’est compté quand la bille quitte le plateau.",
+    "note": "Commence par les cibles A-B-C-D pour allumer le double bonus."
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Double bonus",
+      "Touche les cibles A, B, C et D pour allumer le double bonus."
+     ],
+     [
+      "Extra Ball",
+      "Fais avancer le bonus pour allumer les couloirs d’extra ball. Passe ensuite dans un couloir allumé pour gagner une bille."
+     ],
+     [
+      "Special",
+      "Pousse le bonus pour allumer le special des couloirs gauche et droit. Touche-le allumé : partie gratuite ou extra ball, selon le réglage de la table."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Trou",
+      "Envoie la bille dans le trou pour marquer 3000 points."
+     ],
+     [
+      "Tilt",
+      "Secoue avec mesure : après un tilt, la bille en jeu ne marque plus rien."
+     ],
+     [
+      "Paliers de score",
+      "Selon la carte affichée, 136 000 et 185 000 points donnent chacun une extra ball. Une seule extra ball au maximum par bille en jeu."
+     ],
+     [
+      "Ton niveau",
+      "Repères d’une autre carte : 118 000 points Good, 147 000 Excellent, 184 000 Super."
+     ],
+     [
+      "Loterie",
+      "Sur certains réglages, si le dernier chiffre de ton score égale le numéro allumé au fronton en fin de partie, tu gagnes une partie gratuite."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

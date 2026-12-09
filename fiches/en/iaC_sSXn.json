@@ -1,0 +1,64 @@
+{
+ "guide": {
+  "id": "count-down",
+  "vps": [
+   "iaC_sSXn"
+  ],
+  "title": "Count-Down",
+  "sub": "Gottlieb · 1979",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "shots": {},
+    "intro": "Knock down the *drop target banks*. Raise their value, then light Extra Ball and Special.",
+    "note": "Start by clearing a whole bank."
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Drop Targets",
+      "Clear a bank: it resets and is worth more. At 3 balls, you also score 5000 points."
+     ],
+     [
+      "Bonus Multiplier",
+      "Complete banks in the order you like to raise the multiplier."
+     ],
+     [
+      "Bonus Count-Down",
+      "Raise the bonus to 20 000: the Count-Down hole lights up."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Extra Ball at 3 Balls",
+      "Clear a bank, then pass through the lit Extra Ball lane."
+     ],
+     [
+      "Special at 3 Balls",
+      "Clear two banks, then pass through the lit Special lane."
+     ],
+     [
+      "5-Ball Game",
+      "Two banks light Extra Ball, three light Special."
+     ],
+     [
+      "Limit",
+      "You can win at most one Extra Ball per ball in play."
+     ],
+     [
+      "Lottery",
+      "At the end of the game, if the last two digits of your score appear on the backglass, you win a free game."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

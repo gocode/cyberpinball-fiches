@@ -1,0 +1,80 @@
+{
+ "guide": {
+  "id": "goldeneye",
+  "vps": [
+   "lU4NSKWp"
+  ],
+  "title": "Goldeneye",
+  "sub": "Sega · 1996",
+  "source": "Written for Cyber Pinball based on an instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Start the *multiballs*, trigger the *007 Encounters* and spell GOLDENEYE with the ramps.",
+    "note": "Start with the center target: it opens the route to the multiball."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Satellite: hit the center target, then lock two balls at the center ramp.",
+     "Then climb the satellite ramp using the left ramp. Aim for the orbit: 5 balls.",
+     "Tank: with two locks done, hit the center target. The right ramp lights up to play 3 balls.",
+     "Train/Tank: alternate between the left ramp and the right ramp."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "007 Encounters",
+      "When the center hole is lit, put the ball in it. The flashing feature starts."
+     ],
+     [
+      "Nerve Gas Plant",
+      "Hit 6 guard targets, then climb the lock ramp."
+     ],
+     [
+      "Send Spike",
+      "Aim for the lock ramp and the right ramp."
+     ],
+     [
+      "Satellite Hurry-up",
+      "The left ramp raises the satellite ramp. Then shoot toward the orbit."
+     ],
+     [
+      "Shootout",
+      "Knock down all the gun targets, then shoot to kill (\"Shoot to Kill\")."
+     ],
+     [
+      "Q's Pen",
+      "3 hits on the white target arm the pen. 3 hits on the blue one disarm it."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Xenia Extra Ball",
+      "Hit the center target for an extra ball to grab against the clock."
+     ],
+     [
+      "Eject or Die",
+      "Shootout finished and ball lost through an outer lane? Aim for the center target to eject yourself."
+     ],
+     [
+      "GOLDENEYE",
+      "Spell the word with the left, lock and right ramps."
+     ],
+     [
+      "Reflex",
+      "Aim for what is flashing and keep an eye on the display."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

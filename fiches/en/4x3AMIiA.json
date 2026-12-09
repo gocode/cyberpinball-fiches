@@ -1,0 +1,97 @@
+{
+ "guide": {
+  "id": "basketball",
+  "vps": [
+   "4x3AMIiA"
+  ],
+  "title": "Basketball",
+  "sub": "IDSA · 1986",
+  "source": "Written for Cyber Pinball from an instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Goal",
+    "all": true,
+    "shots": {},
+    "intro": "Make baskets (*Canasta*) to raise your bonus and *restart the timer*. If it hits zero, the flippers cut out and the ball is lost.",
+    "note": "Start with the skill shot, then aim for the 2- and 3-point baskets."
+   },
+   {
+    "title": "Baskets and timer",
+    "tips": [
+     [
+      "Timer",
+      "After a grace period at launch, the countdown starts. Each successful basket resets it."
+     ],
+     [
+      "2-point baskets",
+      "Go through the upper lanes, behind the ramps: 10 000 points, a 2-point bonus and timer restarted."
+     ],
+     [
+      "2-point bonus",
+      "7 two-point baskets light the 200 000 bonus. 7 more light *Triple Bonus*."
+     ],
+     [
+      "3-point baskets",
+      "Climb the ramps: 10 000 points, a 3-point bonus and timer restarted."
+     ],
+     [
+      "3-point bonus",
+      "5 three-point baskets light the 300 000 bonus. 5 more light *Double Bonus*."
+     ]
+    ]
+   },
+   {
+    "title": "Drop targets",
+    "tips": [
+     [
+      "Special",
+      "Knock down the two red targets: Special lights at the inner lanes."
+     ],
+     [
+      "Extra Ball",
+      "Knock down the two green targets: Extra Ball lights at the outer lanes and the 2-point lanes."
+     ],
+     [
+      "Raise a bank",
+      "A fully lowered bank rises again with its matching 3-point basket."
+     ],
+     [
+      "1 000 000",
+      "Knock down both banks: both 3-point ramps light for 1 000 000."
+     ],
+     [
+      "Personal: danger",
+      "The yellow targets and the switch behind the drop targets give a *Personal*. At 5, the 50 000, and lit Special and Extra Ball go off."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Skill shot",
+      "At launch, hit the shooter lane switch: 10 000, 25 000 or 50 000 points."
+     ],
+     [
+      "A-B-C",
+      "Each pass is worth 10 000. Once all three letters are lit, the center pass gives 50 000 and turns them off."
+     ],
+     [
+      "Bumpers",
+      "1 000 points, or 10 000 if the matching letter A, B or C lit them."
+     ],
+     [
+      "R and W targets",
+      "10 000 per hit. Light all the R lights, or all the W lights, to set the matching basket to 50 000."
+     ],
+     [
+      "Lower lanes",
+      "5 000 points each. Take the Extra Ball (outer) or Special (inner) when they are lit."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

@@ -1,0 +1,68 @@
+{
+ "guide": {
+  "id": "bank-shot",
+  "vps": [
+   "ha01U_Xi"
+  ],
+  "title": "Bank Shot",
+  "sub": "Gottlieb · 1976",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {},
+    "intro": "Complète la série des billes *de 1 à 15* pour allumer le *WOW* au passage nº 1 et aux trous. Chaque WOW vaut 50 000 points.",
+    "note": "Commence par allumer les billes de la série : elles font aussi monter les trous et le bonus."
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Trous",
+      "Vise-les : chaque bille allumée qu’ils désignent rapporte 10 000 points. Prends aussi le WOW s’il est allumé."
+     ],
+     [
+      "Bonus",
+      "Il compte 10 000 points par bille allumée."
+     ],
+     [
+      "Passages et cibles",
+      "Chacun rapporte 5 000 points."
+     ],
+     [
+      "Pop bumpers",
+      "Chaque coup rapporte 1 000 points."
+     ],
+     [
+      "Tilt",
+      "Secoue avec retenue : un tilt te coûte la bille en jeu et une bille de plus."
+     ]
+    ]
+   },
+   {
+    "title": "Version à bille ajoutée",
+    "tips": [
+     [
+      "WOW",
+      "Avec cette carte, le WOW donne une bille supplémentaire au lieu de points."
+     ],
+     [
+      "Durée du WOW",
+      "Aux trous, il reste allumé jusqu’à la fin de la bille. Au passage, il attend que tu le touches, même après la remise à zéro de la série."
+     ],
+     [
+      "Nouvelle série",
+      "Après la bille en cours, la série repart avec les numéros 2, 3, 7, 8, 13 et 14 déjà acquis."
+     ],
+     [
+      "Points",
+      "Trous et bonus : 1 000 par bille allumée. Passages et cibles : 500. Pop bumpers : 100."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

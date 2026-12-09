@@ -1,0 +1,64 @@
+{
+ "guide": {
+  "id": "alien-covenant",
+  "vps": [
+   "voeHmcy2J-"
+  ],
+  "title": "Alien Covenant",
+  "sub": "Original · 2023",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Recrute l’équipage et mène les Covenant Missions. Elles te rapprochent du *Hive Multiball*, où t’attend le Flamethrower Jackpot.",
+    "note": "Commence par les Crew Targets : elles font avancer les missions et montent ton score."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Lance Hive Multiball : franchis les étapes des missions ou touche la Hive Target.",
+     "Allume le Flamethrower : termine des missions ou vise les cibles allumées.",
+     "Pendant le multiball, frappe le Flamethrower pour un *gros jackpot*.",
+     "Garde un maximum de billes en jeu : elles rapportent plus de points et de récompenses."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Facehugger Alert",
+      "Touche la Facehugger Target. Avant la fin du chrono, réussis les tirs allumés : tu évites l’infection et gagnes une récompense."
+     ],
+     [
+      "Chestburster Bonus",
+      "Réussis Facehugger Alert ou touche la Chestburster Target. Vise les tirs allumés : gros points et multiplicateur."
+     ],
+     [
+      "Covenant Missions",
+      "Lance-les et termine-les pour explorer le nouveau monde et avancer vers Hive Multiball."
+     ],
+     [
+      "Mother Computer",
+      "Touche ses cibles : tu collectes des données, avances les missions, allumes des fonctions et découvres des récompenses spéciales."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Extra Ball",
+      "Allume-la en terminant des missions, en décrochant des récompenses clés ou en atteignant des paliers de score."
+     ],
+     [
+      "Missions",
+      "Elles servent à tout : multiball, Flamethrower et Extra Ball. Fais-en ta priorité."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

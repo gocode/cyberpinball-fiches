@@ -1,0 +1,78 @@
+{
+ "guide": {
+  "id": "special-force",
+  "vps": [
+   "hovL5QwV"
+  ],
+  "title": "Special Force",
+  "sub": "Bally · 1986",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Arme-toi de roquettes et de bombes, puis *libère les otages* pour lancer le multiball. Pendant celui-ci, pose les explosifs et file par la rampe de l'hélicoptère.",
+    "note": "Commence par la cible des otages, puis vise la capture."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Abats la cible Hostage pour ouvrir l'accès à la bille otage.",
+     "Réussis Collect Bonus quand il est allumé : tu captures l'otage, encaisses le bonus et une nouvelle bille arrive en jeu.",
+     "Touche la cible du couloir gauche pour allumer la libération des otages.",
+     "Libère-les par la rampe droite allumée : le multiball démarre. Frapper 5 fois la cible le lance aussi.",
+     "En multiball, passe par le couloir gauche ou une rampe : tu poses les explosifs et allumes l'évasion.",
+     "Monte la rampe de l'hélicoptère allumée pour encaisser l'Escape Bonus, qui grossit pendant le multiball."
+    ]
+   },
+   {
+    "title": "Roquettes et bombes",
+    "tips": [
+     [
+      "R-O-C-K-E-T",
+      "Complète le mot pour gagner une roquette."
+     ],
+     [
+      "Tir de roquettes",
+      "Appuie sur les boutons jaunes pour abattre les cibles tombantes du tank."
+     ],
+     [
+      "B-O-M-B",
+      "Complète le mot pour obtenir une bombe. Tu peux en charger jusqu'à 3."
+     ],
+     [
+      "Village",
+      "Monte la rampe de l'hélicoptère pour larguer les bombes chargées. Les huttes s'allument."
+     ],
+     [
+      "Bumpers",
+      "Les bombardements font passer leur valeur de 100 à 1000. Recommence pour monter jusqu'à 3000."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Rampe du tank",
+      "Derrière la cible tank seule, elle donne une roquette et fait avancer le Weapon Bonus."
+     ],
+     [
+      "Rampe droite",
+      "Elle rapporte le Weapon Bonus."
+     ],
+     [
+      "Extra ball",
+      "Une fois qualifié, allume-la avec la cible du couloir gauche. Prends-la ensuite sur la rampe du tank."
+     ],
+     [
+      "Bonus X",
+      "Allume-le avec la cible du couloir gauche, puis touche-le pour multiplier ton bonus."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

@@ -1,0 +1,51 @@
+{
+ "guide": {
+  "id": "breakshot",
+  "vps": [
+   "BQbsQc3p"
+  ],
+  "title": "Breakshot",
+  "sub": "Capcom · 1996",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Play pool on the pinball table: *collect balls* and start the *BREAKSHOT FRENZY* and *BALL-O-RAMA* multiballs.",
+    "note": "Start by aiming for the center pockets."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Shoot into the center pockets to start *BREAKSHOT FRENZY*, with 3 balls.",
+     "During this multiball, aim for the center pocket: it awards the flashing Nine-Ball value and the *JACKPOT*.",
+     "Shoot into the side pocket to start *BALL-O-RAMA*, with 2 balls.",
+     "During BALL-O-RAMA, return to the side pocket to hit the *BALL-O-RAMA BONUS*."
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Pool balls",
+      "Aim for the center pockets, SUPER CUE and BANK SHOT to get some."
+     ],
+     [
+      "Extra ball",
+      "Hit the captive ball to progress toward the EXTRA BALL and collect it."
+     ],
+     [
+      "Outlane kicker",
+      "Knock down all the drop targets to get the outlane kicker."
+     ],
+     [
+      "Bonus",
+      "Pass through the upper lanes to raise the bonus multiplier."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

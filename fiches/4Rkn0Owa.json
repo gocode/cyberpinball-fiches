@@ -1,0 +1,87 @@
+{
+ "guide": {
+  "id": "jp-s-ghostbusters-slimer",
+  "vps": [
+   "4Rkn0Owa"
+  ],
+  "title": "JP's Ghostbusters Slimer",
+  "sub": "Original · 2017",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Capture des fantômes et enchaîne les SCENES. *Termine les neuf SCENES* pour lancer le mode final WE’RE READY TO BELIEVE YOU!",
+    "note": "Pour commencer : vise la cible fixe G-H-O-S-T et fais sortir SLIMER, puis cogne-le."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "STORAGE FACILITY MULTIBALL : quand la rampe gauche est allumée, réussis-la 3 fois.",
+     "SUPER JACKPOT : plusieurs actions l’allument. Fais vite, il ne reste pas allumé indéfiniment."
+    ]
+   },
+   {
+    "title": "Mode final",
+    "steps": [
+     "Frappe SLIMER pour lancer les SCENES. Choisis la tienne en tirant sur l’un des voyants qui clignotent.",
+     "WE’RE READY TO BELIEVE YOU! : termine les neuf SCENES.",
+     "WE CAME WE SAW WE KICKED ITS… : capture des fantômes.",
+     "ARE YOU A GOD? : le défi ultime. Il te faudra briller partout."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Capture de fantômes",
+      "Réussis les tirs marqués du logo au fantôme. Des récompenses tombent à certains paliers de captures."
+     ],
+     [
+      "Book Stacking 1",
+      "La première SYMMETRICAL BOOK STACKING lance les Scoleri Brothers : vise les cibles tombantes pour allumer le SUPER JACKPOT."
+     ],
+     [
+      "Book Stacking 2",
+      "La deuxième lance le hurry-up TERROR DOG, en x2."
+     ],
+     [
+      "Book Stacking 3",
+      "La troisième lance le hurry-up GOZER THE GOZERIAN."
+     ],
+     [
+      "Slime",
+      "SLIMER t’asperge. Nettoie la bave pour allumer le SUPER JACKPOT."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Skill shot",
+      "CHOOSE OR PERISH : choisis ton skill shot avec les boutons des flippers."
+     ],
+     [
+      "Billes captives",
+      "Fais bouger les 3 billes captives dans le temps imparti : tu gagnes tout ce qui est allumé."
+     ],
+     [
+      "Banc de 3 cibles",
+      "Complète le banc de gauche pour allumer les multiplicateurs de plateau."
+     ],
+     [
+      "Extra ball",
+      "Termine des SCENES pour l’allumer."
+     ],
+     [
+      "Special",
+      "Les bumpers donnent des prix au hasard, dont le SPECIAL."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

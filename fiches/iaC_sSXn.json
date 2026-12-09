@@ -1,0 +1,64 @@
+{
+ "guide": {
+  "id": "count-down",
+  "vps": [
+   "iaC_sSXn"
+  ],
+  "title": "Count-Down",
+  "sub": "Gottlieb · 1979",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {},
+    "intro": "Abats les *groupes de cibles tombantes*. Tu fais monter leur valeur et tu allumes l’extra ball puis le special.",
+    "note": "Commence par vider un groupe entier."
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Cibles tombantes",
+      "Vide un groupe : il se relève et vaut plus. À 3 billes, tu marques aussi 5000 points."
+     ],
+     [
+      "Multiplicateur de bonus",
+      "Termine les groupes dans l’ordre voulu pour augmenter le multiplicateur."
+     ],
+     [
+      "Bonus Count-Down",
+      "Monte le bonus à 20 000 : le trou Count-Down s’allume."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Extra Ball à 3 billes",
+      "Termine un groupe, puis passe dans le couloir Extra Ball allumé."
+     ],
+     [
+      "Special à 3 billes",
+      "Termine deux groupes, puis passe dans le couloir Special allumé."
+     ],
+     [
+      "Partie à 5 billes",
+      "Il faut deux groupes pour allumer Extra Ball, trois pour allumer Special."
+     ],
+     [
+      "Limite",
+      "Tu gagnes au plus une extra ball par bille en jeu."
+     ],
+     [
+      "Loterie",
+      "En fin de partie, si les deux derniers chiffres de ton score sortent au fronton, tu gagnes une partie gratuite."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

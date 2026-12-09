@@ -1,0 +1,59 @@
+{
+ "guide": {
+  "id": "astro",
+  "vps": [
+   "DDF2xYoa"
+  ],
+  "title": "Astro",
+  "sub": "Gottlieb · 1971",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Marque des points et complète *STAR TREK*, avec les étoiles violettes et vertes, pour décrocher le *WOW*.",
+    "note": "Commence par les lettres S-T-A-R et T-R-E-K."
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "S-T-A-R",
+      "Complète les quatre lettres pour allumer le bumper jaune."
+     ],
+     [
+      "T-R-E-K",
+      "Réunis ces quatre lettres pour allumer le bumper vert."
+     ],
+     [
+      "WOW",
+      "Termine STAR TREK et les étoiles violettes et vertes. Tu obtiens le WOW et deux cibles WOW s’allument."
+     ],
+     [
+      "Valeur du WOW",
+      "Sur les réglages à bille supplémentaire, le WOW vaut 1 bille de plus. La partie continue ensuite."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Après la séquence",
+      "Quand la bille sort une fois la séquence finie, celle-ci repart à zéro."
+     ],
+     [
+      "Ce que tu gardes",
+      "À cette remise à zéro, les bumpers restent allumés. Les lettres S, R, T et K te sont offertes."
+     ],
+     [
+      "Tilt",
+      "Ne secoue pas trop fort. Selon le réglage, le tilt coûte la bille en jeu et une autre en plus."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

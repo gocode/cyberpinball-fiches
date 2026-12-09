@@ -1,0 +1,55 @@
+{
+ "guide": {
+  "id": "forrest-gump",
+  "vps": [
+   "rXSzY55H4K"
+  ],
+  "title": "Forrest Gump",
+  "sub": "Original · 2023",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {},
+    "intro": "Marque des points et *remplis les objectifs* : quotas de crevettes, défi du lieutenant, boîte de chocolats et Ping Pong Multiball.",
+    "note": "Au lancement, dose ta force pour réussir le skill shot."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Allume les cibles « Ping Pong », puis tire dedans.",
+     "Pousse ton score de raquette au maximum pour lancer le Ping Pong Multiball."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Bubba Gump Shrimp Co.",
+      "Vise la rampe gauche et les cibles pour remplir les quotas de crevettes. Remplis-les tous pour activer le Running Multiplier."
+     ],
+     [
+      "Lieutenant Dan’s Challenge",
+      "Survis à la tempête : termine les couloirs et les cibles du centre pour marquer gros."
+     ],
+     [
+      "Box of Chocolates Mystery",
+      "Allume toutes les cibles chocolat du tir de la boîte pour obtenir un Mystery Award surprise."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Skill shot",
+      "Lance la bille à la bonne vitesse et touche la cible mise en évidence : tu gagnes des points et un objet Mystery."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

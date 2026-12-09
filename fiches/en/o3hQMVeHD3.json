@@ -1,0 +1,67 @@
+{
+ "guide": {
+  "id": "game-of-dog",
+  "vps": [
+   "o3hQMVeHD3"
+  ],
+  "title": "Game Of Dog",
+  "sub": "Original · 2026",
+  "source": "Written for Cyber Pinball from the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Fill the *Bonomètre* by completing its 8 steps. Each completed bonomètre greatly boosts your end-of-ball bonus.",
+    "note": "Start with the skill shot: it gives 1 000 000 and lights the free sheep."
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Quick Score",
+      "The paws activate it, along with the end-of-ball bonus. When the bone flashes, go for these points."
+     ],
+     [
+      "Veterinarian",
+      "Its reward starts the quick score during a multiball."
+     ],
+     [
+      "Cats and Sheep",
+      "Hit the bouncing cat six times. Do the same with the moving sheep."
+     ],
+     [
+      "Puppies",
+      "Reach the 3rd puppy."
+     ],
+     [
+      "Holes",
+      "Dig to the 4th hole, linked to the 8X bonus."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Cats, Sheep, Puppies",
+      "At end of ball, each catch is worth 100 000, multiplied by your bonus multiplier."
+     ],
+     [
+      "Bonomètre",
+      "Each completed bonomètre is worth 5 000 000 to the bonus, before multiplier."
+     ],
+     [
+      "Kangaroos and Sans-gêne",
+      "Each one counts for 10 000 in the bonus, before multiplier."
+     ],
+     [
+      "Extra Ball",
+      "Complete ROI or the Bonomètre to aim for it."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

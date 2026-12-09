@@ -1,0 +1,67 @@
+{
+ "guide": {
+  "id": "blackout",
+  "vps": [
+   "PHa9hm6u"
+  ],
+  "title": "Blackout",
+  "sub": "Williams · 1980",
+  "source": "Written for Cyber Pinball from the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The goal",
+    "all": true,
+    "intro": "Clear the target banks to raise their values and earn *BLACKOUT*. It doubles the lit values on the eject hole.",
+    "note": "Start with the five left targets and the two banks of three drop targets."
+   },
+   {
+    "title": "BLACKOUT and targets",
+    "tips": [
+     [
+      "BLACKOUT",
+      "Clear each target bank once, or the top drop-target bank three times on the same ball."
+     ],
+     [
+      "Five left targets",
+      "1st time: hole kicker to 5000 and left spinner goes up. 2nd: inner lanes lit. 3rd: Special at the outlanes."
+     ],
+     [
+      "Top drop targets",
+      "1st time: eject hole to 5000. 2nd time: both right spinners light up."
+     ],
+     [
+      "Center drop targets",
+      "Clear them: the eject hole rises to 5000. The spinners spin the light."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Multipliers",
+      "Complete the 1-2-3 lanes. The right flipper button moves their lights."
+     ],
+     [
+      "Left lane value",
+      "Clear the five left targets. Also make the full loop through the left and top spinners."
+     ],
+     [
+      "Extra ball",
+      "Raise the left spinner lane value to 20,000 to light it."
+     ],
+     [
+      "Jet bumpers",
+      "Hit the top fixed target to light them and make their lights spin."
+     ],
+     [
+      "Tilt",
+      "You lose the current ball, but you stay in the game."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

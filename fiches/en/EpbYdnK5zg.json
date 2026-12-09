@@ -1,0 +1,68 @@
+{
+ "guide": {
+  "id": "big-hit",
+  "vps": [
+   "EpbYdnK5zg"
+  ],
+  "title": "Big Hit",
+  "sub": "Gottlieb · 1977",
+  "source": "Written for Cyber Pinball from the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "shots": {},
+    "intro": "Knock down the drop targets to *light the Special*. Aim for a full bank, left or right.",
+    "note": "Start by choosing a side and finish its bank of targets."
+   },
+   {
+    "title": "The Special",
+    "tips": [
+     [
+      "Drop targets",
+      "Each target knocked down scores 500 points."
+     ],
+     [
+      "Lighting",
+      "Finish the left or right bank: the matching rollover lights for the Special."
+     ],
+     [
+      "Collecting",
+      "Pass over the lit Special. The targets then reset."
+     ],
+     [
+      "New ball",
+      "The targets also reset after each ball. Finish your bank without losing the ball."
+     ],
+     [
+      "5-ball game",
+      "The card says the Special lights alternately. Check the lamp before you aim."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Bumpers",
+      "They are worth 100 or 1,000 points, depending on the table setting."
+     ],
+     [
+      "Rollover buttons",
+      "They too are worth 100 or 1,000 points, depending on the setting."
+     ],
+     [
+      "Final draw",
+      "After the game, a number appears on the backbox. If it matches the last two digits of your score, you win 1 free game."
+     ],
+     [
+      "Tilt",
+      "Nudge with care. Some cards specify that tilt only penalizes the ball in play."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

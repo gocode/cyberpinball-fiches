@@ -1,0 +1,52 @@
+{
+ "guide": {
+  "id": "elektra",
+  "vps": [
+   "tT-FJX5A"
+  ],
+  "title": "Elektra",
+  "sub": "Bally · 1981",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "shots": {},
+    "intro": "Play on three levels: top, center and bottom. *Win ELEKTRA UNITS* at the top and center, then push your score up on the bottom mini-playfield.",
+    "note": "Start with the target banks on the top and center playfields."
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Lower Playfield",
+      "Collect at least 6 ELEKTRA UNITS. The bottom mini-playfield then opens after you lose the ball."
+     ],
+     [
+      "Elektra Bonus",
+      "While the bottom playfield is active, build up this bonus and score big."
+     ],
+     [
+      "Center Playfield",
+      "Press the left flipper button to move the flashing blue light. Aim for it to win more ELEKTRA UNITS."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Top Arrows",
+      "Complete the targets on one side twice to light its three arrows. Each target on that side then gives a 5 000 bonus."
+     ],
+     [
+      "Doubling the Bonus",
+      "Hit 1-2-3 or 4-5-6 in order, or hit all six targets. Then hit the flashing center target for 10 000."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

@@ -1,0 +1,60 @@
+{
+ "guide": {
+  "id": "mf-doom",
+  "vps": [
+   "6A2KHPqZc9"
+  ],
+  "title": "MF Doom",
+  "sub": "Original · 2024",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Marque un maximum de points et lance les *trois multiballs* : GAS DRAWLS, MOST BLUNTED et GAZZILLION EAR.",
+    "note": "Commence par les cibles masques sur les côtés : elles allument les METAL FACE SHOTS."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "GAS DRAWLS : libère la bille piégée.",
+     "Touche la cible située au-dessus de la bille piégée pour ajouter une bille.",
+     "MOST BLUNTED : frappe le masque DOOM 3 fois.",
+     "GAZZILLION EAR : allume 4 éléments."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "METAL FACE SHOTS",
+      "Touche les cibles masques latérales pour les allumer. Réussis ensuite ces tirs pour faire progresser les points."
+     ],
+     [
+      "Double score",
+      "Allume les 3 masques des couloirs du haut : les points comptent double pendant un temps limité."
+     ],
+     [
+      "Pop bumpers",
+      "Fais-les travailler : ils font monter des valeurs qui rapportent davantage."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Bonus",
+      "Allume les 7 masques de couloir pour augmenter le multiplicateur de bonus."
+     ],
+     [
+      "Extra ball",
+      "Termine 3 éléments hip-hop, au choix, pour allumer l'extra ball."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

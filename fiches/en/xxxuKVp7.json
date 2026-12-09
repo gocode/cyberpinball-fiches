@@ -1,0 +1,72 @@
+{
+ "guide": {
+  "id": "baywatch",
+  "vps": [
+   "xxxuKVp7"
+  ],
+  "title": "Baywatch",
+  "sub": "Sega · 1995",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Start *Multiball* and launch *Features*. Complete the lamp sequences, chase the sharks and aim for the vehicles.",
+    "note": "Start with the 3 drop targets: they open the way to Multiball."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Knock down the 3 drop targets to light the lock.",
+     "Trap your ball in the left ramp lock.",
+     "Make the 3 locks to start *Multiball*.",
+     "Score five Jackpots to light the *Super Jackpots*."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Features",
+      "Complete the vertical and horizontal lamp sequences to start them."
+     ],
+     [
+      "Shark",
+      "Using the upper-right flipper, aim for the Shark Super Scoop. Collect the sharks to start Features."
+     ],
+     [
+      "Shark Flips",
+      "Spell SHARK to light it. The shot toward the sharks then fires automatically."
+     ],
+     [
+      "Search & Rescue",
+      "Outside multiball, hit the 5 vehicle targets. Then go get the lit Feature at the spinner."
+     ],
+     [
+      "Vehicles",
+      "ATV and Rescue Truck: left ramp. Helicopter: center ramp. Wave Runner and Scarab: right ramp."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Skill Shot",
+      "Use the flippers to choose one of the 3 skill shots shown on screen."
+     ],
+     [
+      "Skill Shot Bonus",
+      "Make 3 in a row, or one of each, for an extra bonus."
+     ],
+     [
+      "Laser Kick",
+      "Hit the 2 fixed targets of the double bank to relight it."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

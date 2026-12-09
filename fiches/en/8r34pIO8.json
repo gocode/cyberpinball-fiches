@@ -1,0 +1,63 @@
+{
+ "guide": {
+  "id": "close-encounters-of-the-third-kind",
+  "vps": [
+   "8r34pIO8"
+  ],
+  "title": "Close Encounters of the Third Kind",
+  "sub": "Gottlieb · 1978",
+  "source": "Written for Cyber Pinball from the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Score points and raise your *bonus multiplier*. Aim for the *Extra Ball* and the *Special*. You have 5 balls.",
+    "note": "Start with the A-B-C lanes: they raise values and light the Extra Ball."
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "A-B-C",
+      "Pass through these lanes to raise the value shown on the Roto target and on the yellow drop targets. Complete all three to light the Extra Ball."
+     ],
+     [
+      "Star Roto Target",
+      "Hit the rotating target: you score the value it shows and your bonus multiplier goes up. The star is worth 500 points."
+     ],
+     [
+      "Drop targets",
+      "Black ones are worth 500 points. Yellow ones are worth 500 points, or 5000 when lit."
+     ],
+     [
+      "Special",
+      "Knock down the drop targets to earn 5000 points, raise the multiplier and light the Special. The targets then stand back up."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Special Reward",
+      "Making the Special gives you an Extra Ball."
+     ],
+     [
+      "Limit",
+      "You can win at most one extra ball per ball played."
+     ],
+     [
+      "End of Ball",
+      "Your bonus is counted, then the features reset to zero. Finish your sequences on the same ball."
+     ],
+     [
+      "Tilt",
+      "A tilt does not eliminate you from the game."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

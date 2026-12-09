@@ -1,0 +1,79 @@
+{
+ "guide": {
+  "id": "friday-the-13th-part-ii",
+  "vps": [
+   "YL50h-Xm"
+  ],
+  "title": "Friday the 13th Part II",
+  "sub": "Original · 2019",
+  "source": "Written for Cyber Pinball from the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Advance the letters *C-R-Y-S-T-A-L*, collect their bonus and start *Multi-Ball* to score double.",
+    "note": "Start with the two sets of 3 targets at the top: hit the targets that match."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Find the eject hole whose arrow is lit.",
+     "Put the ball in it: it locks and Multi-Ball starts.",
+     "Make the most of it: points are worth *2X*."
+    ]
+   },
+   {
+    "title": "CRYSTAL and Stop & Score",
+    "tips": [
+     [
+      "CRYSTAL Bonus",
+      "Hit the Captive Ball to collect it. It is worth 5,000 per lit item in CRYSTAL."
+     ],
+     [
+      "CRYSTAL complete",
+      "It alternately lights Hidden House and Camp Crystal Lake, with a possible Extra Ball."
+     ],
+     [
+      "Stop & Score",
+      "Go to Hidden House: a countdown starts from 3X or 5X the CRYSTAL Bonus."
+     ],
+     [
+      "Collect",
+      "Quickly put the ball in one of the eject holes to take the displayed value."
+     ],
+     [
+      "Captive Ball",
+      "When the CRYSTAL items flash, it gives 3X or 5X the lit value."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Jason Kills",
+      "The 3-target sets at the bottom light Jason's lamps."
+     ],
+     [
+      "Red buttons",
+      "Press the red buttons on the sides of the cabinet to activate Jason Kills."
+     ],
+     [
+      "Bottom bonus",
+      "Complete both bottom sets: Hidden House lights up to collect a bonus."
+     ],
+     [
+      "Special",
+      "It gives an Extra Ball or a Bonus Ball."
+     ],
+     [
+      "Credits",
+      "Beat the best score: 3 credits. Win the end-of-game lottery: 1 credit."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

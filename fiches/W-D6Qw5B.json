@@ -1,0 +1,65 @@
+{
+ "guide": {
+  "id": "five-nights-at-freddy-s",
+  "vps": [
+   "W-D6Qw5B"
+  ],
+  "title": "Five Nights at Freddy's",
+  "sub": "Original · 2021",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {},
+    "intro": "Tu commences de jour, à 6:00. L’heure avance jusqu’à 00:00, puis la nuit tombe. *Ton défi : survivre à la nuit.*",
+    "note": "De jour, vise les kickers KITCHEN et STAGE."
+   },
+   {
+    "title": "Mode final : la nuit",
+    "steps": [
+     "À 00:00, une intro lance la nuit.",
+     "Touche les cibles et complète N-I-G-H-T pour t’échapper.",
+     "Fais vite : après un délai aléatoire, Freddy et ses amis te sautent dessus et tu perds la bille.",
+     "Garde la bille en jeu. Si tu la perds de nuit, tu repars au début de la journée."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "KITCHEN",
+      "De jour, passe par son kicker. Réunis par 3 : parts de pizza, milkshakes, cadeaux, boîtes à pizza et canettes."
+     ],
+     [
+      "STAGE",
+      "De jour, passe par son kicker. Réunis par 3 : guitares, moniteurs, lampes torches, dictaphones et micros."
+     ],
+     [
+      "Chrono du jour",
+      "KITCHEN et STAGE n’ont pas de limite de temps. L’heure s’arrête, puis repart une fois les objets réunis."
+     ],
+     [
+      "F-U-N-N-Y",
+      "Touche les cibles F-U-N-N-Y."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Prends ton temps",
+      "Pendant KITCHEN ou STAGE, la nuit n’approche pas. Joue tes tirs posément."
+     ],
+     [
+      "Bonus de fin de bille",
+      "Les cibles et les bumpers touchés te rapportent un bonus en plus quand la bille se termine."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

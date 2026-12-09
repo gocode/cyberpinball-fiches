@@ -1,0 +1,63 @@
+{
+ "guide": {
+  "id": "beach-bums",
+  "vps": [
+   "MTJ8mTE0"
+  ],
+  "title": "Beach Bums",
+  "sub": "Original · 2018",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "You have 5 balls. Raise the *bonus multiplier*, start the *multiball* and complete *PINBALL* to light the Special.",
+    "note": "Start with the three top lanes: they raise the multiplier."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Watch the red ramp: it can release the multiball.",
+     "In multiball, hit everything you can. Each hit adds 800 points × the bonus multiplier to the normal score.",
+     "Raise your multiplier before multiball to earn more with every hit."
+    ]
+   },
+   {
+    "title": "Special and Extra Ball",
+    "tips": [
+     [
+      "PINBALL",
+      "Complete the top-lane sequence, or take the red ramp when it doesn't release the multiball. Each success advances PINBALL."
+     ],
+     [
+      "Special",
+      "Complete PINBALL to light it. Then pass under the lit gate to collect it."
+     ],
+     [
+      "Extra Ball",
+      "Knock down both rows of flashing drop targets to progress toward the Extra Ball. Once lit, complete the flashing row to win it."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Multiplier",
+      "Complete the target sequence 1 to 7, or the three top lanes, to raise it."
+     ],
+     [
+      "Heat Bumper",
+      "Its value rises by 100 with each consecutive hit. It resets to its starting value when the ball comes to a stop."
+     ],
+     [
+      "See the Bonus",
+      "It is shown during multiball. When the ball reaches the plunger, press the right flipper button to see it."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

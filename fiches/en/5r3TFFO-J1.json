@@ -1,0 +1,62 @@
+{
+ "guide": {
+  "id": "mandrake",
+  "vps": [
+   "5r3TFFO-J1"
+  ],
+  "title": "Mandrake",
+  "sub": "Original · 1976",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Complete *MANDRAKE* to start multiball. Build up your score with the *A-B-C* sequence and the drop targets.",
+    "note": "Start by aiming for the letters of MANDRAKE and the A-B-C sequence. The game is played with 3 or 5 balls, for 1 to 4 players."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Complete the word MANDRAKE to earn multiball.",
+     "For the extra ball, aim for A-B-C and the lit special linked to multiball."
+    ]
+   },
+   {
+    "title": "Bonus and Targets",
+    "tips": [
+     [
+      "A-B-C",
+      "Complete the sequence to double the bonus. The card also mentions a triple bonus linked to the last ball."
+     ],
+     [
+      "Drop targets",
+      "Knock down the target banks to light the special, which lets you collect the bonus."
+     ],
+     [
+      "Center targets",
+      "The card links resetting them to 5000 points."
+     ],
+     [
+      "Center bumper",
+      "It is worth 10 points, and 1000 points when lit."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "End of ball",
+      "Your bonus is counted after the ball. The targets then reset."
+     ],
+     [
+      "Tilt",
+      "A tilt does not eliminate you from the game."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

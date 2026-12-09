@@ -1,0 +1,63 @@
+{
+ "guide": {
+  "id": "bushido",
+  "vps": [
+   "K9B7Om9M"
+  ],
+  "title": "Bushido",
+  "sub": "Inder · 1993",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Raise your score with the ramps, lanes and targets. Aim for *multiball* and *jackpots*.",
+    "note": "To start, work both ramps and keep an eye on the letter lanes."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Get three balls into the upper disc to start *multiball*.",
+     "Light the *JACKPOT* using lanes H and D.",
+     "Complete each ramp three times to light the *SUPER JACKPOT*."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "MILLION TIME",
+      "Complete each of the ramps twice."
+     ],
+     [
+      "MYSTERY",
+      "Knock down the target banks twice."
+     ],
+     [
+      "MULTIBONUS",
+      "Complete lanes B, U and S."
+     ],
+     [
+      "MEGABUMPER",
+      "Light lanes I and O."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "EXTRA BALL",
+      "Watch the targets at the back of the bank, the exit lanes and the upper center target."
+     ],
+     [
+      "SPECIAL",
+      "It is scored on the upper center target."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

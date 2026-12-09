@@ -1,0 +1,55 @@
+{
+ "guide": {
+  "id": "straight-flush",
+  "vps": [
+   "6PgcNDSv"
+  ],
+  "title": "Straight Flush",
+  "sub": "Williams · 1970",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Réunis les cartes *ACE, KING, QUEEN, JACK et TEN* pour gagner une extra ball. Les *jokers* en offrent une autre.",
+    "note": "Vise d’abord ACE et TEN : chacun allume aussi un passage du bas à 5 000 points."
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Quinte",
+      "Valide ACE, KING, QUEEN, JACK et TEN : tu gagnes 1 extra ball."
+     ],
+     [
+      "3 JOKERS",
+      "Obtiens trois jokers pour gagner 1 extra ball."
+     ],
+     [
+      "SPECIAL",
+      "Quand le couloir roll-up de gauche est allumé pour SPECIAL, passes-y la bille : 1 extra ball."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "ACE",
+      "Valide l’ACE pour allumer le rollover en bas à gauche. Il vaut alors 5 000 points."
+     ],
+     [
+      "TEN",
+      "Valide le TEN pour allumer le rollover en bas à droite. Il vaut alors 5 000 points."
+     ],
+     [
+      "TILT",
+      "Secoue avec retenue : un tilt te coûte la bille en jeu et tes jokers."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

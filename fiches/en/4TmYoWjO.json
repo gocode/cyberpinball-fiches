@@ -1,0 +1,68 @@
+{
+ "guide": {
+  "id": "playboy",
+  "vps": [
+   "4TmYoWjO"
+  ],
+  "title": "Playboy",
+  "sub": "Bally · 1978",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "shots": {},
+    "intro": "Score as many points as you can. Aim for three objectives: *the 5 keys*, *all the drop targets* and *the 5 Playmates*.",
+    "note": "Each objective completed several times raises the rewards."
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "5 keys",
+      "Complete them to light 2X, then 3X, then 5X. From the 4th time on, each series gives a Special."
+     ],
+     [
+      "Drop targets",
+      "Knock them all down: the target Special lights up, and the outer lanes are worth 25,000."
+     ],
+     [
+      "Targets, next",
+      "While the Special is lit, each new completed series earns a free game."
+     ],
+     [
+      "5 Playmates",
+      "Complete them once: the pass button lights up for the Extra Ball."
+     ],
+     [
+      "5 Playmates, 2nd time",
+      "Complete them again: the pass button lights up for the Special."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Super Bonus",
+      "Raise your bonus to 20,000 or more to light the Super Bonus."
+     ],
+     [
+      "Bonus Start",
+      "While the Super Bonus is lit, your bonus starts at 20,000."
+     ],
+     [
+      "Extra Ball",
+      "You can win at most one per ball played."
+     ],
+     [
+      "Tilt",
+      "Nudge with care: a tilt costs you the current ball."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

@@ -1,0 +1,67 @@
+{
+ "guide": {
+  "id": "police-force",
+  "vps": [
+   "pIYCtQ5t"
+  ],
+  "title": "Police Force",
+  "sub": "Williams · 1989",
+  "source": "Written for Cyber Pinball based on an instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Play the cops: *arrest 4 criminals* to light the Jackpot on the right ramp. Also aim for Multiball and the Top Cop Bonus.",
+    "note": "To start, nail your skill shot, then try to lock balls in the police car."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Shoot a ball into the police car to lock it.",
+     "Lock *2* of them to start Multiball.",
+     "For the Jackpot, arrest 4 criminals, then shoot the right ramp."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Top Cop",
+      "Complete P-O-L-I-C-E. Then aim for the top-left target: it's worth *3 000 000*."
+     ],
+     [
+      "Unlimited Million Ramp",
+      "Chain ramp shots to raise its value. Once it passes 150 000, the ramp scores the million."
+     ],
+     [
+      "Hot Sheet",
+      "Go through the right return lane, then shoot the left eject. The value shows on the backbox."
+     ],
+     [
+      "Handcuff Bonus",
+      "Shoot the right eject: you score and the value goes up."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Firing Range",
+      "At the skill shot, you score the lit value."
+     ],
+     [
+      "G-U-N Lanes",
+      "Go through all 3 lanes to raise the \"X\" value."
+     ],
+     [
+      "Take Highest Score",
+      "On your last ball, make 2 right ramps in a row. The game's highest score gets added to yours."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

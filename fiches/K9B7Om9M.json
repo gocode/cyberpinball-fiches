@@ -1,0 +1,63 @@
+{
+ "guide": {
+  "id": "bushido",
+  "vps": [
+   "K9B7Om9M"
+  ],
+  "title": "Bushido",
+  "sub": "Inder · 1993",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Fais grimper ton score avec les rampes, les couloirs et les cibles. Vise le *multiball* et les *jackpots*.",
+    "note": "Pour commencer, travaille les deux rampes et surveille les couloirs à lettres."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Place trois billes dans le disque supérieur pour obtenir le *multiball*.",
+     "Active le *JACKPOT* avec les couloirs H et D.",
+     "Réussis chaque rampe trois fois pour activer le *SUPER JACKPOT*."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "MILLION TIME",
+      "Réussis chacune des rampes deux fois."
+     ],
+     [
+      "MYSTERY",
+      "Fais tomber deux fois les bancs de cibles."
+     ],
+     [
+      "MULTIBONUS",
+      "Complète les couloirs B, U et S."
+     ],
+     [
+      "MEGABUMPER",
+      "Active les couloirs I et O."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "EXTRA BALL",
+      "Surveille les cibles à l’arrière du banc, les couloirs de sortie et la cible centrale du haut."
+     ],
+     [
+      "SPECIAL",
+      "Il se joue sur la cible centrale du haut."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

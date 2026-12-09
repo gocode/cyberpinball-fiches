@@ -1,0 +1,67 @@
+{
+ "guide": {
+  "id": "elvira-and-the-party-monsters",
+  "vps": [
+   "3LNcE1yH"
+  ],
+  "title": "Elvira and the Party Monsters",
+  "sub": "Bally · 1989",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Fais la fête avec les monstres : *bloque 3 billes dans le Skull* pour le multiball et *épelle ELVIRA* pour viser 3 millions.",
+    "note": "Commence par les couloirs BAT ou les cibles JAM : ils activent les blocages."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Termine les couloirs BAT ou les cibles tombantes JAM pour activer les blocages.",
+     "Envoie 3 billes dans le Skull. Les yeux t’indiquent combien sont bloquées.",
+     "En multiball, vise les rampes Monster Slide et Party Punch pour le JACKPOT."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "ELVIRA",
+      "Finis les cibles Dead Head, BAT ou JAM, puis monte le Monster Slide pour gagner une lettre. Le mot complet allume le Skull : 3 millions, en temps limité."
+     ],
+     [
+      "Monster Slide",
+      "Sa valeur grimpe jusqu’à 1 million. Ensuite, chaque passage donne 250 000 points et une lettre ELVIRA."
+     ],
+     [
+      "Dead Heads",
+      "Touche les cibles Dead Head : elles allument les têtes au fronton et servent au tir à un million sur l’Eject Hole."
+     ],
+     [
+      "Barbeque",
+      "Relève les deux cibles Flip-Up pour l’allumer sur l’Eject Hole."
+     ],
+     [
+      "Boogie Bonus",
+      "Fais-le monter avec les cibles JAM et les bumpers Jumper. Les cibles JAM permettent aussi de l’encaisser à l’Eject Hole."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Party Punch",
+      "Chaque tir dans cette rampe encaisse la valeur Potion du moment, puis la fait progresser."
+     ],
+     [
+      "Extra ball",
+      "Marque les 250 000 points sur la rampe Party Punch pour la décrocher."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

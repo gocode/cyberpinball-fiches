@@ -1,0 +1,71 @@
+{
+ "guide": {
+  "id": "the-flash",
+  "vps": [
+   "G6X-iHGD"
+  ],
+  "title": "The Flash",
+  "sub": "Original · 2018",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Clear both drop target banks. The 5-target bank leads to *extra ball and specials*. The 3-target bank leads to *Super Flash* at 50,000 points.",
+    "note": "Your plunger shot sends the ball toward the upper lanes, which raise the bonus multiplier."
+   },
+   {
+    "title": "Targets and Progress",
+    "tips": [
+     [
+      "5-Target Bank (left)",
+      "Hit the lit target in order: 5,000 points instead of 1,000, and your bonus advances."
+     ],
+     [
+      "Eject Hole (right)",
+      "Each completed 5-target bank raises its value: 5,000, then 10,000, then extra ball."
+     ],
+     [
+      "At 10,000",
+      "When the hole shows 10,000, aim for the spinner and the upper loop passes: they are worth more."
+     ],
+     [
+      "Specials",
+      "Extra ball lit at the hole? Complete the bank again: both specials light at the outer lanes. The 5 targets are worth 5,000 until the end of the ball."
+     ],
+     [
+      "3-Target Bank (center)",
+      "The lit target in order is worth 3,000 instead of 1,000. Each completed bank advances: Thunder, Lighting, Tempest, Super Flash."
+     ],
+     [
+      "Super Flash",
+      "All 3 targets are then worth 3,000. Complete the bank for 50,000 points, then the cycle starts over."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Bonus Multiplier",
+      "Make lanes 1-2-3 for 2x, then 1-2-3-4 for 3x. Lanes that are lit without completing the multiplier stay lit for the next ball."
+     ],
+     [
+      "Third Flipper",
+      "At mid-height on the right, use it for the 3-target bank. It can also aim for the 5-target bank or loop over the top."
+     ],
+     [
+      "Bumpers",
+      "Hit the round target at lower left to light them: they then score 1,000 points."
+     ],
+     [
+      "Return Lanes",
+      "Hit the round target at lower right: they light up for more points and bonus."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

@@ -1,0 +1,89 @@
+{
+ "guide": {
+  "id": "mass-effect",
+  "vps": [
+   "RdBgVaYCBg"
+  ],
+  "title": "Mass Effect",
+  "sub": "Original · 2026",
+  "source": "Written for Cyber Pinball from an instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Complete the table's big feats to light *Fate of the Galaxy*, then decide the fate of the galaxy. Start with the central 3-target bank: it starts the *Attack Waves*."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Normandy Fire Support: go through the center orbit to light the lock.",
+     "Lock 3 balls in this orbit. You earn Silaris Armor, Cyclonic Shield and Thanix Cannon, then the 3-ball multiball starts.",
+     "Aim for ramps and orbits for the Jackpots. Collect all 5 to light the moving Super Jackpot.",
+     "Cerberus Strike: complete the CERBERUS targets, then shoot the Citadel scoop.",
+     "Hit all 4 soldiers before time runs out to start a 2-ball multiball."
+    ]
+   },
+   {
+    "title": "Final Mode",
+    "steps": [
+     "Complete Normandy Fire Support, Mako Deployed and the Cerberus Strike multiball.",
+     "Also complete Suicide Mission, Crucible Online and a 5-way Jump Combo.",
+     "Fate of the Galaxy lights up: shoot the Citadel scoop to start it.",
+     "During the multiball, score the points shown to decide the fate of the galaxy."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Attack Waves",
+      "Complete the 3 center targets, then shoot the center to hit the Reaper. Beat all 6 waves to earn Crucible Online."
+     ],
+     [
+      "Suicide Mission",
+      "Complete a squad (Tech, Biotic, Hybrid or Combat) for a hurry-up: shoot the center. The 4 successful shots start a 4-ball multiball. Aim for ramps and orbits."
+     ],
+     [
+      "Jump Combos",
+      "While the red arrows are lit, chain ramps and orbits."
+     ],
+     [
+      "Deploy Mako",
+      "Reach the bumper hit count shown to score big."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Super Skill Shot",
+      "Hold the left flipper down at launch. Then aim for a flashing arrow: you take the N7 Paragon/Renegade interrupt."
+     ],
+     [
+      "Extra Ball",
+      "Light it through the Attack Waves or the bottom lanes. Collect it at the Citadel scoop."
+     ],
+     [
+      "Kickbacks",
+      "Earn Paragon and Renegade points at the left and right orbits and ramps to activate them."
+     ],
+     [
+      "Biotic Powers",
+      "Left MAGNA-SAVE: choose Stasis, Throw, Pull or Barrier. Right MAGNA-SAVE: trigger the power."
+     ],
+     [
+      "Reaper Cannon",
+      "During Reaper fights, its cannon can deflect your ball. Listen for the charging sound."
+     ],
+     [
+      "Options",
+      "Turn off the table's special bonuses in the F12 menu. Mode-related ones also turn off with both MAGNA-SAVE buttons pressed together."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

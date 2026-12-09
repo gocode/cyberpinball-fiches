@@ -1,0 +1,48 @@
+{
+ "guide": {
+  "id": "last-action-hero",
+  "vps": [
+   "OHcji-5r"
+  ],
+  "title": "Last Action Hero",
+  "sub": "Data East · 1993",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Start *M-BALL* to aim for the jackpots. Also collect all the *Features* to reach *World Premiere*. You play with 3 balls per game."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Hit the Captive Balls to light M-BALL, then shoot the Left Scoop to start it.",
+     "Hit the Crane to light the Jackpot. Collect it at the Ramp.",
+     "Return to the Crane for the Double Jackpot. It lights the Shields.",
+     "Complete the Shields during M-BALL, then hit the Crane.",
+     "Take the Super Jackpot at the Ramp, then the Double Super Jackpot at the Crane.",
+     "Locked balls raise the value of the jackpots."
+    ]
+   },
+   {
+    "title": "Final Mode",
+    "steps": [
+     "Shoot the Left Scoop to play the Dynamite Features.",
+     "Aim for the Ramp to relight the Scoop.",
+     "Complete all the Features to start World Premiere."
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Smart Missile",
+      "You only get one per game. It scores all the lit Features at once, so choose your moment wisely."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

@@ -1,0 +1,96 @@
+{
+ "guide": {
+  "id": "rollercoaster-tycoon",
+  "vps": [
+   "ta8-Js_-"
+  ],
+  "title": "RollerCoaster Tycoon",
+  "sub": "Stern · 2002",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Ouvre des attractions et *fais entrer un maximum de visiteurs* dans ton parc. Termine ensuite les modes Fun pour atteindre Park Tycoon.",
+    "note": "Commence par tirer vers l’attraction en construction : son voyant doit passer du rouge au jaune, puis au vert."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Tire une attraction jusqu’au vert pour l’ouvrir. La Rocket fait aussi avancer un chantier. Les trois cibles tombantes en lancent un nouveau.",
+     "Il faut 2 attractions ouvertes pour le premier multiball, 3 pour le deuxième, puis 4.",
+     "Bloque 2 billes dans Chicago Loop (rampe gauche) ou la Rocket.",
+     "Lance le multiball avec Flying Turns (rampe droite) ou la Rocket.",
+     "Vise les flèches clignotantes des attractions ouvertes pour les Jackpots.",
+     "Tous les Jackpots pris, tire la Rocket pour le Super Jackpot."
+    ]
+   },
+   {
+    "title": "Park Tycoon",
+    "steps": [
+     "Termine tous les modes Fun : le parc ferme. Passe en boucle derrière le Handyman pour démarrer. Finis avant tout multiball en préparation, sinon il sera remis à zéro.",
+     "Le temps est compté. Ouvre puis emprunte Scrambled Eggs, Chicago Loop, Flying Ghost et Flying Turns pour leurs Jackpots.",
+     "Prends les 4 avant le Super Jackpot à la Rocket : chacun le multiplie.",
+     "Le Super Jackpot referme les attractions. Recommence avant la fin du temps.",
+     "Plus ton parc comptait de visiteurs, plus les Jackpots valent cher."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Modes Fun",
+      "Touche le Handyman par l’arrière. Après un mode, tire Flying Ghost pour réactiver le départ."
+     ],
+     [
+      "Super Dunk / Dunk The Dummy",
+      "Plonge le troll : cibles tombantes, cibles rouge et bleue ou, en Super Dunk, la Rocket. 45 s pour Super Dunk, 30 s pour Dunk The Dummy."
+     ],
+     [
+      "Power Ride",
+      "Multiball à 2 billes. Enchaîne Chicago Loop, Flying Ghost et la Rocket pour des points et des visiteurs."
+     ],
+     [
+      "Toss Your Cookies",
+      "La valeur baisse sans cesse. Monte-la avec Chicago Loop et Flying Ghost (maximum 1 million), puis encaisse sur le Handyman. À zéro, c’est fini."
+     ],
+     [
+      "Dancing Digits / Spin & Bump",
+      "Dancing Digits : réussis 4 coups sur les cibles fixes ou la Rocket. Spin & Bump : fais tourner Scrambled Eggs pour des visiteurs et des prix."
+     ],
+     [
+      "Boo Time",
+      "Épelle GHOST avec la cible entre Flying Ghost et Flying Turns, puis frappe le fantôme descendu. Pendant 30 s, marque sur les tirs à contacteur."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Bonus",
+      "Complète les couloirs A-B-C pour monter le multiplicateur. La boucle du haut t’en donne un. À 6x, l’Extra Ball s’allume, puis le Special les fois suivantes."
+     ],
+     [
+      "Kiosques",
+      "Construis les 5 avec les cibles EAT (première fois) ou le tir croisé du petit flipper. Les terminer allume l’Extra Ball, puis le Special aux fois suivantes."
+     ],
+     [
+      "Tir croisé",
+      "Active-le avec Scrambled Eggs ou en sortant des bumpers."
+     ],
+     [
+      "Info Booth",
+      "Allumé, le trou donne une récompense au hasard : Extra Ball, multiball, Jackpot… Éteint, il donne des visiteurs. Rallume-le avec Scrambled Eggs."
+     ],
+     [
+      "Visiteurs",
+      "Atteindre le nombre de visiteurs demandé donne aussi une Extra Ball."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

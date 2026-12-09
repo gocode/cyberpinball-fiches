@@ -1,0 +1,84 @@
+{
+ "guide": {
+  "id": "bad-cats",
+  "vps": [
+   "9Z7eDRTt"
+  ],
+  "title": "Bad Cats",
+  "sub": "Williams · 1989",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Complète *B-A-D C-A-T-S* avec les rangées de cibles. La rampe centrale du bocal s’allume alors pour le *Jackpot*.",
+    "note": "Commence par les cibles Bird et Milk Bottle : elles donnent les lettres et allument les rampes."
+   },
+   {
+    "title": "Cibles et rampes",
+    "tips": [
+     [
+      "Lettres",
+      "Termine la rangée de 5 ou de 3 cibles : tu gagnes une lettre de B-A-D C-A-T-S."
+     ],
+     [
+      "Fishbowl Jackpot",
+      "Mot complet ? Monte la rampe centrale pour encaisser."
+     ],
+     [
+      "Rampe gauche",
+      "La rangée de 5 l’allume. Enchaîne les montées : 50K, 100K, puis Million sans limite."
+     ],
+     [
+      "Rampe centrale",
+      "La rangée de 3 l’allume : 25K, 50K, 100K, puis Extra Ball."
+     ],
+     [
+      "Fish Bone-Us",
+      "Touche la cible linéaire pour l’allumer, puis vise la poubelle (Garbage Can) pour l’empocher."
+     ],
+     [
+      "Fish Bone-Us 10X",
+      "La rangée de 5 cibles allume la version décuplée."
+     ]
+    ]
+   },
+   {
+    "title": "Bulldog et dernière bille",
+    "tips": [
+     [
+      "Seafood Table",
+      "Bulldog allumé ? Mets la bille dans sa gueule pour faire tourner la table."
+     ],
+     [
+      "Gains possibles",
+      "La table peut donner des points, un Special, une Extra Ball ou allumer le Jackpot."
+     ],
+     [
+      "20 Million",
+      "Sur la dernière bille, la rampe gauche peut valoir 20 millions."
+     ],
+     [
+      "Curiosity Spin",
+      "Dernière bille : un couloir extérieur allumé fait jouer la Seafood Table."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Skill shot",
+      "Au lancement, vise le couloir qui clignote : les bumpers s’allument et le Jackpot grimpe."
+     ],
+     [
+      "T-O-Y",
+      "Complète les trois couloirs T-O-Y pour monter le multiplicateur de bonus."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

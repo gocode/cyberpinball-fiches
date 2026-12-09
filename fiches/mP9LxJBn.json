@@ -1,0 +1,60 @@
+{
+ "guide": {
+  "id": "verne-s-world",
+  "vps": [
+   "mP9LxJBn"
+  ],
+  "title": "Verne's World",
+  "sub": "Spinball S.A.L. · 1996",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Capture des billes dans le *Balloon* et l’*Octopus* pour viser le *Jackpot* et le *Super Jackpot*.",
+    "note": "Commence par les cibles de lock : elles ouvrent la voie aux captures."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Éteins les cibles de lock.",
+     "Capture ensuite des billes dans le Balloon, l’Octopus ou le Volcano.",
+     "Vise le multiball à 3 billes de l’Octopus : il compte pour l’Extra Ball.",
+     "Vise le multiball à 3 billes du Balloon : il compte pour le Special."
+    ]
+   },
+   {
+    "title": "Jackpots",
+    "tips": [
+     [
+      "Jackpot",
+      "Une bille capturée dans le Balloon, au couloir E. Une bille capturée dans l’Octopus, sur sa plateforme."
+     ],
+     [
+      "Super Jackpot",
+      "Deux billes dans le Balloon, au couloir E. Deux billes dans l’Octopus, sur sa plateforme. Abats aussi les cibles du couloir supérieur."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Extra Ball",
+      "Complète VERNES WORLD au couloir supérieur une première fois. Les cibles tombantes à abattre et l’Octopus multiball à 3 billes y mènent aussi."
+     ],
+     [
+      "Special",
+      "Complète VERNES WORLD une seconde fois, ou obtiens le Balloon multiball à 3 billes."
+     ],
+     [
+      "Replay",
+      "Dépasser le score de replay à battre donne aussi le Special."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

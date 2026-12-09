@@ -1,0 +1,73 @@
+{
+ "guide": {
+  "id": "the-dukes-of-hazzard",
+  "vps": [
+   "yMmmJZFQSI"
+  ],
+  "title": "The Dukes of Hazzard",
+  "sub": "Original · 2022",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Passe le feu au rouge, grille-le par la rampe, puis *sème la police* pour lancer le multiball et viser le Hideout Jackpot.",
+    "note": "Commence par les cibles du feu tricolore."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Touche les cibles Stoplight pour faire passer le feu de la rampe du vert au rouge. Le trou éjecteur et la rampe t’aident en donnant une lampe.",
+     "Feu rouge : monte la rampe pour lancer Police Chase.",
+     "Pendant la poursuite, remonte la rampe : tu échappes à la police et le multiball démarre.",
+     "En multiball, tire encore la rampe pour gagner le Hideout Jackpot.",
+     "Moonshine Multiball : bloque 3 billes dans la soucoupe Boar’s Nest pour jouer à 3 billes."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Freeway",
+      "Passe par un couloir de retour aux flippers pour allumer la flèche, puis tire le Freeway avant la fin du temps. Tu marques et tu avances vers l’Extra Ball."
+     ],
+     [
+      "General Lee Jump",
+      "Tire la rampe centrale pour sauter la rivière et faire monter le Hazzard Bonus."
+     ],
+     [
+      "Outrun Rosco",
+      "Complète les cibles tombantes pour allumer Extra Ball et Special."
+     ],
+     [
+      "Cibles 1 à 6",
+      "Vise celles qui clignotent : la rampe vaut plus et le Kickback s’allume."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "1er Freeway",
+      "Sur chaque bille, il allume les couloirs des flippers."
+     ],
+     [
+      "2e Freeway",
+      "Il allume les spinners."
+     ],
+     [
+      "3e Freeway",
+      "Il allume Hold Bonus."
+     ],
+     [
+      "Couloirs",
+      "Les boutons de flipper déplacent les lampes des couloirs."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

@@ -1,0 +1,46 @@
+{
+ "guide": {
+  "id": "surf-champ",
+  "vps": [
+   "r7QXacMQ"
+  ],
+  "title": "Surf Champ",
+  "sub": "Gottlieb · 1976",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Marque un maximum de points en 3 billes. *Complète les 5 boutons de passage* pour allumer les bonus des passages latéraux.",
+    "note": "Commence par les boutons de passage : chacun donne 100 points et fait monter la valeur du trou."
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Double bonus",
+      "Après les 5 boutons, passe sur un passage latéral allumé pour doubler le bonus. Sur la dernière bille, il est doublé d’office."
+     ],
+     [
+      "Triple bonus",
+      "Quand le double est allumé, un passage latéral fait passer le bonus au triple."
+     ],
+     [
+      "Chaque bille",
+      "Le bonus est compté après chaque bille, puis les éléments repartent à zéro."
+     ],
+     [
+      "Pop bumpers",
+      "Chaque pop bumper rapporte 1 000 points."
+     ],
+     [
+      "Tilt et loterie",
+      "Un tilt ne t’élimine pas. En fin de partie, si tes deux derniers chiffres égalent le nombre affiché au fronton, tu gagnes 1 partie gratuite."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

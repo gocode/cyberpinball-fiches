@@ -1,0 +1,64 @@
+{
+ "guide": {
+  "id": "blackwater-100",
+  "vps": [
+   "w9KqTRJN"
+  ],
+  "title": "Blackwater 100",
+  "sub": "Bally · 1988",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Boucle des tours de course : *allume les 8 sections* pour finir un tour. Après chaque tour, tente le *Special Test*.",
+    "note": "Commence par la porte de départ, puis allume les sections."
+   },
+   {
+    "title": "Les tours",
+    "tips": [
+     [
+      "Sections",
+      "Allume les 8 pour boucler un tour."
+     ],
+     [
+      "Fast Line",
+      "Réussis-la pour valider une section qui clignote."
+     ],
+     [
+      "Boutons du bas",
+      "Sers-t’en pour changer les sections qui clignotent."
+     ]
+    ]
+   },
+   {
+    "title": "Special Test",
+    "steps": [
+     "Termine d’abord un tour.",
+     "Vise la cuvette du haut.",
+     "Quand la bille est éjectée, tire vers *Downhill*.",
+     "Empoche *1 million* de points et le *Special*."
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Départ",
+      "Un bouton du bas abaisse la porte de départ."
+     ],
+     [
+      "Feu vert",
+      "Réagis vite au vert : plus tu es rapide, plus tu marques."
+     ],
+     [
+      "Meilleur réflexe",
+      "La réaction la plus rapide vaut 250 000 points."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

@@ -1,0 +1,82 @@
+{
+ "guide": {
+  "id": "watchmen",
+  "vps": [
+   "RsM-zAio"
+  ],
+  "title": "Watchmen",
+  "sub": "Original · 2019",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Joue les modes des cinq personnages. *Termine chacun d’eux 3 fois* pour atteindre les Wizard Modes. En parallèle, vise l’Owlship Multiball."
+   },
+   {
+    "title": "Owlship Multiball",
+    "steps": [
+     "Vise les boucles éclairées en vert pour préparer le lock.",
+     "Monte ensuite dans les rampes pour bloquer les billes.",
+     "Pendant le multiball, suis les lumières vertes."
+    ]
+   },
+   {
+    "title": "Wizard Modes",
+    "steps": [
+     "Lance le mode de chaque personnage.",
+     "Suis sa couleur pour le terminer.",
+     "Réussis chacun des cinq modes 3 fois pour accéder aux Wizard Modes."
+    ]
+   },
+   {
+    "title": "Modes des personnages",
+    "tips": [
+     [
+      "Rorschach",
+      "Allume-le aux cibles tombantes de gauche. Va au trou central, puis vise les lumières orange."
+     ],
+     [
+      "Nite Owl",
+      "Allume-le par la rampe gauche, puis vise les lumières blanches."
+     ],
+     [
+      "Ozymandias",
+      "Allume-le au spinner, puis vise les lumières violettes."
+     ],
+     [
+      "Silk Spectre",
+      "Allume-le par la rampe droite, puis vise les lumières jaunes."
+     ],
+     [
+      "Dr Manhattan",
+      "Atteins le trou de droite, derrière les cibles tombantes. Vise ensuite les lumières bleues."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Sugar Cubes",
+      "Ramasse-les pour allumer l’extra ball, le Mystery et le « X » dans les couloirs de retour."
+     ],
+     [
+      "Le « X »",
+      "Passe dessus pour multiplier la valeur de ton prochain tir."
+     ],
+     [
+      "Mystery",
+      "Touche les flèches rouges du plateau supérieur. Va ensuite chercher le prix au trou central."
+     ],
+     [
+      "Double Scoring",
+      "Touche les cibles turquoise du plateau supérieur pour allumer le score doublé."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

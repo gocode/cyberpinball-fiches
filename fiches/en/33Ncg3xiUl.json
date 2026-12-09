@@ -1,0 +1,70 @@
+{
+ "guide": {
+  "id": "phil-collins",
+  "vps": [
+   "33Ncg3xiUl"
+  ],
+  "title": "Phil Collins",
+  "sub": "Original · 2023",
+  "source": "Written for Cyber Pinball from the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "shots": {},
+    "intro": "Launch multiballs by hitting the colour targets, and build your bonus with the stars. *Start with the green targets*: they open the Standard Multiball.",
+    "note": "Then complete the letters PHIL, COLLINS, CONCERT and the Xs to boost your bonus."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Hit the green targets to light the ball lock.",
+     "Lock 3 balls: the Standard Multiball starts.",
+     "Hit the green and red targets to activate the Oscar Disk.",
+     "Then shoot into the central disk: the Oscar Multiball starts.",
+     "During a multiball, relight the lock, then aim for the Bonus Multiplier for a Super Jackpot."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Concert Mission",
+      "Complete the CONCERT lights to start a mission. Follow the instructions shown on the DMD."
+     ],
+     [
+      "Mystery",
+      "Hit the blue targets to activate Mystery. It can award Extra Ball, Multiball, Playfield X, Bonus or Active Save Ball."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Active Save Ball",
+      "Complete the PHIL stars: the Save Ball lane activates and your bonus goes up."
+     ],
+     [
+      "Collins Stars",
+      "Complete the COLLINS stars to increase your bonus."
+     ],
+     [
+      "Multipliers",
+      "Complete the X lights to raise the Bonus Multiplier. Then go through the designated lane to activate Playfield X."
+     ],
+     [
+      "Music",
+      "Both flippers change the background music track."
+     ],
+     [
+      "Lighting",
+      "Press both MagnaSave buttons together to change the table's lighting mood."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

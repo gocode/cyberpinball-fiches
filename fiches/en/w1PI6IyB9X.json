@@ -1,0 +1,90 @@
+{
+ "guide": {
+  "id": "the-great-gatsby",
+  "vps": [
+   "w1PI6IyB9X"
+  ],
+  "title": "The Great Gatsby",
+  "sub": "Original · 2026",
+  "source": "Written for Cyber Pinball from the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "shots": {},
+    "intro": "Complete the *5 missions* to start the *Wizard Mode*. Along the way, lock balls for Gatsby Multiball, hit the Desire target for Daisy Multiball, and raise the multiplier at the bumpers.",
+    "note": "Start with the ramps: they light the locks and the party."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Gatsby Multiball: shoot both lit ramps to light Ball Lock.",
+     "Lock 3 balls to start Gatsby Multiball.",
+     "Daisy Multiball: hit the Desire target 6 times to start it."
+    ],
+    "paths": [],
+    "phases": []
+   },
+   {
+    "title": "Final Mode",
+    "steps": [
+     "Finish the 5 missions: Daisy's Drive, Find Gatsby, The Green Light, Gatsby's Party and The Plaza Confrontation.",
+     "Wizard Mode then starts."
+    ],
+    "final": "Wizard Mode"
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Daisy's Drive",
+      "Alternate the ramps 4 times, then hit the Billboard target."
+     ],
+     [
+      "Find Gatsby",
+      "Hit 5 lit shots."
+     ],
+     [
+      "The Green Light",
+      "Hit the left orbit, the right orbit, then the Desire target."
+     ],
+     [
+      "Gatsby's Party",
+      "Make 25 bumper hits."
+     ],
+     [
+      "The Plaza Confrontation",
+      "Spell GATSBY, then hit the Desire target."
+     ],
+     [
+      "Video Mode",
+      "Collect 8 invitations to light it, then the kicker starts it."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "GATSBY",
+      "Spell GATSBY to light Mystery."
+     ],
+     [
+      "NICK",
+      "Complete NICK to light Extra Ball."
+     ],
+     [
+      "Party",
+      "Hit the ramp entry targets to light the Egg lights. A lit ramp then starts the party, and the kicker starts it."
+     ],
+     [
+      "Multiplier",
+      "25 bumper hits raise the multiplier (2X, 3X)."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

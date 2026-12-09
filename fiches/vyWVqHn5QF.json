@@ -1,0 +1,59 @@
+{
+ "guide": {
+  "id": "tornado-rally",
+  "vps": [
+   "vyWVqHn5QF"
+  ],
+  "title": "Tornado Rally",
+  "sub": "Original · 2024",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {},
+    "intro": "Nourris la baleine et complète *O-K-I-E-S* avec les rampes et les cibles pour déclencher le *multiball*.",
+    "note": "Commence par la rampe Feed the Whale et les lettres O-K-I-E-S."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Monte la rampe Feed the Whale pour bloquer une bille dans la baleine.",
+     "Complète O-K-I-E-S en passant par les rampes et en touchant les cibles.",
+     "Une fois le mot complet, la baleine libère sa bille : c’est le multiball."
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Specials",
+      "Touche la cible la plus à gauche pour les activer. Ils restent allumés jusqu’à ce que tu en gagnes un."
+     ],
+     [
+      "Extra Ball",
+      "Après avoir activé les Specials, guette la cible Extra Ball qui apparaît."
+     ],
+     [
+      "Bumpers",
+      "Chaque coup vaut 10, fois le multiplicateur allumé."
+     ],
+     [
+      "Ball Over Bonus",
+      "Passe par les couloirs intérieurs pour le faire monter."
+     ],
+     [
+      "Score",
+      "Le compteur repart à zéro après 9999. Une étoile s’allume sous le score à chaque tour, 4 au maximum."
+     ],
+     [
+      "Tilt",
+      "Secoue avec mesure : un tilt disqualifie la bille en jeu."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

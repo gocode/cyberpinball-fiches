@@ -1,0 +1,74 @@
+{
+ "guide": {
+  "id": "american-dad",
+  "vps": [
+   "sxthZDdi7D"
+  ],
+  "title": "American Dad",
+  "sub": "Original · 2026",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Fais avancer les niveaux, puis *affronte les ennemis*. Vise aussi les deux multiballs : *Roger Multiball* et *Smiths Multiball*.",
+    "note": "Commence par jouer les tirs de ton choix pour finir un niveau. Va ensuite au tir bleu de la soucoupe droite."
+   },
+   {
+    "title": "Roger Multiball",
+    "steps": [
+     "Complète les cibles vertes S-M-I-T-H-S et R-O-G-E-R-S pour allumer le lock.",
+     "Verrouille deux billes aux tirs verts : rampe gauche et rampe centrale.",
+     "Tire le tir vert de la soucoupe droite pour lancer le multiball.",
+     "Vise les tirs ambre, orange et rouges pour les jackpots.",
+     "Complète les cibles S-M-I-T-H-S et R-O-G-E-R-S, puis vise le trou du plateau supérieur pour le super jackpot."
+    ]
+   },
+   {
+    "title": "Smiths Multiball",
+    "steps": [
+     "Touche les bumpers et le spinner pour l’allumer.",
+     "Lance-le au tir turquoise.",
+     "Pendant le multiball, touche les tirs turquoise pour allumer un jackpot au Bar.",
+     "Va chercher ce jackpot au Bar."
+    ]
+   },
+   {
+    "title": "Niveaux et ennemis",
+    "tips": [
+     [
+      "Levels",
+      "Hors combat, chaque tir te fait progresser. Niveau fini ? Tire le tir bleu à la soucoupe droite."
+     ],
+     [
+      "Enemies",
+      "En combat, vise les tirs bleus et les cibles qui clignotent."
+     ],
+     [
+      "Mystery",
+      "Complète les trois cibles rouges au-dessus de la soucoupe droite. Prends ensuite le prix au couloir central (tir rose)."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Multiplier 2X",
+      "Complète les lumières blanches des couloirs du bas. Ton tir suivant active le 2X pendant 60 secondes."
+     ],
+     [
+      "Combos",
+      "Enchaîne les tirs jaunes pour faire monter la valeur. Encaisse-la au tir orange."
+     ],
+     [
+      "Bonus X",
+      "Complète les cibles tombantes pour augmenter le multiplicateur de bonus."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

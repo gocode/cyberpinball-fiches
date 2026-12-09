@@ -1,0 +1,67 @@
+{
+ "guide": {
+  "id": "swords-of-fury",
+  "vps": [
+   "UQ6dnKLa"
+  ],
+  "title": "Swords of Fury",
+  "sub": "Williams · 1988",
+  "source": "Written for Cyber Pinball from the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The goal",
+    "all": true,
+    "intro": "Raise the *Lionman Bonus*, complete the magic targets and *AVENGER*, then go for the *Jackpot* in multiball.",
+    "note": "Start with the five magic targets: they advance the bonus and the multiplier."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "In multiball, score at x2 or x3, as shown on the playfield.",
+     "Multiball also lights the Lionman Bonus.",
+     "For the Jackpot, aim for the lamp that moves around the magic targets area."
+    ]
+   },
+   {
+    "title": "Other modes",
+    "tips": [
+     [
+      "Magic targets",
+      "Knock down all five: 50K to 250K depending on the lit value. The Lionman Bonus and the multiplier advance."
+     ],
+     [
+      "AVENGER",
+      "Scores the lit value, from 50K up to the Extra Ball, and lights the Lionman Bonus."
+     ],
+     [
+      "Center ramp",
+      "It advances the Lionman Bonus. When lit, it is worth 100K to 1 million."
+     ],
+     [
+      "Ogres Alley",
+      "Raise its value or collect it, from 20K to 500K."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Star lanes",
+      "The two bottom return lanes light the next letter of AVENGER and make the Magic Tunnels flash."
+     ],
+     [
+      "Outer lanes",
+      "The two bottom outer lanes score the lit Ogres Alley value."
+     ],
+     [
+      "Special",
+      "Raise the multipliers: this can light the Special in the magic targets area."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

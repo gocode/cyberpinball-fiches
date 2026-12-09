@@ -1,0 +1,79 @@
+{
+ "guide": {
+  "id": "elvis",
+  "vps": [
+   "-VnzDCQs"
+  ],
+  "title": "Elvis",
+  "sub": "Stern · 2004",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The goal",
+    "all": true,
+    "intro": "Your goal: *reach Graceland*. To do that, complete the songs, Elvis's gifts and the Top 10 countdown.",
+    "note": "Start by launching the songs, for example by hitting the Hound Dog target."
+   },
+   {
+    "title": "Final mode: Graceland",
+    "steps": [
+     "Featured Hits: start the 5 song modes.",
+     "Gifts From Elvis: knock down the E-L-V-I-S drop targets, then aim for the top eject hole. Complete this series of gifts.",
+     "Top 10 Countdown: shoot the lit music notes to advance, until the end of the countdown."
+    ]
+   },
+   {
+    "title": "The songs",
+    "tips": [
+     [
+      "Hound Dog",
+      "Hit the Hound Dog target."
+     ],
+     [
+      "Blue Suede Shoes",
+      "Using the upper right flipper, shoot into the center loop."
+     ],
+     [
+      "Heartbreak Hotel",
+      "On the upper plateau, send the ball into Heartbreak Hotel."
+     ],
+     [
+      "Jailhouse Rock",
+      "Aim for the Jailhouse eject hole."
+     ],
+     [
+      "All Shook Up",
+      "Make the All Shook Up shots."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Skill Shot",
+      "At launch, aim for the top WLVS lanes or the E-L-V-I-S drop targets."
+     ],
+     [
+      "Extra Ball",
+      "Shoot the right ramp to light Extra Ball."
+     ],
+     [
+      "TCB",
+      "Complete T-C-B: all points are doubled."
+     ],
+     [
+      "Mystery",
+      "Hitting the ball into the bumpers changes the channels, until all 3 TVs show the same one."
+     ],
+     [
+      "Encore",
+      "Spell E-N-C-O-R-E at the back of the playfield: you earn an Extra Multiball after the game."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

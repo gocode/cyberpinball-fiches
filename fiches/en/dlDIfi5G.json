@@ -1,0 +1,65 @@
+{
+ "guide": {
+  "id": "title-fight",
+  "vps": [
+   "dlDIfi5G"
+  ],
+  "title": "Title Fight",
+  "sub": "Gottlieb · 1990",
+  "source": "Written for Cyber Pinball from an instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Step into the ring and beat your opponents. *Four wins* activate the Title Fight Jackpot. A game is played with 3 balls.",
+    "note": "Start with the gloves: completing them leads to multiball."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Complete the gloves to start Multiball.",
+     "Go for the Mini-Jackpot linked to it."
+    ]
+   },
+   {
+    "title": "Title Fight Jackpot",
+    "steps": [
+     "Beat four opponents.",
+     "The Title Fight Jackpot is then activated."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Knockout Bout",
+      "Beat the champion to win a mystery prize."
+     ],
+     [
+      "Roundhouse",
+      "Chain consecutive shots to score big."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Special",
+      "Shoot the captive ball to advance the arrows. When Special flashes, go get it."
+     ],
+     [
+      "Extra Round",
+      "Watch the Upper Cut and the Extra Round target."
+     ],
+     [
+      "Bonus",
+      "At the end of a ball, your hits scored are multiplied by your multiplier."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

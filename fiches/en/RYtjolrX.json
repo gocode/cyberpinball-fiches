@@ -1,0 +1,75 @@
+{
+ "guide": {
+  "id": "vector",
+  "vps": [
+   "RYtjolrX"
+  ],
+  "title": "Vector",
+  "sub": "Bally · 1982",
+  "source": "Written for Cyber Pinball from the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Score as many points as you can. *Qualify the captive ball*, beat the speed record on the FLIP-O-METER, and light the bonus arrows with H-Y-P-E.",
+    "note": "Start with the H-Y-P-E targets, in order."
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Captive ball",
+      "Hit the 3 Vectorscan targets at the top of the FLIP-O-METER, in order, to qualify it."
+     ],
+     [
+      "Wrong order",
+      "The lower Vectorscan targets reset. You must then hit them to qualify the captive ball."
+     ],
+     [
+      "FLIP-O-METER",
+      "Beat the best speed to win 1 replay. The ball also scores the lit value: its first 2 digits × 1,000."
+     ],
+     [
+      "Speed 750",
+      "Reach 750 or more to light 1 extra ball and the specials in the outer lanes."
+     ],
+     [
+      "H-Y-P-E",
+      "In order, you light all the top bonus arrows. Out of order, only one."
+     ],
+     [
+      "Bonus arrows",
+      "Collect them in the cup at the top right: 3,000 points per lit arrow."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "X-Y-Z targets",
+      "Hit them: you score points and earn the lit value."
+     ],
+     [
+      "Bonus",
+      "It is collected on the playfield at the marked spots, then when the ball is lost."
+     ],
+     [
+      "Multipliers",
+      "They only count when the ball drops into the exit hole."
+     ],
+     [
+      "Extra ball",
+      "You can win at most 1 per ball in play."
+     ],
+     [
+      "Tilt",
+      "Don't shake too hard: tilt costs you the current ball."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

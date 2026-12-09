@@ -1,0 +1,55 @@
+{
+ "guide": {
+  "id": "night-rider",
+  "vps": [
+   "7-5X-Ixe"
+  ],
+  "title": "Night Rider",
+  "sub": "Bally · 1976",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Fais tomber *les 10 cibles*. Tu marques 6 000 points et tu ouvres les chances de Special et d’extra ball.",
+    "note": "Commence par les cibles."
+   },
+   {
+    "title": "Après les 10 cibles",
+    "tips": [
+     [
+      "Special",
+      "Les lampes Special des cibles s’allument. Abats alors les 5 cibles d’un côté, au choix, pour gagner une partie gratuite."
+     ],
+     [
+      "Extra ball",
+      "Les passages du bas s’allument. Quand le couloir de sortie est allumé, fais-y passer la bille pour gagner une extra ball."
+     ],
+     [
+      "Limite",
+      "Tu ne peux gagner qu’une extra ball par bille en jeu."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Tilt",
+      "Secoue avec mesure : un tilt te coûte la bille en cours."
+     ],
+     [
+      "Match",
+      "En fin de partie, compare les deux derniers chiffres de ton score au nombre affiché sur le fronton. S’ils concordent, tu gagnes une partie gratuite."
+     ],
+     [
+      "Meilleur score",
+      "Bats le record de la table pour gagner 3 parties gratuites."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

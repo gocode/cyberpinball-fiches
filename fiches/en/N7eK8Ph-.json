@@ -1,0 +1,75 @@
+{
+ "guide": {
+  "id": "bad-girls",
+  "vps": [
+   "N7eK8Ph-"
+  ],
+  "title": "Bad Girls",
+  "sub": "Gottlieb · 1988",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Fill up with pool balls, then make the 8-ball to move toward *RERACK*. The 8-ball target also opens the way to *multiball*.",
+    "note": "Start by completing P-O-O-L: the 8-ball target increases in value."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Hit the 8-ball target to light the lock.",
+     "Lock your ball in the lit lock.",
+     "The balls are released automatically."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "P-O-O-L",
+      "Complete all four letters to increase the value of the 8-ball target."
+     ],
+     [
+      "Pool balls",
+      "Complete the solids or the stripes: the 8-ball is reset. Make it when it flashes to light RERACK."
+     ],
+     [
+      "RERACK",
+      "Complete it to score the value shown. The pool balls then go back to zero."
+     ],
+     [
+      "Pop Jackpot",
+      "Hit the flashing bumpers in a row to score the jackpot shown."
+     ],
+     [
+      "The Long One",
+      "Pass over the top rollover: you score the lit value and make it go up."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Skill shot",
+      "At launch, get your ball across the top rollover, then let it drop back down by crossing it a second time."
+     ],
+     [
+      "Ball Bonus",
+      "Each pool ball is worth 5,000 and each RERACK is worth 50,000. The total is multiplied by your X."
+     ],
+     [
+      "Break Shot",
+      "Use it to raise the bonus X multiplier."
+     ],
+     [
+      "Special Jackpot",
+      "Light all four specials at once to win 3 free games."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

@@ -1,0 +1,67 @@
+{
+ "guide": {
+  "id": "blackout",
+  "vps": [
+   "PHa9hm6u"
+  ],
+  "title": "Blackout",
+  "sub": "Williams · 1980",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Abats les séries de cibles pour faire monter les valeurs et obtenir le *BLACKOUT*. Il double les valeurs allumées de l’eject hole.",
+    "note": "Commence par les cinq cibles de gauche et les deux séries de trois cibles tombantes."
+   },
+   {
+    "title": "BLACKOUT et cibles",
+    "tips": [
+     [
+      "BLACKOUT",
+      "Réussis chaque série de cibles une fois, ou la série tombante du haut trois fois sur la même bille."
+     ],
+     [
+      "Cinq cibles de gauche",
+      "1re fois : hole kicker à 5000 et spinner gauche en hausse. 2e : couloirs intérieurs allumés. 3e : Special aux couloirs de sortie."
+     ],
+     [
+      "Tombantes du haut",
+      "1re fois : eject hole à 5000. 2e fois : les deux spinners de droite s’allument."
+     ],
+     [
+      "Tombantes du centre",
+      "Réussis-les : l’eject hole monte à 5000. Les spinners font tourner la lumière."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Multiplicateurs",
+      "Complète les couloirs 1-2-3. Le bouton de flipper droit déplace leurs lumières."
+     ],
+     [
+      "Valeur du couloir gauche",
+      "Réussis les cinq cibles de gauche. Fais aussi la boucle complète par les spinners gauche et haut."
+     ],
+     [
+      "Extra ball",
+      "Monte la valeur du couloir du spinner gauche à 20 000 pour l’allumer."
+     ],
+     [
+      "Jet bumpers",
+      "Touche la cible fixe du haut pour les allumer et faire tourner leurs lumières."
+     ],
+     [
+      "Tilt",
+      "Tu perds la bille en cours, mais tu restes dans la partie."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

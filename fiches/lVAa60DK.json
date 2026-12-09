@@ -1,0 +1,93 @@
+{
+ "guide": {
+  "id": "pizza-time",
+  "vps": [
+   "lVAa60DK"
+  ],
+  "title": "Pizza Time",
+  "sub": "Original · 2020",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Réunis les ingrédients de ta pizza pour lancer *Pizza Time multiball*. Marque le plus de points possible.",
+    "note": "Une roue tirée en début de partie fixe ta pizza : Personal (4 ingrédients), Medium (8), Large (12) ou Belly Buster (16). Va chercher les ingrédients sur la table."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Réunis tous les ingrédients : la boîte à pizza s’ouvre.",
+     "Tire dans la boîte pour bloquer la bille et lancer *Pizza Time*.",
+     "Après Pizza Time, vise l’ufo dugout pour entamer une nouvelle pizza. Si tu perds la bille, elle arrive à la suivante.",
+     "*UFO Pizza* : touche les 5 cibles jaunes pour allumer le rayon, puis bloque 2 billes dans l’ufo dugout.",
+     "Pour livrer, frappe la boîte à pizza pour charger des pizzas, puis vise l’ufo dugout pour marquer."
+    ]
+   },
+   {
+    "title": "Eat That Pizza!",
+    "steps": [
+     "Vise la boucle à l’extrême gauche ou la rampe du haut pour de gros points.",
+     "Ramasse toutes les parts de la pizza pour activer le *super jackpot* à la boîte.",
+     "Avant de l’encaisser, tente le loop-de-loop pour multiplier sa valeur."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Death or Glory",
+      "Allume les modes aux spinners, lance-les à l’ufo dugout. Ici, vise le couloir Glory pour gros points."
+     ],
+     [
+      "Time Bomb",
+      "Suis le tir qui se déplace pour prolonger le mode. Chaque réussite fait monter les points."
+     ],
+     [
+      "Pizza Party",
+      "Tu as 40 secondes pour nettoyer la table."
+     ],
+     [
+      "3 Pizza Rhumba",
+      "Prends l’orbite du surfeur pizza, puis la rampe avec le flipper du haut. Très payant."
+     ],
+     [
+      "Bad Town",
+      "Casse tout dans les bumpers pour une belle récompense."
+     ],
+     [
+      "Pizza Your Love",
+      "Pendant 30 secondes, la rampe donne des valeurs de skill shot croissantes."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Rampe gauche",
+      "Elle allume l’extra ball et les specials."
+     ],
+     [
+      "Rampe droite",
+      "Elle allume les récompenses mystère et fait avancer le bonus."
+     ],
+     [
+      "Cibles fixes",
+      "Elles font avancer les ingrédients et montent le multiplicateur."
+     ],
+     [
+      "Bumpers",
+      "Ils marquent, font avancer les ingrédients et allument des fonctions spéciales."
+     ],
+     [
+      "Spinners",
+      "Ils marquent des points et font grossir le bonus."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

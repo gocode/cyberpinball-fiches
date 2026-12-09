@@ -1,0 +1,55 @@
+{
+ "guide": {
+  "id": "deadly-weapon",
+  "vps": [
+   "B5zXPPzO"
+  ],
+  "title": "Deadly Weapon",
+  "sub": "Gottlieb · 1990",
+  "source": "Written for Cyber Pinball based on an instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Hit big and complete the table's objectives. Aim above all for *the WEAPON letters* and *the red badges*, which open bonus rounds.",
+    "note": "Start with the police cars: they finish in turn and lead to \"Add Badge\"."
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Squad Cars",
+      "Finish the cars in turn. The red car lights the red hole, the yellow car lights the yellow hole: go there for \"Add Badge\"."
+     ],
+     [
+      "RIOT",
+      "Complete all the WEAPON letters to start this bonus round. Then finish all the \"crime scenes\" to win a Special."
+     ],
+     [
+      "SPECIAL",
+      "Collect five red badges to start this bonus round. Hit the flashing \"crime scene\" to win a Special."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Supercop",
+      "It gives you all the WEAPON letters at once."
+     ],
+     [
+      "Extra Ball: arrests",
+      "Reach the number of arrests shown on the display."
+     ],
+     [
+      "Extra Ball: targets",
+      "When it's lit, complete the targets on the right side."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

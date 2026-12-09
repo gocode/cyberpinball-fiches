@@ -1,0 +1,72 @@
+{
+ "guide": {
+  "id": "mr-mrs-pac-man-pinball",
+  "vps": [
+   "QRX8qru1"
+  ],
+  "title": "Mr. & Mrs. Pac-Man Pinball",
+  "sub": "Bally · 1982",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "shots": {},
+    "intro": "Earn at least *6 moves* to qualify *PAC-MAZE*, then send the ball into the saucer. Finishing mazes and keeping Pac-Men lit pays big at the end of the game.",
+    "note": "Start by building up your moves."
+   },
+   {
+    "title": "PAC-MAZE",
+    "tips": [
+     [
+      "Launch",
+      "Collect 6 moves or more. Once qualified, aim for the saucer."
+     ],
+     [
+      "Controls",
+      "Right flipper: advances the yellow Pac-Man. Left flipper: rotates the direction arrows clockwise."
+     ],
+     [
+      "Timer",
+      "Finish the maze before the time limit: 50,000 points."
+     ],
+     [
+      "PAC-MAN AGGRESSIVE",
+      "Light on: you eat the red monster, 50,000 points. Off: it eats you and you lose a Pac-Man."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Gate",
+      "Hit the top 3 targets twice to open it."
+     ],
+     [
+      "SPECIAL",
+      "With 5 Pac-Men, SPECIAL lights up: the P-A-C-M-A-N targets are then worth 50,000."
+     ],
+     [
+      "EXTRA BALL",
+      "When a saucer announces it, lock the ball there. The card awards 25,000 points for it."
+     ],
+     [
+      "Bonus",
+      "Each PAC-MAZE light is worth 5,000."
+     ],
+     [
+      "End of Game",
+      "250,000 per finished PAC-MAZE and 50,000 per Pac-Man still lit."
+     ],
+     [
+      "Tilt",
+      "Don't shake too hard: tilt penalizes you on the current ball."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

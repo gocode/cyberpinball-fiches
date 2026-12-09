@@ -1,0 +1,82 @@
+{
+ "guide": {
+  "id": "wuthering-waves",
+  "vps": [
+   "Pfyv1wi_Go"
+  ],
+  "title": "Wuthering Waves",
+  "sub": "Original · 2026",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {},
+    "intro": "Forge les *5 armes* en réussissant des objectifs chronométrés. Allume les couloirs pour les lancer. Lance ensuite l'*Echo Multiball* pour viser les Jackpots.",
+    "note": "Commence par choisir ton Résonateur au départ : chacun donne un bonus propre."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Touche les cibles E, C, H, O pour ouvrir le Battle Echo.",
+     "Fais 10 touches pendant le Battle Echo. Le scoop s'allume alors en ECHO GOLD.",
+     "Tire dans le scoop pour démarrer l'Echo Multiball.",
+     "Les verrous du spinner demandent 30 tours, puis 40 de plus, puis 50 de plus.",
+     "Pendant le multiball, vise les Jackpots : leur valeur monte de 55,000 à chaque fois. La récompense démarre à 275,000."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Rectifier",
+      "Fais 6 tours de boucle pour 80,000."
+     ],
+     [
+      "Pistols",
+      "Touche les 6 cibles sniper pour 300,000."
+     ],
+     [
+      "Gauntlets",
+      "Frappe les bumpers 20 fois pour 80,000."
+     ],
+     [
+      "Sword",
+      "Complète les 4 rampes, deux fois, pour 100,000."
+     ],
+     [
+      "Broadblade",
+      "Éteins les 8 lumières pour 200,000."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Combos",
+      "Enchaîne les tirs : chaque tir consécutif ajoute 10,000."
+     ],
+     [
+      "Résonateurs",
+      "Rover double Sword. Cantarella et Zani triplent Echo. Zani triple aussi les rampes. Iuno double Mystery, Carlotta double les bumpers."
+     ],
+     [
+      "Kick-backs",
+      "Jiyan garde le kick-back droit illimité. Galbrena garde le gauche illimité. Augusta ajoute 10 s de sauvegarde de bille."
+     ],
+     [
+      "Multiplicateurs",
+      "Le Playfield Multiplier et le Bonus Multiplier montent à ×2, ×3 puis ×5."
+     ],
+     [
+      "Extras",
+      "Le Skill Shot et le Mystery Award donnent des points en plus."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

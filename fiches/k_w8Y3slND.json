@@ -1,0 +1,63 @@
+{
+ "guide": {
+  "id": "futurama",
+  "vps": [
+   "k_w8Y3slND"
+  ],
+  "title": "Futurama",
+  "sub": "Original · 2024",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Marque un maximum de points. *Lance les modes* au scoop du bas et vise les multiballs : Multibaseball et Bender Multiball.",
+    "note": "Commence par le scoop du bas pour lancer un mode."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Multibaseball : tire dans les orbites extérieures pour allumer le lock.",
+     "Va ensuite au scoop du haut, là où le lock s’allume.",
+     "Bender Multiball : vise le couloir aux trois cibles tombantes."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Blast",
+      "Complète les cibles BLAST pour gagner des blasts. Le bouton d’action en utilise un et t’accorde ton tir le plus rentable."
+     ],
+     [
+      "Playfield X",
+      "Tire dans le spinner au-dessus du bumper droit pour multiplier tes points."
+     ],
+     [
+      "Mystery",
+      "Touche trois fois la cible sous le bumper droit. Va ensuite chercher le prix au scoop du bas."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Combos",
+      "Enchaîne les tirs pour allumer des prix au scoop du bas."
+     ],
+     [
+      "Extra ball",
+      "Elle fait partie des prix que les combos peuvent allumer."
+     ],
+     [
+      "Blast",
+      "Utilise le bouton d’action quand un tir vaut gros."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

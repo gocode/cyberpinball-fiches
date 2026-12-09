@@ -1,0 +1,70 @@
+{
+ "guide": {
+  "id": "diablo-pinball",
+  "vps": [
+   "pfpSUvBN"
+  ],
+  "title": "Diablo Pinball",
+  "sub": "Original · 2017",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "shots": {},
+    "intro": "Fight the demon lords, then *defeat Malthael*, the angel of death, to free your world.",
+    "note": "Aim for the Resplendent Chest, top left: it starts the acts and the battles."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Lock balls in the Resplendent Chest to start multiball."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Acts and Battles",
+      "Shoot the Resplendent Chest to start one."
+     ],
+     [
+      "Gems",
+      "Spell the words on the playfield to collect them. They make the demon lords easier to beat."
+     ],
+     [
+      "Act 4: Diablo",
+      "Alternate loops and ramps following the flashing lights. You need at least 10 hits, and his health regenerates very fast: keep the chain going."
+     ],
+     [
+      "Demons",
+      "Kill them to earn a big bonus."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Combos",
+      "Chain both ramps, left to right or right to left: 100,000 points, plus 10% of your score."
+     ],
+     [
+      "Targets",
+      "A target is worth 25,010. Complete the set for 250,000."
+     ],
+     [
+      "Lanes",
+      "Exit: 50,050. Return to the flipper: 10,010. Top lane: 2,870."
+     ],
+     [
+      "Ramps and Bumpers",
+      "A ramp scores 20,020, a bumper 2,480."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

@@ -1,0 +1,60 @@
+{
+ "guide": {
+  "id": "terrifier",
+  "vps": [
+   "52p0QnVVAH"
+  ],
+  "title": "Terrifier",
+  "sub": "Original · 2024",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Start *multiball*, then go for the *jackpots* on the shots lit in yellow. Start with the big red target on the left."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Hit the big left red target 3 times to light the lock.",
+     "Send the ball inside to lock it.",
+     "Lock 3 balls to start multiball.",
+     "During multiball, aim for the yellow shots: *Jackpots* and *Super Jackpots*.",
+     "You can start a multiball during a mode.",
+     "With more than 2 balls in play, no mode can start."
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Skill Shot",
+      "On the launch, send the ball into the matching upper lane."
+     ],
+     [
+      "Super Skill Shot",
+      "Launch gently, then shoot the left ramp with the upper right flipper."
+     ],
+     [
+      "Ball save",
+      "Light all 4 upper lanes: +5 s on the ball save (10 s base)."
+     ],
+     [
+      "Activating the ball save",
+      "Light all the return and outlane lights to get it."
+     ],
+     [
+      "Combos",
+      "Chain ramps and orbits: the combo multiplier goes up to 7x."
+     ],
+     [
+      "Vary your shots",
+      "Repeating the same shot right away doesn't count toward the combo."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

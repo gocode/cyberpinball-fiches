@@ -1,0 +1,64 @@
+{
+ "guide": {
+  "id": "evel-knievel",
+  "vps": [
+   "3X8yksSj"
+  ],
+  "title": "Evel Knievel",
+  "sub": "Bally · 1977",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {},
+    "intro": "Marque un maximum de points et décroche des parties gratuites. Complète *C-Y-C-L-E*, *S-U-P-E-R* et abats *toutes les cibles*.",
+    "note": "Commence par les cibles C, L, E du côté droit : elles allument le bumper central."
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "C-L-E",
+      "Touche ces trois cibles à droite. Le bumper central s’allume et vaut 1 000 points."
+     ],
+     [
+      "C-Y-C-L-E",
+      "Complète le mot pour allumer le Special aux couloirs de sortie."
+     ],
+     [
+      "Spinners",
+      "Abats toutes les cibles. Les spinners s’allument alors en alternance pour 1 000 points."
+     ],
+     [
+      "S-U-P-E-R",
+      "Complète le mot pour gagner une partie gratuite."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Special des sorties",
+      "Couloir de sortie allumé : si ta bille y passe, tu gagnes une partie gratuite."
+     ],
+     [
+      "Special des cibles",
+      "Quand le Special des cibles est allumé, abats-les toutes pour une partie gratuite."
+     ],
+     [
+      "Extra Ball",
+      "Tu ne peux en gagner qu’une au maximum par bille jouée."
+     ],
+     [
+      "Tilt",
+      "Ne secoue pas trop la borne : un tilt te coûte la bille en cours."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

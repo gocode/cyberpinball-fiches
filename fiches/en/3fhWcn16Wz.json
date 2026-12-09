@@ -1,0 +1,68 @@
+{
+ "guide": {
+  "id": "wallace-and-gromit",
+  "vps": [
+   "3fhWcn16Wz"
+  ],
+  "title": "Wallace And Gromit",
+  "sub": "Original · 2006",
+  "source": "Written for Cyber Pinball from the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Start the rounds, finish them all, then go for *The Curse Of The Wererabbit*. On the way, aim for the *three-ball multiball*.",
+    "note": "To start: complete a group of 3 targets, on the left, center or right."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Complete NI-CK-PA-RK to advance the light board.",
+     "Go through all four of its lights.",
+     "Then go up to the upper level and aim for Wallace's bed: the three-ball multiball starts."
+    ]
+   },
+   {
+    "title": "Final Mode",
+    "steps": [
+     "Complete a 3-bank (left, center or right) to light the scoops.",
+     "Enter a scoop to start a round: The Wrong Trousers, A Grand Day Out or A Close Shave.",
+     "Finish all the rounds: the upper level lights up.",
+     "Go up there to play The Curse Of The Wererabbit, the ultimate round."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Cheese",
+      "Hit the Wendolene target, then go into the right scoop to take a cheese."
+     ],
+     [
+      "Cracking Toast",
+      "After three cheeses, aim for the toaster before the countdown ends."
+     ],
+     [
+      "Contraptions",
+      "Make the tool shots 1-2-3, then go into the left scoop. All lit: Extra Ball, then Special."
+     ],
+     [
+      "Train Rides",
+      "Chain the center ramp to advance toward the Extra Ball and the Special on the outer lanes."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Skill Shot",
+      "When the launched ball reaches the right flipper, send it up the center ramp."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

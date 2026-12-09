@@ -1,0 +1,46 @@
+{
+ "guide": {
+  "id": "planet-of-the-apes",
+  "vps": [
+   "hN7r59_k"
+  ],
+  "title": "Planet of the Apes",
+  "sub": "Original · 2021",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {},
+    "intro": "Joue sur deux plateaux, haut et bas. Vise le *Multiball à 3 billes*, fais monter ton *multiplicateur de bonus* et allume *Extra Ball* et *Special*.",
+    "note": "Tes boutons de flippers commandent les deux plateaux."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Bloque 3 billes, en jouant sur le plateau du haut et sur celui du bas.",
+     "Une fois les 3 billes bloquées, profite du Multiball à 3 billes."
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Bonus Multiplier",
+      "Abats les cibles tombantes A-P-E-S pour faire monter le multiplicateur, jusqu’à 5X."
+     ],
+     [
+      "Extra Ball et Special",
+      "Épelle F-I-R-E dans les couloirs pour les allumer."
+     ],
+     [
+      "Cibles centrales",
+      "Tu peux aussi toucher la rangée de cibles du centre pour allumer Extra Ball et Special."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

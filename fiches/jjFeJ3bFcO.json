@@ -1,0 +1,68 @@
+{
+ "guide": {
+  "id": "big-indian",
+  "vps": [
+   "jjFeJ3bFcO"
+  ],
+  "title": "Big Indian",
+  "sub": "Gottlieb · 1974",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {},
+    "intro": "Marque un maximum de points. Vise deux objectifs : *les lettres B, I et G* et *la série de cibles tombantes*.",
+    "note": "Commence par les lettres B, I et G : elles allument des bonus de score et préparent le Special."
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "B-I-G",
+      "Complète les lettres B, I et G. Elles allument des éléments du plateau qui rapportent davantage."
+     ],
+     [
+      "Cibles tombantes",
+      "Abats toute la série : tu marques 5000 points et les cibles se relèvent."
+     ],
+     [
+      "Special",
+      "Termine B-I-G pour allumer le témoin « Last Target Scores Special ». La dernière cible peut alors donner le Special."
+     ],
+     [
+      "Partie à 3 billes",
+      "La carte 3 billes l’indique : toucher B ou G te donne les deux lettres d’un coup."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Bonus",
+      "Ton bonus est compté quand la bille quitte le plateau."
+     ],
+     [
+      "Dernière bille",
+      "Le bonus y compte double. Fais-le monter et joue-la à fond."
+     ],
+     [
+      "Nouvelle bille",
+      "B-I-G et les cibles tombantes repartent de zéro à chaque bille. Essaie de les finir avec la même."
+     ],
+     [
+      "Tilt",
+      "Ici, un tilt ne t’élimine pas de la partie."
+     ],
+     [
+      "Loterie",
+      "En fin de partie, si les deux derniers chiffres de ton score égalent le nombre affiché au fronton, tu gagnes une partie gratuite."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

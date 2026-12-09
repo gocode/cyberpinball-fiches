@@ -1,0 +1,99 @@
+{
+ "guide": {
+  "id": "the-big-lebowski-pinball",
+  "vps": [
+   "4DSwIE5FqV"
+  ],
+  "title": "The Big Lebowski Pinball",
+  "sub": "Original · 2016",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Remplis les *six objectifs Wizard*, puis va au scoop pour lancer *The Dude Abides*.",
+    "note": "Pour commencer, vise les cibles Light et Lock et prépare ton premier multiball."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Touche les deux cibles Light et Lock pour allumer le lock.",
+     "Envoie la bille dans la rampe gauche pour la verrouiller.",
+     "Verrouille 3 billes pour lancer le multiball.",
+     "Ramasse tous les Jackpots, puis vise la rampe gauche pour le Super Jackpot."
+    ]
+   },
+   {
+    "title": "The Dude Abides",
+    "steps": [
+     "Réussis Mark It Zero autant de fois que demandé.",
+     "Décroche le Super Jackpot du multiball.",
+     "Démarre tous les Rug Modes et tous les Car Modes.",
+     "Gagne toutes les boules de bowling.",
+     "Démarre tous les personnages.",
+     "Les six objectifs remplis, tire au scoop pour lancer The Dude Abides."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Rug Mode",
+      "Frappe le tapis plusieurs fois pour le dérouler. Tire ensuite dans le trou découvert."
+     ],
+     [
+      "Car Mode",
+      "Touche les cibles de parking du haut, puis tire dans le scoop du plateau supérieur."
+     ],
+     [
+      "Let's Go Bowling",
+      "Épelle BOWLING avec la mini rampe. Va au scoop du haut ou à la saucer. Bats ton adversaire pour gagner sa boule."
+     ],
+     [
+      "Character Multiball",
+      "Épelle un nom de personnage, puis vise la saucer. Plus tu en as épelé, mieux c'est."
+     ],
+     [
+      "Mark It Zero",
+      "Épelle ZERO, puis tire dans la saucer."
+     ],
+     [
+      "Nihilist Showdown",
+      "Touche les cibles Nihilist le nombre de fois demandé, puis va au scoop."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Skill shots",
+      "Vise la voie haute qui clignote. Ou garde le flipper gauche levé au lancement et vise le tapis : il s'ouvre."
+     ],
+     [
+      "Bowling Skill Shot",
+      "Garde le flipper droit levé au lancement et vise la mini rampe : Let's Go Bowling s'allume."
+     ],
+     [
+      "White Russian",
+      "Complète le banc de cibles de droite, puis un tir White Russian qui clignote. Tes tirs suivants sont multipliés."
+     ],
+     [
+      "Mystery et Bonus X",
+      "Fais tourner le spinner, puis va au scoop pour le Mystery. Réépelle MAUDE dans les voies hautes pour monter le Bonus X."
+     ],
+     [
+      "Extra Ball",
+      "À prendre au scoop. Mark It Zero, les Rug Modes ou le Mystery de niveau 3 y mènent."
+     ],
+     [
+      "Boules de bowling",
+      "Chacune donne un avantage : Car ou Rug Modes plus faciles, Super Jackpot allumé d'avance, BOWLING facilité ou Mark It Zero sans chrono."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

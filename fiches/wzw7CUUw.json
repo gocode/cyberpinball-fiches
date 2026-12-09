@@ -1,0 +1,62 @@
+{
+ "guide": {
+  "id": "gilligan-s-island",
+  "vps": [
+   "wzw7CUUw"
+  ],
+  "title": "Gilligan's Island",
+  "sub": "Bally · 1991",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Apaise Kona, le dieu de l’île. *Réunis les sept ingrédients* du Lava Seltzer, puis apporte-lui la boisson pour gagner son trésor.",
+    "note": "Complète les cibles L-A-G-O-O-N pour préparer le lagon et ses récompenses au hasard."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Complète les cibles L-A-G-O-O-N.",
+     "Va ensuite chercher la récompense au lagon.",
+     "Le tirage est aléatoire : le Multi-Ball est l’un des lots possibles."
+    ]
+   },
+   {
+    "title": "Mode final",
+    "steps": [
+     "Rassemble les sept ingrédients de la formule secrète du Lava Seltzer.",
+     "Emporte la boisson à travers les Jungle Run Trails.",
+     "Livre-la à Kona : Kona’s Treasure vaut *50 millions*."
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Lagoon",
+      "Au hasard : 150 000, 300 000, 500 000, 750 000, 1, 2 ou 3 millions, Multi-Ball, Bonus Ball ou Special."
+     ],
+     [
+      "Kickback",
+      "Il rapporte la valeur allumée quand il sert. Passe dans le couloir de retour allumé pour l’augmenter."
+     ],
+     [
+      "Rallumer le Kickback",
+      "Vise la cuvette du haut quand elle est allumée pour cela. Sers-toi aussi du changement de couloir."
+     ],
+     [
+      "Bonus Ball",
+      "Les billes bonus se jouent à la fin de la partie."
+     ],
+     [
+      "Gift of Gods",
+      "Attention : il donne 1 million à chacun des autres joueurs."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

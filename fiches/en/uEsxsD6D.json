@@ -1,0 +1,51 @@
+{
+ "guide": {
+  "id": "big-chief",
+  "vps": [
+   "uEsxsD6D"
+  ],
+  "title": "Big Chief",
+  "sub": "Williams · 1965",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "shots": {},
+    "intro": "Score points and win *replays*. Watch what lights up: targets A and B and the center lanes.",
+    "note": "Start with targets A and B."
+   },
+   {
+    "title": "Gates and Replays",
+    "tips": [
+     [
+      "Upper gate",
+      "Light targets A and B to open it."
+     ],
+     [
+      "Lower gate",
+      "Pass through the left center lane when it is lit."
+     ],
+     [
+      "Lane replay",
+      "Pass through the right center lane when it is lit: 1 replay."
+     ],
+     [
+      "End-of-game replay",
+      "At the end of the game, compare the last digit of your score to the number lit on the backbox. If they match, you win 1 replay."
+     ],
+     [
+      "Tilt",
+      "A tilt does not eliminate you from the game."
+     ],
+     [
+      "Multiplayer",
+      "Play one ball each, taking turns. Follow the instruction on the backbox."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

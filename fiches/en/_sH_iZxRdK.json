@@ -1,0 +1,85 @@
+{
+ "guide": {
+  "id": "volkan-steel-and-metal",
+  "vps": [
+   "_sH_iZxRdK"
+  ],
+  "title": "Volkan Steel and Metal",
+  "sub": "Original · 2023",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Fulfill the metal and alloy orders, and *keep as much money as you can*: that is your score.",
+    "note": "Start by looking at the flashing inserts: they show what the order requires."
+   },
+   {
+    "title": "The Orders",
+    "steps": [
+     "Gather what is flashing: steam, electricity, coal, ores or Strontium. The quantities change with each order.",
+     "Aim for the Coal cup: the coal feeds the furnace and brings the Blast Furnace up to the right temperature.",
+     "Once everything is gathered, the Blast Furnace door opens.",
+     "Shoot into it to complete the order and collect the bonus."
+    ]
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "MULTIBALL CHALLENGE: at each new ball, hit the two flashing PostsUp arrow targets.",
+     "Then shoot into the Stoke Furnace to start the multiball.",
+     "Multiball also starts automatically at levels 5 and 10.",
+     "HURRY UP, levels 2 to 4 and 6 to 9: when the multiball timer runs out, shoot twice into the Blast Furnace. Three Hurry Ups at most."
+    ]
+   },
+   {
+    "title": "Tweed vs Baron",
+    "tips": [
+     [
+      "Choosing your side",
+      "Before launching the first ball, choose Tweed or Baron with the flipper buttons. The two-player mode is also chosen at this point."
+     ],
+     [
+      "Solo",
+      "Your money goes to Tweed. The two blue targets send it to Baron's score. The two green targets bring it back to Tweed."
+     ],
+     [
+      "Two players",
+      "Tweed is player 1, Baron is player 2. The targets pass points to the opponent: watch the lights to see who collects."
+     ],
+     [
+      "Two-player win",
+      "The richer player at the end of the game takes control of Volkan."
+     ],
+     [
+      "Multiplier",
+      "After 4 control changes, scores double. After 4 more, they triple."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Stars and lanes",
+      "The stars light the inner and outer lanes. Collect them all for the lane multiplier. Everything resets when a lane is hit."
+     ],
+     [
+      "ADD-A-BALL BONUSES",
+      "Progressive bonus when the Stoke Furnace or the total of the bumpers reaches 15, 25, 45 and 70, then every 30."
+     ],
+     [
+      "Extra ball",
+      "Aim for 15 lit inner lanes, 25 hits on the Carbon target, 5 times all drop targets at the same level. Then hit Carbon to activate it."
+     ],
+     [
+      "Level scores",
+      "Points count double at level 10 and triple at level 11."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

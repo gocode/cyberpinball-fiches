@@ -1,0 +1,98 @@
+{
+ "guide": {
+  "id": "the-matrix",
+  "vps": [
+   "WyxpJ3Wjt3"
+  ],
+  "title": "The Matrix",
+  "sub": "Original · 2026",
+  "source": "Written for Cyber Pinball from the workshop instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Enter the Matrix, *chain the modes* and aim for the Wizard Mode \"The One\".",
+    "note": "Start with the White Rabbit shots, then aim for the right orbit to start a mode."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "*Zion*: send the balls up the top ramp to lock them.",
+     "*Sentinel*: hit Sentinel to light the locks.",
+     "Then shoot toward the magnet to lock the balls.",
+     "*EMP*: charge the meter with the spinners and bumpers.",
+     "At 100%, hold the action button to start the EMP Multiball."
+    ]
+   },
+   {
+    "title": "Final Mode",
+    "steps": [
+     "Hit the White Rabbit shots to light the phone booth on the right orbit.",
+     "In the mode, follow the lit shots, then finish at the booth.",
+     "Complete a triangle of modes to earn a Mini-Wizard.",
+     "Spell M-A-T-R-I-X and complete all the modes to qualify the Wizard Mode \"The One\"."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Training",
+      "Bottom right. Complete the programs: you earn perks and a permanent mode multiplier."
+     ],
+     [
+      "Hack",
+      "During a mode, shoot Hack to activate abilities."
+     ],
+     [
+      "Agents",
+      "During the modes, knock down the Agent drop targets to qualify Battle Agent Smith."
+     ],
+     [
+      "Believe",
+      "Hit the captive ball to spell BELIEVE, then once more to start the sequence."
+     ],
+     [
+      "Upgrades",
+      "Complete the upper playfield targets to upgrade the characters."
+     ],
+     [
+      "Red / Blue Pill",
+      "At your first mode, choose: blue for normal play, red for harder play and the high score."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Skill shots",
+      "Launch toward the flashing upper lane. Super: hold the left flipper while launching, then aim for the outer left loop."
+     ],
+     [
+      "Spoons and Kickback",
+      "At the right moment, the action button activates the center magnet and saves the ball. The HELP and TRINITY targets relight the kickback."
+     ],
+     [
+      "Oracle",
+      "Complete the F-A-T-E lanes to light the scoop: mystery reward."
+     ],
+     [
+      "Playfield X",
+      "Pass through the left loop 3 times and Bullet Trail to light the 2x / 3x playfield."
+     ],
+     [
+      "The One",
+      "Hit NEO 3 times, then take the lit left inlane: the next shot counts double."
+     ],
+     [
+      "Deja-Vu",
+      "Chain the inner loop in a combo to score the Deja-Vu Jackpots."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

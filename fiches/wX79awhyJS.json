@@ -1,0 +1,96 @@
+{
+ "guide": {
+  "id": "jumanji",
+  "vps": [
+   "wX79awhyJS"
+  ],
+  "title": "Jumanji",
+  "sub": "Original · 2023",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "*Réussis les 12 missions* pour affronter Mordekai the Summoner dans la mission finale, Jumanji.",
+    "note": "Commence par la rampe centrale : elle lance la mission choisie."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Une mission est tirée au sort en début de partie. La lumière « Launch DICE » clignote.",
+     "Tire dans la rampe centrale pour lancer la mission.",
+     "Après 4 missions réussies, Welcome to the Jungle démarre. Vise la rampe centrale : multiball à 3 billes.",
+     "Après 8 missions réussies, Next LEVEL démarre. Vise la rampe centrale : multiball à 3 billes."
+    ]
+   },
+   {
+    "title": "Mode final",
+    "steps": [
+     "Termine les 12 missions.",
+     "La mission Jumanji démarre alors, contre Mordekai the Summoner.",
+     "Joue-la en multiball à 5 billes."
+    ]
+   },
+   {
+    "title": "Les 12 missions",
+    "tips": [
+     [
+      "Missions 1 et 2",
+      "1 : fais 80 tours de spinner, à 3 000 chacun en plus de leur valeur. 2 : touche 20 fois les bumpers, avec 5 000 de bonus par coup."
+     ],
+     [
+      "Missions 3 et 4",
+      "3 : réussis 6 rampes, à 100 000 de base. 4 : enchaîne les orbites gauche et droite, à 70 000 chacune, jusqu’à finir le mode."
+     ],
+     [
+      "Missions 5 et 6",
+      "Les lumières de mission s’allument une par une. Réussis les 7 tirs, à 100 000 chacun."
+     ],
+     [
+      "Missions 7, 8 et 11",
+      "7 : 16 cibles à 10 000. 8 : 8 cibles de gauche et de droite à 25 000. 11 : 15 touches sur les cibles de la mission, à 50 000."
+     ],
+     [
+      "Missions 9 et 10",
+      "9 : frappe 6 fois la bille captive, à 50 000 le coup. 10 : alterne rampes et orbites, 6 tirs à 100 000."
+     ],
+     [
+      "Mission 12",
+      "Les portes du haut s’ouvrent. Boucle 5 tours complets par les orbites, à 140 000 le tour."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Skill shot des bumpers",
+      "Au lancer, touche la lumière allumée au-dessus des bumpers."
+     ],
+     [
+      "Skill shot captif",
+      "Lance plus fort, puis frappe la bille captive en moins de 6 secondes."
+     ],
+     [
+      "Valeur du skill shot",
+      "500 000 au départ, puis 250 000 de plus à chaque skill shot."
+     ],
+     [
+      "Choisir sa mission",
+      "Hors mission, frappe la bille captive pour changer la mission choisie."
+     ],
+     [
+      "Missions finies",
+      "Une mission finie ne se rejoue pas avant la fin des 12 ou une nouvelle partie."
+     ],
+     [
+      "Récompense aléatoire",
+      "Une mission se gagne en faisant toutes ses tâches, ou grâce à une récompense tirée au sort."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

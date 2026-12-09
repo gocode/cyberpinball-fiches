@@ -1,0 +1,72 @@
+{
+ "guide": {
+  "id": "corvette",
+  "vps": [
+   "4wfiRFKx"
+  ],
+  "title": "Corvette",
+  "sub": "Bally · 1994",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "*Collect the Corvettes* and discover a future Corvette. Win races to add cars to your collection.",
+    "note": "To start: aim for the left outer loop and prepare the multiball."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Shoot the left outer loop to light LT-5 Lock.",
+     "Shoot the Engine Ramp to lock the balls.",
+     "In Rev Mode, use the flippers to build up engine speed.",
+     "During Engine Multi-ball, aim for the inner loop and the Skid Pad Ramp: Torque and Horsepower Jackpots."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Corvette Challenge",
+      "Complete the blue shots to light Start Challenge, then shoot it to start the race."
+     ],
+     [
+      "The Race",
+      "Chain your shots so your blue car beats the machine's red one. A win earns you a car."
+     ],
+     [
+      "Route 66",
+      "Shoot the right ramp to activate modes and collect cards."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Skill Shot",
+      "Launch the ball to hit the flashing target."
+     ],
+     [
+      "Super Skill Shot",
+      "Before launching, press the flippers: L, L, R, L, L. A gate opens and sends the ball to the upper flipper."
+     ],
+     [
+      "Super Skill Shot: Rewards",
+      "Aim for the loop (10 million) or the side ramp (15 million). Each success adds 5 million."
+     ],
+     [
+      "Closing the Gate",
+      "Press R, R, L, R, R."
+     ],
+     [
+      "Spark Plugs",
+      "Shoot the lit arrows to collect spark plugs. Every 8: points, Extra Ball, or Race Today lit."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

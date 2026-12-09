@@ -1,0 +1,74 @@
+{
+ "guide": {
+  "id": "cactus-canyon",
+  "vps": [
+   "vZDUDUii"
+  ],
+  "title": "Cactus Canyon",
+  "sub": "Bally · 1998",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Deviens shérif : *complète ton badge* pour lancer High Noon.",
+    "note": "Commence par le Lasso Skill Shot au lancement, puis vise les cibles tombantes des bandits."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Verrouille 3 billes pour lancer Gold Mine Multiball.",
+     "Marque des jackpots : ils allument Mother Lode.",
+     "Ramasse tous les jackpots pour multiplier la valeur de Mother Lode."
+    ]
+   },
+   {
+    "title": "Mode final",
+    "steps": [
+     "Remplis ton badge de shérif.",
+     "Une fois le badge complet, High Noon démarre."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Showdown",
+      "Obtiens les 4 cibles tombantes des bandits pour le lancer."
+     ],
+     [
+      "Gunfight",
+      "Touche la cible tombante pour monter en grade."
+     ],
+     [
+      "Polly Peril",
+      "Sauve Polly pour allumer l’extra ball."
+     ],
+     [
+      "Bionic Bart",
+      "Réunis tous les Barts pour l’affronter."
+     ],
+     [
+      "Stampede",
+      "Réussis tous les tirs pour la déclencher."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Lasso Skill Shot",
+      "Vise-le avec le lanceur. Faire tourner le lasso change le prix à gagner."
+     ],
+     [
+      "Extra ball",
+      "Pense à Polly Peril : sauver Polly l’allume. Il te reste ensuite à la ramasser."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

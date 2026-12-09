@@ -1,0 +1,51 @@
+{
+ "guide": {
+  "id": "eight-ball",
+  "vps": [
+   "fz-KTflv"
+  ],
+  "title": "Eight Ball",
+  "sub": "Bally · 1977",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Pocket your billiard balls, then *make the 8 Ball*. Players 1 and 3: solids, 1 to 7. Players 2 and 4: stripes, 9 to 15.",
+    "note": "Start by spotting your set, then complete it."
+   },
+   {
+    "title": "The 8 Ball",
+    "steps": [
+     "Make all seven balls of your set to light the 8 Ball target.",
+     "Hit the lit 8 Ball target.",
+     "The right outlane then lights for the Special: send the ball through it to win a free game.",
+     "The 8 Ball also qualifies you for the Super Bonus on your next ball."
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Tilt",
+      "Nudge with care: a tilt costs you the current ball."
+     ],
+     [
+      "Extra ball",
+      "You can win at most one per ball in play."
+     ],
+     [
+      "High score",
+      "Beat the best recorded score: 3 free games."
+     ],
+     [
+      "Match",
+      "At the end of the game, if your last two digits match the number shown on the backbox, you win a free game."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

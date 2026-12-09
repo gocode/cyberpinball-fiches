@@ -1,0 +1,55 @@
+{
+ "guide": {
+  "id": "touchdown",
+  "vps": [
+   "2h-sVIRx"
+  ],
+  "title": "Touchdown",
+  "sub": "Gottlieb · 1984",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Marque des *touchdowns* : gagne des yards en touchant les cibles à spinner. La partie se joue en 3 billes.",
+    "note": "Vise d’abord les cibles P-A-S-S pour préparer des gains de yards plus forts."
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "PASS : préparer",
+      "Complète l’une des deux séries de cibles P-A-S-S."
+     ],
+     [
+      "PASS : activer",
+      "Envoie ensuite la bille dans le trou qui clignote, près des flippers."
+     ],
+     [
+      "PASS : profiter",
+      "Touche la cible à spinner allumée pour PASS : elle donne de meilleurs yards."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "SPECIAL",
+      "Complète la série de passages F-O-O-T-B-A-L-L pour allumer un couloir SPECIAL."
+     ],
+     [
+      "Déplacer les lumières",
+      "Appuie sur le bouton du flipper droit pour faire tourner les lettres allumées de F-O-O-T-B-A-L-L."
+     ],
+     [
+      "EXTRA BALL",
+      "Tous les trois touchdowns, la cible EXTRA BALL s’active. Va la toucher."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

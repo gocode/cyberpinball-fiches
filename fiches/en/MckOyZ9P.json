@@ -1,0 +1,58 @@
+{
+ "guide": {
+  "id": "willy-s-wonderland",
+  "vps": [
+   "MckOyZ9P"
+  ],
+  "title": "Willy's Wonderland",
+  "sub": "Original · 2021",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "shots": {},
+    "intro": "Knock down the target banks to *capture balls* and play multiball. Raise the bonus as you go.",
+    "note": "Start with the centre drop target bank: it lights the hole."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Complete the centre drop target bank to light the hole. Put a ball in it to capture it.",
+     "Once that ball is captured and the left bank is complete, the kicker lights for one capture.",
+     "The lit outer return lanes also give a chance to capture into the hole, valid for one shot only.",
+     "In multiball, aim for the drop targets and red targets: each adds 2 000 to the bonus with 2 balls, 3 000 with 3 balls.",
+     "Raise this bonus to 50 000 (2 balls) or 70 000 (3 balls) to earn one extra multiball round.",
+     "During this extra round, the bonus acts as a timer. The round ends when it drops to zero."
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Extra Ball",
+      "Complete the right red target bank. Then go under the centre lane gate while it is lit."
+     ],
+     [
+      "Special",
+      "Complete the red targets twice. The Special is then collected through the lit right outlane."
+     ],
+     [
+      "Bonus 2X",
+      "Complete the 3-target bank and one of the 5-target banks."
+     ],
+     [
+      "Bonus 3X",
+      "Complete all the banks."
+     ],
+     [
+      "Ball-Save",
+      "Complete any bank to light it. Activate it with the green button, to the left of the cabinet."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

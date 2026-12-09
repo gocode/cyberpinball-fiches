@@ -1,0 +1,93 @@
+{
+ "guide": {
+  "id": "dune",
+  "vps": [
+   "6t0bWHR24a"
+  ],
+  "title": "Dune",
+  "sub": "Original · 2024",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {},
+    "intro": "Gagne des *batailles* pour atteindre les wizard modes, jusqu’à la bataille finale contre *The Emperor*.",
+    "note": "Commence par la rampe basse : elle lance la bataille dont la lumière de départ clignote."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Touche les cibles qui allument le lock.",
+     "Envoie ensuite la bille dans la rampe basse pour la verrouiller. Il en faut 3.",
+     "Les 3 billes sont alors libérées et une nouvelle est lancée.",
+     "Vise les rampes gauche et droite pour les jackpots.",
+     "Frappe la captive ball pour réactiver les jackpots."
+    ]
+   },
+   {
+    "title": "Mode final",
+    "steps": [
+     "Après 4 ou 8 batailles, tire la rampe basse : wizard mode à 3 billes.",
+     "Baron Vladimir : vise le tir allumé, qui change toutes les 4 secondes (100 000). Feyd Rautha : même principe, à 150 000.",
+     "The Emperor, bataille finale : jusqu’à 5 billes, tirs doublés et tous les jackpots actifs.",
+     "Prends tous les jackpots pour allumer le Super Jackpot.",
+     "Frappe la captive ball : tu encaisses le Super Jackpot et les jackpots reviennent.",
+     "Le mode finit quand ta dernière bille tombe. Les batailles repartent alors à zéro, pour marquer plus."
+    ]
+   },
+   {
+    "title": "Les batailles",
+    "tips": [
+     [
+      "Choisir",
+      "Hors bataille, frappe la captive ball pour en changer. Une bataille finie ne revient qu’une fois toutes les autres terminées."
+     ],
+     [
+      "Sand Worms / Jopati Kolona",
+      "Sand Worms : fais 200 tours de spinner. Jopati Kolona : touche 100 fois les bumpers."
+     ],
+     [
+      "Sand Worm Ride / The Sardaukar",
+      "Ride : 10 rampes. Sardaukar : 700 000 points en orbites, soit 10 orbites."
+     ],
+     [
+      "Gaius Mohiam / Sand Storm",
+      "Réussis les 7 tirs. Chez Mohiam, tous sont allumés ensemble. Dans Sand Storm, un seul à la fois."
+     ],
+     [
+      "Cibles et captive ball",
+      "Harkonnens : 50 cibles. Glossu Rabban : 20 cibles gauche et droite. Bene Gesserit : 20 cibles bleues. Jamis Fremen : 10 captive balls."
+     ],
+     [
+      "Hunter Seeker / Shield Training",
+      "Seeker : 10 tirs en alternant rampes et orbites. Shield : 5 boucles, portes du haut ouvertes."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Skill shots",
+      "Deux au choix : touche la lumière au-dessus des bumpers, ou frappe la captive ball en moins de 6 secondes."
+     ],
+     [
+      "Mystery",
+      "Touche les 5 cibles bleues, puis tire sous le ver des sables pour encaisser."
+     ],
+     [
+      "Prix Mystery",
+      "Multiball à 2 billes, points, bataille gagnée d’office, 5X Playfield, Bonus X, Extra Ball ou ball save de 20 secondes."
+     ],
+     [
+      "Armor Hurry Up",
+      "Fais 10 rampes pour allumer Armor. Tu as alors 30 secondes, avec un jackpot sur la rampe gauche."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

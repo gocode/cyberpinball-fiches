@@ -1,0 +1,93 @@
+{
+ "guide": {
+  "id": "pizza-time",
+  "vps": [
+   "lVAa60DK"
+  ],
+  "title": "Pizza Time",
+  "sub": "Original · 2020",
+  "source": "Written for Cyber Pinball from an instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Collect your pizza ingredients to start *Pizza Time multiball*. Score as many points as you can.",
+    "note": "A wheel spun at the start of the game sets your pizza: Personal (4 ingredients), Medium (8), Large (12) or Belly Buster (16). Go grab the ingredients on the table."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Collect all the ingredients: the pizza box opens.",
+     "Shoot into the box to lock the ball and start *Pizza Time*.",
+     "After Pizza Time, aim for the ufo dugout to start a new pizza. If you lose the ball, the next one is served.",
+     "*UFO Pizza*: hit the 5 yellow targets to light the beam, then lock 2 balls in the ufo dugout.",
+     "To deliver, hit the pizza box to load pizzas, then aim for the ufo dugout to score."
+    ]
+   },
+   {
+    "title": "Eat That Pizza!",
+    "steps": [
+     "Aim for the far-left loop or the top ramp for big points.",
+     "Collect all the pizza slices to light the *super jackpot* at the box.",
+     "Before collecting it, try the loop-de-loop to multiply its value."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Death or Glory",
+      "Light the modes at the spinners, launch them from the ufo dugout. Here, aim for the Glory lane for big points."
+     ],
+     [
+      "Time Bomb",
+      "Follow the moving shot to extend the mode. Each success raises the points."
+     ],
+     [
+      "Pizza Party",
+      "You have 40 seconds to clear the table."
+     ],
+     [
+      "3 Pizza Rhumba",
+      "Take the pizza surfer orbit, then the ramp with the top flipper. Very rewarding."
+     ],
+     [
+      "Bad Town",
+      "Smash everything in the bumpers for a great reward."
+     ],
+     [
+      "Pizza Your Love",
+      "For 30 seconds, the ramp gives increasing skill shot values."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Left ramp",
+      "It lights the extra ball and the specials."
+     ],
+     [
+      "Right ramp",
+      "It lights the mystery awards and advances the bonus."
+     ],
+     [
+      "Standup targets",
+      "They advance the ingredients and raise the multiplier."
+     ],
+     [
+      "Bumpers",
+      "They score points, advance the ingredients and light special features."
+     ],
+     [
+      "Spinners",
+      "They score points and grow the bonus."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

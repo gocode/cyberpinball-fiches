@@ -1,0 +1,82 @@
+{
+ "guide": {
+  "id": "ac-dc-luci-premium",
+  "vps": [
+   "kGBkVb-v"
+  ],
+  "title": "AC/DC (LUCI Premium)",
+  "sub": "Stern · 2013",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Choisis ta chanson, lance des *multiballs* et joue tous les morceaux pour atteindre *Encore*. Pour débuter, vise les deux rampes : elles préparent Jam Multiball."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "*Jam Multiball* : allume-le avec les rampes gauche et droite.",
+     "*Album Multiball* : allume-le en visant AC/DC, T.N.T. ou ROCK.",
+     "*Tour Multiball* : allume-le par la boucle gauche (spinner) ou la boucle droite (jukebox).",
+     "Une fois un multiball allumé, tire la rampe droite. La bille charge le canon et lance la partie."
+    ]
+   },
+   {
+    "title": "Mode final",
+    "steps": [
+     "Joue toutes les chansons pour démarrer *Encore*.",
+     "Va au bout d’Encore pour empocher l’Encore Progressive Jackpot."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Jukebox",
+      "Change de morceau avec les boutons de flippers. Valide avec le bouton FIRE."
+     ],
+     [
+      "Super Features",
+      "Pendant un morceau, vise les notes de musique clignotantes. Tu lances un des quatre bonus : Targets, Lanes, Loops ou Combos."
+     ],
+     [
+      "Canon",
+      "Épelle FIRE pour préparer Cannon Fodder, Cannon Volley ou Cannon Chaos. Charge et tire par la rampe droite."
+     ],
+     [
+      "Lower Playfield",
+      "Complète les cornes du diable qui clignotent. Va ensuite au jukebox pour accéder au plateau inférieur."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Extra Ball",
+      "Complète AC/DC, T.N.T. et ROCK pour l’allumer à la boucle droite."
+     ],
+     [
+      "Special",
+      "Ces trois mêmes séries l’allument. Complète-les encore une fois pour le prendre."
+     ],
+     [
+      "Chansons : rampes et boucles",
+      "Highway to Hell : rampe droite. Rock n Roll Train : rampe gauche. War Machine : boucle gauche et spinner. Hell Ain’t a Bad Place to Be : boucle droite."
+     ],
+     [
+      "Chansons : lettres",
+      "Chaque morceau dope une zone. Back in Black : AC/DC. T.N.T. : T.N.T. Let There Be Rock : ROCK. Whole Lotta Rosie : AXE."
+     ],
+     [
+      "Chansons : le reste",
+      "You Shook Me All Night Long : bumpers. For Those About to Rock : FIRE et canon. Hells Bells : cloche. Thunderstruck : éclairs."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

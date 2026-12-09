@@ -1,0 +1,90 @@
+{
+ "guide": {
+  "id": "scarface-balls-and-power",
+  "vps": [
+   "EqRLN5tN"
+  ],
+  "title": "Scarface - Balls and Power",
+  "sub": "Original · 2020",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Joue les *Main Events* et les *5 Side Events* pour atteindre le final, le Mansion Shootout (Main Event 11).",
+    "steps": [
+     "Complète les trois cibles tombantes du centre pour ouvrir le Main Hole et jouer les Main Events.",
+     "Quand il est allumé, vise le Back Hole par la mini-boucle pour lancer un Side Event."
+    ],
+    "note": "Commence par les cibles tombantes du centre."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "HIT MAN : monte 5 fois la rampe gauche. À 2 billes, la même rampe donne le jackpot, dès 300 000. Chaque cible tombante centrale ajoute 10 000.",
+     "THE WORLD IS YOURS : fais 3 fois la mini-boucle pour allumer les locks, un par un, à la boucle extérieure droite. Bloque 3 billes.",
+     "En multiball à 3 billes, la mini-boucle allume les deux rampes à 500 000. Prends les deux, puis refais la mini-boucle.",
+     "YEYO RUN : 50 coups de spinner allument un paquet à la rampe droite. Ramasses-en 5, puis lance le mode à la mini-boucle.",
+     "À 2 billes, la rampe droite vaut 500 000. Rallume le jackpot par la boucle extérieure gauche, vers le spinner."
+    ]
+   },
+   {
+    "title": "Mode final",
+    "steps": [
+     "Termine les Main Events précédents et les Side Events pour allumer le Mansion Shootout, à 4 billes.",
+     "Tire 10 fois dans le Main Hole : 200 000 à chaque fois.",
+     "Finis par la mini-boucle : *Super Jackpot de 10 000 000*.",
+     "Garde au moins deux billes en jeu."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "BANK RUN",
+      "Touche les 4 cibles de la banque, puis le Back Hole. Un hurry-up de 20 secondes démarre."
+     ],
+     [
+      "GET CAR",
+      "Frappe la voiture 10 fois, puis vise le Back Hole. Tu as 20 secondes pour prendre 500 000."
+     ],
+     [
+      "DISCO",
+      "Touche 100 fois les bumpers : Super Bumpers pendant 60 secondes, à 100 fois leur valeur."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Skill shot",
+      "Lance la bille dans la voiture : 25 000 et un tir offert au spinner."
+     ],
+     [
+      "Extra Ball",
+      "Complète 10 fois les couloirs, puis va à la boucle extérieure droite. Une autre à 40."
+     ],
+     [
+      "Aux scores",
+      "Extra Ball aussi à 2 000 000, à 6 000 000 et en battant le Grand Champion."
+     ],
+     [
+      "Cumul",
+      "Si un Side Event multiball est allumé, démarre d'abord un Main Event."
+     ],
+     [
+      "Bonus",
+      "Le spinner gonfle le bonus. Le multiplicateur suit le nombre de Main Events joués."
+     ],
+     [
+      "Nudge",
+      "Secoue la table pour sauver la bille, surtout près du spinner."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

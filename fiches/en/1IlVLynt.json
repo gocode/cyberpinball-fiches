@@ -1,0 +1,60 @@
+{
+ "guide": {
+  "id": "hook",
+  "vps": [
+   "1IlVLynt"
+  ],
+  "title": "Hook",
+  "sub": "Data East · 1992",
+  "source": "Written for Cyber Pinball from the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Start the *multiball* and go for the *Jackpot* on the ramps. Also aim for *Bangerang* and its 50 million. Start with the targets: they light the lock."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Hit all the targets to light the lock. The Clock Shop, top left, helps you complete them.",
+     "Block a ball: the launcher's skill shot lights up.",
+     "Use the launcher to send the ball into a lit hole: you play with 3 balls.",
+     "Take the Jackpot on the lit ramp: Baseball or Windcoaster.",
+     "Hit the Weapon Targets to raise the Jackpot."
+    ]
+   },
+   {
+    "title": "Bangerang",
+    "steps": [
+     "Shoot into the skull (Skull) to light a value.",
+     "Then shoot into the Scoop to collect it.",
+     "Collect all six values: Bangerang lights up.",
+     "Finish Bangerang: you score 50 million and everything lights up on the table."
+    ]
+   },
+   {
+    "title": "Ramps and Tips",
+    "tips": [
+     [
+      "Skill shot",
+      "At launch, aim for the blinking hole to win its prize."
+     ],
+     [
+      "Baseball Ramp",
+      "Go through it twice to light a 5 million prize."
+     ],
+     [
+      "Windcoaster",
+      "Each pass gives the lit value and brings you closer to 3 Million Plus."
+     ],
+     [
+      "Pirate Town",
+      "When lit, knock down all the drop targets to collect. A Special is tied to this feature."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

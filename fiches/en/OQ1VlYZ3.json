@@ -1,0 +1,51 @@
+{
+ "guide": {
+  "id": "bounty-hunter",
+  "vps": [
+   "OQ1VlYZ3"
+  ],
+  "title": "Bounty Hunter",
+  "sub": "Gottlieb · 1985",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Complete *A-B-C* and *H-U-N-T-E-R* to light the Special. Also fill the chambers and shoot balls through the loop.",
+    "note": "Start with A-B-C: the series lights the hole."
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Chamber Bonus",
+      "Complete A-B-C to light the hole. Each shot into the hole lights one more target number in yellow."
+     ],
+     [
+      "The Chambers",
+      "Hit a target lit in yellow: the chamber with the same number lights up."
+     ],
+     [
+      "Barrel Bonus",
+      "When the loop is lit, take it in the right direction to shoot balls from the barrel."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Extra Ball",
+      "Complete H-U-N-T-E-R. Then go for the Extra Ball passage, which has lit up."
+     ],
+     [
+      "Special",
+      "Combine A-B-C and H-U-N-T-E-R: the hole flashes. Shoot into it to light the Special."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

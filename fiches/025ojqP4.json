@@ -1,0 +1,67 @@
+{
+ "guide": {
+  "id": "mata-hari",
+  "vps": [
+   "025ojqP4"
+  ],
+  "title": "Mata Hari",
+  "sub": "Bally · 1978",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Marque le plus de points possible. Vise *le trou du haut* pour monter ton bonus, *abats toutes les cibles* et complète *A et B*.",
+    "note": "Commence par le trou du haut : il fait avancer le bonus et allume ses multiplicateurs."
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Trou du haut",
+      "Loge la bille dedans : 3 000 points et 3 avances de bonus."
+     ],
+     [
+      "Multiplicateurs",
+      "Retourne au trou du haut. 2e fois : bonus 2X. 3e fois : 3X. 4e fois : 5X."
+     ],
+     [
+      "Cibles",
+      "Abats-les toutes : 50 000 points, et le Special des cibles s’allume."
+     ],
+     [
+      "Special des cibles",
+      "Quand il est allumé, abats de nouveau toutes les cibles : Special et 50 000 points."
+     ],
+     [
+      "A et B",
+      "Complète A et B : tu marques la valeur A-B allumée et tu la fais progresser."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Couloir gauche",
+      "Au 2e passage dans le trou du haut, le couloir de sortie gauche s’allume pour 50 000 points."
+     ],
+     [
+      "Couloir droit",
+      "Au 3e passage, c’est le couloir de sortie droit qui s’allume pour 50 000 points."
+     ],
+     [
+      "A-B Special",
+      "Quand A et B sont allumés pour Special, complète-les : 50 000 points."
+     ],
+     [
+      "Tilt",
+      "Ne secoue pas trop fort : un tilt te coûte la bille en jeu."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

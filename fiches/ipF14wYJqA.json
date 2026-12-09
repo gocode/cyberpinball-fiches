@@ -1,0 +1,82 @@
+{
+ "guide": {
+  "id": "doom-eternal",
+  "vps": [
+   "ipF14wYJqA"
+  ],
+  "title": "Doom Eternal",
+  "sub": "Original · 2022",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Termine les cinq modes pour atteindre *Thy Flesh Consumed*, un multiball à 4 billes.",
+    "note": "Commence par épeler E-T-E-R-N-A-L, puis vise l’orbite du haut."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Épelle E-T-E-R-N-A-L pour préparer un mode.",
+     "Tire dans l’orbite du haut pour le lancer.",
+     "Le mode *Knee-Deep in the Dead* te fait jouer un multiball à 2 billes."
+    ]
+   },
+   {
+    "title": "Mode final",
+    "steps": [
+     "Termine les cinq modes : Knee-Deep in the Dead, The Shore of Hell, Inferno, Hell on Earth et No Rest for the Living.",
+     "Tu accèdes alors à *Thy Flesh Consumed* et à son multiball à 4 billes."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "The Shore of Hell",
+      "Vise les orbites gauche et droite."
+     ],
+     [
+      "Inferno",
+      "Attaque les cibles tombantes."
+     ],
+     [
+      "Hell on Earth",
+      "Fais tourner les spinners."
+     ],
+     [
+      "No Rest for the Living",
+      "Cherche les bumpers : ils rapportent davantage."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Multiplicateur",
+      "Les cibles tombantes montent le bonus. Vide un banc quand le « X » est allumé pour augmenter le multiplicateur."
+     ],
+     [
+      "Extra ball",
+      "Complète les 3 séries de cibles tombantes : l’extra ball s’allume et les orbites valent plus."
+     ],
+     [
+      "D-O-O-M",
+      "Fais tomber ces lettres dans l’ordre pour des points bonus."
+     ],
+     [
+      "D-O-O-M-S-L-A-Y-E-R",
+      "Épelle le nom, puis tire dans l’orbite du haut pour prendre le prix."
+     ],
+     [
+      "Cibles",
+      "Les cibles Gun montent la valeur des spinners. Les cibles Mystery allument le Mystery."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

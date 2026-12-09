@@ -1,0 +1,92 @@
+{
+ "guide": {
+  "id": "home-alone",
+  "vps": [
+   "ZzOnIwEd"
+  ],
+  "title": "Home Alone",
+  "sub": "Original · 2021",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {},
+    "intro": "Piège les Wet Bandits : *pose les 15 pièges* pour ouvrir le mode final, Home Defend. Tu as 3 billes, et un ball saver de 15 secondes au départ.",
+    "note": "Commence par Trap 'Em : entre dans le Cellar Hole quand la lumière de trou 5 est allumée."
+   },
+   {
+    "title": "Wet Bandits Multiball",
+    "steps": [
+     "Touche les deux cibles de lock des Wet Bandits.",
+     "Envoie la bille dans le trou des Wet Bandits (la camionnette) pour la verrouiller.",
+     "Au 3e lock, le multiball démarre à 4 billes.",
+     "Vise les rampes, dont la rampe centrale : Jackpots et Super Jackpots, multipliés par le Trap Level. Le Jackpot part de 250 000.",
+     "Touche 3 fois la cible Marv et 3 fois la cible Harry pour gagner."
+    ]
+   },
+   {
+    "title": "Home Defend",
+    "steps": [
+     "Lance Trap 'Em au Cellar Hole quand la lumière de trou 5 est allumée.",
+     "Pose les pièges un à un en réussissant les tirs demandés sur le plateau.",
+     "Termine les 15 pièges pour déclencher Home Defend.",
+     "Autres accès : atteindre le Trap Level 4, ou le gagner au Secret Santa.",
+     "Pendant 60 secondes, tire partout : cibles, rampes et boucles rapportent gros. Le Pizza Hole vaut 1 000 000."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Pizza Mode",
+      "Touche les 4 cibles Pizza à gauche, puis vise le Pizza Hole allumé : 1 000 000."
+     ],
+     [
+      "White Christmas",
+      "Se lance toutes les 3 livraisons de pizza. Mode court et chronométré, à gros points."
+     ],
+     [
+      "Christmas Chaos",
+      "Complète les 7 cibles de Noël : multiball à 2 billes. Attention, pas de ball saver pendant la phase des cibles."
+     ],
+     [
+      "Secret Santa",
+      "Lumière de trou 6 allumée : va au Cellar. Gagne points, mode, ball saver ou extra ball."
+     ],
+     [
+      "Ramp/Loop Bonus",
+      "Pendant le temps imparti, rampes et boucles donnent des Jackpots."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Couloirs",
+      "Passe dans les 5 couloirs pour monter le multiplicateur de bonus. Les boutons de flipper déplacent leurs lumières."
+     ],
+     [
+      "Trap Level",
+      "Il se joue à la boucle gauche. Niveau 2 : tirs de piège x2. Niveau 3 : x3. Il repart à zéro à chaque bille."
+     ],
+     [
+      "Extra Ball",
+      "Va la chercher à la rampe centrale quand elle est allumée. Le Secret Santa peut aussi la donner."
+     ],
+     [
+      "Coin Frenzy",
+      "Complète des séquences pour gagner des pièces, converties à la dernière bille."
+     ],
+     [
+      "Bonus de fin de bille",
+      "Cibles, visites au Cellar, pièges, Trap Level et pizzas comptent. Le total est multiplié par ton multiplicateur."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

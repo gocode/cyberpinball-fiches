@@ -1,0 +1,68 @@
+{
+ "guide": {
+  "id": "phantom-of-the-opera",
+  "vps": [
+   "swvDtOfV"
+  ],
+  "title": "Phantom of the Opera",
+  "sub": "Data East · 1990",
+  "source": "Written for Cyber Pinball from the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Goal",
+    "all": true,
+    "intro": "Open the organ and lock balls to start the *three-ball multiball*, then go for the *Jackpot*.",
+    "note": "From the launch, aim for the skill shot: it opens the organ."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Complete the 3 Phantom notes to open the organ.",
+     "Lock 2 balls without dawdling: you move to three balls.",
+     "In multiball, hit a Phantom Organ target.",
+     "Then shoot into the Phantom Organ for the Jackpot."
+    ]
+   },
+   {
+    "title": "Other modes",
+    "tips": [
+     [
+      "Unlimited Millions",
+      "Spell PHANTOM at the ramp, then light it. Each shot can then be worth a million, with no limit on the number of shots."
+     ],
+     [
+      "Magic Mirror",
+      "Raise the mirror from 2x to 7x. At 6x, Extra Ball lights. At 7x, it's Bonus Hold."
+     ],
+     [
+      "Grasshopper & Scorpion",
+      "Complete the 3-target banks on the left and right. Awards: 100K, Bonus Hold, 50K, Extra Ball and Special lit."
+     ],
+     [
+      "Trap Door",
+      "It awards a mystery value."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Skill shot",
+      "At launch, aim for the top light when it flashes: 100K × the ball number, and the organ opens."
+     ],
+     [
+      "Upper lanes",
+      "Go through them to raise the Jackpot and light the spinner at 5K."
+     ],
+     [
+      "Double Score",
+      "On your last ball, shoot the ramp twice to double the points."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

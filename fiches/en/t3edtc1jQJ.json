@@ -1,0 +1,75 @@
+{
+ "guide": {
+  "id": "hellboy-pinball",
+  "vps": [
+   "t3edtc1jQJ"
+  ],
+  "title": "Hellboy Pinball",
+  "sub": "Original · 2024",
+  "source": "Written for Cyber Pinball from the workshop instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "shots": {},
+    "intro": "*Capture the Villains* by making the main shots, and start the multiballs. Five captures trigger the *Restore Daylight* frenzy.",
+    "note": "Start with the main shots: two captures light the Extra Ball."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "*Hellboy*: destroy the tombstones and lock balls.",
+     "During this multiball, light the Jackpots with the Pancakes.",
+     "Collect 5 Jackpots, then aim under Hellboy for the Super Jackpot.",
+     "*Abe Sapien*: collect the Eggs to launch it. Defeat the Golden Army blocking the ramps.",
+     "*Apocalypse* (3 balls): hit Kroenen 3 times and gather 25 relics.",
+     "During Apocalypse, spin the spinners to inflate the Jackpots."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Villains",
+      "Make the main shots to capture them. 2 captures: Extra Ball lit."
+     ],
+     [
+      "Restore Daylight",
+      "Capture 5 times to start this frenzy."
+     ],
+     [
+      "Hurry-up Rasputin",
+      "Hit the captive balls."
+     ],
+     [
+      "Krauss Hurry-Up",
+      "Hit Johan Krauss."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "LIZ Lanes",
+      "The upper lanes give the score in 2X."
+     ],
+     [
+      "Lower Skulls",
+      "They are used for the bonus multiplier."
+     ],
+     [
+      "Roger Value",
+      "Build it up on the bumpers, then cash it in on the target placed behind them."
+     ],
+     [
+      "Tracking",
+      "Watch the apron display: relics, Eggs and Extra Balls are tracked there."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

@@ -1,0 +1,56 @@
+{
+ "guide": {
+  "id": "laser-cue",
+  "vps": [
+   "T-J-s42u"
+  ],
+  "title": "Laser Cue",
+  "sub": "Williams · 1984",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {},
+    "intro": "Vise les billes qui clignotent et *complète le rack des 15 billes*. La cible de la bille 8 s’allume alors pour l’Extra Ball.",
+    "note": "Commence par repérer les billes qui clignotent."
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "B-A-L-L",
+      "Complète les quatre lettres. Tu allumes la bille suivante, de 1 à 15, ainsi que le spinner."
+     ],
+     [
+      "P-O-O-L",
+      "Complète le mot pour monter le multiplicateur de bonus. Une lettre de B-A-L-L t’est aussi offerte."
+     ],
+     [
+      "Extra Ball",
+      "Réunis les 15 billes, puis va toucher la cible de la bille 8 allumée."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Bonus",
+      "Il dépend du nombre de billes réussies, multiplié par le plus haut multiplicateur allumé."
+     ],
+     [
+      "Special",
+      "Monte le multiplicateur de bonus jusqu’à x10 pour allumer le Special."
+     ],
+     [
+      "Priorité",
+      "Travaille P-O-O-L : il fait grimper le multiplicateur et t’avance aussi dans B-A-L-L."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

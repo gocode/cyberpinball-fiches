@@ -1,0 +1,69 @@
+{
+ "guide": {
+  "id": "big-trouble-in-little-china",
+  "vps": [
+   "fMnJZ27R"
+  ],
+  "title": "Big Trouble in Little China",
+  "sub": "Original · 2022",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {},
+    "intro": "Réussis les *Henchman Modes*, les *Villain Modes* et le défi *Lo Pan*. Chacun est chronométré : surveille le temps.",
+    "note": "Pour les Henchman Modes, commence par les combos de rampes et d’orbites."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Va dans les *Henchman Modes*.",
+     "Enchaîne les combos de rampes et d’orbites.",
+     "Termine au scoop. Tu as 120 secondes.",
+     "Avec *Wild Man*, tu gagnes un multiball à 5 billes."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Lightning",
+      "Frappe la porte de l’entrepôt 5 fois avant la fin du temps."
+     ],
+     [
+      "Rain",
+      "Cumule 100 au spinner, puis tire au scoop avant la fin du temps."
+     ],
+     [
+      "Thunder",
+      "Touche toutes les cibles allumées, puis finis au scoop dans le temps imparti."
+     ],
+     [
+      "Lo Pan",
+      "Complète les cibles 3 fois, puis finis au scoop. Tu as 180 secondes."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Skill Shot",
+      "Dose ton lancement pour poser la bille dans les bumpers. Obtiens 3 coups de bumper."
+     ],
+     [
+      "Super Skill Shot",
+      "Lance fort vers l’orbite gauche, puis enchaîne avec la rampe droite."
+     ],
+     [
+      "Freaky Skill",
+      "Fais passer ton lancement par l’orbite haute sans toucher les bumpers."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

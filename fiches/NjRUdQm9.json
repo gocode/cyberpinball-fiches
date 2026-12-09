@@ -1,0 +1,69 @@
+{
+ "guide": {
+  "id": "indianapolis-500",
+  "vps": [
+   "NjRUdQm9"
+  ],
+  "title": "Indianapolis 500",
+  "sub": "Bally · 1995",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Gagne la course des 500 miles d’Indianapolis, puis offre-toi le *Victory Lap*.",
+    "note": "Au lancement, vise la rampe gauche pour le Skill Shot."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "*Turbo Multi-Ball* : passe par la boucle extérieure gauche pour allumer Turbo Lock.",
+     "Verrouille deux billes pour lancer le multiball.",
+     "Vise les rampes pour les Jackpots.",
+     "Ou remets les trois billes dans le Turbo pour le Super Jackpot.",
+     "*Pit Stop Multi-Ball* : complète les couloirs P-I-T en haut du plateau pour allumer Pit Stop.",
+     "Tire ensuite dans la rampe droite pour le démarrer."
+    ]
+   },
+   {
+    "title": "Mode final",
+    "steps": [
+     "Surveille l’état de la course (race status).",
+     "Termine une de ses sections, au choix, pour allumer le *Victory Lap*."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Speedway Award",
+      "La boucle extérieure gauche allume le prix. La boucle extérieure droite te donne l’élément allumé."
+     ],
+     [
+      "Light-Up Targets",
+      "Touche ces cibles quand elles clignotent. Termine les vagues de la série pour des Jackpots."
+     ],
+     [
+      "Souvenir",
+      "Ramasse les souvenirs Indy : chacun débloque un secret. Réunis-les tous pour un Jackpot."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Skill Shot",
+      "Juste après le lancement, tire dans la rampe gauche."
+     ],
+     [
+      "Boucle gauche",
+      "Elle sert deux fois : elle allume le Speedway Award et le Turbo Lock."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

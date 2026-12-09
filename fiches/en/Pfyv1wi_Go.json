@@ -1,0 +1,82 @@
+{
+ "guide": {
+  "id": "wuthering-waves",
+  "vps": [
+   "Pfyv1wi_Go"
+  ],
+  "title": "Wuthering Waves",
+  "sub": "Original · 2026",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "shots": {},
+    "intro": "Forge the *5 weapons* by completing timed objectives. Light the ramps to launch them. Then start the *Echo Multiball* to aim for the Jackpots.",
+    "note": "Start by choosing your Resonator at the beginning: each one gives its own bonus."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Hit the E, C, H, O targets to open the Battle Echo.",
+     "Make 10 hits during the Battle Echo. The scoop then lights up ECHO GOLD.",
+     "Shoot the scoop to start the Echo Multiball.",
+     "The spinner locks require 30 laps, then 40 more, then 50 more.",
+     "During the multiball, aim for the Jackpots: their value rises by 55,000 each time. The reward starts at 275,000."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Rectifier",
+      "Make 6 loop laps for 80,000."
+     ],
+     [
+      "Pistols",
+      "Hit all 6 sniper targets for 300,000."
+     ],
+     [
+      "Gauntlets",
+      "Hit the bumpers 20 times for 80,000."
+     ],
+     [
+      "Sword",
+      "Complete the 4 ramps, twice, for 100,000."
+     ],
+     [
+      "Broadblade",
+      "Turn off the 8 lights for 200,000."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Combos",
+      "Chain your shots: each consecutive shot adds 10,000."
+     ],
+     [
+      "Resonators",
+      "Rover doubles Sword. Cantarella and Zani triple Echo. Zani also triples the ramps. Iuno doubles Mystery, Carlotta doubles the bumpers."
+     ],
+     [
+      "Kick-backs",
+      "Jiyan keeps the right kick-back unlimited. Galbrena keeps the left one unlimited. Augusta adds 10 s of ball save."
+     ],
+     [
+      "Multipliers",
+      "The Playfield Multiplier and the Bonus Multiplier go up to ×2, ×3, then ×5."
+     ],
+     [
+      "Extras",
+      "The Skill Shot and the Mystery Award give extra points."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

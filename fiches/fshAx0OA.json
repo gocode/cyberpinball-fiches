@@ -1,0 +1,88 @@
+{
+ "guide": {
+  "id": "harry-potter-and-the-goblet-of-fire",
+  "vps": [
+   "fshAx0OA"
+  ],
+  "title": "Harry Potter and the Goblet of Fire",
+  "sub": "Original · 2020",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Avance dans le Tri-Wizard Tournament et joue les modes pour atteindre *Battle Voldemort*. Commence par la cible Goblet of Fire, au centre : elle lance les modes et qualifie les tâches du tournoi."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Golden Egg : termine la tâche 1. Vise rampes et boucles allumées pour les Jackpots, puis le Super Jackpot.",
+     "Lake Rescue : termine la tâche 2. Sauve les otages avec des tirs précis chronométrés et des combos.",
+     "Maze Escape : atteins la dernière tâche. Suis les tirs du labyrinthe jusqu’à la coupe pour le Mega Jackpot.",
+     "Wand Multiball : passe par les cibles de sorts et le lock de la baguette. Chaque tir réussi fait monter les Spell Jackpots.",
+     "Death Eater Add-a-Ball : en mode Death Eaters ou en multiball, touche la cible prévue. Tu gagnes une bille et du temps."
+    ]
+   },
+   {
+    "title": "Mode final",
+    "steps": [
+     "Progresse dans les tâches du Tri-Wizard et décroche des succès majeurs.",
+     "Débloque *Battle Voldemort*, puis affronte-le en plusieurs phases pour marquer gros.",
+     "Vise aussi l’Order of Merlin (3 classes) : termine des modes, prends des Jackpots, enchaîne des combos."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Quidditch World Cup",
+      "Mode chronométré. Enchaîne boucles et rampes pour marquer et attraper le Golden Snitch."
+     ],
+     [
+      "Goblet of Fire",
+      "Choisis les champions, puis touche les cibles allumées avant la fin du temps."
+     ],
+     [
+      "Unforgivable Curses",
+      "Touche les cibles avec précision, contre la montre."
+     ],
+     [
+      "Death Eaters",
+      "Abats les cibles tombantes et passe dans les couloirs allumés."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Skill shot",
+      "Dose le lanceur vers le couloir ou la cible allumée : points et avance immédiate."
+     ],
+     [
+      "Super Skill Shot",
+      "Tiens un bouton de flipper avant de lancer. Plus risqué, mais mieux payé, par une rampe ou une boucle."
+     ],
+     [
+      "Baguette",
+      "Complète les cibles de sorts : tu charges ta baguette, apprends des sorts et qualifies Wand Multiball."
+     ],
+     [
+      "Potions",
+      "Les cibles tombantes donnent des ingrédients, des multiplicateurs et des bonus."
+     ],
+     [
+      "9 ¾",
+      "Active le kickback pour protéger l’outlane."
+     ],
+     [
+      "Cumul",
+      "Lance un mode comme Quidditch avec un multiball Tri-Wizard pour marquer plus."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

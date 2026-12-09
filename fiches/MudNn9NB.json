@@ -1,0 +1,56 @@
+{
+ "guide": {
+  "id": "primus",
+  "vps": [
+   "MudNn9NB"
+  ],
+  "title": "Primus",
+  "sub": "Stern · 2018",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {},
+    "intro": "Marque des points et vise *PUDDING TIME* : allume les 4 bumpers, puis envoie la bille dans le trou.",
+    "note": "Commence par les couloirs du haut : chacun allume les bumpers et les passages étoilés de sa couleur."
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "PUDDING TIME",
+      "Allume les 4 bumpers grâce aux couloirs du haut. Vise ensuite le trou pour lancer le mode."
+     ],
+     [
+      "Le trou",
+      "Il rapporte 50 points, ou 200 s’il est allumé. Il encaisse aussi la valeur des bumpers allumés."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Skill shot",
+      "Il vaut 50 points. Quand il clignote, il en vaut 200."
+     ],
+     [
+      "Cibles bullseye",
+      "Touche le centre : 50 points, contre 5 sur les côtés. Centre allumé : 200 points."
+     ],
+     [
+      "Déplacer le 200",
+      "Chaque score de 5 ou 50 points fait tourner le tir allumé à 200 points."
+     ],
+     [
+      "Bumpers et étoiles",
+      "Allumés, les bumpers et les passages rapportent 10 points."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

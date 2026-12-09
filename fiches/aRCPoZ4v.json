@@ -1,0 +1,77 @@
+{
+ "guide": {
+  "id": "woz",
+  "vps": [
+   "aRCPoZ4v"
+  ],
+  "title": "WoZ",
+  "sub": "Original · 2018",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {},
+    "intro": "Réunis *les 8 joyaux* pour viser le mode final. En chemin, lance les multiballs *Emerald City*, *Rescue* et *Munchkin*.",
+    "note": "Pour commencer, épelle TIN MAN, LION et SCARECROW, puis vise la rampe."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "*Emerald City* : épelle TIN MAN, LION et SCARECROW. Tire ensuite dans la rampe pour verrouiller 3 billes.",
+     "*Rescue* : touche les cibles Winged Monkey pour allumer l’orbite droite.",
+     "Pour *Rescue* encore : élimine les Winkie Guard, vise le VUK du château, épelle RESCUE et frappe la soucoupe.",
+     "*Munchkin* : épelle RAINBOW pour allumer Twister, puis tire dans la rampe.",
+     "Pendant *Munchkin*, boucle les orbites du mini-plateau."
+    ]
+   },
+   {
+    "title": "Mode final",
+    "steps": [
+     "Collecte les 8 joyaux.",
+     "Tire ensuite dans la rampe pour lancer le mode final *Over the Rainbow*."
+    ]
+   },
+   {
+    "title": "Autres modes et score",
+    "tips": [
+     [
+      "Crystal Ball",
+      "Épelle BALL, puis vise le spinner : score x2 ou x3, avec des malédictions."
+     ],
+     [
+      "Super X",
+      "Active plusieurs plateaux à la fois : le multiplicateur monte jusqu’à x9."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Skill shot sorcière",
+      "Au lancement, vise le tir du flipper supérieur droit : tu démarres Witch Hurry Up ou Haunted Mode."
+     ],
+     [
+      "Skill shot BALL",
+      "Touche la cible BALL allumée pour obtenir toutes les lettres."
+     ],
+     [
+      "Skill shot OZ",
+      "Envoie la bille dans le couloir OZ allumé pour le multiplicateur. La lumière ne se déplace pas."
+     ],
+     [
+      "Ball save gauche",
+      "Il passe par les cibles allumées et le mode Sepia, à terminer avant la fin du temps."
+     ],
+     [
+      "Ball save droit",
+      "Il est lié à TOTO. Un tir dans la rampe en fait partie."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

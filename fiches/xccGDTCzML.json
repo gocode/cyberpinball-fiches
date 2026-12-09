@@ -1,0 +1,67 @@
+{
+ "guide": {
+  "id": "bond-60th-limited-edition",
+  "vps": [
+   "xccGDTCzML"
+  ],
+  "title": "Bond 60th (Limited Edition)",
+  "sub": "Original · 2023",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {},
+    "intro": "Lance les *multiballs* : Mission, Bond et Gadget. Joue aussi les *Villain Modes* pour allumer Villain Multiball.",
+    "note": "Commence par les cibles B-O-N-D ou par les Inline Targets."
+   },
+   {
+    "title": "Mission Multiball",
+    "steps": [
+     "Touche les Inline Targets pour allumer Ball Lock.",
+     "Bouton d’action vert ? Appuie : les Inline Targets tombent et Ball Lock s’allume.",
+     "Bloque 2 billes pour lancer le multiball à 3 billes.",
+     "Pendant le multiball, bloque 1 bille, puis vise la Captive Ball : Jackpot.",
+     "Bloques-en 2 pour y allumer le Double Jackpot."
+    ]
+   },
+   {
+    "title": "Bond et Gadget",
+    "steps": [
+     "Complète les cibles B-O-N-D : Collect Bond s’allume, le Oddjob Disc aussi.",
+     "Réunis 6 Bonds pour lancer Bond Multiball.",
+     "Vise le Oddjob Disc allumé pour les Gadget Awards.",
+     "Réunis 4 Gadgets pour lancer Gadget Multiball."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Villain Modes",
+      "Touche le Oddjob Disc pour choisir un mode. Complète ensuite les cibles MI-6 pour le jouer."
+     ],
+     [
+      "Villain Multiball",
+      "Termine tous les Villain Modes pour l’allumer."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Couloirs 007",
+      "Complète-les pour allumer les Pop Bumpers et obtenir des récompenses."
+     ],
+     [
+      "Bonus Multiplier",
+      "Complète les cibles A-B-C pour augmenter le multiplicateur de bonus."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

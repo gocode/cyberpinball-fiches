@@ -1,0 +1,87 @@
+{
+ "guide": {
+  "id": "borderlands",
+  "vps": [
+   "MJ-lZfDSLl"
+  ],
+  "title": "Borderlands",
+  "sub": "Original · 2026",
+  "source": "Written for Cyber Pinball from an instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Complete the *Vault Hunter Missions*, start Car Chase and Moxxi's Multiball, spell BORDERLANDS and *open the Great Vault*.",
+    "note": "To start, aim for the flashing orbits and ramps: this is how you recruit your hunters."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Moxxi's Multiball: go to Moxxi's shop and lock 3 balls.",
+     "Vault Multiball: lock 3 balls in the Vault to play 4-ball.",
+     "During a multiball, shoot the flashing ramps and orbits for the Jackpots and Super Jackpots."
+    ]
+   },
+   {
+    "title": "Final Mode",
+    "steps": [
+     "Complete all the main missions.",
+     "Collect the Vault Keys these missions give.",
+     "Then open the *Great Vault Wizard Mode*."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Vault Hunter Missions",
+      "Start the missions and fight the Crimson Lance and the bandits."
+     ],
+     [
+      "Boss Fights",
+      "Complete missions to fight the Psycho Bandits and the Eridian Guardians."
+     ],
+     [
+      "Car Chase",
+      "Complete the vehicle targets to start the chase."
+     ],
+     [
+      "Claptrap's Challenge",
+      "Follow Claptrap's announcements and hit the flashing targets to finish the Wasteland stages."
+     ],
+     [
+      "BORDERLANDS",
+      "Climb to the upper level via the left ramp. Spell the word for bonuses."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Skill Shot",
+      "Time your launch to reach the lit lane."
+     ],
+     [
+      "Weapon Loot",
+      "Hit the drop targets and spinners: your weapons rise in rarity and your multipliers climb."
+     ],
+     [
+      "X Bonus",
+      "Hit the Psycho and Bandit targets to raise the X bonus."
+     ],
+     [
+      "Extra Ball",
+      "Those same Psycho and Bandit targets light the extra ball."
+     ],
+     [
+      "Survival",
+      "Light the kickback on the exit lane and the New-U ball save."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

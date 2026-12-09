@@ -1,0 +1,76 @@
+{
+ "guide": {
+  "id": "iron-maiden-2",
+  "vps": [
+   "F0ugGr39Xf"
+  ],
+  "title": "Iron Maiden 2",
+  "sub": "Original · 2026",
+  "source": "Written for Cyber Pinball from the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Goal",
+    "all": true,
+    "shots": {},
+    "intro": "Hit the targets to start the *Multiball*, light *Special* and grow your *bonus*.",
+    "note": "Start with the right-hand targets: they lead to Multiball."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Hit right-hand targets to light Ball Lock.",
+     "Clear the whole right-hand series to light Right Ball Release.",
+     "Shoot into the lit Ball Release: all locked balls are released."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Special: left-hand targets",
+      "Hit them to raise the value and light Ball Release."
+     ],
+     [
+      "Special: captive balls",
+      "With captive balls, shoot into the lit Ball Release to light Special."
+     ],
+     [
+      "Special: center targets",
+      "Complete them to move the arrows toward Special."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Bonus Multiplier",
+      "Light the upper lanes to raise it."
+     ],
+     [
+      "Right flipper",
+      "It cycles through the lit bonus value."
+     ],
+     [
+      "Right-hand targets",
+      "Completing them out of order also raises the multiplier."
+     ],
+     [
+      "Collect Bonus",
+      "Hit the targets in order to light it."
+     ],
+     [
+      "Extra Bonus",
+      "Complete the 4 bottom lanes to light it."
+     ],
+     [
+      "Tilt",
+      "It makes you lose all bonus and progress on the current ball."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

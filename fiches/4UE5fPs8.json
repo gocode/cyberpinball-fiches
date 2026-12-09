@@ -1,0 +1,71 @@
+{
+ "guide": {
+  "id": "playboy",
+  "vps": [
+   "4UE5fPs8"
+  ],
+  "title": "Playboy",
+  "sub": "Stern · 2002",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Réunis *toutes les Playmates* pour lancer *Mansion Mania*.",
+    "note": "Commence par chercher des Playmates : vise les tirs principaux, puis la rampe gauche."
+   },
+   {
+    "title": "Centerfold Multiball",
+    "steps": [
+     "Frappe la cible centrale pour ouvrir la rampe.",
+     "Verrouille 3 billes pour lancer le multiball.",
+     "Pendant le multiball, vise la rampe centrale et la rampe gauche : elles donnent les jackpots."
+    ]
+   },
+   {
+    "title": "Super Mansion Mania",
+    "steps": [
+     "Allume les 4 Mansion Mania pour lancer le mode.",
+     "Empoche 5 millions de points.",
+     "Le mode allume aussi l’extra ball et le special."
+    ]
+   },
+   {
+    "title": "Playmates et Pajama Party",
+    "tips": [
+     [
+      "Bunnies",
+      "Ramasses-en 25 : tu gagnes une Playmate."
+     ],
+     [
+      "Tirs principaux",
+      "Chacun d’eux te rapporte aussi une Playmate."
+     ],
+     [
+      "Rampe gauche",
+      "Passe par elle pour encaisser tes Playmates."
+     ],
+     [
+      "Pajama Party",
+      "Toutes les 4 Playmates encaissées, il s’allume à la rampe droite."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Skill shot",
+      "Dose un lancer léger pour envoyer la bille dans le magazine."
+     ],
+     [
+      "Extra ball et special",
+      "Collectionne les Playmates pour les allumer."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

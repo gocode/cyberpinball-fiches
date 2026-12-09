@@ -1,0 +1,68 @@
+{
+ "guide": {
+  "id": "jungle-princess",
+  "vps": [
+   "sHyAt2jR"
+  ],
+  "title": "Jungle Princess",
+  "sub": "Gottlieb · 1977",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {},
+    "intro": "Marque un maximum de points. Complète les couloirs *A-B-C* et les *cibles tombantes* pour allumer Double Bonus, Extra Ball et Special.",
+    "note": "Commence par A-B-C : ils comptent pour le Double Bonus et pour le Special."
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Double Bonus",
+      "Complète les couloirs A-B-C pour l'allumer. Il s'allume aussi à la dernière bille."
+     ],
+     [
+      "Extra Ball",
+      "Fais tomber toutes les cibles d'une des deux séries. L'Extra Ball s'allume alors en alternance."
+     ],
+     [
+      "Special",
+      "Complète A-B-C et une des deux séries de cibles. Le Special s'allume en alternance."
+     ],
+     [
+      "Récompense du Special",
+      "Réussir le Special donne une bille supplémentaire, et non une partie gratuite."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Bumpers rouges",
+      "Chaque coup vaut 1000 points."
+     ],
+     [
+      "Bumpers bleus",
+      "Ils valent 100 points, ou 1000 quand ils sont allumés."
+     ],
+     [
+      "À chaque bille",
+      "Le bonus est compté, puis les objectifs repartent de zéro. Termine tes séries avec la même bille."
+     ],
+     [
+      "Limite",
+      "Tu peux gagner au plus une bille supplémentaire par bille jouée."
+     ],
+     [
+      "Tilt",
+      "Un tilt ne t'élimine pas de la partie."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

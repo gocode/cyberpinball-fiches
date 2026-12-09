@@ -1,0 +1,58 @@
+{
+ "guide": {
+  "id": "big-ben",
+  "vps": [
+   "_Uwv7bdb"
+  ],
+  "title": "Big Ben",
+  "sub": "Williams · 1975",
+  "source": "Written for Cyber Pinball from the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Score points by completing *B-I-G* in the upper lanes and *B-E-N* on the drop targets. Each series completed twice lights a reward."
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "B-I-G",
+      "Pass through the upper lanes B, I and G. You score 5,000 and light 5,000 at the Eject Hole."
+     ],
+     [
+      "B-I-G, 2nd time",
+      "Complete it again to light the Special at the Eject Hole."
+     ],
+     [
+      "B-E-N",
+      "Knock down the B, E and N drop targets to light the Double Bonus."
+     ],
+     [
+      "B-E-N, 2nd time",
+      "Start over. Depending on the setting, you light the bottom star for an Extra Ball, or the Special at the Eject Hole."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Special",
+      "When it is lit, aim for the Eject Hole. Depending on the setting, it gives 1 credit, 10,000 points, or 10,000 points and an Extra Ball."
+     ],
+     [
+      "Extra Ball",
+      "On some settings, you only get one per ball played."
+     ],
+     [
+      "Tilt",
+      "Nudge carefully. Depending on the setting, a tilt either ends the game or only penalizes the current ball."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

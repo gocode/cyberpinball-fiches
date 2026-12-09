@@ -1,0 +1,62 @@
+{
+ "guide": {
+  "id": "checkpoint",
+  "vps": [
+   "wM2zN7_C"
+  ],
+  "title": "Checkpoint",
+  "sub": "Data East · 1991",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {},
+    "intro": "Fais monter le *Tachometer* pour lancer le multiball. Va ensuite chercher le *Jackpot* à la rampe.",
+    "note": "Commence par viser la rampe au lancement, puis fais grimper le compte-tours."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Fais monter le Tachometer : atteins ou dépasse la vitesse demandée.",
+     "Aide-toi aussi des pop bumpers, du mystère Pit Stop et des cibles Carrera complétées.",
+     "Avec le compte-tours à 7 000 RPM, tire dans le trou Pit Stop pour un multiball à 2 billes.",
+     "Le Jackpot n'est ouvert qu'après avoir atteint le jeu à 3 billes, en multiball à 2 ou 3 billes.",
+     "Abats alors la cible Checkered Flag, puis tire dans la rampe pour encaisser le Jackpot."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Pit Stop",
+      "Tire dans le trou Pit Stop pour une valeur mystère."
+     ],
+     [
+      "Blue Light Special",
+      "Quand il est allumé, abats les cibles Carrera restantes pour gagner la valeur affichée."
+     ],
+     [
+      "Spin & Win",
+      "Tire dans le spinner pour prendre la valeur allumée. Les pop bumpers la font changer."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Skill shot",
+      "Au lancement, envoie la bille dans la rampe du premier coup : 250K multipliés par le numéro de la bille."
+     ],
+     [
+      "Vitesse demandée",
+      "Consulte l'instant info de la table pour la connaître."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

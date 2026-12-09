@@ -1,0 +1,46 @@
+{
+ "guide": {
+  "id": "alive",
+  "vps": [
+   "N7u4auMl"
+  ],
+  "title": "Alive",
+  "sub": "Brunswick · 1978",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Score as many points as you can. *Hit the targets* to multiply your bonus and aim for the replay."
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Double Bonus",
+      "Hit the left target and the right target."
+     ],
+     [
+      "Triple Bonus",
+      "Hit all three targets."
+     ],
+     [
+      "Same Player Plays Again",
+      "Hit all the scoring shots, then get the ball out through the side lane. You play again."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Bonus Light",
+      "When it is lit, the 50 points are worth 500 and the 100 points are worth 1000."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

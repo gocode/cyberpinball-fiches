@@ -1,0 +1,69 @@
+{
+ "guide": {
+  "id": "star-trek-the-next-generation",
+  "vps": [
+   "eKpfZo80"
+  ],
+  "title": "Star Trek - The Next Generation",
+  "sub": "Williams · 1993",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Aux commandes de l’Enterprise, *accomplis des missions*. Vise START MISSION pour en lancer une, puis les emblèmes qui clignotent pour la réussir.",
+    "note": "Commence par START MISSION."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Borg Multi-ball : vise les lumières Lock qui clignotent et bloque des billes. Tu joues alors à 3 billes : va chercher les Jackpots.",
+     "Neutral Zone : touche 3 cibles Neutral Zone pour déclencher une rencontre.",
+     "Ferengi : touche les cibles Neutral Zone pour ajouter des billes. Marque les Jackpots.",
+     "Romulan : en multiball, vise les emblèmes allumés pour chasser les Warbirds sans traîner.",
+     "Cardassians : en multiball, tire dans la Neutral Zone pour les Jackpots."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Command Decision",
+      "Choisis ta mission avec les boutons de flipper, puis lance-la avec la gâchette."
+     ],
+     [
+      "Holodeck",
+      "Monte la Beta Quadrant Ramp pour allumer Holodeck. Vise ensuite Holodeck pour lancer le Video Mode."
+     ],
+     [
+      "Warp Factor",
+      "Enchaîne Warp Loop et Delta Quadrant Ramp : ta vitesse Warp monte et allume des bonus spéciaux."
+     ],
+     [
+      "Explosive Millions",
+      "Réussis à la suite les rampes allumées pour marquer des millions."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Skill Shot",
+      "Presse la gâchette de la poignée pour lancer la bille et choisir l’élément allumé à l’écran."
+     ],
+     [
+      "Advance in Rank",
+      "Les couloirs du haut allument Advance in Rank. Vise-le tant qu’il est allumé."
+     ],
+     [
+      "Bonus",
+      "Plus ton grade est élevé, plus ton bonus grossit. Pense à monter en grade."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

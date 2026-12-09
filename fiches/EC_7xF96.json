@@ -1,0 +1,70 @@
+{
+ "guide": {
+  "id": "scared-stiff",
+  "vps": [
+   "EC_7xF96"
+  ],
+  "title": "Scared Stiff",
+  "sub": "Bally · 1996",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Termine les *6 Tales of Terror* pour tenter d’atteindre *Scared Stiff*.",
+    "note": "Choisis un conte et vise ce qui le fait avancer : caisse, bumpers, rampe gauche, cercueil, grenouilles ou couloirs à crânes."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "The Stiff in the Coffin : bloque 3 billes pour lancer le multiball.",
+     "Terror from the Crate : frappe la caisse pour lancer un multiball à 2 billes."
+    ]
+   },
+   {
+    "title": "Mode final",
+    "steps": [
+     "Réunis les 6 Tales of Terror.",
+     "Tu actives alors le Stiff-O-Meter.",
+     "Tire les jackpots allumés et fais grimper ta raideur le plus haut possible."
+    ]
+   },
+   {
+    "title": "Autres contes",
+    "tips": [
+     [
+      "The Monster’s Lab",
+      "Va jouer dans les bumpers."
+     ],
+     [
+      "Eyes of the Bony Beast",
+      "Tire la rampe gauche pour compléter le Hypnotic Stare."
+     ],
+     [
+      "Night of the Leapers",
+      "Complète les 3 cibles grenouilles. Ensuite, regarde bien où tu mets les pieds."
+     ],
+     [
+      "Return of the Deadheads",
+      "Vise les couloirs à crânes pour réveiller les Deadheads."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "L’araignée",
+      "Explore son coin pour améliorer des fonctions de la table et lancer des modes spéciaux."
+     ],
+     [
+      "Extra ball",
+      "C’est aussi du côté de l’araignée que tu peux l’allumer."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

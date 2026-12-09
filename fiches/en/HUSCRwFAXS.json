@@ -1,0 +1,77 @@
+{
+ "guide": {
+  "id": "beastie-boys",
+  "vps": [
+   "HUSCRwFAXS"
+  ],
+  "title": "Beastie Boys",
+  "sub": "Original · 2025",
+  "source": "Written for Cyber Pinball from the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "shots": {},
+    "intro": "Knock down the *drop targets* to light the locks and start the multiball. Build up the values, then collect them at the *U-Turn* and the saucers.",
+    "note": "Start with the left drop target bank, in order."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Hit the drop targets in the order of their letters.",
+     "At 2 balls: clear the left bank, then lock one ball in the lower left saucer.",
+     "At 3 balls: clear both banks. Lock one ball in the upper left saucer, then in the lower left one.",
+     "During multiball, don't wait for a jackpot or a newly lit lock."
+    ]
+   },
+   {
+    "title": "Values to Collect",
+    "tips": [
+     [
+      "U-Turn",
+      "It pays the value of the center targets, multiplied. The left target raises the value (25k max), the right one the multiplier (10x max)."
+     ],
+     [
+      "Left lanes",
+      "They raise the value of the left saucer, up to 90k."
+     ],
+     [
+      "Right lanes",
+      "They advance the right target, up to the Extra Ball."
+     ],
+     [
+      "Both series",
+      "Finish them to light Collect Bonus and the upper left saucer."
+     ],
+     [
+      "Spinner",
+      "100 per turn. After a cleared bank, it briefly pays 1k: aim for it fast."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Bonus X",
+      "Each cleared bank advances it. It goes up to 25x, for a bonus of 29k at most."
+     ],
+     [
+      "Super Bonus",
+      "Clear both drop target banks."
+     ],
+     [
+      "Kickbacks",
+      "Hitting the drop targets activates the kickbacks of both outer lanes."
+     ],
+     [
+      "Bottom lanes",
+      "Inner and outer lanes both advance the bonus. The outer ones give 5k or the Special."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

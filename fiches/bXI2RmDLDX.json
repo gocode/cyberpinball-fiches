@@ -1,0 +1,70 @@
+{
+ "guide": {
+  "id": "punch-out",
+  "vps": [
+   "bXI2RmDLDX"
+  ],
+  "title": "Punch-Out",
+  "sub": "Original · 2025",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Entraîne-toi, puis *gagne tes combats* les uns après les autres. Après le combat 11, le *Wizard Mode* démarre. La partie se joue en 3 billes.",
+    "note": "Commence par l’entraînement : vise le scoop REPS ou le scoop SPAR."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Au niveau d’entraînement 0, touche 4 fois le scoop REPS ou 4 fois le scoop SPAR pour monter de niveau.",
+     "Empoche ensuite l’Extra Ball, puis touche les cibles F-I-G-H-T N-I-G-H-T.",
+     "Envoie la bille dans le Top Scoop : le combat démarre avec un *multiball à 3 billes*.",
+     "Gagne par KO : touche 8 fois la porte KNOCKOUT (KO).",
+     "Ou gagne par TKO : place 5 Gut Punches dans les 4 Star Gates.",
+     "À chaque nouveau combat, il faut un Gut Punch de plus avant de lancer la séquence KO ou TKO."
+    ]
+   },
+   {
+    "title": "Mode final",
+    "steps": [
+     "Passe le combat 11 pour lancer le *Wizard Mode*.",
+     "Scoops, cibles et couloirs intérieurs rapportent 1 000 000 points.",
+     "Les couloirs extérieurs rapportent 2 000 000 points.",
+     "Les spinners rapportent 100 000 points et le bumper 10 000."
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Boutons rollover",
+      "Chacun donne 100 points et augmente la valeur du trou. Complètes-en 5 pour allumer les rollovers latéraux."
+     ],
+     [
+      "Bonus doublé",
+      "Il double sur la dernière bille, ou avec un rollover latéral allumé."
+     ],
+     [
+      "Bonus triplé",
+      "Si le double est déjà allumé, un rollover latéral le triple."
+     ],
+     [
+      "Special",
+      "Quand il est allumé, touche-le pour gagner une Extra Ball."
+     ],
+     [
+      "Fin de bille",
+      "Le bonus est compté, puis les fonctions repartent à zéro."
+     ],
+     [
+      "Tilt",
+      "Un tilt ne t’élimine pas de la partie."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

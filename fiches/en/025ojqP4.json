@@ -1,0 +1,67 @@
+{
+ "guide": {
+  "id": "mata-hari",
+  "vps": [
+   "025ojqP4"
+  ],
+  "title": "Mata Hari",
+  "sub": "Bally · 1978",
+  "source": "Written for Cyber Pinball from the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Score as many points as you can. Aim for *the top hole* to build your bonus, *clear all targets*, and complete *A and B*.",
+    "note": "Start with the top hole: it advances the bonus and lights its multipliers."
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Top Hole",
+      "Get the ball into it: 3,000 points and 3 bonus advances."
+     ],
+     [
+      "Multipliers",
+      "Return to the top hole. 2nd time: bonus 2X. 3rd time: 3X. 4th time: 5X."
+     ],
+     [
+      "Targets",
+      "Clear them all: 50,000 points, and the Target Special lights up."
+     ],
+     [
+      "Target Special",
+      "When it is lit, clear all the targets again: Special and 50,000 points."
+     ],
+     [
+      "A and B",
+      "Complete A and B: you score the lit A-B value and advance it."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Left Lane",
+      "On the 2nd pass through the top hole, the left exit lane lights up for 50,000 points."
+     ],
+     [
+      "Right Lane",
+      "On the 3rd pass, the right exit lane lights up for 50,000 points."
+     ],
+     [
+      "A-B Special",
+      "When A and B are lit for Special, complete them: 50,000 points."
+     ],
+     [
+      "Tilt",
+      "Don't nudge too hard: a tilt costs you the ball in play."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

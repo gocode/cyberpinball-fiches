@@ -1,0 +1,60 @@
+{
+ "guide": {
+  "id": "mars-god-of-war",
+  "vps": [
+   "EbJjSpOr"
+  ],
+  "title": "Mars God of War",
+  "sub": "Gottlieb · 1981",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Abats les bancs de cibles, capture des billes dans les Warbases et lance le *multiball Hyperforce* pour multiplier tes points.",
+    "note": "Commence par compléter un banc de cibles : il active la Warbase correspondante."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Complète un banc de cibles pour activer sa Warbase.",
+     "Quand la Warbase clignote, entres-y pour y capturer la bille.",
+     "Quand le couloir de lancement clignote, passes-y : les Warbases libèrent leurs billes. C’est Hyperforce !",
+     "Hyperscore : le plateau vaut 3× à 2 billes et 5× à 3 billes."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Stargate",
+      "Sans bille capturée, passe par le couloir de retour droit pour abaisser la Stargate. Rejoins ensuite le couloir de lancement sans toucher de pop bumper : 50 000 points."
+     ],
+     [
+      "Extra Ball",
+      "Entre dans une Warbase quand la lumière rose est allumée. Va ensuite chercher la cible ou le rollover activé."
+     ],
+     [
+      "Special",
+      "Entre dans une Warbase quand la lumière rouge est allumée. Va ensuite chercher le rollover activé."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Multiplicateurs",
+      "Complète M-A-R-S ou passe par le couloir de lancement. Tu fais monter les multiplicateurs des Bonus Blasters et des Warbases."
+     ],
+     [
+      "Bouton droit",
+      "Sers-toi du bouton de flipper droit pour faire tourner les lumières M-A-R-S et celles des pop bumpers."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

@@ -1,0 +1,71 @@
+{
+ "guide": {
+  "id": "harley-davidson",
+  "vps": [
+   "QUpU0r4n"
+  ],
+  "title": "Harley-Davidson",
+  "sub": "Bally · 1991",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Take the city bike from city to city. Aim for the *Million* at the Screamin’ Eagle loop, then the *Jackpot*.",
+    "note": "Start by lighting B-I-K-E: the bike advances one city."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Raise the left ejector's value to light the lock.",
+     "In multiball, spell HARLEY-DAVIDSON: you score *5 Million*.",
+     "This also lights Screamin’ Eagle for the Million."
+    ]
+   },
+   {
+    "title": "Cities and Jackpot",
+    "tips": [
+     [
+      "B-I-K-E",
+      "Light all four letters: the bike gains the next city and you score the Bike Bonus."
+     ],
+     [
+      "Million",
+      "Advance one city, then shoot the Screamin’ Eagle loop."
+     ],
+     [
+      "Jackpot",
+      "On the return, reach Laconia, N.H., or Los Angeles. Then aim for the upper-right ejector."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "HARLEY",
+      "H-A-R lights the left spinner, L-E-Y the right one. Completing the word scores 50K, then 100K, 200K, 300K and 500K."
+     ],
+     [
+      "DAVIDSON",
+      "Complete the word, then aim for the right ejector for the Speed Bonus."
+     ],
+     [
+      "Extra Ball",
+      "Complete DAVIDSON a second time to light it at the ejector."
+     ],
+     [
+      "U.S.A. Lanes",
+      "They advance the \"X\" and light the Extra Ball."
+     ],
+     [
+      "Speed Trap",
+      "The right-side ejector gives a Mystery Value."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

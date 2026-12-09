@@ -1,0 +1,86 @@
+{
+ "guide": {
+  "id": "jaws",
+  "vps": [
+   "PUGkSJ80"
+  ],
+  "title": "Jaws",
+  "sub": "Original · 2013",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Réussis les *trois multiballs* pour affronter le grand requin blanc dans le duel final. En route, protège les nageurs.",
+    "note": "Commence par les orbites : la gauche prépare Barrel Multiball, la droite Orca Multiball."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Barrel : tire l’orbite gauche, puis verrouille 3 billes au scoop gauche.",
+     "Chaque cible tombante abattue donne le Jackpot, toute la série le Super Jackpot. Une série ajoute un baril ; à 3 barils, les cibles valent double.",
+     "Orca : tire l’orbite droite, puis verrouille 4 billes à la rampe droite. Le multiball se joue à 4 billes.",
+     "Orca : l’orbite monte le Jackpot. La rampe Orca le donne et accélère le bateau. Atteins 25 MPH pour allumer le Super Jackpot.",
+     "Jaws Multiball (4 billes) : prends tous les jackpots clignotants, puis tire sur Jaws pour le Super Jackpot. Recommence.",
+     "Tu peux cumuler Barrel et Orca. Dans ces deux multiballs, évite Jaws : il avale la bille et coûte la vie d’un nageur."
+    ]
+   },
+   {
+    "title": "Mode final",
+    "steps": [
+     "Termine avec succès les trois multiballs : Barrel, Orca et Jaws.",
+     "En difficulté normale, décroche le Super Jackpot de chacun.",
+     "Affronte alors le requin dans Smile You Son of a Bitch."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Panic Hurry Up",
+      "Frappe Jaws au museau, puis tire le scoop gauche. Touche la cible qui surgit au hasard pour marquer. Si tu rates : nageur dévoré ou fausse alerte."
+     ],
+     [
+      "Panic : enjeux",
+      "3 Hurry Up réussis donnent une Extra Ball. 3 nageurs dévorés d’affilée entraînent une pénalité."
+     ],
+     [
+      "Shark Cage Attack",
+      "Tire les orbites pour l’allumer, puis le scoop gauche pour le lancer. Repousse les attaques avec les tirs clignotants. Survis à toutes : Extra Ball."
+     ],
+     [
+      "Super/Mega Pops",
+      "Frappe les bumpers encore et encore pour augmenter leurs points."
+     ],
+     [
+      "Super/Mega Ramps",
+      "Enchaîne les passages dans la rampe droite pour augmenter ses points."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Super Harpoon",
+      "Complète 3 fois les cibles Bell. Ensuite, une bille perdue se charge dans le harpon : tire-la pour la remettre en jeu."
+     ],
+     [
+      "Bouton harpon",
+      "À la fin du bonus de bille, s’il clignote, appuie vite pour lancer une nouvelle bille. Tu n’as que 1,5 seconde."
+     ],
+     [
+      "Saved by the Bell",
+      "Touche les deux cibles Bell de droite, puis les cibles d’outlane : la bille est sauvée pendant un temps limité."
+     ],
+     [
+      "Killer Shark",
+      "Finis la partie sans aucune victime civile pour jouer ce mini-jeu. Gagnes-y des bonus pour la partie suivante."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

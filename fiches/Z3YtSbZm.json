@@ -1,0 +1,63 @@
+{
+ "guide": {
+  "id": "king-kong",
+  "vps": [
+   "Z3YtSbZm"
+  ],
+  "title": "King Kong",
+  "sub": "Data East · 1990",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {},
+    "intro": "Complète *KING KONG* pour allumer toutes les fonctions de la table. En multiball, va chercher les *jackpots*.",
+    "note": "Commence par les pistes APE : une série complète te donne une lettre de KING KONG."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "À 2 billes, vise le *Jackpot*.",
+     "À 3 billes, le *Super Double Jackpot* est à prendre."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "APE",
+      "La lettre allumée vaut 100 000. Finis le mot : le million des bananes s’allume et tu gagnes une lettre de KING KONG."
+     ],
+     [
+      "TOUR",
+      "Épelle le mot en entier pour toucher la valeur allumée sur la Sears Tower."
+     ],
+     [
+      "Chicago Loop",
+      "Le triangle allumé donne 25 000, 50 000, 100 000 ou allume l’Extra Ball."
+     ],
+     [
+      "Valeur Missile",
+      "Tu marques le montant allumé au fronton."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Bonus",
+      "Complète Cubs, Bears et Bulls pour monter le multiplicateur : 2x, 3x, 4x, puis 5x."
+     ],
+     [
+      "Trou d’éjection",
+      "Surveille-le. Allumé, il est lié à l’Extra Ball, à l’allumage de toutes les fonctions et à la valeur du scanner mystère."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

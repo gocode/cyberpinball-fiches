@@ -1,0 +1,101 @@
+{
+ "guide": {
+  "id": "star-wars-trilogy-special-edition",
+  "vps": [
+   "utPtyR_5"
+  ],
+  "title": "Star Wars Trilogy Special Edition",
+  "sub": "Sega · 1997",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Allume les *6 objectifs* placés au-dessus des flippers pour avancer vers *Return of the Jedi*. Les multiballs, les modes et les Hurry-Up t’y mènent.",
+    "note": "Pour commencer, vise les TIE Fighters : ils préparent le Star Wars Multiball."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Star Wars : détruis tous les TIE Fighters. La rampe et/ou le trou du haut proposent alors « Load X-Wing ».",
+     "Charge le X-Wing, puis passe par l’ouverture des cibles tombantes : le multiball démarre.",
+     "Prends le Jackpot à la rampe. Complète ensuite F-O-R-C-E et vise le X-Wing pour le Super Jackpot.",
+     "Millennium Falcon : enchaîne les rampes pour épeler F-A-L-C-O-N.",
+     "Pendant ce multiball, touche des cibles jusqu’au seuil demandé. Tire alors la rampe : Falcon Jackpot."
+    ]
+   },
+   {
+    "title": "Return of the Jedi",
+    "steps": [
+     "Super Jackpot : décroche-le en Star Wars Multiball.",
+     "Falcon Jackpot : décroche-le en Millennium Falcon Multiball.",
+     "Heroic : lance un Heroic Mode et réussis-le.",
+     "Hurry-Up : lances-en un et va au bout.",
+     "Thaw Han Solo : allume toutes les lampes de Han Solo.",
+     "Land Speeder : passe dans les boucles pour prendre le prix affiché."
+    ],
+    "final": "Les 6 objectifs mènent au mode final, Return of the Jedi."
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Heroic Modes",
+      "Trou du haut éteint : tu qualifies un mode. Allumé : tu le lances. Joue-les tous pour une Extra Ball."
+     ],
+     [
+      "F-O-R-C-E",
+      "Complète les cibles pour allumer un prix au gros trou central. Termine-le pour faire avancer l’objectif Hurry-Up."
+     ],
+     [
+      "Thaw Han Solo",
+      "Tire au trou central pour libérer Han. Au seuil, réponds à un quiz avec les flippers pour de gros points."
+     ],
+     [
+      "Cantina Hurry-Up",
+      "Prends la valeur qui décroît à la grande rampe. Répète ce tir sans le rater pour cumuler."
+     ],
+     [
+      "Droid Probes",
+      "Multiball à 2 billes : vise la cible tombante allumée pour les jackpots, tant que les deux billes restent en jeu."
+     ],
+     [
+      "Bounty Hunter",
+      "Sur l’écran, pilote ton Speeder Bike avec les flippers. Évite les arbres et ramasse les bonus."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Skill shot",
+      "Choisis ton prix à l’écran avec les flippers, puis appuie sur le bouton de lancement."
+     ],
+     [
+      "Land Speeder",
+      "Après un couloir de retour, tire l’orbite du côté opposé. Chaque seuil franchi rapporte un prix."
+     ],
+     [
+      "Pop bumpers",
+      "1 000 points par coup au départ. Les seuils augmentent cette valeur, jusqu’à 10 000."
+     ],
+     [
+      "Super Pops",
+      "Quand ils sont actifs, chaque bumper vaut 20 000 points."
+     ],
+     [
+      "Extra Ball Hurry-Up",
+      "Tu as 15 secondes pour atteindre le VUK Heroic et gagner une bille en plus."
+     ],
+     [
+      "Special Hurry-Up",
+      "Tu as 15 secondes pour passer sous le X-Wing et gagner le Special."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

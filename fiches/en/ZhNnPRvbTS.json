@@ -1,0 +1,78 @@
+{
+ "guide": {
+  "id": "iron-maiden-legacy-of-the-beast",
+  "vps": [
+   "ZhNnPRvbTS"
+  ],
+  "title": "Iron Maiden Legacy of the Beast",
+  "sub": "Stern · 2018",
+  "source": "Written for Cyber Pinball from the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Collect the Eddies *Cyborg, Mummy, Soldier and Trooper* to light the final mode *Number of the Beast*.",
+    "note": "At launch, pick your music with the flippers."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Mummy Multiball: hit the captive ball in the sarcophagus to advance toward it.",
+     "Trooper Multiball: aim for the drop targets to light the Trooper Lock on the orbits.",
+     "Then lock 3 balls to start Trooper Multiball."
+    ]
+   },
+   {
+    "title": "Final Mode",
+    "steps": [
+     "Unlock the four Eddies: Cyborg, Mummy, Soldier and Trooper.",
+     "You then light the Number of the Beast mode."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Summon Eddie",
+      "Shoot the white arrows to spell EDDIE. Then aim for The Underworld to start the battle."
+     ],
+     [
+      "Power Pyramid",
+      "Power up the pyramid with the bumpers, spinners, ramps, targets and orbits."
+     ],
+     [
+      "Power Jackpot",
+      "Its value rises with the Power Pyramid elements. Shoot the Orb to collect it."
+     ],
+     [
+      "Loop Jackpot",
+      "Chain loops using the upper flippers to raise it and light it."
+     ],
+     [
+      "Mystery Orb",
+      "Aim for the drop targets to light the Clairvoyant's Mystery Orb."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Extra Ball",
+      "Complete Power Pyramid segments to light it."
+     ],
+     [
+      "Revive",
+      "The left spinner advances the word REVIVE. Complete it to light a ball save on the outer lanes."
+     ],
+     [
+      "Pharaoh's Bullseye",
+      "When the game asks, shoot the center. Dead center: 3X. Inner ring: 2X. Outer ring: 1X."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

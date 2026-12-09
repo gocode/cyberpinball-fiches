@@ -1,0 +1,55 @@
+{
+ "guide": {
+  "id": "north-pole",
+  "vps": [
+   "WFLSRtkX"
+  ],
+  "title": "North Pole",
+  "sub": "Playmatic · 1967",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Score as many points as you can. *Turn off numbers 1, 2 and 3 in order* to aim for a game won at the hole.",
+    "note": "Start with 1, then 2, then 3."
+   },
+   {
+    "title": "Bonus and Hole",
+    "tips": [
+     [
+      "Numbers 1-2-3",
+      "Turn them off in order. The reward is a game, linked to the hole."
+     ],
+     [
+      "Hole",
+      "Lock the ball there to collect both bonus totals."
+     ],
+     [
+      "Double Bonus",
+      "When double is lit, bonus totals pay twice as much."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Points",
+      "Follow the values shown on the table."
+     ],
+     [
+      "End of Game",
+      "A last chance to win depends on luck."
+     ],
+     [
+      "TILT",
+      "Don't move the machine: TILT makes you lose the ball in play."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

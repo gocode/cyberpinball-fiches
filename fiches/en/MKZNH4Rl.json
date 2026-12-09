@@ -1,0 +1,75 @@
+{
+ "guide": {
+  "id": "the-machine-bride-of-pin-bot",
+  "vps": [
+   "MKZNH4Rl"
+  ],
+  "title": "The Machine - Bride of Pin-bot",
+  "sub": "Williams · 1991",
+  "source": "Written for Cyber Pinball from the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Pin-Bot's bride has no battery left. Deliver batteries to her, activate her, then *bring her to life*: that's the Metamorphosis.",
+    "note": "Start with the Shuttle Ramp or a Scoop."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Shoot the Shuttle Ramp to open the lock phase.",
+     "Lock 3 balls in this ramp: the multiball starts.",
+     "Multiball 1: charge the shuttle and deliver the batteries to the Pin-Bot planet.",
+     "Multiball 2: unload the batteries, insert them and activate the bride."
+    ]
+   },
+   {
+    "title": "Final Mode",
+    "steps": [
+     "After activating the bride, raise her heart rate.",
+     "Give her life to complete the *Metamorphosis*."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Wheel Modes",
+      "Shoot a Scoop, left or right, to start one."
+     ],
+     [
+      "Big Wheel",
+      "Finish a Small Wheel mode to light a Big Wheel mode."
+     ],
+     [
+      "1 Billion",
+      "Finishing the last Big Wheel mode gives you a chance to score 1 billion points."
+     ],
+     [
+      "P-I-N-B-O-T",
+      "When nothing is lit, shoot the Shuttle Ramp to spell the word on the mini-playfield."
+     ],
+     [
+      "Video Mode",
+      "Once P-I-N-B-O-T is spelled, go get it at the Scoop."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Jackpot",
+      "It starts at 1 million and can climb up to 8 million."
+     ],
+     [
+      "Raise It",
+      "Play the Wheel Modes and multiballs to increase the Jackpot."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

@@ -1,0 +1,54 @@
+{
+ "guide": {
+  "id": "the-blizzard-of-ozz",
+  "vps": [
+   "8CVzv2wI_z"
+  ],
+  "title": "The Blizzard Of Ozz",
+  "sub": "Original · 2025",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Reconquiers le titre de *Prince of Darkness*. Ramasse les *albums* pour faire avancer les modes.",
+    "note": "Suis les lumières et termine les objectifs pour marquer gros."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Verrouille des billes pour lancer le *Multiball*.",
+     "Allume le blizzard (*Light the Blizzard*) pour lancer le *Super Multiball*."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Mr. Crowley Combo",
+      "Enchaîne les rampes l’une après l’autre."
+     ],
+     [
+      "Madman Mystery",
+      "Trouve les burritos : ils allument le mystery."
+     ],
+     [
+      "Power Pulse Hurry-Up",
+      "Vise les rampes pour encaisser avant qu’il soit trop tard."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Bonus Multiplier",
+      "Passe dans les couloirs du haut et les inlanes pour faire monter ton bonus."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

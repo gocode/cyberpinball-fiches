@@ -1,0 +1,70 @@
+{
+ "guide": {
+  "id": "jolly-park",
+  "vps": [
+   "hWUnetMt"
+  ],
+  "title": "Jolly Park",
+  "sub": "Spinball S.A.L. · 1996",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Lance les *multiballs* et allume les *Extra Ball* et les *Special*. Les cibles tombantes, les lettres, la roue et la boucle t’y mènent."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Three-Ball Multiball : bloque une bille dans chacun des trous de la plateforme.",
+     "Two-Ball Multiball : passe par la boucle et retiens la bille sur le pont.",
+     "Frappe ensuite la bille captive pour lancer ce Two-Ball Multiball."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Wheel of Fortune",
+      "Touche les deux cibles de la roue une fois pour l’activer. Touche-les encore pour gagner un lot : Extra Ball, Special, bonus ou autre."
+     ],
+     [
+      "Magnetic House",
+      "Utilise les boutons du bas de la caisse pour guider la bille vers le contact demandé."
+     ],
+     [
+      "Shooting Gallery : bas",
+      "Abats les 2 cibles tombantes du bas pour augmenter la valeur des bumpers."
+     ],
+     [
+      "Shooting Gallery : Extra Ball",
+      "Les 2 cibles du centre l’allument au couloir du haut. Les 2 du haut l’allument au couloir du bas."
+     ],
+     [
+      "Shooting Gallery : les 4",
+      "Abats les 4 cibles pour allumer l’Extra Ball à la cible du fond."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Lettres des couloirs",
+      "Complète J-O-L-L-Y-P-A-R-K pour allumer le Special."
+     ],
+     [
+      "Contacts de la plateforme",
+      "Allume les trois pour allumer le Special."
+     ],
+     [
+      "Extra Ball Loop",
+      "Enchaîne plusieurs passages dans la boucle pour gagner une Extra Ball."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

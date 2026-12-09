@@ -1,0 +1,84 @@
+{
+ "guide": {
+  "id": "ace-ventura-pet-detective",
+  "vps": [
+   "DoQilHBe"
+  ],
+  "title": "Ace Ventura - Pet Detective",
+  "sub": "Original · 2019",
+  "source": "Written for Cyber Pinball from the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Goal",
+    "all": true,
+    "intro": "Score as many points as you can. Your big challenge: *open the captive ball*, then hit it hard to beat the Flip-O-Meter speed record.",
+    "note": "Start with the top VENTURA drop targets, in order."
+   },
+   {
+    "title": "Flip-O-Meter",
+    "tips": [
+     [
+      "Open the captive ball",
+      "Knock down the 3 top VENTURA targets in order."
+     ],
+     [
+      "Wrong order",
+      "The bottom VENTURA targets reset. Knock them down to open the captive ball."
+     ],
+     [
+      "Speed points",
+      "Hit the captive ball. You score the first 2 digits of the lit VENTURA value, multiplied by 1000."
+     ],
+     [
+      "Record",
+      "Beat the best speed to earn 1 replay."
+     ],
+     [
+      "750 or more",
+      "Reach this speed to light 1 extra ball and the specials on the exit lanes."
+     ]
+    ]
+   },
+   {
+    "title": "Targets & bonus",
+    "tips": [
+     [
+      "A-C-E",
+      "Hit these targets to score points and collect the lit value."
+     ],
+     [
+      "R-A-Y-F in order",
+      "All the top bonus arrows light up. Out of order, only one lights."
+     ],
+     [
+      "Collect the arrows",
+      "Go to the top-right cup: 3000 points per lit arrow."
+     ],
+     [
+      "Bonus",
+      "Collect it on the playfield at the marked spots. It also counts when the ball drains."
+     ],
+     [
+      "Multipliers",
+      "They only apply when the ball drains."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Extra ball",
+      "You can earn at most one per ball played."
+     ],
+     [
+      "Tilt",
+      "Nudge with care: a tilt costs you the current ball."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

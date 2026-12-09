@@ -1,0 +1,82 @@
+{
+ "guide": {
+  "id": "popeye-saves-the-earth",
+  "vps": [
+   "2vhzQ1t3"
+  ],
+  "title": "Popeye Saves the Earth",
+  "sub": "Bally · 1994",
+  "source": "Written for Cyber Pinball from an instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "shots": {},
+    "intro": "Hit Bluto, collect the items, rescue the animals and play multiball. Then aim for *RESCUE OLIVE* and its *SUPER JACKPOT*.",
+    "note": "Start with the O-Y-L lanes and the SEA and HAG targets."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Make the left and right JABS to light LOCKJAW.",
+     "During multiball, shoot the ramp to score the JACKPOT.",
+     "In multiball, also bring the 4 items to Popeye, Swee'pea, Wimpy and Olive."
+    ]
+   },
+   {
+    "title": "Final Mode",
+    "steps": [
+     "Finish the Bluto modes.",
+     "Collect the 4 items and rescue the 5 animals.",
+     "Also play the 3-ball multiball.",
+     "Then lock one ball: the 6-ball multiball starts.",
+     "Collect 5 spinach cans, then make RESCUE OLIVE for the *SUPER JACKPOT*."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "FIGHT BLUTO",
+      "Go through the O-Y-L lanes to light it and raise the bonus multiplier. Beat Bluto to collect the mode bonus."
+     ],
+     [
+      "SEA HAG and items",
+      "The SEA and HAG targets light the ramp. Pick up Can Opener, Baby Bottle, Ketchup and Flower there."
+     ],
+     [
+      "Animals",
+      "On the ANIMAL RAMP, the left flipper button sends the ball toward the animals. Lit ROUND HOUSE shots rescue them."
+     ],
+     [
+      "HURRY UP",
+      "Rescue the 5 animals to start the Spinach Can HURRY UP."
+     ],
+     [
+      "Swee'pea",
+      "Look for him by passing through the upper-level ramp doors. Follow the on-screen map."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Skill Wheel",
+      "Send the ball into the wheel: you score the value of the hole it drops into."
+     ],
+     [
+      "Spinach Can",
+      "Spell POP and EYE to light it. It doubles the matching shot."
+     ],
+     [
+      "Escalator",
+      "While riding up, if SELECT AWARD is lit, choose your award with the flipper buttons."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

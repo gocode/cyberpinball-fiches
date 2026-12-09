@@ -1,0 +1,76 @@
+{
+ "guide": {
+  "id": "gargamel-park",
+  "vps": [
+   "JyymjSp3"
+  ],
+  "title": "Gargamel Park",
+  "sub": "Original · 2016",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Gargamel has built a park to trap the Smurfs. It's up to you to *become master of the great attractions*.",
+    "tips": [
+     [
+      "Jackpot",
+      "Once you master an attraction, complete it again: each success pays a jackpot."
+     ],
+     [
+      "Rising Jackpot",
+      "Each jackpot you collect raises the jackpot value."
+     ]
+    ]
+   },
+   {
+    "title": "The Attractions",
+    "tips": [
+     [
+      "Mirror Maze",
+      "Enter the maze. You can exit to the shooting gallery, the bumper cars, or back to the entrance."
+     ],
+     [
+      "Azrael Shooting Gallery",
+      "Knock down all the targets. Remember to nudge the table."
+     ],
+     [
+      "Haunted House",
+      "Hit all the targets. Watch out for the ghosts."
+     ],
+     [
+      "Bumper Cars",
+      "Hit the bumpers one hundred times to advance your status."
+     ],
+     [
+      "Freefall",
+      "Aim for the spinners to help your Smurf friends climb into the freefall."
+     ]
+    ]
+   },
+   {
+    "title": "Top of the Park",
+    "tips": [
+     [
+      "Ferris Wheel",
+      "Papa Smurf helps you reach the upper level by way of the Ferris wheel."
+     ],
+     [
+      "Upper Level",
+      "Up there, attempt the Main Center Ride or the Insane Ride."
+     ],
+     [
+      "Insane Ride",
+      "Hit the targets to raise the ride's value."
+     ],
+     [
+      "Insane Ride: the Ride",
+      "Gather your three Smurf friends, then take your ride."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

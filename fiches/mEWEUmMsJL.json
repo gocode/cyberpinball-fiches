@@ -1,0 +1,56 @@
+{
+ "guide": {
+  "id": "space-riders",
+  "vps": [
+   "mEWEUmMsJL"
+  ],
+  "title": "Space Riders",
+  "sub": "Atari · 1978",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {},
+    "intro": "Fais grimper ton score et ton bonus. *Abats les cibles tombantes* et *complète les mots BIKE et CITY*.",
+    "note": "Commence par les cibles tombantes : elles font aussi monter la valeur des bumpers et des spinners."
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Double bonus",
+      "Complète BIKE ou CITY pour doubler ton bonus."
+     ],
+     [
+      "Triple bonus",
+      "Complète les deux mots, BIKE et CITY, pour le tripler."
+     ],
+     [
+      "Extra ball",
+      "Termine les cibles tombantes pour allumer l’extra ball."
+     ],
+     [
+      "Special",
+      "Termine les cibles captives pour allumer le special."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Étoiles",
+      "Passe sur les rollovers en étoile : les cibles tombantes rapportent alors davantage."
+     ],
+     [
+      "Bumpers et spinners",
+      "Abats des cibles tombantes avant de les exploiter. Leur valeur monte."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

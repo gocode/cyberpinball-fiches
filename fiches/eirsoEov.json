@@ -1,0 +1,42 @@
+{
+ "guide": {
+  "id": "cavalcade",
+  "vps": [
+   "eirsoEov"
+  ],
+  "title": "Cavalcade",
+  "sub": "Stoner · 1935",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Tu as 10 billes. Remplis d’abord le *réservoir 200* en haut du plateau, puis fais descendre ces billes pour viser les gros scores du bas.",
+    "note": "Commence par viser le réservoir du haut."
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Réservoir du haut",
+      "Dose ton lancer pour loger des billes dans le réservoir marqué 200."
+     ],
+     [
+      "Transfert",
+      "Envoie ensuite une bille dans le trou « starter ». Les billes du réservoir passent alors sur la partie basse du plateau."
+     ],
+     [
+      "Réservoir du bas",
+      "Les trois premières billes qui y entrent comptent 1000, 2000 puis 3000."
+     ],
+     [
+      "Poche 5000",
+      "Après ces trois billes, chaque nouvelle bille entrée dans le réservoir du bas file automatiquement vers la poche 5000."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

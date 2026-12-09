@@ -1,0 +1,81 @@
+{
+ "guide": {
+  "id": "beavis-and-butt-head-pinballed",
+  "vps": [
+   "MQtJWcsvt6"
+  ],
+  "title": "Beavis and Butt-Head Pinballed",
+  "sub": "Original · 2024",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Marque gros avec le *multiball*, les lettres *N-A-C-H-O-S* et les bonus des cibles tombantes. Fais aussi monter ton *multiplicateur* pour la fin de bille.",
+    "note": "Pour commencer, vise les cibles tombantes de gauche et surveille les lampes LOCK et BONUS."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Quand LOCK est allumé, abats toutes les cibles tombantes de gauche.",
+     "Tire ensuite dans la rampe gauche, allumée pour le Lock.",
+     "Autre voie : gagne le Boobie Prize pour un INSTANT MULTIBALL.",
+     "Pendant le multiball, vise la rampe droite : *1 000 000*.",
+     "Ou entre dans le scoop BOOB TUBE : *500 000* à chaque fois."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "N-A-C-H-O-S",
+      "Passe dans les couloirs intérieurs pour allumer les rampes, qui ajoutent des lettres. Chaque lettre d’affilée augmente la rampe de 100 000. Mot complet : Jackpot de 2 000 000."
+     ],
+     [
+      "Headbanger Bonus",
+      "BONUS allumé, abats les cibles tombantes de gauche : un décompte démarre. Touche la cible SKULL allumée pour empocher sa valeur."
+     ],
+     [
+      "Cornholio T.P. Bonus",
+      "BONUS allumé, abats les cibles tombantes de droite. Touche la cible T.P. ROLL allumée à temps : 2 000 000, et le chrono repart."
+     ],
+     [
+      "Drive-Thru Menu",
+      "Complète les cibles fast-food pour avancer dans le menu. Tire dans le spinner FROG PINBALL pour prendre le lot qui clignote."
+     ],
+     [
+      "Stewart Spinner",
+      "Dans la rampe gauche, actionne le spinner STEWART : x2 allume le KICKBACK."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Couch-Fishing Skillshot",
+      "Quand il est allumé, entre dans le scoop en haut à gauche : bonus de 1 000 000."
+     ],
+     [
+      "Multiplicateur",
+      "Complète les rollovers B&B du haut. En fin de bille, il multiplie le bonus et les personnages allumés."
+     ],
+     [
+      "Bonus Remote",
+      "Elle montre ton niveau de bonus. Au maximum, il allume un personnage, ou le SPECIAL s’ils le sont déjà tous."
+     ],
+     [
+      "Extra Ball",
+      "Rollovers B&B à 5x, lot du Drive-Thru Menu au spinner FROG PINBALL, ou couloir extérieur allumé par le Boobie Prize."
+     ],
+     [
+      "Special",
+      "Rollovers B&B à 7x, lot du Drive-Thru Menu au spinner FROG PINBALL, ou bonus au maximum quand SPECIAL clignote."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

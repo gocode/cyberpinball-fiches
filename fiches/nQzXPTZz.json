@@ -1,0 +1,72 @@
+{
+ "guide": {
+  "id": "batman-forever",
+  "vps": [
+   "nQzXPTZz"
+  ],
+  "title": "Batman Forever",
+  "sub": "Sega · 1995",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Vise le *FOREVER GOTHAM EVENT*. Joue les 7 *GOTHAM EVENTS*, réussis les deux paires de *Coins* et termine les *ROVING BATS*.",
+    "note": "Commence par les cibles « ? » pour allumer un *GOTHAM EVENT*, puis valide-le avec la gâchette."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Complète les cibles *CAVE* pour allumer le lock.",
+     "Envoie la bille dans le kicker vertical, à côté de la mini-rampe « U-Turn ».",
+     "Bloque 3 billes pour lancer le *Multiball*."
+    ]
+   },
+   {
+    "title": "Mode final",
+    "steps": [
+     "Complète les cibles « ? » pour allumer *GOTHAM EVENT*. Presse la gâchette pour valider l’événement.",
+     "Joue les 7 *GOTHAM EVENTS*.",
+     "Réussis les deux paires de *TWO FACE COINS*.",
+     "Termine les *ROVING BATS* pour réunir la dernière condition du *FOREVER GOTHAM EVENT*."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "BATWING",
+      "Tire les rampes du milieu, de droite et « U-Turn » pour préparer le *BATWING CANNON*. Prends ensuite la rampe gauche allumée, puis tire à la gâchette sur les cibles allumées."
+     ],
+     [
+      "ROVING BATS",
+      "En jeu à une bille, vise les *Bat Shots* qui clignotent. Réussis-les tous pour lancer le *CIRCUS COUNTDOWN*."
+     ],
+     [
+      "TWO FACE COINS",
+      "Paire Good Heads : *Hold Bonus*. Paire Bad Heads : 22 millions."
+     ],
+     [
+      "Coins dépareillés",
+      "Après une paire ratée, réassortis les Good Heads et Bad Heads : *Laser Kick* se rallume et tu marques 10 millions."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Skill shot",
+      "Presse la gâchette pour gagner le prix montré à l’écran."
+     ],
+     [
+      "Couloirs du haut",
+      "Complète *BAT* pour augmenter le *Bonus X*."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

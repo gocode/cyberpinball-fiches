@@ -1,0 +1,52 @@
+{
+ "guide": {
+  "id": "twister",
+  "vps": [
+   "8uhquNv2"
+  ],
+  "title": "Twister",
+  "sub": "Sega · 1996",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {},
+    "intro": "Déclenche les *multiballs* : Canister par les locks, CHASE par la rampe. Complète aussi les cibles TWISTER et les COMPASS POINTS.",
+    "note": "Pour commencer, vise la drop target : elle allume les locks."
+   },
+   {
+    "title": "Canister Multiball",
+    "steps": [
+     "Touche la drop target pour allumer les locks.",
+     "Envoie la bille dans le scoop ainsi découvert pour la bloquer.",
+     "Continue à bloquer des billes : les multiballs se succèdent à 3, puis 4, puis 5 billes."
+    ]
+   },
+   {
+    "title": "CHASE Multiball",
+    "steps": [
+     "Réussis la rampe 5 fois pour lancer le multiball.",
+     "Touche ensuite un maximum de contacts sur le plateau pour franchir des paliers de score.",
+     "Chaque palier franchi t’ajoute une bille.",
+     "Atteins le dernier palier pour allumer le *Super Jackpot*."
+    ]
+   },
+   {
+    "title": "Autres objectifs",
+    "tips": [
+     [
+      "Cibles TWISTER",
+      "Complète-les toutes pour lancer des fonctions de jeu."
+     ],
+     [
+      "COMPASS POINTS",
+      "Complète-les pour marquer des points, allumer l’Extra Ball et obtenir d’autres bonus."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

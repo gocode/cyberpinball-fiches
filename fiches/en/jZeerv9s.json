@@ -1,0 +1,117 @@
+{
+ "guide": {
+  "id": "jp-s-wrath-of-olympus",
+  "vps": [
+   "jZeerv9s"
+  ],
+  "title": "JP's Wrath of Olympus",
+  "sub": "Original · 2022",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "*Defeat all the monsters and all the gods.* The monsters, in order: Minotaur, Hydra, Cerberus, Medusa. The gods: Ares, Poseidon, Hades, Zeus.",
+    "note": "To light \"Start Battle\", make 4 ramps or orbits, or complete the ZEUS targets. Each battle lasts 120 s, Zeus's battle 180 s."
+   },
+   {
+    "title": "Multiball",
+    "tips": [
+     [
+      "Minotaur Multiball",
+      "Lock 3 balls in Ares's helmet, the center hole."
+     ],
+     [
+      "Medusa Multiball",
+      "Finish the Medusa mode. You play with 5 balls and orbits are worth double."
+     ],
+     [
+      "Zeus Multiball",
+      "Complete the ZEUS targets 3 times to play with 4 balls."
+     ],
+     [
+      "Pandora's Multiball",
+      "3 balls, and all scores are doubled."
+     ]
+    ]
+   },
+   {
+    "title": "Final Mode",
+    "tips": [
+     [
+      "GOD MODE",
+      "Defeat all the monsters and all the gods to reach this final mode."
+     ],
+     [
+      "Demi-God Mode",
+      "This applies when you started the battles without defeating all the bosses."
+     ],
+     [
+      "Beast Master",
+      "All monsters defeated: 1M points."
+     ],
+     [
+      "God of Gods",
+      "All gods defeated: 2M points."
+     ]
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Pandora's Box",
+      "Hit Pandora's targets, then aim for its hole. Random prize: extra ball, special, multiball, or points (up to 5M)."
+     ],
+     [
+      "The Fates",
+      "Make the left ramp 10 times. Your scores are then multiplied by 1/2, 1, or 2."
+     ],
+     [
+      "Gods' Prizes",
+      "Poseidon lights the extra ball, Ares gives ramp jackpots, Hades Battle Again, Zeus a special."
+     ],
+     [
+      "Combos",
+      "Hurricane: orbit combo at 4. Combo King: at 5, extra ball. Wind Rider: at 6, special."
+     ],
+     [
+      "Ball Breaker",
+      "Hit the captive ball 25 times."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Skill shot",
+      "Standard: 3 bumper hits."
+     ],
+     [
+      "Super Skill Shot",
+      "Launch at full power, then chain the left orbit and the right ramp."
+     ],
+     [
+      "Freaky Skill Shot",
+      "Send the launch through the upper orbit, using the Magna-Save."
+     ],
+     [
+      "Magna-Save",
+      "The left and right magnet buttons freeze the ball."
+     ],
+     [
+      "Kickback",
+      "Hit both of its targets to activate it."
+     ],
+     [
+      "Special",
+      "Go get it at the right ramp."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

@@ -1,0 +1,52 @@
+{
+ "guide": {
+  "id": "egg-head",
+  "vps": [
+   "EAufDz35"
+  ],
+  "title": "Egg Head",
+  "sub": "Gottlieb · 1961",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {},
+    "intro": "Joue au morpion sur la table. *Aligne des X ou des O* pour gagner une partie gratuite.",
+    "note": "Commence par choisir ton symbole avec un élément allumé."
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Choisir X ou O",
+      "Touche un passage, un bouton au sol ou une cible allumés. Ton symbole est alors sélectionné."
+     ],
+     [
+      "Remplir la grille",
+      "Une fois le symbole choisi, frappe un bumper. La case qui lui correspond s’allume avec ce symbole."
+     ],
+     [
+      "Faire une ligne",
+      "Complète une ligne de X ou de O : tu gagnes 1 replay."
+     ],
+     [
+      "Replays en plus",
+      "La ligne faite allume aussi des passages qui changent. Vise-les pour décrocher d’autres replays."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Paliers de score",
+      "Chacun de ces scores vaut 1 replay : 1200, 1400, 1600 et 1800 points."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

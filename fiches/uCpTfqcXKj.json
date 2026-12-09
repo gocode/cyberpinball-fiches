@@ -1,0 +1,71 @@
+{
+ "guide": {
+  "id": "dragon",
+  "vps": [
+   "uCpTfqcXKj"
+  ],
+  "title": "Dragon",
+  "sub": "Gottlieb · 1978",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {},
+    "intro": "Marque des points et *fais monter ton bonus*, puis multiplie-le jusqu’à 5X avec les lettres A-B-C-D. Tu as 3 billes. Commence par viser le passage A."
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Multiplicateur 2X et 3X",
+      "Valide A pour allumer 2X. Avec A et B, tu passes à 3X."
+     ],
+     [
+      "Multiplicateur 4X et 5X",
+      "Avec A, B et C, tu obtiens 4X. Complète A-B-C-D pour atteindre 5X."
+     ],
+     [
+      "Passages A-B-C-D",
+      "Chaque passage rapporte 5000 points et augmente ton bonus."
+     ],
+     [
+      "Fin de bille",
+      "Encaisse ton bonus quand la bille est finie. Les fonctions repartent ensuite à zéro : recommence les lettres."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Boutons de passage",
+      "Roule dessus pour augmenter ton bonus."
+     ],
+     [
+      "Vari-Targets",
+      "Frappe-les pour gagner du bonus, selon la valeur indiquée sur la table."
+     ],
+     [
+      "Pop bumpers",
+      "Chacun de leurs coups rapporte 1000 points."
+     ],
+     [
+      "Cible tournante",
+      "Elle déplace le voyant lié aux passages. Surveille-le après l’avoir touchée."
+     ],
+     [
+      "Replay à la loterie",
+      "Partie finie, si les deux derniers chiffres de ton score égalent le nombre affiché au fronton, tu gagnes un replay."
+     ],
+     [
+      "Tilt",
+      "Un tilt ne t’élimine pas de la partie."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

@@ -1,0 +1,63 @@
+{
+ "guide": {
+  "id": "who-framed-roger-rabbit",
+  "vps": [
+   "4Uz99wWC"
+  ],
+  "title": "Who Framed Roger Rabbit",
+  "sub": "Original · 2021",
+  "source": "Written for Cyber Pinball from an instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Spell the words on the table and hit the ramps. This lights *the multiball, the jackpots and the extra ball*.",
+    "note": "To start: chain U-TURNs and keep an eye on the TOONTOWN ramp."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Make U-TURNs in a row: their value goes up.",
+     "This series also lights MULTI-BALL. Be quick, it only lasts for a limited time.",
+     "The TOONTOWN ramp is used for locks, the jackpot and progression."
+    ]
+   },
+   {
+    "title": "Words to Complete",
+    "tips": [
+     [
+      "W-I-N",
+      "Earns the BONUS MULTIPLIER and lights the RANSOM arrow."
+     ],
+     [
+      "W-A-R",
+      "Lights a HURRY-UP: the displayed value counts down, so go grab it fast."
+     ],
+     [
+      "R-A-B-B-I-T",
+      "Advances R-O-G-E-R. Lights the MAGNA SAVE and the KICKBACK."
+     ],
+     [
+      "FRAMED",
+      "Lights the EXTRA BALL, the JACKPOT and the HURRY-UP."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "SKYWAY RAMP",
+      "When lit, go up it for the EXTRA BALL, the HURRY-UP and the SKY WAY bonus."
+     ],
+     [
+      "LIGHTNING WHEEL",
+      "Make the SPIN shot: the wheel turns and awards a random prize."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

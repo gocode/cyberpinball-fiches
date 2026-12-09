@@ -1,0 +1,80 @@
+{
+ "guide": {
+  "id": "terminator-3-rise-of-the-machines",
+  "vps": [
+   "AtQZt7BR"
+  ],
+  "title": "Terminator 3 - Rise of the Machines",
+  "sub": "Stern · 2003",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Complete the table objectives to light *Final Battle*. Multiball is prepared by locking balls in the T-X.",
+    "note": "To start, listen to the Terminator: he tells you the best shot to try."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Shoot the drop target.",
+     "Then send the ball into the T-X to lock it.",
+     "Lock 3 balls: multiball starts."
+    ]
+   },
+   {
+    "title": "Final Mode",
+    "steps": [
+     "Complete the conditions for RPG and Payback Time.",
+     "Also complete those for Assault and Escape.",
+     "Also achieve the Super Jackpot objective.",
+     "Everything done? *Final Battle* lights up."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "RPG",
+      "Complete the right-side targets to light it. Start it through the right orbit."
+     ],
+     [
+      "RED",
+      "Hit the captive ball to start it. Aim for the flashing shots to finish it."
+     ],
+     [
+      "Left orbit",
+      "It gives, depending on the moment: Weapon, Assault, Video Mode, Hurry Up, Security Level or extra ball."
+     ],
+     [
+      "Center ramp",
+      "Aim for it for Weapons, Mystery, a Hurry Up, the special or the \"Bullet Hole\" extra ball."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Weapons",
+      "Collect the series of 5 weapons: Assault values are multiplied."
+     ],
+     [
+      "Special",
+      "Start RED 5 times to light the special."
+     ],
+     [
+      "Kickback",
+      "Complete the left-side targets to light it."
+     ],
+     [
+      "Command Centre",
+      "Complete the lanes to advance it."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

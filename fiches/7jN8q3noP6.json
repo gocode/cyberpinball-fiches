@@ -1,0 +1,85 @@
+{
+ "guide": {
+  "id": "nightmare-before-christmas",
+  "vps": [
+   "7jN8q3noP6"
+  ],
+  "title": "Nightmare Before Christmas",
+  "sub": "Original · 2024",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Réussis les missions pour allumer les lettres de *NIGHTMARE BEFORE CHRISTMAS*. Le nom complet ouvre le *Wizard Mode*.",
+    "note": "Commence par suivre les lumières bleues : elles préparent un cadeau. Porte-le ensuite au scoop."
+   },
+   {
+    "title": "Jack Multiball",
+    "steps": [
+     "Allume *J-A-C-K* dans les couloirs de retour pour activer les locks.",
+     "Bloque 3 billes pour lancer le multiball.",
+     "Quand J-A-C-K clignote, éteins ses lettres pour gagner des récompenses au hasard.",
+     "Pour relancer ce multiball, livre d’abord quelques cadeaux."
+    ]
+   },
+   {
+    "title": "Wizard Mode",
+    "steps": [
+     "Termine toutes les missions : chacune t’allume une lettre.",
+     "Complète *NIGHTMARE BEFORE CHRISTMAS* pour atteindre le mode.",
+     "Joue-le à 3 billes, à travers 8 étapes.",
+     "Profite de la sauvegarde de bille de 60 secondes au départ."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Missions",
+      "Vise ce qu’indiquent les lumières bleues. Au scoop, livre le cadeau pour le collecter et démarrer les missions."
+     ],
+     [
+      "Nightmare Mode",
+      "Allume le mot NIGHTMARE pour lancer ce multiball à 3 billes."
+     ],
+     [
+      "Wake the Dead",
+      "Touche les 6 pierres tombales pour obtenir une récompense."
+     ],
+     [
+      "Revive",
+      "Ta bille est sauvée si tu la perds dans le couloir dont le voyant est allumé."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Skill shot",
+      "Lance doucement, sans toucher le pop bumper."
+     ],
+     [
+      "Super Skill",
+      "Lance à force moyenne pour envoyer la bille au-dessus du flipper supérieur gauche."
+     ],
+     [
+      "Multiplicateurs",
+      "Allume BOOGIE pour augmenter le multiplicateur."
+     ],
+     [
+      "Bonus au spinner",
+      "Fais 30 tours au spinner du haut pour lancer le bonus. Chaque série de 5 tours en plus fait monter son multiplicateur."
+     ],
+     [
+      "Extra ball",
+      "Trois pistes : éteins J-A-C-K 5 fois, joue avec les pierres tombales, ou livre 15 cadeaux puis va à la bille captive."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

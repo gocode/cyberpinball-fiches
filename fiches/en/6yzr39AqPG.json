@@ -1,0 +1,65 @@
+{
+ "guide": {
+  "id": "horrorburg",
+  "vps": [
+   "6yzr39AqPG"
+  ],
+  "title": "Horrorburg",
+  "sub": "Original · 2023",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Hunt down the village killers. *Capture the five main ones*: Jason, Ghostface, Freddy, Pinhead and Michael. *Also rescue the hostages* from Jigsaw.",
+    "note": "Start by shooting a killer's hiding spot three times to flush them out. Then hit them six times to capture them."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "DRACULA MULTI-BALL, with 4 balls: collect 5 jackpots worth 50,000 points each.",
+     "Then aim for Dracula's Tomb for the superjackpot worth 250,000 points. Then start again.",
+     "PENNYWISE MULTIBALL, with 2 balls: steal his balloons to face him. The ramps give jackpots.",
+     "During this mode, rescue the hostages you have already freed. You cannot free any more, capture any killers, or upgrade your weapons."
+    ]
+   },
+   {
+    "title": "Final Modes",
+    "steps": [
+     "RESTORE POWER: capture all 5 killers. Leatherface then cuts the power.",
+     "Restore the power to keep playing. Use these 2 minutes to score big. The 5 killers escape.",
+     "ESCAPE HORRORBURG: rescue 25 hostages to start this 3-ball multiball.",
+     "The 5 main shots can give the jackpot. The more weapons you have, the more there are.",
+     "The jackpot starts at 50,000 points. Spinners increase it by 1,000."
+    ]
+   },
+   {
+    "title": "Hostages and Weapons",
+    "tips": [
+     [
+      "Jigsaw",
+      "Hit him three times to free hostages. Then aim for the lit lights to rescue them."
+     ],
+     [
+      "Weapons",
+      "Complete C-H-A-O-S or spin the spinners enough to upgrade them."
+     ],
+     [
+      "Why weapons matter",
+      "They add simultaneous jackpots in DRACULA MULTI-BALL and ESCAPE HORRORBURG."
+     ],
+     [
+      "Bonuses",
+      "Also watch for hurry-ups, combos and extra bonuses."
+     ],
+     [
+      "Combos",
+      "PENNYWISE MULTIBALL is a great time to chain them together."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

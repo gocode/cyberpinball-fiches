@@ -1,0 +1,63 @@
+{
+ "guide": {
+  "id": "the-sopranos",
+  "vps": [
+   "0j2uPCod"
+  ],
+  "title": "The Sopranos",
+  "sub": "Stern · 2005",
+  "source": "Written for Cyber Pinball based on an instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "intro": "Rank up until you become *Underboss*. To do this, force the *Safe* and collect the *Envelopes*.",
+    "note": "Envelopes: the two loops, the two ramps and the spinner lane."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Hit the drop target in front of the boat to light the Lock.",
+     "Lock two balls in the boat: *Stugots Multiball* starts.",
+     "Shoot the left ramp to start *Party at the Bing*.",
+     "Finish Party at the Bing to start *Bing Multiball*."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Episodes",
+      "Shoot the spinner lane to start them."
+     ],
+     [
+      "Food Fight",
+      "Collect the Food Plates at the two loops and the two ramps."
+     ],
+     [
+      "Truck Heist",
+      "Shoot the left and right loops to start it. Then shoot either one to finish it."
+     ],
+     [
+      "Meadowlands",
+      "Shoot the right ramp to get rid of objects in the Meadowlands."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Extra Ball",
+      "Reach the *Acting Capo* rank through the Safe or the Envelopes. The Extra Ball lights up."
+     ],
+     [
+      "Taking It",
+      "Shoot the spinner lane once the Extra Ball is lit."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

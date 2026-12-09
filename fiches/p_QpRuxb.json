@@ -1,0 +1,72 @@
+{
+ "guide": {
+  "id": "john-wick-legend",
+  "vps": [
+   "p_QpRuxb"
+  ],
+  "title": "John Wick Legend",
+  "sub": "Original · 2026",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "*Enchaîne les missions.* Elles ouvrent aussi des multiballs quand tu en cumules assez.",
+    "note": "Commence par la capture de bille au Continental Hotel, liée au lancement des missions."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Joue les missions : le Mission Multiball est annoncé à 4 et 8 missions (2 billes), puis à 15 (3 billes).",
+     "À 3 billes : Ark Multiball et 3-Lock Multiball.",
+     "À 4 billes : Execay Multiball.",
+     "Annoncés avec 1 bille : Club, Mustang et Winston Multiball."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Club Mission",
+      "Allume les lampes du club (3K). La carte l’associe aussi au bonus 3X."
+     ],
+     [
+      "Mustang Mission",
+      "Elle est liée aux bumpers."
+     ],
+     [
+      "Missions",
+      "Video, Kirill, Cassian, Ares, Zero et Bowery."
+     ],
+     [
+      "Missions bonus",
+      "New York Continental, Osaka Continental, The High Table, Ruska Roma, The Marquis de Gramont, Tarasov Family."
+     ],
+     [
+      "Autres missions bonus",
+      "Akira & Oka Ron, Winston & Katia et John Wick Mission."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Mystery : gains",
+      "Extra Ball, Jackpot ou Multiball."
+     ],
+     [
+      "Mystery : protections",
+      "Lane Save ou Ball Save."
+     ],
+     [
+      "Mystery : bonus",
+      "Bonus Multiplier ou Playfield Bonus."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

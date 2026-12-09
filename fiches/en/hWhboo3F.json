@@ -1,0 +1,59 @@
+{
+ "guide": {
+  "id": "star-race",
+  "vps": [
+   "hWhboo3F"
+  ],
+  "title": "Star Race",
+  "sub": "Gottlieb · 1980",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "You have 3 balls. Score as many points as you can and go for *the Extra Ball* and *the Special*.",
+    "note": "Start with the top lanes 1-2-3-4."
+   },
+   {
+    "title": "Extra Ball and Special",
+    "tips": [
+     [
+      "Extra Ball via the top",
+      "Complete lanes 1, 2, 3 and 4 at the top of the playfield. The target bank at the top left then lights for the Extra Ball."
+     ],
+     [
+      "Extra Ball by repetition",
+      "Complete the loop twice, or the top left target bank twice, to light the Extra Ball on the bank."
+     ],
+     [
+      "Special",
+      "Choose one of the two Vari-Targets. Light all four of its positions to claim the Special."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Drop targets",
+      "Knock them down: each one is worth 5000 points and raises your bonus."
+     ],
+     [
+      "Pop bumpers",
+      "Each hit scores 1000 points."
+     ],
+     [
+      "Tilt",
+      "A tilt does not eliminate you from the game."
+     ],
+     [
+      "Final lottery",
+      "At the end of the game, a number appears on the backbox. If it matches the last two digits of your score, you win a free game."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

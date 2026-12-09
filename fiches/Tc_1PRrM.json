@@ -1,0 +1,70 @@
+{
+ "guide": {
+  "id": "theatre-of-magic",
+  "vps": [
+   "Tc_1PRrM"
+  ],
+  "title": "Theatre of Magic",
+  "sub": "Bally · 1995",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Termine tous les niveaux de Magicianship pour *atteindre la Grand Finale*.",
+    "note": "Au lancement, un Skill Award se sélectionne. Frappe la malle pour l’empocher."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Vise l’escalier quand il est allumé.",
+     "Complète le mot MAGIC : le Lock s’allume alors.",
+     "Une fois en multiball, mets la bille dans le trou de la malle : *Jackpot* !"
+    ]
+   },
+   {
+    "title": "Grand Finale",
+    "steps": [
+     "Monte tous tes niveaux de Magicianship.",
+     "Réussis tous les tirs du plateau pour écrire *MAGIC THEATRE*."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Illusions",
+      "Cogne la malle pour allumer Start Illusion. Rentre ensuite la bille dedans pour lancer l’épreuve."
+     ],
+     [
+      "Theatre",
+      "Couloir gauche allumé ? Fonce dedans pour avancer dans le mot THEATRE."
+     ],
+     [
+      "Clock",
+      "Chaque passage par le couloir droit rapproche l’horloge de minuit."
+     ],
+     [
+      "Basement",
+      "Réussis l’escalier central allumé : la trappe se soulève."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Skill shot",
+      "Après le lancement, pense à la malle : sans la toucher, pas de prix."
+     ],
+     [
+      "Extra Ball",
+      "Va chercher les récompenses de l’horloge et du Basement : elles allument l’Extra Ball."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

@@ -1,0 +1,80 @@
+{
+ "guide": {
+  "id": "robots-invasion",
+  "vps": [
+   "CWSCZIb1cq"
+  ],
+  "title": "Robots Invasion",
+  "sub": "Original · 2024",
+  "source": "Written for Cyber Pinball from the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "shots": {},
+    "intro": "Push back the invasion by completing the missions. *Keep your ranks as high as possible*: they can pay out big at the Killshot."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "First, lower the threat level to unlock the special bonuses.",
+     "Then hit the Mystery Feature: it starts Wac-a-Bots Multiball or City Evacuation.",
+     "In Wac-a-Bots, hit the robots.",
+     "In City Evacuation, go through the inlanes."
+    ]
+   },
+   {
+    "title": "The Missions",
+    "tips": [
+     [
+      "Power Plant Crisis",
+      "Hit Brutus 10 times. For the Killshot, take down the N*U*K*E targets."
+     ],
+     [
+      "Downtown Destruction",
+      "Activate the Sol Missile switch before each shot. You need 4 shots to clear the level."
+     ],
+     [
+      "Scrap Yard Shuffle",
+      "The Killshot is only possible when the Intruder is exposed."
+     ],
+     [
+      "Metal to Metal",
+      "You control the blue robot. Hit the yellow robot 10 times."
+     ],
+     [
+      "Hostile Takeover",
+      "Light the Air Missile switch so your hits count. Hit the Mothership 10 times."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Ranks",
+      "With 4 ranks during a Killshot, you earn one extra million."
+     ],
+     [
+      "Rank Switch",
+      "It activates the magnets in the upper inlanes."
+     ],
+     [
+      "Multiplier",
+      "Visit the Crash Site to raise it."
+     ],
+     [
+      "Transponder",
+      "Hit it 10 times to also raise the multiplier."
+     ],
+     [
+      "Extra Ball",
+      "Collect 30 Energy Cubes."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

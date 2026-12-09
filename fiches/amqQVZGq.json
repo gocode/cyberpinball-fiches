@@ -1,0 +1,68 @@
+{
+ "guide": {
+  "id": "cirqus-voltaire",
+  "vps": [
+   "amqQVZGq"
+  ],
+  "title": "Cirqus Voltaire",
+  "sub": "Bally · 1997",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Réussis les *neuf MARVELS* pour allumer CIRQUS et rejoindre la Troupe Voltaire.",
+    "note": "Aligne des MARVELS : chaque ligne t’aide à allumer les lettres de CIRQUS."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Monte la rampe HIGHWIRE pour verrouiller des billes (LOCK).",
+     "Lance ensuite le HW Multiball.",
+     "Pendant le multiball, vise les flèches allumées pour le Jackpot.",
+     "Le Jackpot se prend aussi à l’intérieur du RINGMASTER."
+    ]
+   },
+   {
+    "title": "Mode final",
+    "steps": [
+     "Complète des MARVELS en ligne pour allumer des lettres de CIRQUS.",
+     "Ramasse les six lettres de CIRQUS.",
+     "Le CIRQUS CHALLENGE démarre alors."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "RINGMASTER",
+      "Épelle WOW, puis tire sur lui tant qu’il est levé."
+     ],
+     [
+      "BALLYHOO SIDESHOW",
+      "Touche les deux cibles sur les côtés du RINGMASTER pour l’allumer."
+     ],
+     [
+      "BOOM BALLOON",
+      "Charge-le avec les boutons de passage et VOLTAGE."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Skill shot",
+      "Au lancement de la bille, touche l’anneau (RING) du Ringmaster."
+     ],
+     [
+      "Extra ball",
+      "Quand elle est allumée, tire dans le couloir gauche."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

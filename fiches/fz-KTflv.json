@@ -1,0 +1,51 @@
+{
+ "guide": {
+  "id": "eight-ball",
+  "vps": [
+   "fz-KTflv"
+  ],
+  "title": "Eight Ball",
+  "sub": "Bally · 1977",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Rentre tes billes de billard, puis *fais la 8 Ball*. Joueurs 1 et 3 : les pleines, de 1 à 7. Joueurs 2 et 4 : les rayées, de 9 à 15.",
+    "note": "Commence par repérer ta série, puis complète-la."
+   },
+   {
+    "title": "La 8 Ball",
+    "steps": [
+     "Réussis les sept billes de ta série pour allumer la cible 8 Ball.",
+     "Touche la cible 8 Ball allumée.",
+     "La sortie extérieure droite s'allume alors pour le Special : fais-y passer la bille pour gagner une partie gratuite.",
+     "La 8 Ball te qualifie aussi pour le Super Bonus sur ta bille suivante."
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Tilt",
+      "Secoue avec mesure : un tilt te coûte la bille en cours."
+     ],
+     [
+      "Extra ball",
+      "Tu peux en gagner une seule au maximum par bille en jeu."
+     ],
+     [
+      "High score",
+      "Bats le meilleur score enregistré : 3 parties gratuites."
+     ],
+     [
+      "Match",
+      "En fin de partie, si tes deux derniers chiffres correspondent au nombre affiché au fronton, tu gagnes une partie gratuite."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

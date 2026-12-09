@@ -1,0 +1,56 @@
+{
+ "guide": {
+  "id": "attila-the-hun",
+  "vps": [
+   "kuQiQhLd"
+  ],
+  "title": "Attila the Hun",
+  "sub": "Game Plan · 1984",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {},
+    "intro": "Complète *H-U-N* et *T-H-E* pour faire monter le multiplicateur, allumer le special et viser l’extra ball.",
+    "note": "Commence par les couloirs H-U-N et les lettres T-H-E."
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Multiplicateur",
+      "Réussis les couloirs H-U-N et la série T-H-E pour le faire avancer."
+     ],
+     [
+      "Special",
+      "Réussis H-U-N ou T-H-E 3 fois pour l’allumer. Il vaut 1 crédit."
+     ],
+     [
+      "Extra ball",
+      "Pour l’allumer, complète H-U-N ou T-H-E, et abats toutes les cibles tombantes."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Lignes",
+      "Une ligne complète rapporte 25 000 ou 50 000 points."
+     ],
+     [
+      "Record",
+      "Bats le meilleur score pour gagner 3 crédits."
+     ],
+     [
+      "Tilt",
+      "Secoue avec mesure : après un tilt, la bille en jeu ne marque plus."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

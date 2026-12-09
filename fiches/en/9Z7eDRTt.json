@@ -1,0 +1,84 @@
+{
+ "guide": {
+  "id": "bad-cats",
+  "vps": [
+   "9Z7eDRTt"
+  ],
+  "title": "Bad Cats",
+  "sub": "Williams · 1989",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Complete *B-A-D C-A-T-S* with the target rows. The fishbowl's center ramp then lights up for the *Jackpot*.",
+    "note": "Start with the Bird and Milk Bottle targets: they give you letters and light the ramps."
+   },
+   {
+    "title": "Targets and Ramps",
+    "tips": [
+     [
+      "Letters",
+      "Complete the row of 5 or of 3 targets: you earn a letter of B-A-D C-A-T-S."
+     ],
+     [
+      "Fishbowl Jackpot",
+      "Full word? Climb the center ramp to collect."
+     ],
+     [
+      "Left ramp",
+      "The row of 5 lights it. Chain the climbs: 50K, 100K, then Million with no limit."
+     ],
+     [
+      "Center ramp",
+      "The row of 3 lights it: 25K, 50K, 100K, then Extra Ball."
+     ],
+     [
+      "Fish Bone-Us",
+      "Hit the linear target to light it, then aim for the Garbage Can to collect it."
+     ],
+     [
+      "Fish Bone-Us 10X",
+      "The row of 5 targets lights the 10X version."
+     ]
+    ]
+   },
+   {
+    "title": "Bulldog and Last Ball",
+    "tips": [
+     [
+      "Seafood Table",
+      "Bulldog lit? Put the ball in its mouth to spin the table."
+     ],
+     [
+      "Possible Awards",
+      "The table can give points, a Special, an Extra Ball, or light the Jackpot."
+     ],
+     [
+      "20 Million",
+      "On the last ball, the left ramp can be worth 20 million."
+     ],
+     [
+      "Curiosity Spin",
+      "Last ball: a lit outer lane makes the Seafood Table play."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Skill shot",
+      "At launch, aim for the flashing lane: the bumpers light up and the Jackpot climbs."
+     ],
+     [
+      "T-O-Y",
+      "Complete the three T-O-Y lanes to raise the bonus multiplier."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

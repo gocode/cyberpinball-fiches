@@ -1,0 +1,59 @@
+{
+ "guide": {
+  "id": "fast-and-furious",
+  "vps": [
+   "ZYQe6vnRnu"
+  ],
+  "title": "Fast and Furious",
+  "sub": "Original · 2022",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Tu as 3 billes. Lance le *Multiball*, enchaîne les boucles pour le *Jackpot* et fais grimper tes points en passant les vitesses.",
+    "note": "Commence par la rampe : elle allume les feux tricolores."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Tire dans la rampe pour allumer les feux tricolores.",
+     "Bloque 3 billes dans la planque (hideout).",
+     "Le Multiball démarre : la course-poursuite est lancée."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Supercharger",
+      "Vise la boucle extérieure pour enclencher l’accélérateur magnétique. Enchaîne les boucles pour gagner de la vitesse et décrocher le Jackpot."
+     ],
+     [
+      "Gear Shift",
+      "Le lanceur sert de levier de vitesses. Passe les rapports au régime idéal pour multiplier scores et bonus."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Extra Ball",
+      "Complète des séries de cibles ou atteins des paliers de boucles pour l’allumer. Va ensuite la chercher dans le trou éjecteur."
+     ],
+     [
+      "Kickback",
+      "Garde le couloir de sortie gauche allumé pour conserver le renvoi automatique de la bille."
+     ],
+     [
+      "Magna-Save",
+      "Bille vers le couloir de sortie droit ? Appuie sur le bouton de flipper supplémentaire : l’aimant peut la sauver."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

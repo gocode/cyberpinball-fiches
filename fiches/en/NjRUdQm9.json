@@ -1,0 +1,69 @@
+{
+ "guide": {
+  "id": "indianapolis-500",
+  "vps": [
+   "NjRUdQm9"
+  ],
+  "title": "Indianapolis 500",
+  "sub": "Bally · 1995",
+  "source": "Written for Cyber Pinball from the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Goal",
+    "all": true,
+    "intro": "Win the Indianapolis 500-mile race, then treat yourself to the *Victory Lap*.",
+    "note": "At launch, aim for the left ramp for the Skill Shot."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "*Turbo Multi-Ball*: go through the left outer loop to light Turbo Lock.",
+     "Lock two balls to start multiball.",
+     "Aim for the ramps for the Jackpots.",
+     "Or send all three balls back into the Turbo for the Super Jackpot.",
+     "*Pit Stop Multi-Ball*: complete the P-I-T lanes at the top of the playfield to light Pit Stop.",
+     "Then shoot the right ramp to start it."
+    ]
+   },
+   {
+    "title": "Final Mode",
+    "steps": [
+     "Watch the race status.",
+     "Complete one of its sections, your choice, to light the *Victory Lap*."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Speedway Award",
+      "The left outer loop lights the award. The right outer loop gives you the lit item."
+     ],
+     [
+      "Light-Up Targets",
+      "Hit these targets when they flash. Finish the series waves for Jackpots."
+     ],
+     [
+      "Souvenir",
+      "Collect the Indy souvenirs: each one unlocks a secret. Collect them all for a Jackpot."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Skill Shot",
+      "Right after launch, shoot the left ramp."
+     ],
+     [
+      "Left loop",
+      "It works twice: it lights the Speedway Award and the Turbo Lock."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

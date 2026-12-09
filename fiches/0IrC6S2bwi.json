@@ -1,0 +1,68 @@
+{
+ "guide": {
+  "id": "bmx",
+  "vps": [
+   "0IrC6S2bwi"
+  ],
+  "title": "BMX",
+  "sub": "Bally · 1983",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {},
+    "intro": "Fais tomber les *cibles du haut*, complète les *bancs de cibles de couleur* et allume le *Sprocket Special* pour décrocher les grosses récompenses.",
+    "note": "Commence par toucher une cible tombante du haut : la lumière qui défile s'arrête."
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Cibles du haut",
+      "Touche l'une d'elles pour figer la lumière qui défile. Abats-les toutes : tu gagnes la valeur clignotante et la flèche d'extra ball s'allume."
+     ],
+     [
+      "Bancs de couleur",
+      "Termine un banc qui clignote. Tu ajoutes une lumière de bonus de la même couleur, jusqu'à 4."
+     ],
+     [
+      "Sprocket Special",
+      "Allume les lumières Sprocket de la roue. Le Special de la roue s'allume à 8 ou à 11 lumières, selon le réglage."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Special : soucoupe du haut",
+      "Loges-y la bille quand la lumière Sprocket Special clignote."
+     ],
+     [
+      "Special : bancs de cibles",
+      "Termine un banc clignotant quand le Sprocket Special est allumé ou clignote."
+     ],
+     [
+      "Special : autres moyens",
+      "Allume toutes les lumières de valeur des cibles du haut. Ou mets la bille dans la soucoupe centrale quand elle est allumée pour le special."
+     ],
+     [
+      "Valeur du Special",
+      "Selon le réglage de la table : une partie gratuite, une extra ball ou 50 000 points."
+     ],
+     [
+      "Extra ball",
+      "Touche la cible du haut quand elle est allumée pour l'extra ball. Selon le réglage, tu gagnes une bille ou 25 000 points."
+     ],
+     [
+      "Couloirs extérieurs",
+      "Quand les boutons des couloirs extérieurs sont allumés, c'est toi qui contrôles ces couloirs. Évite aussi le tilt : il te pénalise sur la bille en jeu."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

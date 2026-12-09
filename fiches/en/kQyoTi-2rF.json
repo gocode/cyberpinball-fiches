@@ -1,0 +1,77 @@
+{
+ "guide": {
+  "id": "horde",
+  "vps": [
+   "kQyoTi-2rF"
+  ],
+  "title": "HORDE",
+  "sub": "Original · 2026",
+  "source": "Written for Cyber Pinball from the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The goal",
+    "all": true,
+    "shots": {},
+    "intro": "You get 3 balls per game. *Fill your BLOOD meter* by taking brains, stop the humans from calling for help, then eliminate all the mutations.",
+    "note": "Start by rolling over the brains: they raise BLOOD, which leads to multiball."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Roll over an unlit brain to leave it, then over a lit brain to take it. Each brain you take raises your BLOOD.",
+     "Light all 20 BLOOD lights to light the green triangle.",
+     "Shoot the right saucer: it adds a ball to play (Binary Fission)."
+    ],
+    "phases": []
+   },
+   {
+    "title": "Other modes",
+    "tips": [
+     [
+      "Brain Race",
+      "Hit the lit RACE target to start the timer. Collect all the blue brains before time runs out to activate BRAIN RAGE."
+     ],
+     [
+      "Butchery",
+      "Hit the FIRE DOOR 5 times to take it down. Then shoot the left saucer to go up to the apartment: BUTCHERY is played with 2 balls. Hit the 3 runners for a HIDDEN JACKPOT. Avoid the grenades."
+     ],
+     [
+      "H-O-R-D-E",
+      "Roll over the flashing pink brains to light the letters. Complete HORDE for a MEGA JACKPOT and a replay."
+     ],
+     [
+      "Mutation",
+      "Let the mutant balls drain: they aren't yours."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Graffiti Hero",
+      "Each time it appears, it paints a letter of HELP. When HELP is complete, the next flashing purple target calls for help: avoid that."
+     ],
+     [
+      "SWAT Team",
+      "Reinforcements add 2 balls. Take down the 6 SWAT targets to crush them."
+     ],
+     [
+      "Fire Door Repairs",
+      "The firefighter repairs the FIRE DOOR. Hit him before the repairs end."
+     ],
+     [
+      "Brain Sweepers",
+      "The sweepers wipe out your lit brains. Hit the sweeper to stop it."
+     ],
+     [
+      "Helicopter Rescue",
+      "Hit the RESCUE target before the helicopter takes off. Make it crash to knock down the FIRE DOOR."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

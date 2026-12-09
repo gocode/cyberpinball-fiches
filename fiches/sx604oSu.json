@@ -1,0 +1,65 @@
+{
+ "guide": {
+  "id": "safe-cracker",
+  "vps": [
+   "sx604oSu"
+  ],
+  "title": "Safe Cracker",
+  "sub": "Bally · 1996",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Joue contre la montre : *entre dans la banque*, avance sur le plateau de jeu du fronton et atteins le coffre pour gagner des *Magic Tokens*.",
+    "note": "Commence par les cibles tombantes qui clignotent."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Abats toutes les cibles tombantes clignotantes pour allumer le lock sur la rampe.",
+     "Bloque des billes pour allumer les entrées de la banque et tenter un Break-in.",
+     "Après le Break-in, tu peux lancer le multiball.",
+     "Méfie-toi : gardes, lasers et cadeaux explosifs peuvent t’en priver.",
+     "Face aux cyber-chiens ou aux alarmes, retourne vite dans les entrées de la banque."
+    ]
+   },
+   {
+    "title": "Temps et banque",
+    "tips": [
+     [
+      "Chrono",
+      "La partie est minutée. Réussis différents tirs sur le plateau pour regagner du temps."
+     ],
+     [
+      "Sudden Death",
+      "Le chrono tombe à zéro ? Garde ta bille : si tu la perds, la partie est finie."
+     ],
+     [
+      "Dans la banque",
+      "Fais tourner la roue à l’écran pour avancer. Surveille ta position sur le fronton et évite le garde qui te poursuit."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Allumer la roue",
+      "Passe par le couloir du mini-flipper en haut à droite, ou tire dans la rampe."
+     ],
+     [
+      "Encaisser la roue",
+      "Quand la lampe jaune est allumée, vise l’entrée Main Bank. Tu touches la valeur désignée par la roue, au centre du chrono."
+     ],
+     [
+      "Magic Tokens",
+      "Rejoue tes Magic Tokens : ils réservent des surprises."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

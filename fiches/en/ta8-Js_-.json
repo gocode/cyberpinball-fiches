@@ -1,0 +1,96 @@
+{
+ "guide": {
+  "id": "rollercoaster-tycoon",
+  "vps": [
+   "ta8-Js_-"
+  ],
+  "title": "RollerCoaster Tycoon",
+  "sub": "Stern · 2002",
+  "source": "Written for Cyber Pinball from an instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Open attractions and *bring in as many visitors as you can* to your park. Then finish the Fun modes to reach Park Tycoon.",
+    "note": "Start by shooting at the attraction under construction: its light must go from red to yellow, then to green."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Shoot an attraction until it turns green to open it. The Rocket also advances a construction site. The three drop targets start a new one.",
+     "You need 2 open attractions for the first multiball, 3 for the second, then 4.",
+     "Lock 2 balls in Chicago Loop (left ramp) or the Rocket.",
+     "Start the multiball with Flying Turns (right ramp) or the Rocket.",
+     "Aim at the flashing arrows of the open attractions for Jackpots.",
+     "Once all the Jackpots are collected, shoot the Rocket for the Super Jackpot."
+    ]
+   },
+   {
+    "title": "Park Tycoon",
+    "steps": [
+     "Finish all the Fun modes: the park closes. Loop around behind the Handyman to start. Finish before any multiball being prepared, or it will be reset to zero.",
+     "Time is limited. Open, then go through Scrambled Eggs, Chicago Loop, Flying Ghost and Flying Turns to collect their Jackpots.",
+     "Collect all 4 before the Super Jackpot at the Rocket: each one multiplies it.",
+     "The Super Jackpot closes the attractions. Start again before time runs out.",
+     "The more visitors your park has, the more the Jackpots are worth."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Fun Modes",
+      "Hit the Handyman from behind. After a mode, shoot Flying Ghost to reactivate the start."
+     ],
+     [
+      "Super Dunk / Dunk The Dummy",
+      "Dunk the troll: drop targets, red and blue targets or, in Super Dunk, the Rocket. 45 s for Super Dunk, 30 s for Dunk The Dummy."
+     ],
+     [
+      "Power Ride",
+      "Multiball with 2 balls. Chain Chicago Loop, Flying Ghost and the Rocket for points and visitors."
+     ],
+     [
+      "Toss Your Cookies",
+      "The value keeps dropping. Raise it with Chicago Loop and Flying Ghost (maximum 1 million), then cash in on the Handyman. At zero, it's over."
+     ],
+     [
+      "Dancing Digits / Spin & Bump",
+      "Dancing Digits: make 4 hits on the fixed targets or the Rocket. Spin & Bump: spin Scrambled Eggs for visitors and prizes."
+     ],
+     [
+      "Boo Time",
+      "Spell GHOST with the target between Flying Ghost and Flying Turns, then hit the ghost that drops. For 30 s, score on the switch shots."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Bonus",
+      "Complete the A-B-C lanes to raise the multiplier. The top loop gives you one. At 6x, the Extra Ball lights up, then the Special the following times."
+     ],
+     [
+      "Kiosks",
+      "Build all 5 with the EAT targets (first time) or the cross shot of the small flipper. Finishing them lights the Extra Ball, then the Special the following times."
+     ],
+     [
+      "Cross Shot",
+      "Activate it with Scrambled Eggs or by coming out of the bumpers."
+     ],
+     [
+      "Info Booth",
+      "When lit, the hole gives a random reward: Extra Ball, multiball, Jackpot… When off, it gives visitors. Relight it with Scrambled Eggs."
+     ],
+     [
+      "Visitors",
+      "Reaching the required number of visitors also gives an Extra Ball."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

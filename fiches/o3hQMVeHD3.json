@@ -1,0 +1,67 @@
+{
+ "guide": {
+  "id": "game-of-dog",
+  "vps": [
+   "o3hQMVeHD3"
+  ],
+  "title": "Game Of Dog",
+  "sub": "Original · 2026",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Remplis le *Bonomètre* en terminant ses 8 étapes. Chaque bonomètre complet gonfle fortement ton bonus de fin de bille.",
+    "note": "Commence par le tir d’habileté : il donne 1 000 000 et active le mouton libre."
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Score rapide",
+      "Les pattes l’activent, avec le bonus de fin de bille. Quand l’os clignote, va chercher ces points."
+     ],
+     [
+      "Vétérinaire",
+      "Sa récompense lance le score rapide pendant un multibille."
+     ],
+     [
+      "Chats et moutons",
+      "Frappe six fois le chat rebondissant. Fais de même avec le mouton mobile."
+     ],
+     [
+      "Chiots",
+      "Va jusqu’au 3e chiot."
+     ],
+     [
+      "Trous",
+      "Creuse jusqu’au 4e trou, associé au bonus 8X."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Chats, moutons, chiots",
+      "En fin de bille, chaque prise vaut 100 000, multipliés par ton multiplicateur de bonus."
+     ],
+     [
+      "Bonomètre",
+      "Chaque bonomètre complet vaut 5 000 000 au bonus, avant multiplicateur."
+     ],
+     [
+      "Kangourous et sans-gêne",
+      "Chacun compte pour 10 000 au bonus, avant multiplicateur."
+     ],
+     [
+      "Bille supplémentaire",
+      "Complète ROI ou le Bonomètre pour la viser."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

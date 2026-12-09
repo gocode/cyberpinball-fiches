@@ -1,0 +1,57 @@
+{
+ "guide": {
+  "id": "grasstrack-speedway",
+  "vps": [
+   "PMCGtCFnsZ"
+  ],
+  "title": "Grasstrack & Speedway",
+  "sub": "Original · 2026",
+  "source": "Written for Cyber Pinball from the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "shots": {},
+    "intro": "Chain *Heat Laps* to raise the bonus multiplier, then open the *Sidecar Multiball*. Then aim for the *Championship Final* and its *Trophy Jackpot*.",
+    "note": "Start by launching the ball in front of the start gate: the Heat lanes are lit."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Knock down the S-P-E-E-D-W-A-Y targets, located above the Sidecar.",
+     "When the row is lit, lock balls in the pits.",
+     "Once the balls are locked, the Sidecar Multiball starts: a 3-ball sequence.",
+     "Keep all 3 balls in play for the entire sequence."
+    ]
+   },
+   {
+    "title": "Final Mode",
+    "steps": [
+     "Play the Championship Final once the other steps are advanced.",
+     "Light the Trophy Jackpot: that is the mode's objective.",
+     "Then hit the Trophy Jackpot to collect it."
+    ],
+    "final": "Championship Final: light the Trophy Jackpot."
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Heat Laps",
+      "Go through motorcycle #5 (Broadside) and the ramps to finish 4 laps. This raises the bonus multiplier."
+     ],
+     [
+      "Start",
+      "Launch the ball in front of the start gate to take advantage of the lit Heat lanes."
+     ],
+     [
+      "Game",
+      "The game is on Free Play, with 3 balls."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

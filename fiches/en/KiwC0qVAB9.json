@@ -1,0 +1,54 @@
+{
+ "guide": {
+  "id": "cyber-race",
+  "vps": [
+   "KiwC0qVAB9"
+  ],
+  "title": "Cyber Race",
+  "sub": "Original · 2023",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Score points with *Cyber Multiball*, Races and *Bet Hurry Up*. Also raise the playfield multiplier with *Hyper Shot*.",
+    "note": "To start, spell R-A-C-E in the lanes, or aim for the neon captive ball to prepare the multiball."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Hit the neon captive ball to light the lock for *Cyber Multiball*.",
+     "Then lock 3 balls on the ramp: the multiball starts."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Races",
+      "Spell R-A-C-E in the lanes to light the race. Start it via the right orbit."
+     ],
+     [
+      "Bet Hurry Up",
+      "Spell B-E-T to start the mode. Raise the value at the spinner, then collect it at the right ramp."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Hyper Shot",
+      "Make Hyper Shots to raise the playfield multiplier."
+     ],
+     [
+      "Mode Panel",
+      "Fill the mode grid to advance your perks."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

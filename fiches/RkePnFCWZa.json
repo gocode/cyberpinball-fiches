@@ -1,0 +1,87 @@
+{
+ "guide": {
+  "id": "shooting-the-rapids-deluxe",
+  "vps": [
+   "RkePnFCWZa"
+  ],
+  "title": "Shooting The Rapids Deluxe",
+  "sub": "Original · 2026",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Descends les rapides et marque gros : *lance le multiball*, démarre des missions et des mini-jeux, puis fais grimper ton bonus.",
+    "note": "Pour commencer, vise les lettres R-I-V-E-R et fais travailler les slingshots."
+   },
+   {
+    "title": "Native Multiball",
+    "steps": [
+     "Touche les slingshots 10 fois pour ouvrir le LOCK.",
+     "Quand MULTIBALL est allumé, vise le trou de l’ours, sur le plateau principal.",
+     "En multiball, tire les rampes et couloirs qui clignotent : les jackpots sont progressifs."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Missions",
+      "Avec R-I-V-E-R, allume les lampes MODE START. Touche ensuite les deux cibles une fois chacune."
+     ],
+     [
+      "Mini-jeux",
+      "Prends deux fois la rampe LOOP pour en lancer un."
+     ],
+     [
+      "Défis mini-jeux",
+      "Soleil : les 3 cibles S-U-N. Vent : 5 passages en rampe WIND. Lune : 20 tours au spinner MOON."
+     ],
+     [
+      "Totem Echo",
+      "Passe deux fois dans chaque couloir F-L-O-W pour activer les totems."
+     ],
+     [
+      "Spirit Rapids",
+      "Complète R-O-C-K : chaque bumper vaut 200k pendant 60 secondes."
+     ],
+     [
+      "Tomahawk Spin",
+      "30 tours au spinner gauche ou droit allument le bonus 100k du slingshot du même côté. Compte aussi un délai de 40 secondes."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Master Shot",
+      "Au lancement, surveille les 3 lumières rouges."
+     ],
+     [
+      "Net Bonus",
+      "Les cibles NET allument le Capsize Award : va ensuite dans un trou allumé pour 1M."
+     ],
+     [
+      "Water Combo",
+      "Allume NET trois fois pour l’obtenir en plus : il vaut 3M."
+     ],
+     [
+      "Bonus X",
+      "B-O-W fait monter le bonus de fin de bille. À 10x, tu gagnes une extra ball."
+     ],
+     [
+      "Ball Return",
+      "R-E-T-U-R-N donne 30 secondes de sauvegarde de bille. Réactive-la tant que sa lampe clignote : 3M."
+     ],
+     [
+      "Kick Back",
+      "Complète C-A-N-O-E pour allumer le kickback."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

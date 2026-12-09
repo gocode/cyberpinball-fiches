@@ -1,0 +1,65 @@
+{
+ "guide": {
+  "id": "batman",
+  "vps": [
+   "5ucOcBHm"
+  ],
+  "title": "Batman",
+  "sub": "Data East · 1991",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "shots": {},
+    "intro": "Spell *B-A-T-M-A-N* to open the museum and start the multiball. Also raise your score with the ramp and the Joker.",
+    "note": "Start by completing the letters B-A-T-M-A-N."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Complete B-A-T-M-A-N: the museum opens and the first lock lights up.",
+     "Send the ball into the museum: a second ball arrives.",
+     "With two balls, get both of them into the museum to play with three.",
+     "With three balls, aim for the museum again to light the *Jackpot*."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Joker Jump",
+      "Aim for the Joker's left eye and right eye: 2M each. Once both are hit, shoot into his mouth for 4M."
+     ],
+     [
+      "Ramp Value",
+      "Shoot into the left hole to light a value. Go back in to change it. Climb the ramp to collect it."
+     ],
+     [
+      "Joker Targets",
+      "Complete the six Joker targets. Finish with the ball on a target: 2M. Finish via the ramp: 1M."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Skill Shot",
+      "Make the lit upper lane. You earn 500K multiplied by the current ball number, or an Extra Ball."
+     ],
+     [
+      "Museum",
+      "Outside multiball, the skill shot can also open the museum."
+     ],
+     [
+      "Ramp Off",
+      "With no value lit, the ramp gives you a Joker target."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

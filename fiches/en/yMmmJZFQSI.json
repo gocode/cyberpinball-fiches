@@ -1,0 +1,73 @@
+{
+ "guide": {
+  "id": "the-dukes-of-hazzard",
+  "vps": [
+   "yMmmJZFQSI"
+  ],
+  "title": "The Dukes of Hazzard",
+  "sub": "Original · 2022",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Pass the red light, make it through the ramp, then *sow the police* to start multiball and aim for the Hideout Jackpot.",
+    "note": "Start with the Stoplight targets."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Hit the Stoplight targets to switch the ramp light from green to red. The eject hole and the ramp help you by lighting a lamp.",
+     "Red light: shoot the ramp to start Police Chase.",
+     "During the chase, go back up the ramp: you escape the police and multiball starts.",
+     "In multiball, shoot the ramp again to win the Hideout Jackpot.",
+     "Moonshine Multiball: lock 3 balls in the Boar's Nest saucer to play with 3 balls."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Freeway",
+      "Go through the return lane to the flippers to light the arrow, then shoot the Freeway before time runs out. You score and advance toward the Extra Ball."
+     ],
+     [
+      "General Lee Jump",
+      "Shoot the center ramp to jump the river and raise the Hazzard Bonus."
+     ],
+     [
+      "Outrun Rosco",
+      "Complete the drop targets to light Extra Ball and Special."
+     ],
+     [
+      "Targets 1 to 6",
+      "Aim for the flashing ones: the ramp is worth more and the Kickback lights up."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "1st Freeway",
+      "On each ball, it lights the flipper lanes."
+     ],
+     [
+      "2nd Freeway",
+      "It lights the spinners."
+     ],
+     [
+      "3rd Freeway",
+      "It lights Hold Bonus."
+     ],
+     [
+      "Lanes",
+      "The flipper buttons move the lane lights."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

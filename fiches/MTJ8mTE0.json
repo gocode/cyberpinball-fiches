@@ -1,0 +1,63 @@
+{
+ "guide": {
+  "id": "beach-bums",
+  "vps": [
+   "MTJ8mTE0"
+  ],
+  "title": "Beach Bums",
+  "sub": "Original · 2018",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Tu as 5 billes. Fais monter le *multiplicateur de bonus*, lance le *multiball* et complète *PINBALL* pour allumer le Special.",
+    "note": "Commence par les trois couloirs du haut : ils augmentent le multiplicateur."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Surveille la rampe rouge : c’est elle qui peut libérer le multiball.",
+     "En multiball, touche tout ce que tu peux. Chaque contact ajoute 800 points × le multiplicateur de bonus au score normal.",
+     "Monte ton multiplicateur avant le multiball pour gagner plus à chaque contact."
+    ]
+   },
+   {
+    "title": "Special et Extra Ball",
+    "tips": [
+     [
+      "PINBALL",
+      "Termine la séquence des couloirs du haut, ou prends la rampe rouge quand elle ne libère pas le multiball. Chaque réussite fait avancer PINBALL."
+     ],
+     [
+      "Special",
+      "Complète PINBALL pour l’allumer. Passe ensuite sous le portillon allumé pour le gagner."
+     ],
+     [
+      "Extra Ball",
+      "Abats les deux rangées de cibles tombantes qui clignotent pour progresser vers l’Extra Ball. Une fois allumée, complète la rangée clignotante pour la gagner."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Multiplicateur",
+      "Complète la séquence de cibles 1 à 7, ou les trois couloirs du haut, pour l’augmenter."
+     ],
+     [
+      "Heat Bumper",
+      "Sa valeur monte de 100 à chaque coup enchaîné. Elle revient au départ quand la bille s’immobilise."
+     ],
+     [
+      "Voir le bonus",
+      "Il s’affiche pendant le multiball. Quand la bille arrive au lanceur, appuie sur le bouton de flipper droit pour le voir."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

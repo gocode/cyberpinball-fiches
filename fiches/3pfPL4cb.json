@@ -1,0 +1,67 @@
+{
+ "guide": {
+  "id": "rollergames",
+  "vps": [
+   "3pfPL4cb"
+  ],
+  "title": "Rollergames",
+  "sub": "Williams · 1990",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Enchaîne les cibles et la rampe THE WALL. *Vise le Multi-Ball et ses jackpots.* Marque aussi les 6 TEAMS pour allumer l’extra ball.",
+    "note": "Commence par les cibles W-A-R pour préparer le lock."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Touche les cibles W-A-R pour allumer le lock sur la rampe THE WALL.",
+     "Verrouille tes billes par cette rampe. Avec 3 billes verrouillées, le Multi-Ball démarre.",
+     "Pendant le Multi-Ball, monte la rampe THE WALL : chaque tir donne un jackpot."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "SUDDEN DEATH",
+      "Le MAGNET reste allumé. Chaque tir dans la rampe THE WALL vaut 1 000 000."
+     ],
+     [
+      "Cibles tombantes",
+      "Pendant SUDDEN DEATH, abats-les toutes pour 2 000 000."
+     ],
+     [
+      "THE PIT",
+      "Allume ses fonctions, puis vise-le : il active le MAGNET, paie ROLLERMOTION et le bonus W-I-L-L-I-A-M-S."
+     ],
+     [
+      "ROLLERMOTION",
+      "Touche les cibles 1-2-3 pour l’allumer à THE PIT."
+     ],
+     [
+      "S-K-A-T-E",
+      "Touche ces cibles : elles allument le MAGNET et font avancer W-I-L-L-I-A-M-S au fronton."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Extra ball",
+      "Tire les JETWAYS allumés pour marquer des TEAMS. Les 6 TEAMS allument l’extra ball."
+     ],
+     [
+      "Bonus X",
+      "Passe par les couloirs J-E-T pour le multiplicateur de bonus."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

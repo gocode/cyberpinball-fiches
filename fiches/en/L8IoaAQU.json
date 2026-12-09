@@ -1,0 +1,60 @@
+{
+ "guide": {
+  "id": "jack-in-the-box",
+  "vps": [
+   "L8IoaAQU"
+  ],
+  "title": "Jack in the Box",
+  "sub": "Gottlieb · 1973",
+  "source": "Written for Cyber Pinball from an instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The goal",
+    "all": true,
+    "shots": {},
+    "intro": "Hit the drop targets to *raise your bonus*, then complete the series to collect it. You get 5 balls, for 1 to 4 players.",
+    "note": "Start with the drop targets."
+   },
+   {
+    "title": "Other modes",
+    "tips": [
+     [
+      "Drop targets",
+      "Score 50 points per target, or 500 if it is lit. Each target hit adds 100 points to the bonus."
+     ],
+     [
+      "End of series",
+      "Complete the series: the last target makes you score the bonus. It is also counted at the end of the ball."
+     ],
+     [
+      "Shoot Again / Special",
+      "When one is lit, complete the series to win it. Only one extra ball at most per ball in play."
+     ],
+     [
+      "Holes and 10X",
+      "Aim for the holes: 300 points. When lit, they give 3,000 points and light the 10X bonus."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Replay",
+      "Reach 53,000, 67,000, then 75,000 points: you win a replay at each level."
+     ],
+     [
+      "Match",
+      "At game end, if the last two digits of your score match the number shown on the backbox, you win a replay."
+     ],
+     [
+      "Tilt",
+      "A tilt does not eliminate you from the game."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

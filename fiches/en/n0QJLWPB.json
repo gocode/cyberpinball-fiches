@@ -1,0 +1,64 @@
+{
+ "guide": {
+  "id": "mousin-around",
+  "vps": [
+   "n0QJLWPB"
+  ],
+  "title": "Mousin' Around!",
+  "sub": "Bally · 1989",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Steal the cheese and start multiball. For the *Jackpot*, trap two mice and send the last one home.",
+    "note": "Start by spelling C-H-E-E-S-E, then aim for the Mouse Hole."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Hit the Mouse Trap targets to arm the traps.",
+     "Trap 2 balls. The third one starts multiball.",
+     "During multiball, trap 2 more balls.",
+     "Then send one ball into the Mouse Hole for the Jackpot."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "C-H-E-E-S-E",
+      "Spell it using the cheese ramps and the Cheese target. Then aim for the Mouse Hole: the Jackpot goes up and you get a bonus."
+     ],
+     [
+      "Mouse Hole Bonus",
+      "After C-H-E-E-S-E: from 100,000 to 1,000,000 points, Extra Ball, or Special."
+     ],
+     [
+      "M-I-L-L-I-O-N",
+      "Pass the center loop to light the cheese ramps, which give you letters. Complete the word: the Mouse Hole is worth 1,000,000."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Kickback",
+      "Light it with the 1-2-3 targets, or by making the center loop 3 times."
+     ],
+     [
+      "Double Score",
+      "When the Increase Score light is on, hit the Cheese targets: table points count double."
+     ],
+     [
+      "Left Trap Lane",
+      "It moves you toward the Extra Ball and lights the outer lanes at 250,000."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

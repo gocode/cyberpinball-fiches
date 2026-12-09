@@ -1,0 +1,64 @@
+{
+ "guide": {
+  "id": "warlok",
+  "vps": [
+   "ph8N0n5J"
+  ],
+  "title": "Warlok",
+  "sub": "Williams · 1982",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {},
+    "intro": "Abats les *cibles tombantes* pour remplir les rangées de bonus. Réussis *X-Y-Z* pour multiplier ce bonus.",
+    "note": "Commence par les trois bancs de cibles tombantes."
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Rangées de bonus",
+      "Chaque banc (1, 2, 3) fait avancer la rangée du même numéro."
+     ],
+     [
+      "Extra Ball",
+      "Allume autant de lampes dans chaque rangée. La cible tombante du milieu peut alors donner l’Extra Ball."
+     ],
+     [
+      "Double Score",
+      "Allume toutes les lampes de bonus. Toutes les cibles tombantes passent en Double Score. Celle du milieu peut donner Extra Ball et Special."
+     ],
+     [
+      "3 Banks",
+      "Termine les trois bancs. La sortie du couloir de lancement, à droite, s’allume : passes-y pour encaisser le bonus et augmenter la valeur des spinners."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "X-Y-Z",
+      "Complète les trois lettres pour monter le multiplicateur de bonus, de 1X jusqu’à 10X."
+     ],
+     [
+      "Flipper droit",
+      "Sers-toi du flipper droit pour faire tourner les lettres X-Y-Z."
+     ],
+     [
+      "7X Bonus",
+      "À 7X, les couloirs extérieurs s’allument en alternance et peuvent donner le Special."
+     ],
+     [
+      "Crédits",
+      "Special : 1 crédit. Meilleur score battu : 3 crédits. Loterie (match) : 1 crédit."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

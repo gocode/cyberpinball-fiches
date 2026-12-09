@@ -1,0 +1,64 @@
+{
+ "guide": {
+  "id": "bow-and-arrow-em",
+  "vps": [
+   "weHeB3SI"
+  ],
+  "title": "Bow and Arrow (EM)",
+  "sub": "Bally · 1975",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {},
+    "intro": "Marque un maximum de points. *Complète A-B-C-D* pour doubler le bonus et *monte ce bonus à 10 000* pour allumer les récompenses.",
+    "note": "Commence par les lettres A, B, C et D."
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "A-B-C-D",
+      "Valide les quatre lettres : le bonus compté à la perte de la bille est doublé."
+     ],
+     [
+      "Bumpers",
+      "Touche la cible d'une lettre pour allumer le bumper correspondant. Allumé, il vaut 100 points."
+     ],
+     [
+      "Extra ball",
+      "À 10 000 de bonus, la cible centrale s'allume en alternance. Touche-la allumée pour gagner une extra ball."
+     ],
+     [
+      "Special",
+      "À 10 000 de bonus, les couloirs de sortie s'allument en alternance pour le special."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Prix du special",
+      "Passe par le couloir de sortie allumé. Selon le réglage de la table, tu gagnes une partie gratuite ou une extra ball."
+     ],
+     [
+      "Limite",
+      "Tu ne peux gagner qu'une extra ball au maximum par bille en jeu."
+     ],
+     [
+      "Tilt",
+      "Secoue avec mesure : un tilt te coûte la bille en cours."
+     ],
+     [
+      "Loterie",
+      "Sur certains réglages, une partie gratuite se gagne si les deux derniers chiffres de ton score égalent le numéro allumé au fronton en fin de partie."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

@@ -1,0 +1,72 @@
+{
+ "guide": {
+  "id": "harlem-globetrotters-on-tour",
+  "vps": [
+   "ZrSKKrc4"
+  ],
+  "title": "Harlem Globetrotters on Tour",
+  "sub": "Bally · 1979",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Marque des points et *complète G-L-O-B-E* : chaque série finie vaut 50 000 points et ouvre la voie au Special.",
+    "note": "Commence par les saucers G-L-O-B-E et les cibles Free Throw en ligne."
+   },
+   {
+    "title": "G-L-O-B-E",
+    "tips": [
+     [
+      "Saucers G-L-O-B-E",
+      "Loge la bille pour prendre la lettre allumée. Tu marques 3 000 points et ton bonus avance."
+     ],
+     [
+      "Cibles Free Throw",
+      "Touche ces cibles en ligne : elles donnent aussi la lettre allumée. Chacune vaut 5 000 points et fait monter le Trotter Fast Break et le bonus."
+     ],
+     [
+      "1re série complète",
+      "Prends 50 000 points. Le G-L-O-B-E Special s’allume, et le couloir extérieur gauche passe à 25 000 points."
+     ],
+     [
+      "Séries suivantes",
+      "À partir de la 2e, chaque série complète donne 50 000 points et un Special."
+     ]
+    ]
+   },
+   {
+    "title": "Autres coups",
+    "tips": [
+     [
+      "Free Throw saucer",
+      "Loge la bille pour encaisser la valeur allumée : 25 000 points ou Special."
+     ],
+     [
+      "Cibles joueurs",
+      "Touche les 5 : tu marques 10 000 points et la cible Slam Dunk de droite prend de la valeur."
+     ],
+     [
+      "Thumper bumpers",
+      "Chaque coup vaut 100 points, ou 1 000 quand le bumper est allumé."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Extra ball",
+      "Tu ne peux en gagner qu’une par bille en jeu."
+     ],
+     [
+      "Tilt",
+      "Secoue avec retenue : un tilt te coûte la bille en cours."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

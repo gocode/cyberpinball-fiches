@@ -1,0 +1,64 @@
+{
+ "guide": {
+  "id": "brave-team",
+  "vps": [
+   "9CtvDBsLmj"
+  ],
+  "title": "Brave Team",
+  "sub": "Inder · 1985",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {},
+    "intro": "*Abats les cibles tombantes.* Chaque couleur, puis chaque groupe complété, ouvre une récompense : bonus triplé, extra ball, 50,000 points ou Special.",
+    "note": "Commence par finir une couleur, puis vise l’endroit qu’elle récompense."
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Cibles bleues",
+      "Abats les bleues pour viser le Triple Bonus à la soucoupe gauche."
+     ],
+     [
+      "Cibles jaunes",
+      "Abats les jaunes, puis va chercher l’extra ball à la soucoupe droite."
+     ],
+     [
+      "Cibles vertes",
+      "Abats les vertes pour obtenir l’extra ball aux couloirs du haut."
+     ],
+     [
+      "Cibles rouges",
+      "Abats les rouges : 50,000 s’allume en alternance au couloir du haut et aux cibles latérales."
+     ],
+     [
+      "Vertes et rouges",
+      "Abats les deux couleurs, puis vise les cibles captives : elles proposent en alternance 50,000 points ou Special."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Groupe de gauche",
+      "Fais tomber toutes les cibles de gauche : l’extra ball se joue alors à l’outlane gauche."
+     ],
+     [
+      "Groupe de droite",
+      "Fais tomber toutes les cibles de droite : l’extra ball se joue alors à l’outlane droit."
+     ],
+     [
+      "Toutes les cibles",
+      "Abats tout, puis vise les cibles latérales : 50,000 points ou Special, en alternance."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

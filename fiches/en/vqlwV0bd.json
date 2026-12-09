@@ -1,0 +1,61 @@
+{
+ "guide": {
+  "id": "michael-jordan",
+  "vps": [
+   "vqlwV0bd"
+  ],
+  "title": "Michael Jordan",
+  "sub": "Data East · 1992",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Hit the drop targets to start the *Multiball*, then go for the *Jackpots* at the ramp. Meanwhile, aim for the *Shootout* and the *Stunts*.",
+    "note": "Start with the drop target banks."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Complete the drop target banks to light the Chicago Stadium.",
+     "Shoot into the Chicago Stadium (hole 2) to start the Multiball.",
+     "Go up the ramp to collect the Jackpot.",
+     "Make the 1st, 2nd and 3rd NBA Championship shots to light the Double Jackpot.",
+     "Keep chaining the ramp for the Quadruple Jackpot."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Shootout",
+      "Make orbit shots to light the 6 Rings. Then score 6 baskets with the cabinet button, before taking a foul."
+     ],
+     [
+      "Stunts",
+      "Complete 1st, 2nd and 3rd NBA Championship to collect the Stunt's value and see its animation on screen."
+     ],
+     [
+      "Super Stunt",
+      "Collect all 5 Stunts: you win 50 million and the special animation."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Skill Shot",
+      "At launch, aim the lit basket with the plunger gun on the front of the cabinet: 2 million, and the ball is in play."
+     ],
+     [
+      "Extra Ball and Millions",
+      "Go up the Freeway several times: it lights the Extra Ball and earns millions."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

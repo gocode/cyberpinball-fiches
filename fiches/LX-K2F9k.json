@@ -1,0 +1,69 @@
+{
+ "guide": {
+  "id": "batman",
+  "vps": [
+   "LX-K2F9k"
+  ],
+  "title": "Batman",
+  "sub": "Stern · 2008",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Affronte le Joker et Scarecrow. Lance leurs *multiballs* et va chercher les *Super Jackpots*. Allume aussi les *Bat Missions*.",
+    "note": "Au lancement, vise le *Skill Shot* allumé."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "*Joker Multiball* : tire sur la cible tombante et les cibles fixes pour le démarrer.",
+     "Pendant ce multiball, ramasse les Jackpots et combats le Joker pour le *Super Jackpot*.",
+     "*Scarecrow Multiball* : tire dans le trou Scarecrow pour activer la grue.",
+     "Frappe la bille mobile de la grue pour démarrer le multiball.",
+     "Frappe encore la bille de la grue pour vaincre Scarecrow. Le *Super Jackpot* s’allume au trou Scarecrow : va le chercher."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Bat Gadgets",
+      "Tire dans la rampe centrale pour en ramasser sur le mini-plateau."
+     ],
+     [
+      "Bat-Pod Hurry-Up",
+      "Chaque troisième tir dans la rampe centrale active la rampe Batmobile et lance ce mode."
+     ],
+     [
+      "Bat Missions",
+      "Complète les cibles fixes B-A-T-M-A-N, puis va au Bat Bunker."
+     ],
+     [
+      "Mystery",
+      "Complète les couloirs du bas, puis va au Bat Bunker."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Bat Bunker",
+      "C’est le trou éjecteur en haut à droite. Passe par la boucle gauche pour l’atteindre."
+     ],
+     [
+      "Extra Ball",
+      "La rampe centrale permet de l’allumer."
+     ],
+     [
+      "Skill Shot",
+      "Dose ton lancement pour prendre l’option allumée."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

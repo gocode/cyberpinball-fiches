@@ -1,0 +1,51 @@
+{
+ "guide": {
+  "id": "teenage-mutant-ninja-turtles-stern-data-east-remix",
+  "vps": [
+   "uA2t19UU2O"
+  ],
+  "title": "Teenage Mutant Ninja Turtles (Stern / Da",
+  "sub": "Original · 2021",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Choisis ta tortue, puis vise les *multiballs*, les *Training Missions* et les *Episodes*.",
+    "note": "Au début de la partie, change la tortue allumée avec un bouton de flipper. Lance la bille pour valider ton choix."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "*Pizza Multiball* : bloque 3 billes dans la Ninja Pizza Parlor.",
+     "*Turtle Power Multiball* : fais d’abord progresser Turtle Power pour allumer la rampe droite.",
+     "Une fois la rampe droite allumée, tire-la pour lancer *Turtle Power Multiball*."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Training Missions",
+      "Envoie la bille derrière le flipper du haut pour les lancer."
+     ],
+     [
+      "Episodes",
+      "Quand le tir de la télévision clignote, tire-le pour lancer un épisode."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Foot Combo",
+      "Quand il est allumé, complète 1-2-3 pour empocher les Turtle Combo Awards."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

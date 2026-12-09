@@ -1,0 +1,52 @@
+{
+ "guide": {
+  "id": "buckaroo",
+  "vps": [
+   "54aA6p1F"
+  ],
+  "title": "Buckaroo",
+  "sub": "Gottlieb · 1965",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {},
+    "intro": "Décroche des *parties gratuites*. Deux chemins en cours de jeu : les rollovers A-B-C-D et les cibles Roto numérotées.",
+    "note": "Commence par surveiller les lettres A-B-C-D et les numéros que tu allumes."
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Special",
+      "Passe sur les rollovers A, B, C et D. Le rollover central du haut s’allume alors pour le Special."
+     ],
+     [
+      "Encaisser le Special",
+      "Quand un rollover est allumé pour le Special, va le toucher : tu gagnes 1 partie gratuite."
+     ],
+     [
+      "Cibles Roto",
+      "Touche une cible Roto numérotée pour allumer la case qui porte le même numéro."
+     ],
+     [
+      "Cases voisines",
+      "Allume 4 cases qui se suivent pour 1 partie gratuite. Chaque case voisine en plus en rapporte encore une."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Loterie de fin",
+      "Selon la carte en place : en fin de partie, un numéro s’allume au fronton. S’il correspond au dernier chiffre de ton score, tu gagnes 1 partie gratuite."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

@@ -1,0 +1,71 @@
+{
+ "guide": {
+  "id": "trident",
+  "vps": [
+   "r5DTwPZy"
+  ],
+  "title": "Trident",
+  "sub": "Stern · 1979",
+  "source": "Written for Cyber Pinball from an instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Score as many points as you can in 3 balls. Knock down the *drop targets* to raise the levels, and hit the *stand-up targets* to light the extra ball.",
+    "note": "Start with the drop targets and the stand-up targets."
+   },
+   {
+    "title": "The Targets",
+    "tips": [
+     [
+      "Drop targets",
+      "500 points each. They also raise the value of the eject hole."
+     ],
+     [
+      "2X to 5X",
+      "Clear the bank to light 2X. Repeat for 3X, 4X, then 5X. The fifth time gives the special."
+     ],
+     [
+      "Stand-up targets",
+      "1,000 points and a bonus advance. Light all 5 lamps to open the extra ball at its dedicated lane."
+     ],
+     [
+      "Second lap",
+      "Complete the 5 lamps a second time to win the special."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Extra ball",
+      "Shoot through the Extra Ball lane when it is lit. You can earn one at most per ball played."
+     ],
+     [
+      "Spinners",
+      "They pay the displayed value. Hit the targets to raise it."
+     ],
+     [
+      "Left lane",
+      "Roll over the star: 100 points, and the left lane is worth more. Then go collect it."
+     ],
+     [
+      "Bottom special",
+      "Reach 4X to light the bottom Special lane. A special is worth one free game."
+     ],
+     [
+      "Free games",
+      "Card setting: one at 360,000, another at 520,000. Beating the high score gives 3."
+     ],
+     [
+      "Tilt",
+      "Don't shake too hard: tilt costs you the current ball, not the whole game."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

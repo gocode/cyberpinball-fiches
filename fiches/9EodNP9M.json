@@ -1,0 +1,55 @@
+{
+ "guide": {
+  "id": "monte-carlo",
+  "vps": [
+   "9EodNP9M"
+  ],
+  "title": "Monte Carlo",
+  "sub": "Gottlieb · 1987",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Fais tourner la chance à la *roulette* et marque gros. Elle peut allumer *Extra Ball* et *Special*. La partie se joue en 3 billes.",
+    "note": "Surveille la rampe droite : quand elle clignote, elle vaut *10 000 000*."
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "10,000,000 Ramp",
+      "La rampe droite clignote à des moments aléatoires. Tire-la à cet instant pour marquer 10 000 000."
+     ],
+     [
+      "Bet Bonus",
+      "Un numéro « couvert » est un numéro allumé. Obtiens-le à la roulette pour encaisser le bonus."
+     ],
+     [
+      "Bet Bonus : autres voies",
+      "La rampe gauche l’encaisse aussi. Il est également encaissé quand la bille sort du jeu."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Extra Ball",
+      "Fais « 0 » à la roulette pour l’allumer. Tire ensuite le trou de droite ou de gauche allumé."
+     ],
+     [
+      "Special",
+      "Fais « 00 » à la roulette pour l’allumer. Tire ensuite le trou du haut."
+     ],
+     [
+      "Couloirs du haut",
+      "Garde le bouton du flipper droit enfoncé pour bloquer la rotation des passages du haut."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

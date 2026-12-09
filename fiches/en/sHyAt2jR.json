@@ -1,0 +1,68 @@
+{
+ "guide": {
+  "id": "jungle-princess",
+  "vps": [
+   "sHyAt2jR"
+  ],
+  "title": "Jungle Princess",
+  "sub": "Gottlieb · 1977",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "shots": {},
+    "intro": "Score as many points as you can. Complete the *A-B-C* lanes and the *drop targets* to light Double Bonus, Extra Ball and Special.",
+    "note": "Start with A-B-C: they count toward Double Bonus and Special."
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Double Bonus",
+      "Complete the A-B-C lanes to light it. It also lights on the last ball."
+     ],
+     [
+      "Extra Ball",
+      "Knock down all the targets in one of the two banks. Extra Ball then lights alternately."
+     ],
+     [
+      "Special",
+      "Complete A-B-C and one of the two target banks. Special then lights alternately."
+     ],
+     [
+      "Special Reward",
+      "Making the Special gives you an extra ball, not a free game."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Red Bumpers",
+      "Each hit is worth 1000 points."
+     ],
+     [
+      "Blue Bumpers",
+      "They are worth 100 points, or 1000 when lit."
+     ],
+     [
+      "Every Ball",
+      "The bonus is counted, then the objectives reset to zero. Finish your sets with the same ball."
+     ],
+     [
+      "Limit",
+      "You can win at most one extra ball per ball played."
+     ],
+     [
+      "Tilt",
+      "A tilt does not eliminate you from the game."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

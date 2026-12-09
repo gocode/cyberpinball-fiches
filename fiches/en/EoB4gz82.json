@@ -1,0 +1,69 @@
+{
+ "guide": {
+  "id": "xenon",
+  "vps": [
+   "EoB4gz82"
+  ],
+  "title": "Xenon",
+  "sub": "Bally · 1980",
+  "source": "Written for Cyber Pinball from the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Shoot the ball into the top cup to advance the “X”s in the centre of the playfield. *Three “X”s prepare, then launch the multiball.*",
+    "note": "Start by aiming for the top cup."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Advance the “X”s with the top cup until you have 3.",
+     "Then go through the tube: your ball stays trapped in the hole.",
+     "Get 3 “X”s a second time: the captive ball is ejected. Play with 2 balls!",
+     "In multiball, complete 3 “X”s: the specials on the outer lanes light up and the spinner goes to 1,000 points.",
+     "Complete 3 “X”s a second time in multiball to win an extra ball or 50,000 points."
+    ]
+   },
+   {
+    "title": "Targets and Tube",
+    "tips": [
+     [
+      "Drop targets",
+      "Pass over the top button when it is lit: the lit target drops."
+     ],
+     [
+      "Full set",
+      "Knock down all the targets: you score the lit value and it goes up."
+     ],
+     [
+      "Return lanes",
+      "The full set also lights them at 10,000 points."
+     ],
+     [
+      "Tube",
+      "Each pass scores the lit exit value and raises it."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Special",
+      "When an outer lane is lit, going through it earns an extra ball or 50,000 points."
+     ],
+     [
+      "Extra ball",
+      "You can earn only one per ball in play."
+     ],
+     [
+      "Tilt",
+      "Don't shake too much: a tilt costs you the current ball."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

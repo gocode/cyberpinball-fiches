@@ -1,0 +1,75 @@
+{
+ "guide": {
+  "id": "bad-girls",
+  "vps": [
+   "N7eK8Ph-"
+  ],
+  "title": "Bad Girls",
+  "sub": "Gottlieb · 1988",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Fais le plein de billes de billard, puis réussis la 8-ball pour avancer vers *RERACK*. La cible 8-ball ouvre aussi la route du *multiball*.",
+    "note": "Commence par compléter P-O-O-L : la cible 8-ball prend de la valeur."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Touche la cible 8-ball pour allumer le lock.",
+     "Bloque ta bille au lock allumé.",
+     "La libération des billes se fait automatiquement."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "P-O-O-L",
+      "Complète les quatre lettres pour augmenter la valeur de la cible 8-ball."
+     ],
+     [
+      "Pool balls",
+      "Complète les pleines ou les rayées : la 8-ball est réinitialisée. Réussis-la quand elle clignote pour allumer RERACK."
+     ],
+     [
+      "RERACK",
+      "Complète-le pour marquer la valeur indiquée. Les billes de billard repartent alors à zéro."
+     ],
+     [
+      "Pop Jackpot",
+      "Enchaîne les bumpers qui clignotent pour marquer le jackpot indiqué."
+     ],
+     [
+      "The Long One",
+      "Passe sur le rollover du haut : tu marques la valeur allumée et tu la fais monter."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Skill shot",
+      "Au lancement, fais franchir le rollover du haut à ta bille, puis laisse-la redescendre en le franchissant une seconde fois."
+     ],
+     [
+      "Bonus de bille",
+      "Chaque bille de billard vaut 5 000 et chaque RERACK 50 000. Le tout est multiplié par ton X."
+     ],
+     [
+      "Break Shot",
+      "Sers-t’en pour faire monter le multiplicateur X du bonus."
+     ],
+     [
+      "Special Jackpot",
+      "Allume quatre specials en même temps pour gagner 3 parties gratuites."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

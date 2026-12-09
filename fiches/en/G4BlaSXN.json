@@ -1,0 +1,66 @@
+{
+ "guide": {
+  "id": "independence-day",
+  "vps": [
+   "G4BlaSXN"
+  ],
+  "title": "Independence Day",
+  "sub": "Sega · 1996",
+  "source": "Written for Cyber Pinball based on an instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Score as much as you can by aiming for *the flashing shots*. Start *Multiball* by hitting the alien head and go for the jackpots.",
+    "note": "Start with the alien head. As soon as you can, glance at the display: it will guide you."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Lock balls in the alien head (Alien Head).",
+     "Multiball starts: aim for the flashing lights for the Jackpot."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Red Alert",
+      "Pass through the left and right ramps to start it."
+     ],
+     [
+      "Computer Virus",
+      "Send the ball into the hole to start it."
+     ],
+     [
+      "Hurry-Up",
+      "Clear the F-18 target series, then shoot into the left orbit."
+     ],
+     [
+      "Alien Scan",
+      "Complete the Area 51 targets to light it. Hit that same group again to collect the prize."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Extra Ball",
+      "Aim for the center ramp."
+     ],
+     [
+      "Combos",
+      "Chain the loops when they are lit."
+     ],
+     [
+      "Combo Jackpot",
+      "When the target lights up, hit it to collect it."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

@@ -1,0 +1,68 @@
+{
+ "guide": {
+  "id": "cheech-chong-road-trip-pin",
+  "vps": [
+   "gjAm6Euf"
+  ],
+  "title": "Cheech & Chong - Road-Trip'pin",
+  "sub": "Original · 2021",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Pars en Road-Trip : *avance d’étape en étape* et visite tous les lieux pour allumer le *JACKPOT*.",
+    "note": "Commence par les lettres B-U-D-S ou par les cibles tombantes, qui allument les boucles."
+   },
+   {
+    "title": "Road-Trip et Jackpot",
+    "steps": [
+     "Complète les cibles tombantes T-H-E et M-A-N pour allumer les boucles.",
+     "Épelle B-U-D-S ou tire les boucles allumées pour avancer d’un lieu.",
+     "Termine tous les lieux pour allumer le JACKPOT.",
+     "Fais tourner à la rampe Cul-de-sac pour grossir la valeur du JACKPOT."
+    ]
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Verrouille des billes à Strawberry’s House et à la rampe Crosstown.",
+     "Tu lances alors le multiball Rollin’ Madness.",
+     "Méfie-toi du Road Closure !"
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "The Man Bonus",
+      "Complète les cibles tombantes T-H-E et M-A-N pour le faire monter."
+     ],
+     [
+      "Pick-Up Bonus",
+      "Complète les cibles fixes P-E-D-R-O-A-N-D pour l’obtenir."
+     ],
+     [
+      "Checkpoint",
+      "Tire dans le trou Checkpoint pour une valeur mystère. Évite de te faire coffrer !"
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Multiplicateur de bonus",
+      "Les couloirs C-&-C le font monter, jusqu’à 6X. Cela allume l’EXTRA BALL."
+     ],
+     [
+      "Extra Ball des cibles",
+      "Complète deux fois P-E-D-R-O-A-N-D pour gagner une EXTRA BALL."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

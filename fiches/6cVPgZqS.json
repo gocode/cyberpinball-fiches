@@ -1,0 +1,50 @@
+{
+ "guide": {
+  "id": "hoops",
+  "vps": [
+   "6cVPgZqS"
+  ],
+  "title": "Hoops",
+  "sub": "Gottlieb · 1991",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Marque des points de panier pour allumer *Extra Ball* et *Special*. Vise aussi le *Multiball* et son *Super Slam*. La partie se joue en 3 billes.",
+    "note": "Regarde l’affichage d’état aux flippers : il donne les paliers à atteindre."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Attends que le blocage soit allumé.",
+     "Bloque alors la ou les billes pour obtenir le *Multiball*.",
+     "Pendant le *Multiball*, bloque de nouveau toutes les billes pour décrocher le *Super Slam*."
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Basket Multiplier",
+      "Complète les lettres S-L-A-M-D-U-N-K pour faire monter le multiplicateur de panier."
+     ],
+     [
+      "Hang Time Bonus",
+      "Touche les bumpers ou la cible spinner quand ils clignotent. La valeur du bonus grimpe."
+     ],
+     [
+      "Extra Ball",
+      "Atteins le palier de points de panier affiché pour l’allumer."
+     ],
+     [
+      "Special",
+      "Il s’allume aussi à un palier de points de panier. Consulte l’affichage d’état."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

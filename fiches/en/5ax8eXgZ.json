@@ -1,0 +1,58 @@
+{
+ "guide": {
+  "id": "cosmic-gunfight",
+  "vps": [
+   "5ax8eXgZ"
+  ],
+  "title": "Cosmic Gunfight",
+  "sub": "Williams · 1982",
+  "source": "Written for Cyber Pinball from the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Goal",
+    "all": true,
+    "intro": "Complete the *1-2-3* to prepare multiball. Light the *ABC* to earn the *Cosmic Ball*. Hit the drop targets in order to go for the *Extra Ball*.",
+    "note": "Start with the 1-2-3: it opens the way to multiball."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Complete the 1-2-3 to light the lock at the eject hole.",
+     "Lock balls to start multiball."
+    ]
+   },
+   {
+    "title": "Cosmic Ball",
+    "steps": [
+     "Light all the ABC at least once to qualify.",
+     "Play your Cosmic Ball after your last regular ball.",
+     "During this ball, light the 3 sequence lamps of the drop targets: you score a *Special*.",
+     "Don't wait for an Extra Ball during the Cosmic Ball."
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Sequence",
+      "Knock down a group of 3 drop targets in order to light its sequence lamp."
+     ],
+     [
+      "Extra Ball",
+      "Light the 3 sequence lamps: the eject hole lights up for the Extra Ball."
+     ],
+     [
+      "Double ABC",
+      "Lighting all the ABC twice also lights the Extra Ball at the eject hole."
+     ],
+     [
+      "Bonus X",
+      "Pass through the return lanes to the flippers to light the right side lane. It builds the bonus: 2X, 3X, 4X, 5X."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

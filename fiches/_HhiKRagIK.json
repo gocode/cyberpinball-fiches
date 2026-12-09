@@ -1,0 +1,71 @@
+{
+ "guide": {
+  "id": "wild-west",
+  "vps": [
+   "_HhiKRagIK"
+  ],
+  "title": "Wild West",
+  "sub": "Original · 2024",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {},
+    "intro": "Attaque les *6 missions* de l’Ouest : Mine, Bank, Saloon/Poker, Sheriff, Cowgirl et Dynamite."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Il y a *2 multiballs* à aller chercher.",
+     "Jail : place 3 billes en prison.",
+     "Cowgirl : à chacune de ses évolutions, 1 bille entre en compte."
+    ]
+   },
+   {
+    "title": "Les missions",
+    "tips": [
+     [
+      "Mine",
+      "Ramasse l’or."
+     ],
+     [
+      "Bank",
+      "Vide le coffre."
+     ],
+     [
+      "Saloon/Poker",
+      "Réunis les 4 as."
+     ],
+     [
+      "Sheriff",
+      "Abats les cibles."
+     ],
+     [
+      "Cowgirl",
+      "Fais-la apparaître après le rodéo."
+     ],
+     [
+      "Dynamite",
+      "Récupère la dynamite qui clignote."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Extra Ball",
+      "2 sont à gagner : l’une avec Undertaker, l’autre au score."
+     ],
+     [
+      "Mystery Award",
+      "Il peut donner Lights On, une Extra Ball, un Outlane Save, un multiball ou d’autres prix."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

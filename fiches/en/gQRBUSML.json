@@ -1,0 +1,69 @@
+{
+ "guide": {
+  "id": "csi",
+  "vps": [
+   "gQRBUSML"
+  ],
+  "title": "CSI",
+  "sub": "Stern · 2008",
+  "source": "Written for Cyber Pinball from the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Solve the case: *start all three multiballs* (SKULL, CENTRIFUGE, MICROSCOPE) and open the lab modes.",
+    "note": "To start, aim for the central ramp: it is used to lock balls for SKULL MULTIBALL."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "SKULL MULTIBALL: shoot the central ramp to lock balls in the skull, then start.",
+     "CENTRIFUGE MULTIBALL: send the ball into the centrifuge and earn the requested turns. Watch the display.",
+     "Once the multiball is lit, return to the centrifuge to start it.",
+     "MICROSCOPE MULTIBALL: shoot the microscope to light red, green or blue clues.",
+     "Collect 5 red, green or blue clues to light the microscope. Shoot it to start."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "DNA LAB",
+      "Complete the D-N-A drop targets, then shoot the left eject hole for a mystery prize."
+     ],
+     [
+      "BALLISTICS",
+      "Hit the 5 Bullet targets, then shoot the left eject hole to start the mode."
+     ],
+     [
+      "SUSPECT SHAKEDOWN",
+      "Shoot the left spinner to eliminate suspects and start the mode."
+     ],
+     [
+      "FINGERPRINT FRENZY",
+      "Shoot the right spinner to compare fingerprints. You then start a quick scoring phase."
+     ],
+     [
+      "PICTURES JACKPOTS",
+      "Hit the bumpers to photograph crime scenes. Collect at the upper-right eject hole."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Skill shot",
+      "Adjust your launch to land the ball in the MORGUE hole, upper right."
+     ],
+     [
+      "C-S-I Lanes",
+      "Complete the lower lanes to raise the bonus multiplier."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

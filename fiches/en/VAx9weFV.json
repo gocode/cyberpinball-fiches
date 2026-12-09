@@ -1,0 +1,49 @@
+{
+ "guide": {
+  "id": "the-leprechaun-king",
+  "vps": [
+   "VAx9weFV"
+  ],
+  "title": "The Leprechaun King",
+  "sub": "Original · 2019",
+  "source": "Written for Cyber Pinball from the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Amass your fortune to become the leprechaun king. Every shot raises *table value*. Open the dungeon (Keep) to start multiball and steal the gold.",
+    "note": "Start with the center orbit to power up the rainbow machine."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Hit the center orbit to power up the rainbow machine.",
+     "Lock a ball in the left key kicker to earn a key.",
+     "Aim for the tavern kicker, on the right, to get a bonus ball for multiball.",
+     "Hit the dungeon (Keep) to start multiball.",
+     "During multiball, shoot the upper orbit to steal the gold.",
+     "Lock a ball in either of the two kickers: the table multiplier rises for 20 seconds."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Table Value",
+      "Fill the table gauge, then shoot the rainbow machine. The table improves and everything pays more."
+     ],
+     [
+      "Extra Ball",
+      "It lights up at table level 4."
+     ],
+     [
+      "Triple Jackpot",
+      "A challenge to unlock: try to get it."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

@@ -1,0 +1,66 @@
+{
+ "guide": {
+  "id": "creepshow",
+  "vps": [
+   "FfjzhB3z"
+  ],
+  "title": "Creepshow",
+  "sub": "Original · 2022",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Lance le *multiball* avec la pierre tombale, puis enchaîne les *jackpots*. À côté, joue les *Creature Feature* par le scoop central.",
+    "note": "Commence par viser la cible tombale pour épeler CRYPT."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Touche la cible tombale pour épeler CRYPT et faire descendre la pierre.",
+     "Vise la pierre abaissée ou le spinner central : le multiball démarre.",
+     "Jackpot : monte la rampe gauche. Le spinner gauche augmente sa valeur.",
+     "Double Jackpot : après un jackpot, prends la rampe droite. Le spinner droit augmente sa valeur.",
+     "Monster Jackpot : après le double, épelle de nouveau CRYPT sur la cible tombale.",
+     "Frappe ensuite la pierre abaissée pour l’encaisser."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Creature Feature",
+      "Vise le scoop central pour lancer celle qui est allumée sur la roue centrale."
+     ],
+     [
+      "Relancer le scoop",
+      "Touche le spinner allumé pour rallumer le scoop central."
+     ],
+     [
+      "Verrou de la roue",
+      "En jeu à une bille, la poignée de porte verrouille ou déverrouille la Creature Feature allumée."
+     ],
+     [
+      "Changer de choix",
+      "Quand la récompense est déverrouillée, le spinner allumé change celle qui est désignée."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Skill Shot",
+      "Lance la bille avec la poignée de porte vers les cibles tombantes de la guillotine. Touche celle qui est allumée."
+     ],
+     [
+      "Door Prize",
+      "Choisis une porte mystère à l’écran avec les flippers. Ouvre-la avec la poignée pour gagner son prix."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

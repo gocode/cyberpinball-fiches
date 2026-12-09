@@ -1,0 +1,52 @@
+{
+ "guide": {
+  "id": "star-action",
+  "vps": [
+   "WaSg-cv96U"
+  ],
+  "title": "Star Action",
+  "sub": "Williams · 1973",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {},
+    "intro": "Fais grimper ton *bonus*, multiplie-le, puis complète les cibles *A-B-C-D* pour décrocher une *extra ball*.",
+    "note": "Commence par les drop targets et les trois boutons du haut : ils font monter le bonus."
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Bonus",
+      "Touche une drop target ou l’un des trois boutons de passage en haut. Le bonus progresse de 1 000 jusqu’à 10 000."
+     ],
+     [
+      "Double et triple",
+      "Fais tourner le spinner central ou passe dans le couloir allumé en haut. Ton bonus passe en double, puis en triple."
+     ],
+     [
+      "Encaisser",
+      "Le bonus accumulé est compté quand la bille quitte le plateau."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Étoiles",
+      "Réussis les cibles A, B, C et D pour allumer les étoiles du plateau."
+     ],
+     [
+      "Extra ball",
+      "Étoiles allumées, réussis de nouveau A, B, C et D : tu gagnes une extra ball."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

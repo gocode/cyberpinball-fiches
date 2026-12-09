@@ -1,0 +1,55 @@
+{
+ "guide": {
+  "id": "1-2-3",
+  "vps": [
+   "HhMnyw53"
+  ],
+  "title": "1-2-3",
+  "sub": "Automaticos · 1973",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The goal",
+    "all": true,
+    "intro": "Score points and win *extra ball* and free games by using the lanes and targets.",
+    "note": "Start with the top lanes 1-2-3 to launch TIMER MODE."
+   },
+   {
+    "title": "Other modes",
+    "tips": [
+     [
+      "TIMER MODE",
+      "Complete the top lanes 1-2-3 to activate it. Bumpers then score more."
+     ],
+     [
+      "Bottom SPECIAL",
+      "They light up during TIMER MODE. Then shoot through an outer lane to win a free game."
+     ],
+     [
+      "Top SPECIAL",
+      "Complete the bonus targets in color order to light them. Then aim for an outer top lane to earn a free game."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Extra ball",
+      "Hit the center targets in order."
+     ],
+     [
+      "Bonus",
+      "Your bonus points are kept from one game to the next."
+     ],
+     [
+      "Match",
+      "The end-of-game match lottery can also award you a free game."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

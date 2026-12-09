@@ -1,0 +1,79 @@
+{
+ "guide": {
+  "id": "blue-note",
+  "vps": [
+   "ttkui-FK"
+  ],
+  "title": "Blue Note",
+  "sub": "Gottlieb · 1978",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Marque un maximum de points en 5 billes. Vise surtout *les cibles BLUE NOTE* pour allumer le SPECIAL, et *les couloirs A-B-C* pour l’extra ball. Commence par ces deux séries."
+   },
+   {
+    "title": "SPECIAL et extra ball",
+    "tips": [
+     [
+      "Cibles BLUE NOTE",
+      "Complète la séquence des cibles pour allumer le SPECIAL."
+     ],
+     [
+      "SPECIAL",
+      "Il donne 5 000 points et remet les cibles à zéro. Selon le réglage de la table, il ajoute une extra ball ou une partie gratuite."
+     ],
+     [
+      "Couloirs A-B-C",
+      "Passe dans les trois pour allumer l’EXTRA BALL au trou."
+     ],
+     [
+      "Limite",
+      "La carte fixe un maximum d’une bille par bille en jeu."
+     ]
+    ]
+   },
+   {
+    "title": "Les points",
+    "tips": [
+     [
+      "Couloirs A-B-C",
+      "500 points, ou 10 000 si la lumière verte est allumée."
+     ],
+     [
+      "Cibles BLUE NOTE",
+      "500 points pour une cible allumée, 5 000 pour une cible éteinte."
+     ],
+     [
+      "Bumpers",
+      "Le violet vaut 100 points. Le rouge, le jaune, le bleu et le vert en valent 10."
+     ],
+     [
+      "Cibles tournantes",
+      "Celle de droite vaut 10 points et change la valeur de celle du centre."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Valeur du centre",
+      "Touche la cible tournante de droite pour faire changer ce que vaut celle du centre."
+     ],
+     [
+      "Loterie",
+      "Sur certains réglages, en fin de partie, les deux derniers chiffres de ton score égaux au nombre affiché au fronton donnent une partie gratuite."
+     ],
+     [
+      "Tilt",
+      "Secoue avec mesure. Certaines cartes précisent que le tilt ne pénalise que la bille en cours."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

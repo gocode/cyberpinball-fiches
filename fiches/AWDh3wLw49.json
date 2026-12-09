@@ -1,0 +1,64 @@
+{
+ "guide": {
+  "id": "the-exorcist",
+  "vps": [
+   "AWDh3wLw49"
+  ],
+  "title": "The Exorcist",
+  "sub": "Original · 2023",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Affronte le démon : *ouvre l’Exorcism*, lance-le sous le lit, puis décroche des jackpots en multiball.",
+    "note": "Commence par les deux rampes."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Touche les deux rampes pour débloquer l’Exorcism.",
+     "Tire sous le lit pour le démarrer.",
+     "Insiste sous le lit pour vaincre le démon et déclencher Puke Multiball.",
+     "Pendant le multiball, vise les rampes pour les jackpots."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Item Hunt",
+      "Tire dans le scoop de droite pour lancer une chasse aux objets."
+     ],
+     [
+      "Récompense",
+      "Réunis 3 objets identiques : un multiball à 2 billes démarre aussitôt."
+     ],
+     [
+      "Cumul",
+      "Tu peux mener jusqu’à 5 Item Hunts en même temps."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Multiplicateurs",
+      "Allume les lettres E-V-I-L pour les augmenter."
+     ],
+     [
+      "DEMON",
+      "Allume DEMON pour 100 000 points."
+     ],
+     [
+      "PRAY et HOLY",
+      "Touche toutes les cibles PRAY ou toutes les cibles HOLY pour 100 000 points."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

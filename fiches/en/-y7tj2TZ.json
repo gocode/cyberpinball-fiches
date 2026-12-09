@@ -1,0 +1,71 @@
+{
+ "guide": {
+  "id": "flash",
+  "vps": [
+   "-y7tj2TZ"
+  ],
+  "title": "Flash",
+  "sub": "Williams · 1979",
+  "source": "Written for Cyber Pinball from the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Knock down the *two drop target banks*, the 3-target and 5-target ones. Also complete the numbers to light *2x then 3x*.",
+    "note": "Start with the 3-target bank to work your way up to Super Flash."
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Thunder to Super Flash",
+      "Knock down the 3-target bank to advance: Thunder, Lightning, Tempest, then Super Flash."
+     ],
+     [
+      "Super Flash",
+      "It scores 50,000 points."
+     ],
+     [
+      "5 targets, 1st time",
+      "Complete the bank to raise the value of the eject hole."
+     ],
+     [
+      "5 targets, 2nd time",
+      "Complete it again to light the Extra Ball."
+     ],
+     [
+      "5 targets, 3rd time",
+      "Complete it a third time to light the Specials on the outlanes."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "2x and 3x",
+      "Complete 1, 2 and 3 to light 2x. Complete 1, 2, 3 and 4 to light 3x."
+     ],
+     [
+      "Special",
+      "It is worth 1 credit."
+     ],
+     [
+      "High Score",
+      "Beat the record to win 3 credits."
+     ],
+     [
+      "Match",
+      "If your last two digits show in the Match window on the backbox, you win 1 credit."
+     ],
+     [
+      "Tilt",
+      "You lose the ball in play, but you stay in the game."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

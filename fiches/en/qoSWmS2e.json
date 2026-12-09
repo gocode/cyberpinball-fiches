@@ -1,0 +1,70 @@
+{
+ "guide": {
+  "id": "centaur",
+  "vps": [
+   "qoSWmS2e"
+  ],
+  "title": "Centaur",
+  "sub": "Bally · 1981",
+  "source": "Written for Cyber Pinball from an instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "shots": {},
+    "intro": "Free the *captive balls* to play multiball. Also raise your *bonus multiplier*.",
+    "note": "Start with the ORBS targets and drop targets 1-4."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Check the Captive Orb lamps: they count the captive balls.",
+     "Hit a lit release target, either one, to free them.",
+     "Knock down targets 1-4 in order: the right release target lights up.",
+     "Complete the ORBS targets in order to free 1 ball.",
+     "Light all 4 bottom lanes to also free 1 ball."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Targets 1-4",
+      "Knock them down in order to raise their value. Then aim for the lit right release target to collect the bonus."
+     ],
+     [
+      "ORBS out of order",
+      "A target hit out of order still advances the next ORB lamp."
+     ],
+     [
+      "Doubled ORBS",
+      "Complete O and R together, or B and S together: 10,000 points and 5 bonus advances."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Top lanes",
+      "Light them to raise the end-of-ball bonus multiplier."
+     ],
+     [
+      "Flipper buttons",
+      "Use them to move the lit lamps in the top lanes."
+     ],
+     [
+      "Extra Ball",
+      "You can earn up to 1 per ball in play."
+     ],
+     [
+      "Tilt",
+      "Don't nudge too hard: tilt costs you the current ball."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

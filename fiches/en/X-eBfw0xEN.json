@@ -1,0 +1,83 @@
+{
+ "guide": {
+  "id": "sin-city",
+  "vps": [
+   "X-eBfw0xEN"
+  ],
+  "title": "Sin City",
+  "sub": "Original · 2022",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "shots": {},
+    "intro": "Clear the green, red and blue target banks to *light the ball locks* and the specials. You also earn Sin City units to activate the mini-playfield.",
+    "note": "Start with green targets 1-2-3 and the three red targets."
+   },
+   {
+    "title": "Ball Locks",
+    "steps": [
+     "Hit green targets 1-2-3 to light the left pass-through buttons.",
+     "Roll over the lit buttons in the direction of the scroll. Or clear the targets in the 2X-3X-5X line, behind the captive ball.",
+     "The upper 4-5-6 arrows unlock. Hit these targets to light the lock at the upper saucer.",
+     "Below, light 5 blue target lamps: the green arrow on the saucer offers the lock.",
+     "Other route below: complete the three red targets 5 times.",
+     "Capture both balls: *25,000 points*."
+    ]
+   },
+   {
+    "title": "Red and Blue Targets",
+    "tips": [
+     [
+      "Reds: 1 and 2",
+      "The 1st bank opens the return gate on the right. The 2nd lights the return arrow to collect the bonus."
+     ],
+     [
+      "Reds: 3 and 4",
+      "Each of these banks lights 2 more blue lamps."
+     ],
+     [
+      "Red: 5",
+      "Lights the specials in the outlanes, 10 Elektra units on the left, and the lock at the lower saucer."
+     ],
+     [
+      "5 blue lamps",
+      "The left outlane then gives 10 Sin City units."
+     ],
+     [
+      "Middle targets",
+      "Hit the 3 mid-level targets to light the outlane special."
+     ]
+    ]
+   },
+   {
+    "title": "Mini-Playfield and Bonus",
+    "tips": [
+     [
+      "Mini-playfield",
+      "Collect at least 10 Sin City units. It then activates when the ball in play drops into the exit hole."
+     ],
+     [
+      "2X Target",
+      "Hit 1-2-3 or 4-5-6 in order, or all six targets in any order: the 2X target flashes."
+     ],
+     [
+      "2X Bonus",
+      "The target must be lit while it flashes for the bonus to count."
+     ],
+     [
+      "Upper special",
+      "After targets 4-5-6, aim for the top-right button when it lights: it flashes intermittently."
+     ],
+     [
+      "Tilt",
+      "Don't nudge too hard: tilt costs you the ball in play."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

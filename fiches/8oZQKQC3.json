@@ -1,0 +1,77 @@
+{
+ "guide": {
+  "id": "blue-chip",
+  "vps": [
+   "8oZQKQC3"
+  ],
+  "title": "Blue Chip",
+  "sub": "Williams · 1976",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {},
+    "intro": "Allume les *cibles 1 à 8* pour activer les *special*. Chaque cible touchée t’ouvre aussi des récompenses en chemin.",
+    "note": "Commence par les cibles 1, 2 et 3."
+   },
+   {
+    "title": "Allumages",
+    "tips": [
+     [
+      "Trou éjecteur droit",
+      "Allume les cibles 1, 2 et 3. Vise ensuite ce trou pour marquer 50 000 points."
+     ],
+     [
+      "Double bonus gauche",
+      "Les cibles 1 et 4 allument le couloir de double bonus à gauche."
+     ],
+     [
+      "Double bonus droit",
+      "Les cibles 3 et 6 allument le couloir de double bonus à droite."
+     ],
+     [
+      "Spinner gauche",
+      "Touche la cible 2 : il passe à 1 000 points."
+     ],
+     [
+      "Spinner droit",
+      "Touche la cible 5 : il passe à 1 000 points."
+     ]
+    ]
+   },
+   {
+    "title": "Special",
+    "tips": [
+     [
+      "Couloir latéral",
+      "Allume les cibles 1 à 8 pour y activer le special. Certains réglages n’en demandent que 6."
+     ],
+     [
+      "Trou éjecteur droit",
+      "Avec les cibles 1 à 8 allumées, son special s’active aussi."
+     ],
+     [
+      "Gain du special",
+      "Selon le réglage de la table : 100 000 points, une extra ball ou un crédit."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Tilt",
+      "Ne secoue pas trop fort. Selon le réglage, le tilt termine la partie ou ne pénalise que la bille en cours."
+     ],
+     [
+      "Match",
+      "Sur certains réglages, si les deux derniers chiffres de ton score égalent le nombre allumé au fronton en fin de partie, tu gagnes un crédit."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

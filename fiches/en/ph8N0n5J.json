@@ -1,0 +1,64 @@
+{
+ "guide": {
+  "id": "warlok",
+  "vps": [
+   "ph8N0n5J"
+  ],
+  "title": "Warlok",
+  "sub": "Williams · 1982",
+  "source": "Written for Cyber Pinball based on an instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "shots": {},
+    "intro": "Hit the *drop targets* to fill the bonus rows. Complete *X-Y-Z* to multiply that bonus.",
+    "note": "Start with the three drop target banks."
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Bonus Rows",
+      "Each bank (1, 2, 3) advances the row with the same number."
+     ],
+     [
+      "Extra Ball",
+      "Light the same number of lamps in each row. The middle drop target can then award the Extra Ball."
+     ],
+     [
+      "Double Score",
+      "Light all the bonus lamps. All drop targets switch to Double Score. The middle one can award Extra Ball and Special."
+     ],
+     [
+      "3 Banks",
+      "Clear all three banks. The right-hand plunger lane exit lights up: go through it to collect the bonus and increase the spinner value."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "X-Y-Z",
+      "Complete all three letters to raise the bonus multiplier, from 1X up to 10X."
+     ],
+     [
+      "Right Flipper",
+      "Use the right flipper to spin the X-Y-Z letters."
+     ],
+     [
+      "7X Bonus",
+      "At 7X, the outer lanes light up alternately and can award the Special."
+     ],
+     [
+      "Credits",
+      "Special: 1 credit. Beat the high score: 3 credits. Match lottery: 1 credit."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

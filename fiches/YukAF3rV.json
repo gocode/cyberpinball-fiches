@@ -1,0 +1,70 @@
+{
+ "guide": {
+  "id": "solar-fire",
+  "vps": [
+   "YukAF3rV"
+  ],
+  "title": "Solar Fire",
+  "sub": "Williams · 1981",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {},
+    "intro": "Abats les *bancs de 3 cibles* pour préparer le Multi-Ball et remplir F-I-R-E. Vise les *cibles de la rampe* pour épeler S-O-L-A-R.",
+    "note": "Commence par les bancs du bas : ils allument les locks."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Complète un banc de 3 du bas, à tout moment, pour allumer une lampe de lock à un trou éjecteur.",
+     "Avec deux lampes de lock allumées, un Multi-Ball à 2 billes devient possible.",
+     "Avec trois lampes allumées, tu peux viser le Multi-Ball à 3 billes.",
+     "Pendant le Multi-Ball, tu fais monter le Multi-Ball bonus.",
+     "Gagne le 4-Bank bonus pendant le Multi-Ball : il peut être doublé ou triplé."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "S-O-L-A-R",
+      "Les cibles de la rampe donnent les lettres, pour le multiplicateur de bonus (jusqu’à 6X). Mot complet : Extra Ball ou 200 000 points."
+     ],
+     [
+      "F-I-R-E",
+      "Complète le banc de 3 du haut quand il clignote : score double pendant un temps et une lettre."
+     ],
+     [
+      "Special",
+      "Épelle F-I-R-E pour allumer la cible Bull’s-Eye de droite, puis touche-la."
+     ],
+     [
+      "Solar Gun",
+      "Complète un banc de 3 du bas quand il clignote pour faire avancer le timing du Solar Gun."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Magna-Save",
+      "Chaque banc de 3 complété fait avancer sa lampe. Pour l’activer, utilise le bouton rouge sur le côté de la borne."
+     ],
+     [
+      "Drain Shield",
+      "Quand il est allumé, ta bille t’est rendue."
+     ],
+     [
+      "Fer à cheval",
+      "Complète le banc du haut, même sans clignotement, pour faire avancer les lampes du fer à cheval."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

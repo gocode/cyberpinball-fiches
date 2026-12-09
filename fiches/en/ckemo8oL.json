@@ -1,0 +1,62 @@
+{
+ "guide": {
+  "id": "f-14-tomcat",
+  "vps": [
+   "ckemo8oL"
+  ],
+  "title": "F-14 Tomcat",
+  "sub": "Williams · 1987",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "shots": {},
+    "intro": "Complete *T-O-M-C-A-T*, prepare your locks, and start the *Multi-Ball*. During it, make 3 landings for the *FIGHTER JACKPOT*.",
+    "note": "Start with the TOMCAT targets."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Complete T-O-M-C-A-T to light LOCKS, Multi-Ball, RELEASE, and RIPOFF.",
+     "Watch the Launch Ramp: red lamps for LOCKS, blue lamps for LANDINGS.",
+     "With 3 LOCKS, aim for a lit RELEASE or RIPOFF: the Multi-Ball starts.",
+     "In Multi-Ball, shoot up the Launch Ramp to score a LANDING.",
+     "Make 3 LANDINGS to win the FIGHTER JACKPOT."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "KILLS",
+      "Hit the lit KILL targets or take down the enemy general. Your KILLS bring you closer to the EXTRA BALL."
+     ],
+     [
+      "HOT STREAK",
+      "Shoot the FLY BY to start it. Then keep hitting the TOMCAT targets to raise its bonus."
+     ],
+     [
+      "BONUS X",
+      "Hit the lit targets 1 to 6 to activate the FLY BY BONUS X and the spinner. The FLY BY is used to light and score the BONUS X."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Flight Insurance",
+      "When it is lit, your last ball is returned to you: you continue with FLY AGAIN."
+     ],
+     [
+      "Special",
+      "A secret: the Multi-Ball can also lead to a Special."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

@@ -1,0 +1,87 @@
+{
+ "guide": {
+  "id": "jp-s-ghostbusters-slimer",
+  "vps": [
+   "4Rkn0Owa"
+  ],
+  "title": "JP's Ghostbusters Slimer",
+  "sub": "Original · 2017",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Capture ghosts and chain the SCENES. *Complete all nine SCENES* to start the final mode WE’RE READY TO BELIEVE YOU!",
+    "note": "To start: aim for the fixed target G-H-O-S-T and release SLIMER, then hit him."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "STORAGE FACILITY MULTIBALL: when the left ramp is lit, make it 3 times.",
+     "SUPER JACKPOT: several actions light it. Be quick, it doesn’t stay lit forever."
+    ]
+   },
+   {
+    "title": "Final Mode",
+    "steps": [
+     "Hit SLIMER to start the SCENES. Choose yours by shooting one of the flashing lights.",
+     "WE’RE READY TO BELIEVE YOU!: complete the nine SCENES.",
+     "WE CAME WE SAW WE KICKED ITS…: capture ghosts.",
+     "ARE YOU A GOD?: the ultimate challenge. You’ll need to shine everywhere."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Ghost Capture",
+      "Make the shots marked with the ghost logo. Rewards drop at certain capture milestones."
+     ],
+     [
+      "Book Stacking 1",
+      "The first SYMMETRICAL BOOK STACKING starts the Scoleri Brothers: hit the drop targets to light the SUPER JACKPOT."
+     ],
+     [
+      "Book Stacking 2",
+      "The second starts the TERROR DOG hurry-up, at x2."
+     ],
+     [
+      "Book Stacking 3",
+      "The third starts the GOZER THE GOZERIAN hurry-up."
+     ],
+     [
+      "Slime",
+      "SLIMER sprays you. Clean up the slime to light the SUPER JACKPOT."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Skill Shot",
+      "CHOOSE OR PERISH: choose your skill shot with the flipper buttons."
+     ],
+     [
+      "Captive Balls",
+      "Move the 3 captive balls within the time limit: you win everything that is lit."
+     ],
+     [
+      "3-Target Bank",
+      "Complete the left bank to light the playfield multipliers."
+     ],
+     [
+      "Extra Ball",
+      "Complete SCENES to light it."
+     ],
+     [
+      "Special",
+      "The bumpers give random prizes, including the SPECIAL."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

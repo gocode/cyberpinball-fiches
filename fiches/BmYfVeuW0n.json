@@ -1,0 +1,59 @@
+{
+ "guide": {
+  "id": "beavis-and-butt-head-pinball-stupidity",
+  "vps": [
+   "BmYfVeuW0n"
+  ],
+  "title": "Beavis and Butt-Head Pinball Stupidity",
+  "sub": "Original · 2023",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Termine *les 6 missions* pour atteindre la « pure stupidity ».",
+    "note": "Pour commencer, envoie la bille dans le trou central : il lance les missions."
+   },
+   {
+    "title": "Missions",
+    "tips": [
+     [
+      "Lancement",
+      "Entre dans le trou central pour démarrer une mission."
+     ],
+     [
+      "Rejouer",
+      "Rejoue une mission autant que tu veux. Elle devient plus dure à chaque fois."
+     ],
+     [
+      "Objectif",
+      "Réussis les 6 missions."
+     ]
+    ]
+   },
+   {
+    "title": "TP et boutique",
+    "tips": [
+     [
+      "Gagner des TP",
+      "Touche les petites cibles bleues."
+     ],
+     [
+      "Ouvrir la boutique",
+      "Offre 5 TP à Cornholio, 3 fois, pour ouvrir sa boutique."
+     ],
+     [
+      "Entrer",
+      "Garde au moins 10 TP pour entrer dans la boutique."
+     ],
+     [
+      "Acheter",
+      "Dépense tes TP pour obtenir des bonus."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

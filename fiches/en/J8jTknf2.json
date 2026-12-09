@@ -1,0 +1,55 @@
+{
+ "guide": {
+  "id": "big-casino",
+  "vps": [
+   "J8jTknf2"
+  ],
+  "title": "Big Casino",
+  "sub": "Gottlieb · 1961",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Pass over the contact lanes to *light all the cards*. Each completed set advances the lit arrow under the name BIG CASINO.",
+    "note": "Start with the lanes for the cards that are still off."
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "The Cards",
+      "Each card lane lights the card it shows. Light them all to advance the arrow one step."
+     ],
+     [
+      "The Arrow",
+      "Bring it to the \"O\" of BIG CASINO. On free-play settings, you can win several, the number varying by card."
+     ],
+     [
+      "1-2-3",
+      "Hit lanes 1, 2 and 3 to score 200 points."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "All Cards",
+      "Depending on the setting, the complete set gives 1 free game. Then, each card lane gives another 1."
+     ],
+     [
+      "Lottery",
+      "On certain cards: at the end of the game, if the last digit of your score matches the number lit on the backboard, you win 1 free game."
+     ],
+     [
+      "Scoring",
+      "On another card: 1200 points FAIR, 1300 GOOD, 1400 EXCELLENT, 1500 SUPER, 1600 GENIUS."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

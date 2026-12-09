@@ -1,0 +1,86 @@
+{
+ "guide": {
+  "id": "the-shadow",
+  "vps": [
+   "bzDWLumS"
+  ],
+  "title": "The Shadow",
+  "sub": "Bally · 1994",
+  "source": "Written for Cyber Pinball from an instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Beat Khan in *The Final Battle* to save the world. To light it, finish Shadow Multiball, Khan Multiball, the Battlefield and all the scenes.",
+    "note": "Start with the scenes: aim for the left or right ejector when Start Scene is lit."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Shadow Multiball: hit the Sanctum brick wall to light the locks. Then trap the balls in the Sanctum.",
+     "During Shadow Multiball, aim for the upper loop for jackpots.",
+     "Khan Multiball: spell KHAN in the return lanes, then shoot the left ejector.",
+     "During Khan Multiball, aim for the major shots whose jackpot is lit.",
+     "Use the left and right ejectors for double and triple jackpots."
+    ]
+   },
+   {
+    "title": "Final Mode",
+    "steps": [
+     "Finish Shadow Multiball and Khan Multiball.",
+     "Finish the Battlefield.",
+     "Play all the scenes.",
+     "The Final Battle then lights up: beat Khan."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Scenes",
+      "Ramps let you change them. Their points drop at the end of the ball: don't tilt!"
+     ],
+     [
+      "Battlefield",
+      "Aim for the drop target at the upper left. Move the kicker with the flippers, make the requested shots, then break through the back wall. At least 30M and extra ball lit."
+     ],
+     [
+      "Vengeance",
+      "Light all 4 rings (both entries of both ramps). Redo them within the time limit for 50M. The ramps pay big during this mode."
+     ],
+     [
+      "Mongol Attack",
+      "Spell MONGOL on the targets to light the Who Knows? mystery and a 30M hurry-up on the orbits."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Skill shot",
+      "Choose the prize with the left blue button, then hit the left ramp."
+     ],
+     [
+      "Diverters",
+      "Use the side blue buttons to move the Phurba diverters and reach the ramp rings."
+     ],
+     [
+      "Bonus",
+      "Spell KHAN to also raise the bonus multiplier."
+     ],
+     [
+      "Combos",
+      "Chain the left orbit and upper loop, in both directions. Combos at the upper loop light the extra ball."
+     ],
+     [
+      "Caution",
+      "The Battlefield is risky: on some machines, the ball is hard to recover afterward."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

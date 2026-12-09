@@ -1,0 +1,60 @@
+{
+ "guide": {
+  "id": "black-gold",
+  "vps": [
+   "OGFVTn0d"
+  ],
+  "title": "Black Gold",
+  "sub": "Williams · 1975",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {},
+    "intro": "Marque des points et complète la série *1-TO-10*. Elle allume le Special dans les couloirs du bas.",
+    "note": "Vise les cibles tombantes A-B-C-D et le trou éjecteur du haut pour faire monter le bonus."
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "A-B-C-D",
+      "Abats les quatre cibles tombantes : tu allumes DOUBLE et tu fais avancer le bonus."
+     ],
+     [
+      "Trou du haut",
+      "Loge la bille dans le trou éjecteur du haut pour avancer le bonus."
+     ],
+     [
+      "1-TO-10",
+      "Complète la série une première fois : le Special s’allume aux couloirs du bas."
+     ],
+     [
+      "Special",
+      "Passe dans un couloir du bas quand son Special est allumé : tu gagnes une Extra Ball."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Série répétée",
+      "Après la première, chaque nouvelle série 1-TO-10 complétée donne une Extra Ball."
+     ],
+     [
+      "Tilt",
+      "Secoue avec mesure. Un tilt pénalise la bille en cours, mais ne t’élimine pas de la partie."
+     ],
+     [
+      "Loterie",
+      "En fin de partie, si les deux derniers chiffres de ton score correspondent au nombre allumé au fronton, tu gagnes un crédit."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

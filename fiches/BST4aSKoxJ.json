@@ -1,0 +1,74 @@
+{
+ "guide": {
+  "id": "the-avengers-tv-series",
+  "vps": [
+   "BST4aSKoxJ"
+  ],
+  "title": "The Avengers - TV Series",
+  "sub": "Original · 2023",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Enchaîne les missions pour monter en grade. *Toutes les 3 missions réussies*, tu as une promotion, jusqu’au niveau 8.",
+    "note": "Commence par la série de cibles de mission, à gauche. Valide ensuite par la rampe de la voiture."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Touche la cible près de la rampe Murdersville.",
+     "Bloque ensuite la bille dans le trou voulu. La couleur de la flèche doit être celle du trou.",
+     "Trou du bas : le plus facile.",
+     "Trou à droite des bumpers : difficulté moyenne.",
+     "Trou derrière le multiplicateur de terrain : le plus dur.",
+     "Il existe 2 modes multiball."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Lancer une mission",
+      "Choisis-la avec les cibles de gauche, puis monte la rampe de la voiture. Suis le DMD ou les flèches du plateau."
+     ],
+     [
+      "Training",
+      "Dial a Deadly Number, The Living Dead, What the Butler Saw, Escape in Time."
+     ],
+     [
+      "Niveaux 1 et 2",
+      "The Cybernauts, Murdersville, The Winged Avenger, The Thirteenth Hole."
+     ],
+     [
+      "Niveaux 3 et 4",
+      "Death’s Door, The Danger Makers, The Joker, Silent Dust."
+     ],
+     [
+      "Niveaux 5 et 6",
+      "The Master Minds, The Girl from Auntie, Castle De’ath, The Fear Merchants."
+     ],
+     [
+      "Niveaux 7 et 8",
+      "Silent Dust, The Thirteenth Hole, The Fear Merchants, A Surfeit of H2O."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Extra ball",
+      "Monte plusieurs fois la rampe Murdersville."
+     ],
+     [
+      "Gravity Mission",
+      "Elle s’obtient aussi en répétant les tirs dans la rampe Murdersville."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

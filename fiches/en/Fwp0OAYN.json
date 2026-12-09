@@ -1,0 +1,71 @@
+{
+ "guide": {
+  "id": "pharaoh",
+  "vps": [
+   "Fwp0OAYN"
+  ],
+  "title": "Pharaoh",
+  "sub": "Williams · 1981",
+  "source": "Written for Cyber Pinball from the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Light the letters of *P-H-A-R-A-O-H* with the upper targets, then collect their value. Start the *multiball* to play with the score doubled.",
+    "note": "Start with the top three-target banks: knock down the targets that match."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Find the eject hole whose arrow is lit.",
+     "Shoot the ball into it: it locks and the multiball starts.",
+     "Make the most of the multiball: scoring counts *double*."
+    ]
+   },
+   {
+    "title": "Pharaoh and the Tombs",
+    "tips": [
+     [
+      "PHARAOH Bonus",
+      "Hit the captive ball: each lit letter is worth 5,000 points."
+     ],
+     [
+      "Hidden Tomb / Slaves Tomb",
+      "Complete P-H-A-R-A-O-H to light one or the other, alternating. An extra ball is then possible."
+     ],
+     [
+      "Stop & Score",
+      "Hidden Tomb starts a countdown from 3X the PHARAOH Bonus, Slaves Tomb from 5X. One letter flashes."
+     ],
+     [
+      "Collect",
+      "During the countdown, aim for one of the two eject holes to take the displayed score. Don't dawdle."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Magna-Save",
+      "The lower three-target banks advance the Magna-Save lamps."
+     ],
+     [
+      "Save the ball",
+      "Activate the Magna-Save with the red buttons on the sides of the cabinet."
+     ],
+     [
+      "Lower bank bonus",
+      "Complete both lower banks to light Hidden Tomb, then go collect the bonus there."
+     ],
+     [
+      "Credits",
+      "Special: 1 credit. Beat the high score: 3 credits. Match: 1 credit."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

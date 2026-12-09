@@ -1,0 +1,58 @@
+{
+ "guide": {
+  "id": "charlie-brown-baseball",
+  "vps": [
+   "8m388EijHd"
+  ],
+  "title": "Charlie Brown Baseball",
+  "sub": "Original · 2026",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "shots": {},
+    "intro": "Make *Grand Slams* to earn extra balls. You need *9 Add-A-Ball* rounds to win the game.",
+    "note": "Start with the skill shot: aim for the upper ramps."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Make a *Grand Slam*: it gives you an Add-A-Ball, so one extra ball.",
+     "Chain Add-A-Ball rounds. Complete the ninth and you win the game."
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Pitch Skill-Shot",
+      "On the launch, aim for the upper ramps for 500 points."
+     ],
+     [
+      "Triple-Play",
+      "Hit all 3 bases to light the Triple-Play lanes."
+     ],
+     [
+      "Sequence Bonus",
+      "It puts the 1st, 2nd and 3rd bases in play. It is worth 1000 points."
+     ],
+     [
+      "Pop-Bumpers",
+      "Each of their hits is announced at 100 points."
+     ],
+     [
+      "Spinner",
+      "Spin it: each turn is worth 50 points."
+     ],
+     [
+      "Foul Ball",
+      "You score 100 points and the ball is put back in play."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

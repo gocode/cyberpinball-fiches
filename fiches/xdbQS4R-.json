@@ -1,0 +1,62 @@
+{
+ "guide": {
+  "id": "jp-s-mephisto",
+  "vps": [
+   "xdbQS4R-"
+  ],
+  "title": "JP's Mephisto",
+  "sub": "Cirsa · 1987",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {},
+    "intro": "Bloque des billes dans les rampes, puis lance le multiball au trou central. Pendant le multiball, retourne au trou pour le *Jackpot progressif*.",
+    "note": "Commence par la rampe droite : un premier tir allume la flèche, le suivant bloque la bille."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Rampe droite : tire une fois pour allumer la flèche, puis une seconde fois pour bloquer la bille.",
+     "Rampe gauche : touche la cible tombante de gauche pour allumer 3 flèches, puis monte la rampe pour bloquer.",
+     "Tire dans le trou central pour lancer le multiball. Il dépend du nombre de billes bloquées.",
+     "En multiball, vise encore le trou central pour prendre le *Jackpot progressif*.",
+     "À plusieurs, attention : un adversaire peut te voler tes billes bloquées."
+    ]
+   },
+   {
+    "title": "Cibles",
+    "tips": [
+     [
+      "Cibles de gauche",
+      "Touche les cibles clignotantes pour allumer l’Extra Ball. Retouche ensuite la cible du haut pour la prendre."
+     ],
+     [
+      "Cibles tombantes",
+      "Abats-les pour des points qui augmentent. Fais vite : elles se réarment au bout de 5 secondes."
+     ],
+     [
+      "Cible cachée",
+      "Touche la cible derrière la cible tombante centrale : elle ouvre la porte du couloir de sortie droit et fait monter le multiplicateur de bonus."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Skill shot",
+      "Au lancement, dose ton tir en suivant les lumières qui alternent, pour marquer le score du couloir du haut."
+     ],
+     [
+      "Special",
+      "Complète les 5 couloirs du haut pour allumer le Special en bas du plateau. Il donne un crédit."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

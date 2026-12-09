@@ -1,0 +1,71 @@
+{
+ "guide": {
+  "id": "andromeda",
+  "vps": [
+   "uiEUziXx"
+  ],
+  "title": "Andromeda",
+  "sub": "Game Plan · 1985",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {},
+    "intro": "Abats *toutes les cibles*, encore et encore, et monte le *multiplicateur de bonus* avec les couloirs 1-2-3.",
+    "note": "Commence par les couloirs 1-2-3, puis attaque les cibles."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Envoie la bille dans la soucoupe du haut pour te qualifier au multiball.",
+     "Actionne ensuite le contacteur de lancement, en bas à gauche, pour libérer la bille."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Cibles : 1re fois",
+      "Abats-les toutes pour augmenter la valeur du spinner et du couloir latéral."
+     ],
+     [
+      "Cibles : 2e fois",
+      "Le couloir EXTRA BALL s’allume."
+     ],
+     [
+      "Cibles : 3e fois",
+      "Le couloir SPECIAL s’allume."
+     ],
+     [
+      "Cibles : 4e fois",
+      "Tu marques directement le SPECIAL."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Couloirs 1-2-3",
+      "Complète-les pour augmenter le multiplicateur de bonus."
+     ],
+     [
+      "Flipper droit",
+      "Sers-t’en pour décaler les couloirs et viser celui qui te manque."
+     ],
+     [
+      "Multiplicateur et SPECIAL",
+      "Augmenter le multiplicateur de bonus allume aussi le couloir SPECIAL."
+     ],
+     [
+      "Loterie",
+      "Si les deux derniers chiffres concordent, tu gagnes 1 crédit."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

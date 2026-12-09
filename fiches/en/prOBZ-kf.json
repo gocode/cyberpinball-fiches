@@ -1,0 +1,60 @@
+{
+ "guide": {
+  "id": "team-one",
+  "vps": [
+   "prOBZ-kf"
+  ],
+  "title": "Team One",
+  "sub": "Gottlieb · 1977",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "shots": {},
+    "intro": "Score points and earn balls with the *WOW*: each one is worth *one extra ball*. A game has at least 5 balls.",
+    "note": "Start with the two drop-target banks, on the left and on the right."
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Left targets",
+      "Complete the left bank to light the lower-left lane."
+     ],
+     [
+      "Right targets",
+      "Complete the right bank to light the lower-right lane."
+     ],
+     [
+      "WOW",
+      "Complete both banks: the center target lights up. Hit it to win a ball."
+     ],
+     [
+      "Sequence 1 to 6",
+      "Complete numbers 1 to 6 to light the drop targets for “YOU”."
+     ],
+     [
+      "Sequence repeated",
+      "If you complete it again, it resets to zero after the current ball."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Bumpers",
+      "Each bumper hit is worth 100 points."
+     ],
+     [
+      "Tilt",
+      "Nudge gently: a tilt costs you the ball in play and one more ball."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

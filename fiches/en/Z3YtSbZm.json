@@ -1,0 +1,63 @@
+{
+ "guide": {
+  "id": "king-kong",
+  "vps": [
+   "Z3YtSbZm"
+  ],
+  "title": "King Kong",
+  "sub": "Data East · 1990",
+  "source": "Written for Cyber Pinball from the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "shots": {},
+    "intro": "Complete *KING KONG* to light all the table's features. In multiball, go for the *jackpots*.",
+    "note": "Start with the APE lanes: a full set gives you a KING KONG letter."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "With 2 balls, aim for the *Jackpot*.",
+     "With 3 balls, go for the *Super Double Jackpot*."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "APE",
+      "The lit letter is worth 100,000. Finish the word: the banana million lights up and you earn a KING KONG letter."
+     ],
+     [
+      "TOUR",
+      "Spell the whole word to hit the lit value on the Sears Tower."
+     ],
+     [
+      "Chicago Loop",
+      "The lit triangle gives 25,000, 50,000, 100,000, or lights the Extra Ball."
+     ],
+     [
+      "Missile Value",
+      "You score the lit amount on the backboard."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Bonus",
+      "Complete Cubs, Bears and Bulls to raise the multiplier: 2x, 3x, 4x, then 5x."
+     ],
+     [
+      "Eject Hole",
+      "Watch it. When lit, it links to the Extra Ball, lighting all features, and the mystery scanner value."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

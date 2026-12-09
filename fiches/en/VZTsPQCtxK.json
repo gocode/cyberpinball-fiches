@@ -1,0 +1,63 @@
+{
+ "guide": {
+  "id": "adventure",
+  "vps": [
+   "VZTsPQCtxK"
+  ],
+  "title": "Adventure",
+  "sub": "Sega · 1979",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Light the *Special Chance* lamps with the targets, then shoot the ball through a lit *Special Gate* to win a free game.",
+    "note": "Start with the 4 fixed middle targets and the two sets of drop targets."
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Special Chance",
+      "Hit the 4 fixed middle targets. Knock down the 3-target and 4-target drop target banks twice each. One lamp lights up."
+     ],
+     [
+      "Two Lamps",
+      "Complete the targets a third time to light both Special Chance lamps."
+     ],
+     [
+      "Special Gate",
+      "When it is lit, send the ball through it: you win 1 free game."
+     ],
+     [
+      "Final-Ball Timer",
+      "Make the last ball last: the timer awards 10 points per second, up to 900 points."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Choose Your Number",
+      "On the last ball, the playfield number resets to 0. Set it with the Magna-Save buttons: left to go down, right to go up."
+     ],
+     [
+      "Locking",
+      "Choose before you score: the first contact that scores points locks your number."
+     ],
+     [
+      "Last Digit",
+      "After that, each contact advances the last digit of your score by one step."
+     ],
+     [
+      "Special",
+      "End the game with a score ending in your number: you win 1 credit. Don't keep 0, it never wins."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

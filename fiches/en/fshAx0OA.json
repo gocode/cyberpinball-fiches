@@ -1,0 +1,88 @@
+{
+ "guide": {
+  "id": "harry-potter-and-the-goblet-of-fire",
+  "vps": [
+   "fshAx0OA"
+  ],
+  "title": "Harry Potter and the Goblet of Fire",
+  "sub": "Original · 2020",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Advance through the Tri-Wizard Tournament and play the modes to reach *Battle Voldemort*. Start with the Goblet of Fire target, in the center: it starts the modes and qualifies the tournament tasks."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Golden Egg: complete task 1. Aim for lit ramps and loops for the Jackpots, then the Super Jackpot.",
+     "Lake Rescue: complete task 2. Save the hostages with precise, timed shots and combos.",
+     "Maze Escape: reach the final task. Follow the maze shots to the cup for the Mega Jackpot.",
+     "Wand Multiball: go through the spell targets and the wand lock. Each successful shot raises the Spell Jackpots.",
+     "Death Eater Add-a-Ball: in Death Eaters mode or in multiball, hit the designated target. You win a ball and some time."
+    ]
+   },
+   {
+    "title": "Final Mode",
+    "steps": [
+     "Progress through the Tri-Wizard tasks and earn major achievements.",
+     "Unlock *Battle Voldemort*, then face him in several phases to score big.",
+     "Also aim for the Order of Merlin (3 classes): complete modes, take Jackpots, chain combos."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Quidditch World Cup",
+      "Timed mode. Chain loops and ramps to score and catch the Golden Snitch."
+     ],
+     [
+      "Goblet of Fire",
+      "Choose the champions, then hit the lit targets before time runs out."
+     ],
+     [
+      "Unforgivable Curses",
+      "Hit the targets accurately, against the clock."
+     ],
+     [
+      "Death Eaters",
+      "Knock down the drop targets and pass through the lit lanes."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Skill Shot",
+      "Aim the plunger at the lit lane or target: points and immediate advance."
+     ],
+     [
+      "Super Skill Shot",
+      "Hold a flipper button before launching. Riskier, but better paid, via a ramp or loop."
+     ],
+     [
+      "Wand",
+      "Complete the spell targets: you charge your wand, learn spells and qualify Wand Multiball."
+     ],
+     [
+      "Potions",
+      "Drop targets give ingredients, multipliers and bonuses."
+     ],
+     [
+      "9 ¾",
+      "Activate the kickback to protect the outlane."
+     ],
+     [
+      "Stacking",
+      "Start a mode like Quidditch with a Tri-Wizard multiball to score more."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

@@ -1,0 +1,62 @@
+{
+ "guide": {
+  "id": "mandrake",
+  "vps": [
+   "5r3TFFO-J1"
+  ],
+  "title": "Mandrake",
+  "sub": "Original · 1976",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Complète *MANDRAKE* pour obtenir le multiball. Fais grimper tes points avec la séquence *A-B-C* et les cibles tombantes.",
+    "note": "Commence par viser les lettres de MANDRAKE et la séquence A-B-C. La partie se joue en 3 ou 5 billes, de 1 à 4 joueurs."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Complète le mot MANDRAKE pour recevoir le multiball.",
+     "Pour l’extra ball, vise A-B-C et le special allumé en lien avec le multiball."
+    ]
+   },
+   {
+    "title": "Bonus et cibles",
+    "tips": [
+     [
+      "A-B-C",
+      "Réussis la séquence pour doubler le bonus. La carte annonce aussi un triple bonus lié à la dernière bille."
+     ],
+     [
+      "Cibles tombantes",
+      "Abats les groupes de cibles pour allumer le special, qui permet d’encaisser le bonus."
+     ],
+     [
+      "Cibles centrales",
+      "La carte associe leur remise en place à 5000 points."
+     ],
+     [
+      "Bumper central",
+      "Il vaut 10 points, et 1000 points quand il est allumé."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Fin de bille",
+      "Ton bonus est compté après la bille. Les cibles se remettent alors en place."
+     ],
+     [
+      "Tilt",
+      "Un tilt ne t’élimine pas de la partie."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

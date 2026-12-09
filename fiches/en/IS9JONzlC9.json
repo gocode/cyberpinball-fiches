@@ -1,0 +1,55 @@
+{
+ "guide": {
+  "id": "dragon-s-lair",
+  "vps": [
+   "IS9JONzlC9"
+  ],
+  "title": "Dragon's Lair",
+  "sub": "Original · 2023",
+  "source": "Written for Cyber Pinball from the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The goal",
+    "all": true,
+    "intro": "Chain the quests. *Complete the 10th* to free Daphne and earn the Grail.",
+    "note": "To start your quest, aim for the drawbridge."
+   },
+   {
+    "title": "Super Multiball",
+    "steps": [
+     "Shoot the right ramp twice to lock a ball.",
+     "Shoot the left ramp to lock another ball.",
+     "Then lock the ball in the center: multiball starts."
+    ]
+   },
+   {
+    "title": "Quests and Final Quest",
+    "steps": [
+     "Hit the drawbridge, then cross the wooden bridge.",
+     "Take the right direction to complete the quest.",
+     "Complete the 6th quest (Super Quest): you earn the Super Bonus.",
+     "Complete the 10th (Final Quest): Daphne is free and the Grail is yours."
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Extra Ball",
+      "Hit the left targets, then the Extra Ball target."
+     ],
+     [
+      "Multipliers",
+      "Aim for the right targets to multiply your score."
+     ],
+     [
+      "Bonus",
+      "Light DAPHNE and DIRK with the targets at the ramp entrance."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

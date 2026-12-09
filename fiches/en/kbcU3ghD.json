@@ -1,0 +1,85 @@
+{
+ "guide": {
+  "id": "fireball-ii",
+  "vps": [
+   "kbcU3ghD"
+  ],
+  "title": "Fireball II",
+  "sub": "Bally · 1981",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "shots": {},
+    "intro": "*Capture the balls* in the Odin and Wotan lairs, then release them. Also raise your bonus multipliers.",
+    "note": "Start with the 3 qualifying targets at the top."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Hit the 3 top targets: the Odin or Wotan lair lights up. Send a ball into it to capture it.",
+     "Complete the targets a 2nd time: the other lair lights up in turn.",
+     "Complete the targets a 3rd time or more to release the balls.",
+     "Once both captive balls are ejected, complete the targets again: the Special lights up at the top."
+    ]
+   },
+   {
+    "title": "Bonus and Special",
+    "tips": [
+     [
+      "Fireball Bonus",
+      "Complete A-B-C-D to advance its multiplier."
+     ],
+     [
+      "Doomsday Bonus",
+      "Knock down the 3 drop targets in the center to advance its multiplier."
+     ],
+     [
+      "Top Special",
+      "When it is lit, hit the top targets to win 1 free game."
+     ],
+     [
+      "39,000 Threshold",
+      "At 39,000 points, the Doomsday Bonus Special and those of the exit lanes light up."
+     ],
+     [
+      "Drop Targets",
+      "Bonus Special lit: hit the center or right drop target for 1 free game."
+     ],
+     [
+      "Exit Lanes",
+      "Special lit: a ball that passes through it earns 1 free game."
+     ]
+    ]
+   },
+   {
+    "title": "Demon Post",
+    "tips": [
+     [
+      "Activation",
+      "Press the button on the right side of the post to activate the Demon Post."
+     ],
+     [
+      "Reserve",
+      "You start with 5 Demon Post credits, shown on the backglass."
+     ],
+     [
+      "Recharge",
+      "Knock down the 3 center targets: you earn 2 more credits."
+     ],
+     [
+      "Economy",
+      "At the end of the game, each unused credit is worth 10,000 points."
+     ],
+     [
+      "Tilt",
+      "A tilt costs you the ball in play."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

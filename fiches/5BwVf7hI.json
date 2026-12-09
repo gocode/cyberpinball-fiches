@@ -1,0 +1,71 @@
+{
+ "guide": {
+  "id": "duke-nukem-3d",
+  "vps": [
+   "5BwVf7hI"
+  ],
+  "title": "Duke Nukem 3D",
+  "sub": "Original · 2020",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {},
+    "intro": "Fais monter ton bonus et complète *R-P-G*, *N-U-K-E-M* et *A-B*. Tu ouvres ainsi les récompenses : Special et Extra Ball."
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "R-P-G",
+      "Complète ces couloirs pour monter le multiplicateur de bonus et allumer le R-P-G Special."
+     ],
+     [
+      "Lane control",
+      "Appuie sur le bouton du flipper droit pour déplacer les lumières R-P-G."
+     ],
+     [
+      "Flèches",
+      "Abats la cible du haut dont la flèche clignote : la flèche s’allume."
+     ],
+     [
+      "Soucoupe des flèches",
+      "Avec les 3 flèches, la soucoupe sert à Collect Bonus, Spot X et au multiplicateur suivant, cités dans cet ordre."
+     ],
+     [
+      "N-U-K-E-M",
+      "Complète le mot pour augmenter les valeurs de la soucoupe et allumer les boutons de passage."
+     ],
+     [
+      "A-B",
+      "Complète A-B pour allumer le spinner."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Extra Ball",
+      "Réussis N-U-K-E-M et A-B, puis vise la soucoupe allumée. Tu en gagnes une au maximum par bille en jeu."
+     ],
+     [
+      "Special des couloirs de sortie",
+      "Complète N-U-K-E-M une 4e fois : les couloirs extérieurs s’allument pour le Special."
+     ],
+     [
+      "Bonus Special",
+      "Monte ton bonus jusqu’à 70 000 pour décrocher ce prix."
+     ],
+     [
+      "Tilt",
+      "Secoue avec mesure : le tilt entraîne une pénalité sur la bille en cours."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

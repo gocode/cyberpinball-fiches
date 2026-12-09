@@ -1,0 +1,47 @@
+{
+ "guide": {
+  "id": "volley",
+  "vps": [
+   "WrRaxvWk"
+  ],
+  "title": "Volley",
+  "sub": "Gottlieb · 1976",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The goal",
+    "all": true,
+    "intro": "Score as many points as you can in 3 balls. *Complete the blue, yellow and green drop targets* to light the Special at the top rollovers.",
+    "note": "Start with the drop targets."
+   },
+   {
+    "title": "Other modes",
+    "tips": [
+     [
+      "Special",
+      "Knock down the drop targets of all three colors: blue, yellow and green. Then go through the lit top rollovers. The Special gives a free game."
+     ],
+     [
+      "Bumpers",
+      "Blue and green bumpers are worth 100 points. When lit, they are worth 1,000."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Bottom contacts",
+      "Each bottom contact on the playfield is worth 1,000 points."
+     ],
+     [
+      "Match",
+      "At the end of the game, a number appears in the backbox. If it matches the last two digits of your score, you win a free game."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

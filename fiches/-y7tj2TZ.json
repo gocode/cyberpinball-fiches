@@ -1,0 +1,71 @@
+{
+ "guide": {
+  "id": "flash",
+  "vps": [
+   "-y7tj2TZ"
+  ],
+  "title": "Flash",
+  "sub": "Williams · 1979",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Abats les *deux séries de cibles tombantes*, à 3 et à 5 cibles. Complète aussi les numéros pour allumer *2x puis 3x*.",
+    "note": "Commence par la série de 3 cibles pour monter vers Super Flash."
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Thunder à Super Flash",
+      "Abats la série de 3 cibles pour avancer : Thunder, Lightning, Tempest, puis Super Flash."
+     ],
+     [
+      "Super Flash",
+      "Il rapporte 50 000 points."
+     ],
+     [
+      "5 cibles, 1re fois",
+      "Complète la série pour augmenter la valeur du trou éjecteur."
+     ],
+     [
+      "5 cibles, 2e fois",
+      "Complète-la encore pour allumer l’Extra Ball."
+     ],
+     [
+      "5 cibles, 3e fois",
+      "Complète-la une troisième fois pour allumer les Special des couloirs de sortie."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "2x et 3x",
+      "Fais 1, 2 et 3 pour allumer 2x. Fais 1, 2, 3 et 4 pour allumer 3x."
+     ],
+     [
+      "Special",
+      "Il vaut 1 crédit."
+     ],
+     [
+      "Meilleur score",
+      "Bats le record pour gagner 3 crédits."
+     ],
+     [
+      "Match",
+      "Si tes deux derniers chiffres sortent à la fenêtre Match du fronton, tu gagnes 1 crédit."
+     ],
+     [
+      "Tilt",
+      "Tu perds la bille en jeu, mais tu restes dans la partie."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

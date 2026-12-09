@@ -1,0 +1,81 @@
+{
+ "guide": {
+  "id": "batman-66",
+  "vps": [
+   "Aifl54Zy"
+  ],
+  "title": "Batman '66",
+  "sub": "Original · 2018",
+  "source": "Written for Cyber Pinball from an instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Defeat Gotham City's arch-enemies: *Catwoman, Joker, Penguin and Riddler*. Beating them all lights wizard mode Signal.",
+    "note": "At launch, aim your shot at the lit arrows for the Skill Shot."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Complete the Batcomputer targets (crime analyzer). The atomic pit and the locks light up.",
+     "Lock 3 balls in the Batcave: Multiball starts."
+    ]
+   },
+   {
+    "title": "Final Mode",
+    "steps": [
+     "Catwoman: aim for the ramps.",
+     "Joker: aim for the Villain Vision targets.",
+     "Penguin: aim for the crane.",
+     "Riddler: aim for the orbits, left and right.",
+     "Defeat two enemies to light Extra Ball.",
+     "Defeat all four: wizard mode Signal lights up."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Batcave",
+      "Lift the Bat-phone to enter. The Commissioner Gordon target gives time and points."
+     ],
+     [
+      "TV Scenes",
+      "Complete the TV targets, then go to the upper eject to face the small villains."
+     ],
+     [
+      "Batman Wizard Mode",
+      "Complete levels 1, 2 and 3 of the TV scenes to light it."
+     ],
+     [
+      "Gadgets",
+      "Complete the Gadget targets to earn them. Launch them with the Fire button. Their effect changes depending on when in the game you use them."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Super Skill Shot",
+      "Play it with the left flipper button."
+     ],
+     [
+      "Atomic Pit",
+      "When lit, hit it: the playfield is multiplied for a limited time."
+     ],
+     [
+      "X Target",
+      "It lights the shot multipliers: 2X first, then 3X, and so on up to 6X."
+     ],
+     [
+      "Combos",
+      "Chain them together: they score points and bring you closer to Extra Ball."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

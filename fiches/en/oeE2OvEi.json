@@ -1,0 +1,60 @@
+{
+ "guide": {
+  "id": "ace-of-speed",
+  "vps": [
+   "oeE2OvEi"
+  ],
+  "title": "Ace of Speed",
+  "sub": "Original · 2019",
+  "source": "Written for Cyber Pinball from the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Recruit the PILOTS, start multiball and aim for the *JACKPOT*.",
+    "note": "Start with the ACE of SPEED targets: they prepare the locks."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Hit the ACE of SPEED targets to prepare the locks.",
+     "Lock 2 balls.",
+     "Send the 3rd: multiball starts.",
+     "For the JACKPOT, aim for the HOT ROD GARAGE with the last ball, after 2 balls are locked."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "P-I-L-O-T-S",
+      "Spell the word with the PILOT ramps and targets. Then go to the HOT ROD GARAGE for a BONUS: 100K to 1M, Extra Ball or Special."
+     ],
+     [
+      "M-I-L-L-I-O-N",
+      "Go through the center loop to light the PILOT ramps, which give the letters. Full word: the HOT ROD GARAGE is worth 1M."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Kickback",
+      "Light it with targets 1-2-3. The center loop, 3 times, also counts."
+     ],
+     [
+      "Double Score",
+      "When the SCORE light is on, hit the target: the table points double."
+     ],
+     [
+      "Extra Ball",
+      "Go through the left LOCK lane to advance toward the Extra Ball. Then watch the ramps."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

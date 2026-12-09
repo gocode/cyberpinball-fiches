@@ -1,0 +1,82 @@
+{
+ "guide": {
+  "id": "doom-eternal",
+  "vps": [
+   "ipF14wYJqA"
+  ],
+  "title": "Doom Eternal",
+  "sub": "Original · 2022",
+  "source": "Written for Cyber Pinball from the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Finish all five modes to reach *Thy Flesh Consumed*, a 4-ball multiball.",
+    "note": "Start by spelling E-T-E-R-N-A-L, then aim for the upper orbit."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Spell E-T-E-R-N-A-L to prepare a mode.",
+     "Shoot the upper orbit to start it.",
+     "The *Knee-Deep in the Dead* mode gives you a 2-ball multiball."
+    ]
+   },
+   {
+    "title": "Final Mode",
+    "steps": [
+     "Finish all five modes: Knee-Deep in the Dead, The Shore of Hell, Inferno, Hell on Earth and No Rest for the Living.",
+     "You then unlock *Thy Flesh Consumed* and its 4-ball multiball."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "The Shore of Hell",
+      "Aim for the left and right orbits."
+     ],
+     [
+      "Inferno",
+      "Attack the drop targets."
+     ],
+     [
+      "Hell on Earth",
+      "Spin the spinners."
+     ],
+     [
+      "No Rest for the Living",
+      "Look for the bumpers: they score more."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Multiplier",
+      "Drop targets raise the bonus. Clear a bank when the \"X\" is lit to increase the multiplier."
+     ],
+     [
+      "Extra Ball",
+      "Complete the 3 drop target banks: the extra ball lights up and the orbits are worth more."
+     ],
+     [
+      "D-O-O-M",
+      "Knock down these letters in order for bonus points."
+     ],
+     [
+      "D-O-O-M-S-L-A-Y-E-R",
+      "Spell the name, then shoot the upper orbit to claim the prize."
+     ],
+     [
+      "Targets",
+      "Gun targets raise the spinner value. Mystery targets light up the Mystery."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

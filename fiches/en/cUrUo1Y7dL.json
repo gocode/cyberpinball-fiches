@@ -1,0 +1,66 @@
+{
+ "guide": {
+  "id": "it-pinball-madness",
+  "vps": [
+   "cUrUo1Y7dL"
+  ],
+  "title": "It Pinball Madness",
+  "sub": "Original · 2022",
+  "source": "Written for Cyber Pinball from the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Save the kids to light up *BALLOONS*. They unlock the final modes to *defeat Pennywise*.",
+    "note": "Start with the central scoop: it launches Child Rescue. Then hit the lit targets."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Knock down the small center target.",
+     "Lock 3 balls in the Sewer Pipe via the left ramp or the horizontal ramp.",
+     "Choose your multiball: the last set of colored targets you hit decides.",
+     "Pick one: Georgie / Horrors (7 balls), Fear (4 balls), or Float (5 balls).",
+     "Aim for the lit arrows and targets for jackpots.",
+     "When \"Add a Ball\" is lit, shoot the right orbit to extend the multiball."
+    ]
+   },
+   {
+    "title": "Final Mode",
+    "steps": [
+     "Find Pennywise (4 Balloons): score 4 jackpots, then hit the clown.",
+     "Fight Pennywise (8 Balloons): hit the clown for jackpots.",
+     "Kill Pennywise (all Balloons): hit the clown 6 times to defeat him."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Child Rescue",
+      "Launch it from the central scoop. Hit the lit targets to rescue the kids and light Balloons."
+     ],
+     [
+      "Bully Escape",
+      "Hit the targets to escape the bully. If you succeed, the extra ball lights up: go get it at the top center."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Table Multiplier",
+      "Complete the inner and outer lanes at the bottom of the playfield."
+     ],
+     [
+      "Bonus Multiplier",
+      "Complete the top rollovers."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

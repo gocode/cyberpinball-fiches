@@ -1,0 +1,63 @@
+{
+ "guide": {
+  "id": "comet",
+  "vps": [
+   "sfiWmEeN"
+  ],
+  "title": "Comet",
+  "sub": "Williams · 1985",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Complete both series, Duck and Rabbit, to *activate COMET*: more points, extra balls and specials. The big prize: *ONE MILLION* at the Cycle Jump.",
+    "note": "Start with the 4 Duck targets and the 4 Rabbit targets."
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Duck",
+      "Complete the 4-Duck series. The Corkscrew lights up: go for it to collect the bonus."
+     ],
+     [
+      "Rabbit",
+      "Complete the 4-Rabbit series. The Funhouse lights up: go for it to collect the bonus."
+     ],
+     [
+      "COMET",
+      "Complete both series to activate it and aim higher."
+     ],
+     [
+      "Multiplier",
+      "Make 1-9-8-6 to light the playfield multiplier for a limited time."
+     ],
+     [
+      "Depending on the ball",
+      "This multiplier is worth 2x on the 1st ball, 3x on the 2nd and 5x on the 3rd."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Extra Ball and Special",
+      "Complete both series a 2nd, then a 3rd time to light Extra Ball and Special."
+     ],
+     [
+      "Bonus X",
+      "Make Dunk the Dummy to raise the bonus multiplier."
+     ],
+     [
+      "ONE MILLION",
+      "Light the Cycle Jump and the red 5x. Then reach the bottom ring of the Cycle Jump."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

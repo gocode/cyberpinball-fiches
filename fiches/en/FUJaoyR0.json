@@ -1,0 +1,80 @@
+{
+ "guide": {
+  "id": "buck-rogers",
+  "vps": [
+   "FUJaoyR0"
+  ],
+  "title": "Buck Rogers",
+  "sub": "Gottlieb · 1980",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Score as much as you can with *the vari-target and the drop targets*. The yellow ones raise the bonus multiplier, the red ones award points and bonus.",
+    "note": "Start by hitting the vari-target in as few shots as possible."
+   },
+   {
+    "title": "The Vari-Target",
+    "tips": [
+     [
+      "In 1 shot",
+      "10,000 points. All yellow targets reset and light up. The eject hole and the extra ball lane also light up."
+     ],
+     [
+      "In 2 shots",
+      "5,000 points. All yellow targets reset and light up."
+     ],
+     [
+      "In 3 shots",
+      "3,000 points. The yellow targets reset, but only the left pair lights up."
+     ],
+     [
+      "4 shots or more",
+      "Only 1,000 points. Hit harder to do better."
+     ]
+    ]
+   },
+   {
+    "title": "Targets and BUCK",
+    "tips": [
+     [
+      "Yellow targets",
+      "Knock them all down to raise the bonus multiplier. They reset afterward. At 5X, the set is worth 5,000 points."
+     ],
+     [
+      "Red targets",
+      "Knock them all down to add bonus and score 5,000 points at 5 balls, or 10,000 at 3 balls. They reset afterward."
+     ],
+     [
+      "B-U-C-K",
+      "Complete the B-U-C-K lane sequence. The red targets reset and light up for the SPECIAL."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "SPECIAL",
+      "Depending on the table setting, it gives an extra ball. Only one extra ball maximum per ball in play."
+     ],
+     [
+      "Bumpers and standup targets",
+      "Bumpers and rollover buttons are worth 100 points at 5 balls, 1,000 points at 3 balls."
+     ],
+     [
+      "Lottery",
+      "On some settings, if the last two digits of your score come up on the backbox at the end of the game, you win a free game."
+     ],
+     [
+      "Tilt",
+      "A tilt does not eliminate you from the game."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

@@ -1,0 +1,80 @@
+{
+ "guide": {
+  "id": "buck-rogers",
+  "vps": [
+   "FUJaoyR0"
+  ],
+  "title": "Buck Rogers",
+  "sub": "Gottlieb · 1980",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Marque un maximum avec *la vari-target et les cibles tombantes*. Les jaunes montent le multiplicateur de bonus, les rouges rapportent des points et du bonus.",
+    "note": "Commence par pousser la vari-target en aussi peu de coups que possible."
+   },
+   {
+    "title": "La vari-target",
+    "tips": [
+     [
+      "En 1 coup",
+      "10 000 points. Toutes les cibles jaunes se relèvent et s’allument. Le trou éjecteur et le couloir d’extra ball s’allument aussi."
+     ],
+     [
+      "En 2 coups",
+      "5 000 points. Toutes les cibles jaunes se relèvent et s’allument."
+     ],
+     [
+      "En 3 coups",
+      "3 000 points. Les cibles jaunes se relèvent, mais seule la paire de gauche s’allume."
+     ],
+     [
+      "4 coups ou plus",
+      "1 000 points seulement. Frappe fort pour faire mieux."
+     ]
+    ]
+   },
+   {
+    "title": "Cibles et BUCK",
+    "tips": [
+     [
+      "Cibles jaunes",
+      "Abats-les toutes pour augmenter le multiplicateur de bonus. Elles se relèvent ensuite. À 5X, la série vaut 5 000 points."
+     ],
+     [
+      "Cibles rouges",
+      "Abats-les toutes pour ajouter du bonus et marquer 5 000 points à 5 billes, ou 10 000 à 3 billes. Elles se relèvent ensuite."
+     ],
+     [
+      "B-U-C-K",
+      "Complète la séquence des couloirs B-U-C-K. Les cibles rouges se relèvent et s’allument pour le SPECIAL."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "SPECIAL",
+      "Selon le réglage de la table, il donne une extra ball. Une seule extra ball au maximum par bille en jeu."
+     ],
+     [
+      "Bumpers et boutons",
+      "Les bumpers et les boutons de passage valent 100 points à 5 billes, 1 000 points à 3 billes."
+     ],
+     [
+      "Loterie",
+      "Sur certains réglages, si les deux derniers chiffres de ton score sortent au fronton en fin de partie, tu gagnes une partie gratuite."
+     ],
+     [
+      "Tilt",
+      "Un tilt ne t’élimine pas de la partie."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

@@ -1,0 +1,56 @@
+{
+ "guide": {
+  "id": "alien-warrior",
+  "vps": [
+   "CNvrNsLVkq"
+  ],
+  "title": "Alien Warrior",
+  "sub": "LTD do Brasil · 1982",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {},
+    "intro": "Complète les *orbites de 1 à 10* pour faire monter ton bonus. Travaille aussi les *cibles tombantes* pour allumer le « special ».",
+    "note": "Commence par les lampes d’orbite."
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Orbit",
+      "Chaque lampe numérotée de 1 à 10 vaut 1 000 points. Termine la série : les lampes s’éteignent et ton bonus avance."
+     ],
+     [
+      "Bonus",
+      "Chaque lampe de bonus vaut 10 000 points."
+     ],
+     [
+      "Special et Double Bonus",
+      "Abats les quatre cibles tombantes et touche la cible. La première fois, tu allumes « special » et « double bonus »."
+     ],
+     [
+      "Special, troisième fois",
+      "Réussis cet enchaînement une troisième fois avec la même bille pour allumer « special »."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Return gate",
+      "Son passage décompte le bonus accumulé. L’accumulation repart ensuite du début."
+     ],
+     [
+      "Tilt",
+      "Secoue avec mesure. Un tilt te coûte la bille et les points de bonus accumulés."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

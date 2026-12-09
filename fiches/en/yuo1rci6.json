@@ -1,0 +1,75 @@
+{
+ "guide": {
+  "id": "genesis",
+  "vps": [
+   "yuo1rci6"
+  ],
+  "title": "Genesis",
+  "sub": "Gottlieb · 1986",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Earn letters to complete the body parts. *Complete them all* to light LIFEFORCE, then push the vari-target all the way.",
+    "note": "Start with the flashing targets and sequences: they give letters."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Earn letters to finish a body part.",
+     "When the game asks for it, this completed part prepares the ramp to capture the ball.",
+     "During multiball, make the most of it: your score multiplier is doubled."
+    ]
+   },
+   {
+    "title": "Lifeforce",
+    "steps": [
+     "Complete all the body parts to light LIFEFORCE.",
+     "When LIFEFORCE flashes, push the vari-target all the way to reveal the robot.",
+     "Pushing the vari-target all the way also lights the SPECIAL."
+    ]
+   },
+   {
+    "title": "The Letters",
+    "tips": [
+     [
+      "Vari-target",
+      "Push it all the way to earn letters."
+     ],
+     [
+      "Return lanes",
+      "They make the vari-target flash for a while. Then push it all the way: one letter in each body part."
+     ],
+     [
+      "Drop targets",
+      "Complete the 1-2-3 sequence: one letter in the most advanced body part."
+     ],
+     [
+      "Flashers",
+      "Hit the flashing targets or complete the flashing sequences to earn letters."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Extra Ball",
+      "Completing three body parts lights it. Finish the next one to earn it."
+     ],
+     [
+      "Multiplier",
+      "Completing body parts, when the game asks for it, raises it."
+     ],
+     [
+      "Multi-Multiplier",
+      "In multiball, the multiplier counts double. This is the time to score."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

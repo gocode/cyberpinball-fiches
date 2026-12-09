@@ -1,0 +1,53 @@
+{
+ "guide": {
+  "id": "the-neverending-story",
+  "vps": [
+   "5DgLNGq3"
+  ],
+  "title": "The NeverEnding Story",
+  "sub": "Original · 2021",
+  "source": "Written for Cyber Pinball from instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The goal",
+    "all": true,
+    "intro": "Save Fantasia from the Nothing alongside Atreyu. *Twelve quests* await you, then a final battle.",
+    "note": "Start by activating the passage to the Southern Oracle to launch a quest."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Lock *3 balls* to start multiball."
+    ]
+   },
+   {
+    "title": "Quests",
+    "tips": [
+     [
+      "Open the passage",
+      "Activate it first so your ball can pass through the Southern Oracle's gates."
+     ],
+     [
+      "Receive a quest",
+      "Passage open, the Oracle holds your ball and draws a quest at random."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Ramp combos",
+      "Chain ramps to raise the table multiplier."
+     ],
+     [
+      "Mystery",
+      "Mystery rewards can be won during play."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

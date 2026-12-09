@@ -1,0 +1,54 @@
+{
+ "guide": {
+  "id": "spawn",
+  "vps": [
+   "IxZcwzPUbV"
+  ],
+  "title": "Spawn",
+  "sub": "Original · 2023",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "*Bats Violator* pour prendre la tête d’une armée de la mort. En chemin, ramasse les Gems : elles t’aident à vaincre tes ennemis.",
+    "note": "Pour commencer, vise la tête de Spawn : elle lance un acte ou un combat."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Envoie la bille dans le coffre resplendissant (resplendent chest).",
+     "Bloque-la dedans pour obtenir le multiball."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Actes et combats",
+      "Tire sur la tête de Spawn pour en démarrer un."
+     ],
+     [
+      "Gems",
+      "Complète des mots pour les gagner. Elles rendent les ennemis plus faciles à battre."
+     ],
+     [
+      "Démons",
+      "Élimine-les pour décrocher un gros bonus."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Skill shot",
+      "Au lancement, vise le couloir central en haut du plateau."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

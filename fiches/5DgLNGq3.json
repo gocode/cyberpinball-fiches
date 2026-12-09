@@ -1,0 +1,53 @@
+{
+ "guide": {
+  "id": "the-neverending-story",
+  "vps": [
+   "5DgLNGq3"
+  ],
+  "title": "The NeverEnding Story",
+  "sub": "Original · 2021",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Sauve Fantasia du Nothing aux côtés d’Atreyu. *Douze quêtes* t’attendent, puis une bataille finale.",
+    "note": "Commence par activer le passage vers le Southern Oracle pour lancer une quête."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Bloque *3 billes* pour déclencher le multiball."
+    ]
+   },
+   {
+    "title": "Les quêtes",
+    "tips": [
+     [
+      "Ouvrir le passage",
+      "Active-le d’abord pour que ta bille puisse franchir les portes du Southern Oracle."
+     ],
+     [
+      "Recevoir une quête",
+      "Passage ouvert, l’Oracle retient ta bille et tire une quête au hasard."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Combos de rampes",
+      "Enchaîne les rampes pour faire monter le multiplicateur du plateau."
+     ],
+     [
+      "Mystery",
+      "Des récompenses mystère sont à décrocher en cours de partie."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

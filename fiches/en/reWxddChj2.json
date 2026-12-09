@@ -1,0 +1,68 @@
+{
+ "guide": {
+  "id": "big-town",
+  "vps": [
+   "reWxddChj2"
+  ],
+  "title": "Big Town",
+  "sub": "Playmatic · 1978",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "shots": {},
+    "intro": "Score as many points as you can. *Clear the target banks* to multiply your bonus and aim for free games.",
+    "note": "Start by clearing a target bank."
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Double Bonus",
+      "Clear one target bank. The top center lane is then lit for 30,000 points."
+     ],
+     [
+      "Triple Bonus",
+      "Clear both target banks."
+     ],
+     [
+      "Bumpers Lit",
+      "Shoot the top center lane to add to the bonus. Shoot the left side lane for 300,000 points."
+     ],
+     [
+      "Extra Ball",
+      "Extra Ball light on: send the ball into the eject hole. Then aim for the bottom left lane to get the extra ball."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Target Bank Replays",
+      "Clear both target banks twice to win a free game."
+     ],
+     [
+      "Lane Replay",
+      "Clear targets AA-BB and CC-DD, then pass through the bottom right lane."
+     ],
+     [
+      "High Score To Date",
+      "Beat the displayed high score: it is worth 3 free games."
+     ],
+     [
+      "Other Replays",
+      "The end-of-game score and the Match lottery can also award them."
+     ],
+     [
+      "Tilt",
+      "Don't shake the machine too much: a tilt only penalizes the current ball."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

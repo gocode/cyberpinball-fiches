@@ -1,0 +1,56 @@
+{
+ "guide": {
+  "id": "band-wagon",
+  "vps": [
+   "osuJCBXN"
+  ],
+  "title": "Band Wagon",
+  "sub": "Bally · 1965",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {},
+    "intro": "Allume les numéros sur le flanc du Band Wagon. Pour cela, *touche la cible du même numéro quand elle est allumée*.",
+    "note": "Commence par les cibles 1, 2 et 3 : elles s’allument avant chaque lancer."
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Numéros du Band Wagon",
+      "Vise une cible allumée pour allumer son numéro sur le chariot. Une cible éteinte ne remplit pas cette condition."
+     ],
+     [
+      "Special",
+      "Quand les couloirs Special sont allumés, passes-y la bille : tu gagnes 1 Replay."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Replays au score",
+      "La carte prévoit 1 Replay à chacun de ces scores : 1600, 1700, 1800 et 1900 points."
+     ],
+     [
+      "Loterie de fin",
+      "En fin de partie, des numéros s’allument sur le fronton. Si le dernier chiffre de ton score correspond, tu gagnes 1 Replay."
+     ],
+     [
+      "Tilt",
+      "Secoue avec mesure. Le TILT pénalise seulement le joueur qui l’a provoqué."
+     ],
+     [
+      "À plusieurs",
+      "Jusqu’à 4 joueurs. Mets une pièce, attends la remise à zéro des compteurs, puis ajoute les pièces des autres."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

@@ -1,0 +1,70 @@
+{
+ "guide": {
+  "id": "defender",
+  "vps": [
+   "MBZPVX6p"
+  ],
+  "title": "Defender",
+  "sub": "Williams · 1982",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Les Landers sont les cibles tombantes. *Abats les 15 Landers et Mutants* pour finir la vague et marquer la valeur Humanoid.",
+    "note": "Commence par les cibles tombantes, et d’abord celles qui clignotent."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Bloque 3 billes pour lancer le multiball.",
+     "Autre accès : touche le Bull’s Eye quand il est allumé."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Humanoids",
+      "Quand les lampes Humanoid et Mutant clignotent, un Lander capture un Humanoid. Touche le Lander clignotant pour le sauver, sinon il y a mutation."
+     ],
+     [
+      "Smart Bomb",
+      "Son bouton détruit les Landers, Pods et Baiters présents sur le plateau, et rien d’autre. Chaque vague impaire terminée t’en donne une de plus."
+     ],
+     [
+      "Pods et Swarmers",
+      "Vise les cibles Pod pour allumer les Swarmers. Touche ceux des deux Pods pour ouvrir la Gate."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Bomber Lanes",
+      "Réussis-les pour monter le Bonus X et allumer Reverse. Le flipper droit déplace les lampes des couloirs."
+     ],
+     [
+      "Reverse",
+      "Une fois allumé, sers-toi du bouton Reverse pour sauver ta bille."
+     ],
+     [
+      "Extra Ball",
+      "Toutes les 5 vagues, tu gagnes une Extra Ball et les Humanoids reviennent."
+     ],
+     [
+      "Special",
+      "Termine la 10e vague : 1 crédit."
+     ],
+     [
+      "Crédits",
+      "Battre le meilleur score rapporte 3 crédits. La loterie de fin (match) en donne 1."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

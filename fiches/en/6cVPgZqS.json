@@ -1,0 +1,50 @@
+{
+ "guide": {
+  "id": "hoops",
+  "vps": [
+   "6cVPgZqS"
+  ],
+  "title": "Hoops",
+  "sub": "Gottlieb · 1991",
+  "source": "Written for Cyber Pinball from the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Score basket points to light *Extra Ball* and *Special*. Also aim for *Multiball* and its *Super Slam*. A game is played with 3 balls.",
+    "note": "Check the status display at the flippers: it shows the levels you need to reach."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Wait for the lock to light up.",
+     "Then lock the ball or balls to start *Multiball*.",
+     "During *Multiball*, lock all the balls again to unlock the *Super Slam*."
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Basket Multiplier",
+      "Complete the letters S-L-A-M-D-U-N-K to raise the basket multiplier."
+     ],
+     [
+      "Hang Time Bonus",
+      "Hit the bumpers or the spinner target while they are flashing. The bonus value goes up."
+     ],
+     [
+      "Extra Ball",
+      "Reach the displayed basket points level to light it."
+     ],
+     [
+      "Special",
+      "It also lights at a basket points level. Check the status display."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

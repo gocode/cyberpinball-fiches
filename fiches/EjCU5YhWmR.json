@@ -1,0 +1,59 @@
+{
+ "guide": {
+  "id": "monty-python",
+  "vps": [
+   "EjCU5YhWmR"
+  ],
+  "title": "Monty Python",
+  "sub": "Original · 2022",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Fais grimper ton *bonus* et son multiplicateur, complète *MONTY* et vise le *multiball* à 3 billes.",
+    "note": "Commence par les rollovers du haut et la cible fixe du couloir central."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Allume MONTY PYTHON.",
+     "Place 2 billes dans le couloir.",
+     "Garde MONTY allumé et réussis le Countdown dans l’ordre.",
+     "Avec la 3e bille, libère les 3 billes."
+    ]
+   },
+   {
+    "title": "Bonus et Special",
+    "tips": [
+     [
+      "Bonus",
+      "Fais-le avancer avec les 4 rollovers du haut, les 2 cibles fixes du haut et les outlanes. Il plafonne à 10 000."
+     ],
+     [
+      "Multiplicateur",
+      "Touche la cible fixe du couloir central ou abats les 3 cibles tombantes de droite. Maximum 15X."
+     ],
+     [
+      "Spot Monty",
+      "Complète MONTY une première fois : le voyant MONTY de la cible du couloir central s’allume."
+     ],
+     [
+      "Special central",
+      "Obtiens le voyant 40 000 / Special : le Special s’allume alors à la cible du couloir central."
+     ],
+     [
+      "Special outlane",
+      "Complète MONTY une deuxième fois pour allumer le Special en outlane."
+     ],
+     [
+      "Pop bumper",
+      "Chaque coup rapporte 100 points."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

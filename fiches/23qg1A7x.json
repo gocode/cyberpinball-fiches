@@ -1,0 +1,83 @@
+{
+ "guide": {
+  "id": "grease",
+  "vps": [
+   "23qg1A7x"
+  ],
+  "title": "Grease",
+  "sub": "Original · 2020",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {},
+    "intro": "Vise la *GRADUATION*. Pour ça, allume trois objectifs : les modes chanson, les cadeaux de Danny et le TOP 10 COUNTDOWN.",
+    "note": "Au lancement, vise les couloirs KZAZ ou les cibles D-A-N-N-Y."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Épelle G-R-E-A-S-E : suis les lettres allumées sur le panneau du fond.",
+     "Une fois le mot complet, tu gagnes un multiball, accordé après la partie."
+    ]
+   },
+   {
+    "title": "Mode final : GRADUATION",
+    "steps": [
+     "Lance les 5 modes chanson.",
+     "Abats les cibles D-A-N-N-Y, puis va chercher le GIFT FROM DANNY au trou d’éjection du haut. Termine la série de cadeaux.",
+     "Touche les notes de musique allumées pour avancer le TOP 10 COUNTDOWN jusqu’au bout."
+    ]
+   },
+   {
+    "title": "Les modes chanson",
+    "tips": [
+     [
+      "Rock n’ Roll",
+      "Frappe plusieurs fois la cible JUKEBOX."
+     ],
+     [
+      "One That I Want",
+      "Avec le flipper en haut à droite, tire dans l’INNER LOOP."
+     ],
+     [
+      "Greased Lightnin’",
+      "Sur le plateau supérieur, envoie les billes dans le GARAGE."
+     ],
+     [
+      "Hand Jive!",
+      "Envoie les billes dans le trou d’éjection RYDELL."
+     ],
+     [
+      "We Go Together",
+      "Réussis les tirs WE-GO-TOGETHER."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Skill shot",
+      "Lance la bille vers les couloirs KZAZ du haut ou vers les cibles D-A-N-N-Y."
+     ],
+     [
+      "Extra ball",
+      "Enchaîne les tirs dans la rampe droite pour l’allumer."
+     ],
+     [
+      "N-B-S",
+      "Complète les trois lettres : tous les points sont doublés."
+     ],
+     [
+      "Mystery",
+      "Dans les pop bumpers, la bille fait changer les chaînes jusqu’à ce que les 3 télés affichent la même."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

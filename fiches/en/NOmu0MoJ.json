@@ -1,0 +1,96 @@
+{
+ "guide": {
+  "id": "big-game",
+  "vps": [
+   "NOmu0MoJ"
+  ],
+  "title": "Big Game",
+  "sub": "Stern · 1980",
+  "source": "Written for Cyber Pinball from an instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Spell *BIG GAME* and complete the *bingo cards* X, Y and Z. Letters raise the top cup's value, and cards grow your bonus.",
+    "note": "Start with the top lanes (B, I, G), then aim for the drop targets."
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "BIG GAME",
+      "B, I, G: top lanes. G, A: left side. M, E: inner lanes, near the flippers."
+     ],
+     [
+      "Top Cup",
+      "It's worth 5,000 per lit letter. Spell the name twice to reach 70,000. Shoot the left spinner to collect it."
+     ],
+     [
+      "Bingo Cards",
+      "Hit targets 1-2-3, 4-5-6 and 7-8-9 to mark those numbers on the lit card. Each lit number adds 1,000 to the bonus."
+     ],
+     [
+      "Bonus Multiplier",
+      "One line of 3 on each card gives 2X. Two lines on each card give 3X."
+     ],
+     [
+      "End-of-Game Lines",
+      "Each completed line (horizontal, vertical, diagonal or four corners) is worth 5,000 at end of game."
+     ],
+     [
+      "Super Bonus",
+      "Complete all three cards to light the Reserve Super Bonus of 27,000."
+     ]
+    ]
+   },
+   {
+    "title": "Extra Ball and Special",
+    "tips": [
+     [
+      "Letters",
+      "Spell BIG GAME once to light the Extra Ball lane. A second time lights the Special."
+     ],
+     [
+      "Extra Ball from Bingo",
+      "Aim for the four corners, two straight lines on two cards, or a full card Z."
+     ],
+     [
+      "Special from Bingo",
+      "Complete two diagonals on two cards."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Left Spinner",
+      "It scores 200 per turn, then 2,000 once upgraded with card X."
+     ],
+     [
+      "Right Spinner",
+      "It lights up once you've spelled BIG."
+     ],
+     [
+      "Two Cards at Once",
+      "Wait until two cards are lit before hitting targets: you mark both at once."
+     ],
+     [
+      "Lighting Cards",
+      "They light up over time, or through slingshots, bumpers, rollovers and top lanes."
+     ],
+     [
+      "Top Flipper",
+      "Hit late, near the tip."
+     ],
+     [
+      "Ball Loss",
+      "Watch out for angled rebounds toward the sides and returns to center when the ball has bad speed."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

@@ -1,0 +1,71 @@
+{
+ "guide": {
+  "id": "the-dark-crystal-pinball",
+  "vps": [
+   "tG1SQbct"
+  ],
+  "title": "The Dark Crystal Pinball",
+  "sub": "Original · 2020",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Termine les *12 quêtes*, puis bats les Skeksis dans la Crystal Chamber lors de la grande conjonction des 3 soleils.",
+    "note": "Commence par la rampe centrale : elle lance la quête sélectionnée."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Termine 4 quêtes pour jouer Observatory Attack, un multiball à 3 billes.",
+     "Termine 8 quêtes pour jouer Attack on the Podlings, lui aussi à 3 billes.",
+     "Garde tes billes en jeu : ces deux batailles s’arrêtent avec le multiball."
+    ]
+   },
+   {
+    "title": "Mode final",
+    "steps": [
+     "Termine les 12 quêtes pour lancer The Great Conjunction.",
+     "Affronte les Skeksis et réunis les 3 soleils dans un multiball à *5 billes*.",
+     "Profites-en : tous les tirs valent double et tous les jackpots sont actifs."
+    ]
+   },
+   {
+    "title": "Les quêtes",
+    "tips": [
+     [
+      "Départ",
+      "Une quête est choisie au hasard en début de partie et « Begin Quest » clignote. Tire dans la rampe centrale pour la lancer."
+     ],
+     [
+      "Choix",
+      "Hors quête, frappe la bille captive pour changer de quête."
+     ],
+     [
+      "Quêtes finies",
+      "Une quête terminée ne peut plus être choisie, sauf une fois toutes finies ou dans une nouvelle partie."
+     ],
+     [
+      "Réussite",
+      "Accomplis toutes les tâches de la quête pour la valider. Une récompense aléatoire peut aussi te la donner."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Skill shot des bumpers",
+      "Vise la lumière « Skill Shot » allumée au-dessus des bumpers."
+     ],
+     [
+      "Skill shot captif",
+      "Lance la bille plus fort, puis frappe la bille captive en moins de 6 secondes."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

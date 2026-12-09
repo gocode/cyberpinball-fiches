@@ -1,0 +1,80 @@
+{
+ "guide": {
+  "id": "terminator-3-rise-of-the-machines",
+  "vps": [
+   "AtQZt7BR"
+  ],
+  "title": "Terminator 3 - Rise of the Machines",
+  "sub": "Stern · 2003",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Remplis les objectifs de la table pour allumer *Final Battle*. Le multiball se prépare en bloquant des billes dans la T-X.",
+    "note": "Pour commencer, écoute le Terminator : il t’indique le meilleur tir à tenter."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Tire sur la cible tombante.",
+     "Envoie ensuite la bille dans la T-X pour la bloquer.",
+     "Bloque 3 billes : le multiball démarre."
+    ]
+   },
+   {
+    "title": "Mode final",
+    "steps": [
+     "Remplis les conditions de RPG et de Payback Time.",
+     "Remplis aussi celles d’Assault et d’Escape.",
+     "Réussis également l’objectif Super Jackpot.",
+     "Tout est fait ? *Final Battle* s’allume."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "RPG",
+      "Complète les cibles de droite pour l’allumer. Lance-le par l’orbite droite."
+     ],
+     [
+      "RED",
+      "Frappe la bille captive pour le lancer. Vise les tirs qui clignotent pour le terminer."
+     ],
+     [
+      "Orbite gauche",
+      "Elle donne selon le moment : Weapon, Assault, Video Mode, Hurry Up, Security Level ou extra ball."
+     ],
+     [
+      "Rampe centrale",
+      "Vise-la pour les Weapons, le Mystery, un Hurry Up, le special ou l’extra ball « Bullet Hole »."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Weapons",
+      "Réunis la série de 5 armes : les valeurs d’Assault sont multipliées."
+     ],
+     [
+      "Special",
+      "Lance RED 5 fois pour allumer le special."
+     ],
+     [
+      "Kickback",
+      "Complète les cibles de gauche pour l’allumer."
+     ],
+     [
+      "Command Centre",
+      "Complète les couloirs pour le faire avancer."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

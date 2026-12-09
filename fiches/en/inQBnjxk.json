@@ -1,0 +1,71 @@
+{
+ "guide": {
+  "id": "skateball",
+  "vps": [
+   "inQBnjxk"
+  ],
+  "title": "Skateball",
+  "sub": "Bally · 1980",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Score points by completing *1-2-3*, the *drop targets*, *S-K-A-T-E* and *A-B*. They raise the bonus and light up rewards.",
+    "note": "Start with the 1-2-3 lanes to raise the bonus multiplier."
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "1-2-3",
+      "Complete all three lanes: the bonus multiplier advances and 1-2-3 Special lights up."
+     ],
+     [
+      "Drop Targets",
+      "At the top, knock down the targets when their arrow flashes to light it."
+     ],
+     [
+      "Three Arrows",
+      "Light all three to activate the saucer: Collect Bonus, Spot X and next bonus multiplier."
+     ],
+     [
+      "S-K-A-T-E",
+      "Complete the word: the saucer is worth more and the ground buttons light up."
+     ],
+     [
+      "A-B",
+      "Complete A-B to light the spinners."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Lane Control",
+      "Press the right flipper button to move the lit 1-2-3 lanes."
+     ],
+     [
+      "Extra Ball",
+      "Complete S-K-A-T-E and A-B, then aim for the saucer. Only one Extra Ball per ball in play."
+     ],
+     [
+      "Outlanes",
+      "At the fourth S-K-A-T-E, the outlanes light up for the Special."
+     ],
+     [
+      "Bonus Special",
+      "Raise the bonus to 70,000 to claim it."
+     ],
+     [
+      "Tilt",
+      "Nudge with care: a tilt costs you the ball in play."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

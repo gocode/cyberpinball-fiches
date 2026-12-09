@@ -1,0 +1,48 @@
+{
+ "guide": {
+  "id": "world-challenge-soccer",
+  "vps": [
+   "37w__dnX"
+  ],
+  "title": "World Challenge Soccer",
+  "sub": "Gottlieb · 1994",
+  "source": "Written for Cyber Pinball from the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Objective",
+    "all": true,
+    "intro": "Finish the *five CHALLENGE matches* to unlock the *WORLD CHAMPIONSHIP*, then win it.",
+    "note": "Along the way, aim for multiball: complete MULTI and BALL, or spell SOCCER."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Complete MULTI and BALL, or spell SOCCER, to qualify the multiball.",
+     "During multiball, complete all the targets to qualify the jackpots.",
+     "Shoot the goal for the GOAL JACKPOT.",
+     "Shoot the ramp for the POINTS JACKPOT.",
+     "Raise the POINTS JACKPOT to 300 million: the ramp then stays lit until the end of multiball."
+    ]
+   },
+   {
+    "title": "Final mode",
+    "steps": [
+     "Finish the five CHALLENGE matches to qualify for the WORLD CHAMPIONSHIP.",
+     "Score three goals to win the championship.",
+     "Then enjoy RIOT: each shot is worth 30 million points."
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Help screens",
+      "At game over (GAME OVER), hold the right flipper button. Turn the pages with the left button."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

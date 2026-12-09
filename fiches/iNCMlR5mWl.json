@@ -1,0 +1,67 @@
+{
+ "guide": {
+  "id": "labyrinth",
+  "vps": [
+   "iNCMlR5mWl"
+  ],
+  "title": "Labyrinth",
+  "sub": "Original · 2023",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Fais grossir ton bonus, puis *encaisse-le en cours de jeu* dans la zone Collect Bonus quand elle est allumée.",
+    "note": "Commence par les 3 cibles tombantes du haut."
+   },
+   {
+    "title": "I Move the Stars for No One",
+    "steps": [
+     "Abats les 3 cibles tombantes du haut pour allumer les flèches.",
+     "Envoie la bille dans la zone Collect Bonus allumée.",
+     "Tu touches alors le total de ton bonus du moment."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "SARAH",
+      "Vise les 5 cibles tombantes au milieu à gauche pour travailler SARAH."
+     ],
+     [
+      "Premier SARAH",
+      "Ton bonus à encaisser monte de 20,000 points."
+     ],
+     [
+      "Deuxième SARAH",
+      "Ton bonus à encaisser monte de 50,000 points."
+     ],
+     [
+      "Troisième SARAH",
+      "L’Extra Ball s’allume. Le cycle repart ensuite de zéro après l’Extra Ball."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Multiplicateurs",
+      "Passe dans les 3 couloirs du haut pour obtenir les multiplicateurs 2x, 3x et 4x."
+     ],
+     [
+      "Goblin Bonus",
+      "Passe dans chacun des couloirs de retour du bas pour allumer le spinner."
+     ],
+     [
+      "Spinner allumé",
+      "Il rapporte 1,000 points. La première fois, il ajoute aussi 2,000 points de bonus."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

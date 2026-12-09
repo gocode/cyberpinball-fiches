@@ -1,0 +1,64 @@
+{
+ "guide": {
+  "id": "mousin-around",
+  "vps": [
+   "n0QJLWPB"
+  ],
+  "title": "Mousin' Around!",
+  "sub": "Bally · 1989",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Vole le fromage et lance le multiball. Pour le *Jackpot*, piège deux souris et renvoie la dernière chez elle.",
+    "note": "Commence par épeler C-H-E-E-S-E, puis vise le Mouse Hole."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Touche les cibles Mouse Trap pour armer les pièges.",
+     "Piège 2 billes. La troisième lance le multiball.",
+     "Pendant le multiball, piège de nouveau 2 billes.",
+     "Envoie ensuite une bille dans le Mouse Hole pour le Jackpot."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "C-H-E-E-S-E",
+      "Épelle-le avec les rampes à fromage et la cible Cheese. Vise ensuite le Mouse Hole : le Jackpot monte et tu prends un bonus."
+     ],
+     [
+      "Bonus du Mouse Hole",
+      "Après C-H-E-E-S-E : de 100 000 à 1 000 000 points, Extra Ball ou Special."
+     ],
+     [
+      "M-I-L-L-I-O-N",
+      "Passe la boucle centrale pour allumer les rampes à fromage, qui donnent les lettres. Mot complet : le Mouse Hole vaut 1 000 000."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Kickback",
+      "Allume-le avec les cibles 1-2-3, ou en réussissant 3 fois la boucle centrale."
+     ],
+     [
+      "Score doublé",
+      "Quand le voyant Increase Score est allumé, touche les cibles Cheese : les points du plateau comptent double."
+     ],
+     [
+      "Couloir Trap gauche",
+      "Il fait avancer vers l'Extra Ball et allume les couloirs extérieurs à 250 000."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

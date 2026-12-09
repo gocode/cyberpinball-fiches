@@ -1,0 +1,72 @@
+{
+ "guide": {
+  "id": "the-munsters",
+  "vps": [
+   "RXSK4eem"
+  ],
+  "title": "The Munsters",
+  "sub": "Original · 2020",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Aim for the five zones: *Herman, Raven, Lily, Spot and Grandpa*. Completing them opens the big rewards.",
+    "note": "Start by hitting Herman, or advance through the zones to prepare Raven."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Herman Multiball: hit Herman to start a hurry-up.",
+     "Complete this hurry-up before time runs out: the multiball starts.",
+     "Raven Multiball: complete 3 zones.",
+     "Then go for Raven, lit on the left ramp."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Munster Madness",
+      "Loop one level in each of the five zones to light it."
+     ],
+     [
+      "Kitty",
+      "Complete zones to light Kitty."
+     ],
+     [
+      "Playfield Multipliers",
+      "Hit the Kitty target to raise the playfield multiplier."
+     ],
+     [
+      "Extra Ball",
+      "Certain completed zones light it."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Charging the Zap Meter",
+      "Hit the mini-targets: the Zap button flashes briefly. Press it during that time."
+     ],
+     [
+      "Zap Jackpots",
+      "Keep the meter charged and collect jackpots to light them."
+     ],
+     [
+      "Super Jackpot",
+      "Ten ways to light it. They stack: collecting several at once pays more."
+     ],
+     [
+      "Take Your Chance",
+      "Hold the Zap button to decline a Super Jackpot and aim for a bigger one later."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

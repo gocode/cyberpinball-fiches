@@ -1,0 +1,59 @@
+{
+ "guide": {
+  "id": "monty-python",
+  "vps": [
+   "EjCU5YhWmR"
+  ],
+  "title": "Monty Python",
+  "sub": "Original · 2022",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The goal",
+    "all": true,
+    "intro": "Make your *bonus* and its multiplier climb, complete *MONTY* and go for the *multiball* at 3 balls.",
+    "note": "Start with the top rollovers and the central lane standup target."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Light MONTY PYTHON.",
+     "Place 2 balls in the lane.",
+     "Keep MONTY lit and complete the Countdown in order.",
+     "With the 3rd ball, release the 3 balls."
+    ]
+   },
+   {
+    "title": "Bonus and Special",
+    "tips": [
+     [
+      "Bonus",
+      "Advance it with the 4 top rollovers, the 2 top standup targets and the outlanes. It caps at 10,000."
+     ],
+     [
+      "Multiplier",
+      "Hit the central lane standup target or knock down the 3 drop targets on the right. Maximum 15X."
+     ],
+     [
+      "Monty spot",
+      "Complete MONTY once: the MONTY light on the central lane target lights up."
+     ],
+     [
+      "Central special",
+      "Get the 40,000 / Special light: the Special then lights at the central lane target."
+     ],
+     [
+      "Outlane special",
+      "Complete MONTY a second time to light the Special in the outlane."
+     ],
+     [
+      "Pop bumper",
+      "Each hit scores 100 points."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

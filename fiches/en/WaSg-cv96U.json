@@ -1,0 +1,52 @@
+{
+ "guide": {
+  "id": "star-action",
+  "vps": [
+   "WaSg-cv96U"
+  ],
+  "title": "Star Action",
+  "sub": "Williams · 1973",
+  "source": "Written for Cyber Pinball from an instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "shots": {},
+    "intro": "Make your *bonus* climb, multiply it, then complete the *A-B-C-D* targets to earn an *extra ball*.",
+    "note": "Start with the drop targets and the three top buttons: they increase the bonus."
+   },
+   {
+    "title": "Other modes",
+    "tips": [
+     [
+      "Bonus",
+      "Hit a drop target or one of the three top pass-through buttons. The bonus rises by 1,000 up to 10,000."
+     ],
+     [
+      "Double and triple",
+      "Spin the central spinner or pass through the lit lane at the top. Your bonus goes to double, then triple."
+     ],
+     [
+      "Collect",
+      "The accumulated bonus is counted when the ball leaves the playfield."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Stars",
+      "Complete targets A, B, C and D to light the stars on the playfield."
+     ],
+     [
+      "Extra ball",
+      "With the stars lit, hit A, B, C and D again to earn an extra ball."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

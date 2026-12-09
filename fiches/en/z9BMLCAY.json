@@ -1,0 +1,68 @@
+{
+ "guide": {
+  "id": "ali",
+  "vps": [
+   "z9BMLCAY"
+  ],
+  "title": "Ali",
+  "sub": "Stern · 1980",
+  "source": "Written for Cyber Pinball from the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "shots": {},
+    "intro": "Complete *A-L-I* and *G-R-E-A-T-E-S-T* to light the extra ball, then the special. Raise the *multiplier* to grow your bonus.",
+    "note": "Start with the drop targets at the top: they prepare the multiplier."
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "A-L-I",
+      "Complete these letters to increase the value of the top center eject hole."
+     ],
+     [
+      "EXTRA BALL",
+      "Collect A-L-I and GREATEST. Then go through the top loop, while it is lit, to get SHOOT AGAIN."
+     ],
+     [
+      "SPECIAL",
+      "Collect ALI and GREATEST twice to light it. It is worth one free game."
+     ],
+     [
+      "Multiplier",
+      "Knock down the top target bank. The 2nd time lights 2X, then 3X, 4X, and finally 5X on the 5th time."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Cash in the bonus",
+      "Aim for the side eject hole: it pays the bonus with the multiplier lit."
+     ],
+     [
+      "End of ball",
+      "Losing the ball also pays out the entire bonus, multiplier included."
+     ],
+     [
+      "Side targets",
+      "Knock them down to advance the stars on the sides and score the value shown."
+     ],
+     [
+      "Limit",
+      "Only one extra ball per ball in play."
+     ],
+     [
+      "Tilt",
+      "A tilt only costs you the current ball."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

@@ -1,0 +1,70 @@
+{
+ "guide": {
+  "id": "aaron-spelling",
+  "vps": [
+   "7O0Ir6NU"
+  ],
+  "title": "Aaron Spelling",
+  "sub": "Data East · 1992",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Lance le *Tri-Ball* et encaisse les Jackpots à la rampe. Vise aussi les *5 cascades* pour le Super Stunt Spectacular.",
+    "note": "Commence par les bancs de cibles tombantes : ils préparent le Tri-Ball."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Abats les bancs de cibles tombantes pour allumer l'ICS Building (Hole 2).",
+     "Envoie la bille dans l'ICS Building : le Tri-Ball démarre.",
+     "Pendant le Tri-Ball, tire la rampe pour le Jackpot.",
+     "Fais les LW 1, 2 et 3 pour allumer le Double Jackpot.",
+     "Reprends la rampe pour le Double Jackpot.",
+     "Enchaîne encore la rampe pour le Quadruple Jackpot."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Stunts",
+      "Complète les LW 1, 2 et 3 pour encaisser la Stunt Value. La cascade s'affiche sur l'écran à points."
+     ],
+     [
+      "Super Stunt Spectacular",
+      "Réunis les 5 cascades : il rapporte 50 millions."
+     ],
+     [
+      "UZI Values",
+      "Remplis le Gun Clip avec les orbites. Une fois plein, tire sur le chargeur en façade de la borne pour marquer la valeur qui clignote."
+     ],
+     [
+      "Gunman",
+      "Pour le bonus maximal, tire sur lui après le flash de ses yeux, mais avant son tir."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Skill Shot",
+      "Avec le pistolet en façade de la borne, touche la cible allumée : 2 millions à la clé."
+     ],
+     [
+      "Extra Ball",
+      "Monte plusieurs fois la Freeway pour allumer l'Extra Ball."
+     ],
+     [
+      "Millions",
+      "Ces tirs répétés dans la Freeway rapportent aussi des millions."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

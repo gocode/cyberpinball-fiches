@@ -1,0 +1,56 @@
+{
+ "guide": {
+  "id": "band-wagon",
+  "vps": [
+   "osuJCBXN"
+  ],
+  "title": "Band Wagon",
+  "sub": "Bally · 1965",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "shots": {},
+    "intro": "Light up the numbers on the side of the Band Wagon. To do this, *hit the target with the same number when it is lit*.",
+    "note": "Start with targets 1, 2 and 3: they light up before each launch."
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Band Wagon Numbers",
+      "Hit a lit target to light its number on the carriage. An unlit target does not meet this condition."
+     ],
+     [
+      "Special",
+      "When the Special lanes are lit, send the ball through them: you win 1 Replay."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Score Replays",
+      "The card gives 1 Replay at each of these scores: 1600, 1700, 1800 and 1900 points."
+     ],
+     [
+      "End-of-Game Lottery",
+      "At the end of the game, numbers light up on the backboard. If the last digit of your score matches, you win 1 Replay."
+     ],
+     [
+      "Tilt",
+      "Nudge with care. TILT only penalizes the player who caused it."
+     ],
+     [
+      "Multiplayer",
+      "Up to 4 players. Insert a coin, wait for the counters to reset, then add the coins of the other players."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

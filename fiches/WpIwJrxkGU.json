@@ -1,0 +1,55 @@
+{
+ "guide": {
+  "id": "the-godfather",
+  "vps": [
+   "WpIwJrxkGU"
+  ],
+  "title": "The Godfather",
+  "sub": "Original · 2024",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Réussis les missions du plateau pour *devenir The Godfather*. Lance les multiballs en chemin. Commence par ouvrir le Portal."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Ouvre le Portal pour activer Multiball Island et lancer Family Multiball.",
+     "Termine New York Neighborhood pour activer deux billes à Multiball Island.",
+     "Complète la famille et active trois billes : c’est l’objectif de Family Multiball.",
+     "Trouve le tunnel caché et vise la porte de la maison Corleone pour activer deux billes."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Ramp Mission",
+      "Touche les cibles jaunes et vertes. Vise ensuite le Lock Ball pour lancer la mission."
+     ],
+     [
+      "Trois multiballs",
+      "La carte te demande aussi de réussir le multiball trois fois."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Jackpots",
+      "Allume les lampes de bonus pour qualifier les Jackpots."
+     ],
+     [
+      "Passage secret",
+      "Cherche le tunnel caché : il fait partie des objectifs de la table."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

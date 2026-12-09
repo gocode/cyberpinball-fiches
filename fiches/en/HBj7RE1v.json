@@ -1,0 +1,59 @@
+{
+ "guide": {
+  "id": "4-square",
+  "vps": [
+   "HBj7RE1v"
+  ],
+  "title": "4 Square",
+  "sub": "Gottlieb · 1971",
+  "source": "Written for Cyber Pinball from the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The goal",
+    "all": true,
+    "intro": "Score as many points as you can. Your priority: *loop the 1-2-3-4 sequence*, again and again, to raise the table's values.",
+    "note": "Start with targets 1 to 4."
+   },
+   {
+    "title": "Other modes",
+    "tips": [
+     [
+      "1-2-3-4 sequence",
+      "Loop it to score 500 points. It then starts over from zero."
+     ],
+     [
+      "1st and 2nd time",
+      "The first raises the value of the upper lanes. The second raises the value of the yellow targets."
+     ],
+     [
+      "3rd time",
+      "The green targets gain more value."
+     ],
+     [
+      "4th time",
+      "The green targets light up for the Special only. Hit them to win 1 free game."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "3-ball game",
+      "Hit the 1 or the 4: both are validated at once."
+     ],
+     [
+      "Base points",
+      "Upper lanes, yellow targets and green targets are worth 50 points, unless the table shows another value."
+     ],
+     [
+      "Lottery",
+      "At the end of the game, if the last digit of your score matches the number shown on the backboard, you win 1 free game."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

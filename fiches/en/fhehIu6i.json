@@ -1,0 +1,47 @@
+{
+ "guide": {
+  "id": "pirates-of-the-caribbean",
+  "vps": [
+   "fhehIu6i"
+  ],
+  "title": "Pirates of the Caribbean",
+  "sub": "Stern · 2006",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "shots": {},
+    "intro": "*Sink the ship* to challenge the Kraken, then *destroy it*. Also collect the treasures: they lead to the extra ball.",
+    "note": "Start by aiming for the ship."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Hit the ship repeatedly until it sinks.",
+     "Its sinking starts the battle against the Kraken.",
+     "To wipe out the Kraken, chain several shots at it."
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Extra ball via treasure",
+      "Collect treasure to light the extra ball."
+     ],
+     [
+      "Extra ball via the Kraken",
+      "Destroy the Kraken and take the Jack The Monkey award. Then choose Light Extra Ball on the compass."
+     ],
+     [
+      "Special",
+      "Beat Davy Jones and claim the Super Jackpot from Heart Multiball. Then take Light Special on the compass."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

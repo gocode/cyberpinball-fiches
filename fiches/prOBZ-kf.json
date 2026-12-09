@@ -1,0 +1,60 @@
+{
+ "guide": {
+  "id": "team-one",
+  "vps": [
+   "prOBZ-kf"
+  ],
+  "title": "Team One",
+  "sub": "Gottlieb · 1977",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {},
+    "intro": "Marque des points et gagne des billes avec le *WOW* : chacun vaut *une bille en plus*. Une partie compte au moins 5 billes.",
+    "note": "Commence par les deux séries de cibles tombantes, à gauche et à droite."
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Cibles de gauche",
+      "Termine la série de gauche pour allumer le passage du bas à gauche."
+     ],
+     [
+      "Cibles de droite",
+      "Termine la série de droite pour allumer le passage du bas à droite."
+     ],
+     [
+      "WOW",
+      "Termine les deux séries : la cible centrale s’allume. Touche-la pour gagner une bille."
+     ],
+     [
+      "Séquence 1 à 6",
+      "Complète les numéros 1 à 6 pour allumer les cibles tombantes pour « YOU »."
+     ],
+     [
+      "Séquence refaite",
+      "Si tu la complètes à nouveau, elle repart à zéro après la bille en cours."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Bumpers",
+      "Chaque coup de bumper rapporte 100 points."
+     ],
+     [
+      "Tilt",
+      "Secoue avec douceur : un tilt te coûte la bille en jeu et une bille de plus."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

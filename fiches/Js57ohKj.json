@@ -1,0 +1,63 @@
+{
+ "guide": {
+  "id": "gold-ball",
+  "vps": [
+   "Js57ohKj"
+  ],
+  "title": "Gold Ball",
+  "sub": "Bally · 1983",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Allume les couloirs *P-L-A-Y* et les cibles *1-2-3*, et complète *G-O-L-D-B-A-L-L*. Chaque série rapporte la récompense allumée.",
+    "note": "Commence par les couloirs du haut : ils peuvent aussi donner une extra ball quand elle est allumée."
+   },
+   {
+    "title": "La Gold Ball",
+    "tips": [
+     [
+      "Gold Ball",
+      "Quand elle est sur le plateau, *tout ce que tu marques est triplé*. Profites-en."
+     ],
+     [
+      "Gold Ball Special",
+      "La Gold Ball l’allume. Complète alors G-O-L-D-B-A-L-L avec elle pour gagner une partie gratuite."
+     ],
+     [
+      "Bouton du haut",
+      "La Gold Ball allume aussi le special d’un bouton de passage en haut. Va le chercher, à droite."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Lane change",
+      "Utilise le bouton du flipper droit pour déplacer les lumières des couloirs du haut."
+     ],
+     [
+      "Cibles 1-2-3",
+      "La récompense allumée peut être 2X, 3X, 100 000 ou Special. Regarde-la avant de viser."
+     ],
+     [
+      "Special",
+      "Couloirs du haut, cibles 1-2-3, G-O-L-D-B-A-L-L et bouton en haut à droite : chacun donne une partie gratuite s’il est allumé pour ça."
+     ],
+     [
+      "Extra ball",
+      "Allume les couloirs du haut quand l’extra ball est allumée."
+     ],
+     [
+      "Tilt",
+      "Ne secoue pas trop : le tilt te coûte la bille en cours."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

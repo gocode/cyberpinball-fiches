@@ -1,0 +1,100 @@
+{
+ "guide": {
+  "id": "rattlecan",
+  "vps": [
+   "FWS7y6V6qy"
+  ],
+  "title": "Rattlecan",
+  "sub": "Original · 2025",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Sauve tes quatre amis, finis les modes Spectrum, prends un *Super Jackpot* et bats *Slater*. Tu ouvres alors le mode final *Total Saturation*.",
+    "note": "Commence par la bille captive pour les sauvetages, ou par les tirs de couleur Spectrum."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Spectrum : fais quatre tirs d’une même couleur pour la compléter. Quand le scoop gauche est allumé, il lance le multiball.",
+     "Cyan, Magenta et Yellow se jouent à 2 billes. Blue, Red et Green à 3 billes.",
+     "Rescue : verrouille 3 billes pour lancer un multiball à 4 billes.",
+     "Si les deux types de multiball sont prêts, tu obtiens un multiball hybride.",
+     "Termine un mode avec au moins 2 billes en jeu : les autres billes sont lancées et les jackpots se rallument.",
+     "Fais tourner la bombe (Spin Can) pour monter la valeur du jackpot."
+    ]
+   },
+   {
+    "title": "Mode final",
+    "steps": [
+     "Boss Slater : complète une des séries Spectrum ou sauve 3 amis. Frappe la bille captive pour le blesser.",
+     "Attention : après 3 défaites contre Slater, tu perds ta progression.",
+     "Prends au moins un Super Jackpot avant de finir les objectifs. Sinon, Spectrum, Rescue et boss repartent de zéro.",
+     "Total Saturation : multiball à 4 billes, tous les tirs sont des jackpots, avec 40 s de sauvegarde de bille.",
+     "Après Total Saturation, la partie recommence avec les points doublés."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Rescue",
+      "Frappe 3 fois la bille captive, puis abats les cibles tombantes de l’araignée. Un ami ne demande qu’une série, les autres davantage."
+     ],
+     [
+      "Cyan",
+      "Orbite gauche, bullseye gauche, cible fixe droite."
+     ],
+     [
+      "Blue / Magenta",
+      "Blue : orbite gauche, rampe gauche, les deux bullseyes. Magenta : rampe gauche, bullseye gauche, cible fixe droite."
+     ],
+     [
+      "Red",
+      "Rampe gauche, bullseye gauche, rampe droite, spinner."
+     ],
+     [
+      "Yellow",
+      "Rampe droite, cible fixe droite, spinner."
+     ],
+     [
+      "Green",
+      "Rampe droite, spinner, orbite gauche, bullseye gauche."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Couloirs du bas",
+      "Complète les couloirs intérieurs et extérieurs : multiplicateur de bonus et sauvegarde de bille déplaçable."
+     ],
+     [
+      "Couloirs du haut",
+      "Complète-les pour augmenter le multiplicateur de bonus."
+     ],
+     [
+      "Extra Ball",
+      "3 au maximum : pour les 3 premiers sauvetages, pour 3 couleurs Spectrum au choix, puis pour les 3 dernières."
+     ],
+     [
+      "Score",
+      "Les contacts valent plus à mesure que tu finis des modes Spectrum et des sauvetages."
+     ],
+     [
+      "En multiball",
+      "Tes points sont multipliés selon le nombre de billes en jeu."
+     ],
+     [
+      "Orbites",
+      "Quand les locks ou le boss sont allumés, l’orbite envoie la bille dans le gobble hole."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

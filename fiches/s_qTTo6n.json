@@ -1,0 +1,47 @@
+{
+ "guide": {
+  "id": "truck-stop",
+  "vps": [
+   "s_qTTo6n"
+  ],
+  "title": "Truck Stop",
+  "sub": "Bally · 1988",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Roule jusqu’à la ville de destination. Pour ça, *complète C-I-T-Y cinq fois* et vise le Multi-Ball à la Gas Station.",
+    "note": "Commence par la rampe : elle donne les lettres de CITY."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Complète les lumières CITY qui clignotent pour préparer le blocage de bille.",
+     "Quand le blocage est allumé, envoie la bille à la Gas Station : elle la garde.",
+     "Épelle C-I-T-Y cinq fois pour atteindre la destination et préparer la libération.",
+     "Quand « Multi-Ball » est allumé, la Gas Station lance le multiball."
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Rampe",
+      "Tire dans la rampe pour marquer des lettres de CITY."
+     ],
+     [
+      "Champignons",
+      "Quand ils sont allumés, touche-les : ils donnent aussi des lettres de CITY."
+     ],
+     [
+      "Bonus",
+      "Passe d’abord par les cibles tombantes du centre. Elles préparent la cible centrale, qui fait monter le multiplicateur de bonus."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

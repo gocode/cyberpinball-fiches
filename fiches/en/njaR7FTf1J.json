@@ -1,0 +1,97 @@
+{
+ "guide": {
+  "id": "big-trouble-in-little-china",
+  "vps": [
+   "njaR7FTf1J"
+  ],
+  "title": "Big Trouble in Little China ",
+  "sub": "Original · 2026",
+  "source": "Written for Cyber Pinball from the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The goal",
+    "all": true,
+    "intro": "Start the *six main modes* and finish them to go challenge *Lo Pan*.",
+    "note": "Start by sending the ball hard into the quest orbit: the scoop rises. Then aim for it to start a mode."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Super Spinner: make 125 turns on the top spinner to start a 2-ball multiball.",
+     "Hit Wildman again and again to beat him and hit a jackpot. He needs more hits each time.",
+     "Miao Yin Multiball: if only one ball is left, the Henry light turns on. You have 10 seconds to make the right orbit and relaunch.",
+     "This relaunch requires having locked 3 balls. It works only once per multiball."
+    ]
+   },
+   {
+    "title": "Final mode",
+    "steps": [
+     "After 2, 4, then 6 modes are finished, a mini wizard starts.",
+     "Rain adds wind, Thunder shakes the table, Lightning can block one flipper at a time.",
+     "For the grand finale, finish all 6 main modes, then shoot 5 times under the skull ramp.",
+     "Score 5 super jackpots, then beat Lo Pan to earn the mega jackpot."
+    ]
+   },
+   {
+    "title": "The six modes",
+    "tips": [
+     [
+      "Mode 1",
+      "Alternate dragon tube and far-right under-ramp passage, in 4 shots."
+     ],
+     [
+      "Mode 2",
+      "Make 8 shots. A full wraparound (from behind) counts double."
+     ],
+     [
+      "Mode 3",
+      "Alternate the two inner orbits, in 4 shots."
+     ],
+     [
+      "Mode 4",
+      "Alternate the far-left ramp and the far-right under-ramp passage, in 4 shots."
+     ],
+     [
+      "Mode 5",
+      "Alternate top spinner and bottom spinner, in 4 shots."
+     ],
+     [
+      "Mode 6",
+      "Chain left ramp, right ramp, left orbit and bottom-right spinner."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Skill shots",
+      "Super: left orbit then right ramp. Freaky: top orbit without hitting bumpers."
+     ],
+     [
+      "WANG",
+      "Light the letters through the bottom lanes to get a ball save or kickbacks for 20 seconds."
+     ],
+     [
+      "Multipliers",
+      "The 4 JACK drop targets raise the playfield multiplier, which is lost with the ball. Mind, Body, Soul raise the bonus multiplier, which stays."
+     ],
+     [
+      "Eggschen",
+      "5 passes through the right inner orbit and the dragon tube give one ball (6 max). Cash in at the lit left orbit."
+     ],
+     [
+      "Eddie",
+      "Trigger his help with one of the Magna Save buttons."
+     ],
+     [
+      "Extra ball",
+      "Earn it through sewer returns, 3 wins over Wildman, the mystery, or the combo record. Take it at the Extra Ball orbit."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

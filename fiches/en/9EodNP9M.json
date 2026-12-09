@@ -1,0 +1,55 @@
+{
+ "guide": {
+  "id": "monte-carlo",
+  "vps": [
+   "9EodNP9M"
+  ],
+  "title": "Monte Carlo",
+  "sub": "Gottlieb · 1987",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Spin the *roulette* to win big. It can light *Extra Ball* and *Special*. A game is played with 3 balls.",
+    "note": "Watch the right ramp: when it flashes, it is worth *10,000,000*."
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "10,000,000 Ramp",
+      "The right ramp flashes at random times. Shoot it at that moment to score 10,000,000."
+     ],
+     [
+      "Bet Bonus",
+      "A \"covered\" number is a lit number. Hit it on the roulette to collect the bonus."
+     ],
+     [
+      "Bet Bonus: Other Ways",
+      "The left ramp also collects it. It is also collected when the ball drains from play."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Extra Ball",
+      "Hit \"0\" on the roulette to light it. Then shoot the lit right or left hole."
+     ],
+     [
+      "Special",
+      "Hit \"00\" on the roulette to light it. Then shoot the top hole."
+     ],
+     [
+      "Top Lanes",
+      "Hold the right flipper button down to lock the rotation of the top lanes."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

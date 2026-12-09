@@ -1,0 +1,51 @@
+{
+ "guide": {
+  "id": "cue-ball-wizard",
+  "vps": [
+   "4pNRdUS2"
+  ],
+  "title": "Cue Ball Wizard",
+  "sub": "Gottlieb · 1992",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Termine la série qui clignote, *billes pleines ou rayées*. Rentre ensuite la *8-ball* au centre : la rampe s’ouvre alors pour le multiball.",
+    "note": "Commence par les billes qui clignotent."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Complète toutes les billes pleines ou rayées qui clignotent.",
+     "Tire au centre pour rentrer la 8-ball. La rampe est alors qualifiée pour le multiball.",
+     "Pendant le multiball, réussis les trois jackpots de couleur : jaune, bleu et rouge.",
+     "Les trois en poche, vise la rampe pour le SUPER JACKPOT."
+    ]
+   },
+   {
+    "title": "Mode final : 9-BALL",
+    "steps": [
+     "Quand la rampe clignote, tire dedans pour lancer une manche WAGON WHEEL.",
+     "Termine les 7 manches.",
+     "La rampe est alors qualifiée pour le 9-BALL."
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Billes",
+      "Une partie se joue en 3 billes."
+     ],
+     [
+      "Pages d’aide",
+      "Hors partie, maintiens le bouton de flipper droit. Sans le lâcher, tourne les pages avec le bouton gauche."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

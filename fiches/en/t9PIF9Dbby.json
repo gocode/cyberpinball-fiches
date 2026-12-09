@@ -1,0 +1,71 @@
+{
+ "guide": {
+  "id": "secret-agent",
+  "vps": [
+   "t9PIF9Dbby"
+  ],
+  "title": "Secret Agent",
+  "sub": "Original · 2024",
+  "source": "Written for Cyber Pinball from the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "shots": {},
+    "intro": "Complete your missions and start the multiballs. *Aim for the super jackpots*, then open the showdowns.",
+    "note": "Choose your mission at the start of the ball."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Cyber Multiball: hit the spinner to light it, then launch it.",
+     "Water Multiball: hit the blue target, then complete the hurry-ups at the blue arrows. The lock lights at the upper saucer.",
+     "Fire Multiball: complete F-I-R-E, then go to the left ramp lock.",
+     "Earth Multiball: hit the orange target bank to light the lock and lock balls.",
+     "Air Multiball: complete A-E-R-O-B-A-S-E. It lights at the right ramp.",
+     "Ice Multiball: knock down the I-C-E targets, then go to the right loop lock."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Missions",
+      "After a mission, shoot the upper saucer for the next one."
+     ],
+     [
+      "Super Jackpot",
+      "In multiball, collect enough jackpots, then shoot the side ramp."
+     ],
+     [
+      "Stacked Super Jackpots",
+      "Collect those from several multiballs at once: you score more."
+     ],
+     [
+      "Showdown",
+      "For a color, play its two modes and take its super jackpot. Its showdown becomes available."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "2X and 3X",
+      "Complete the yellow targets to light X. Then shoot under the upper flipper: score multiplied for 30 seconds."
+     ],
+     [
+      "Combos",
+      "When the COMBO lamp flashes, the matching shot is worth double."
+     ],
+     [
+      "Bag of Tricks",
+      "Complete the turquoise targets to advance it. Collect it under the upper flipper: random reward."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

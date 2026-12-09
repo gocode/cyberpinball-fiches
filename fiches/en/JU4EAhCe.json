@@ -1,0 +1,75 @@
+{
+ "guide": {
+  "id": "starship-troopers",
+  "vps": [
+   "JU4EAhCe"
+  ],
+  "title": "Starship Troopers",
+  "sub": "Sega · 1997",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "shots": {},
+    "intro": "Eliminate the bugs and *advance from planet to planet*. Also aim for the multiballs and their jackpots.",
+    "note": "Start by hitting the Warrior at the Live Fire Assault Range."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Hit the Warrior at the Live Fire Assault Range until \"Multiball\" lights up.",
+     "In multiball, shoot into one of the ramps for the Jackpot.",
+     "Finish the \"Hits\" on the Warrior or collect Jackpots to light the Super Jackpot.",
+     "Go get the Super Jackpot at the Live Fire Assault Range."
+    ]
+   },
+   {
+    "title": "Planets and Planet Multiball",
+    "steps": [
+     "Eliminate all the bugs on the planet.",
+     "Choose: left hole \"Arm Nukes\" or center hole \"Advance Planet\". Both give the Hurry-Up Value and the next planet.",
+     "\"Arm Nukes\" also starts the Planet Multiball with 2 balls.",
+     "Make all the Nuke Shots and the Double Nuke Shot.",
+     "Then hit the Warrior for the SUPER NUKE."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Orbit",
+      "Go through the return lanes, near the flippers, to light the feature. Four Orbit Shots lock one ball."
+     ],
+     [
+      "Orbit Multiball",
+      "Lock two balls to start it. Then shoot the Orbit Shots for the Jackpots."
+     ],
+     [
+      "Recon",
+      "Make both ramps, then shoot into the center hole: mystery prize. The possible prizes increase with each qualification."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Stronger Nukes",
+      "\"Advance Planet\" increases the value of the Nukes for the next Planet Multiball. The more planets you save, the higher they go."
+     ],
+     [
+      "Flashing Shots",
+      "Watch the flashing shots and the special features."
+     ],
+     [
+      "Missions",
+      "Complete the missions to boost your score."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

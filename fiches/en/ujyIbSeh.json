@@ -1,0 +1,80 @@
+{
+ "guide": {
+  "id": "canasta-86",
+  "vps": [
+   "ujyIbSeh"
+  ],
+  "title": "Canasta 86",
+  "sub": "Inder · 1986",
+  "source": "Written for Cyber Pinball from an instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "You have 3 balls. Collect the *colored balloon combinations* and knock down the *drop targets* to go for a big score, Extra Ball and Special.",
+    "note": "Start with the colors and the drop target banks, on the left and on the right."
+   },
+   {
+    "title": "Color Combinations",
+    "tips": [
+     [
+      "Special",
+      "Collect orange and purple, or red and yellow, to light it in the upper lanes."
+     ],
+     [
+      "Extra Ball",
+      "Collect green and orange, or blue and red, to light it in the upper lanes."
+     ],
+     [
+      "10,000 points",
+      "Green and blue: the value is played on the spinner."
+     ],
+     [
+      "50,000 points",
+      "Orange and red: go get them in an upper lane."
+     ],
+     [
+      "100,000 points",
+      "Yellow and purple: go get them in an upper lane."
+     ]
+    ]
+   },
+   {
+    "title": "Extra Ball and Special",
+    "tips": [
+     [
+      "Drop Targets",
+      "Knock down the left or right bank to open up your chances for an Extra Ball."
+     ],
+     [
+      "Where to Get the Extra Ball",
+      "Aim for the target behind the bank, on the left or right, or the lower side lane, on each side."
+     ],
+     [
+      "Where to Get the Special",
+      "Watch the center target and the lower targets: the Special is played there in alternation."
+     ]
+    ]
+   },
+   {
+    "title": "Bonus",
+    "tips": [
+     [
+      "Multiplier",
+      "Your bonus can be multiplied by 2 or by 5."
+     ],
+     [
+      "Bonus at Maximum",
+      "You can also raise it up to the maximum."
+     ],
+     [
+      "How to Do It",
+      "Pass through the relevant lanes or hit the center target. Follow the lights on the table."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

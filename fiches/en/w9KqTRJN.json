@@ -1,0 +1,64 @@
+{
+ "guide": {
+  "id": "blackwater-100",
+  "vps": [
+   "w9KqTRJN"
+  ],
+  "title": "Blackwater 100",
+  "sub": "Bally · 1988",
+  "source": "Written for Cyber Pinball from the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Lap loop: *light all 8 sections* to finish a lap. After each lap, attempt the *Special Test*.",
+    "note": "Start with the entry gate, then light the sections."
+   },
+   {
+    "title": "The Laps",
+    "tips": [
+     [
+      "Sections",
+      "Light all 8 to complete a lap."
+     ],
+     [
+      "Fast Line",
+      "Make it to validate a flashing section."
+     ],
+     [
+      "Bottom buttons",
+      "Use them to change the flashing sections."
+     ]
+    ]
+   },
+   {
+    "title": "Special Test",
+    "steps": [
+     "Finish a lap first.",
+     "Aim for the top saucer.",
+     "When the ball is ejected, shoot toward *Downhill*.",
+     "Collect *1 million* points and the *Special*."
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Start",
+      "One bottom button lowers the start gate."
+     ],
+     [
+      "Green light",
+      "React fast on green: the faster you are, the more you score."
+     ],
+     [
+      "Best reflex",
+      "The fastest reaction is worth 250,000 points."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

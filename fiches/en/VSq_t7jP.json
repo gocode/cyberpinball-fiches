@@ -1,0 +1,73 @@
+{
+ "guide": {
+  "id": "big-buck-hunter-pro",
+  "vps": [
+   "VSq_t7jP"
+  ],
+  "title": "Big Buck Hunter Pro",
+  "sub": "Stern · 2010",
+  "source": "Written for Cyber Pinball from the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "shots": {},
+    "intro": "Hunt the animals on the table. Collect the *Buck, Elk, Moose, Ram, Bird and Bonus Round* rewards to prepare *Open Season*.",
+    "note": "Start by aiming for the lit top lane at launch, then go after the Buck."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "*Big Buck Multiball*: shoot the Buck to light a cartridge. Light all 5.",
+     "*Elk Multiball*: complete the bottom lanes to spell E-L-K. Elk Hurry-Up lights at the left orbit.",
+     "Then shoot the left orbit: collect the Hurry-Up and start the multiball.",
+     "*Bird Multiball*: hit the Bird target to advance toward one of the 4 multiballs: Pheasant, Dove, Duck or Turkey."
+    ]
+   },
+   {
+    "title": "Open Season",
+    "steps": [
+     "Collect the Buck, Elk and Moose rewards.",
+     "Also collect Ram, Bird and Bonus Round.",
+     "Then head to the Bird target, where *Open Season* gets ready."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Moose on the Loose",
+      "Shoot the left ramp to spell M-O-O-S-E and start this scoring round."
+     ],
+     [
+      "Ram Double Scoring",
+      "Shoot R-A-M to start double points."
+     ],
+     [
+      "Bonus Round",
+      "Hit the bumpers to light it at the right orbit. Then shoot into that orbit."
+     ],
+     [
+      "Pappy's Porch",
+      "Complete the left standup targets for a mystery reward."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Skill Shot",
+      "At launch, send the ball into the lit top lane."
+     ],
+     [
+      "C-O-W Lanes",
+      "Complete the three top lanes to raise your bonus multiplier."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

@@ -1,0 +1,46 @@
+{
+ "guide": {
+  "id": "alive",
+  "vps": [
+   "N7u4auMl"
+  ],
+  "title": "Alive",
+  "sub": "Brunswick · 1978",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Marque un maximum de points. *Touche les cibles* pour multiplier ton bonus et vise le droit de rejouer."
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Double Bonus",
+      "Touche la cible gauche et la cible droite."
+     ],
+     [
+      "Triple Bonus",
+      "Touche les trois cibles."
+     ],
+     [
+      "Same Player Plays Again",
+      "Touche tous les points à marquer, puis fais sortir la bille par le passage latéral. Tu rejoues."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Lumière Bonus",
+      "Quand elle est allumée, les 50 points en valent 500 et les 100 points en valent 1000."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

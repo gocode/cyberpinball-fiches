@@ -1,0 +1,75 @@
+{
+ "guide": {
+  "id": "genesis",
+  "vps": [
+   "yuo1rci6"
+  ],
+  "title": "Genesis",
+  "sub": "Gottlieb · 1986",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Gagne des lettres pour compléter les parties du corps. *Complète-les toutes* pour allumer LIFEFORCE, puis vise la vari-target à fond.",
+    "note": "Commence par les cibles et les séquences qui clignotent : elles donnent des lettres."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Gagne des lettres pour terminer une partie du corps.",
+     "Quand le jeu le demande, cette partie complétée prépare la rampe à capturer la bille.",
+     "Pendant le multiball, profite-en : ton multiplicateur de score est doublé."
+    ]
+   },
+   {
+    "title": "Lifeforce",
+    "steps": [
+     "Complète toutes les parties du corps pour allumer LIFEFORCE.",
+     "Quand LIFEFORCE clignote, repousse la vari-target jusqu'au bout pour dévoiler le robot.",
+     "La vari-target poussée à fond allume aussi le SPECIAL."
+    ]
+   },
+   {
+    "title": "Les lettres",
+    "tips": [
+     [
+      "Vari-target",
+      "Pousse-la jusqu'au bout pour gagner des lettres."
+     ],
+     [
+      "Couloirs de retour",
+      "Ils font clignoter la vari-target un moment. Pousse-la alors à fond : une lettre dans chaque partie du corps."
+     ],
+     [
+      "Cibles tombantes",
+      "Réussis la séquence 1-2-3 : une lettre dans la partie du corps la plus avancée."
+     ],
+     [
+      "Clignotants",
+      "Touche les cibles ou réussis les séquences qui clignotent pour gagner des lettres."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Extra Ball",
+      "Trois parties du corps complètes l'allument. Termine la suivante pour la gagner."
+     ],
+     [
+      "Multiplicateur",
+      "Compléter des parties du corps, quand le jeu le demande, le fait monter."
+     ],
+     [
+      "Multi-Multiplier",
+      "En multiball, le multiplicateur compte double. C'est le moment de marquer."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

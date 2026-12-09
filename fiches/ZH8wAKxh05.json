@@ -1,0 +1,75 @@
+{
+ "guide": {
+  "id": "carnival-games",
+  "vps": [
+   "ZH8wAKxh05"
+  ],
+  "title": "Carnival Games",
+  "sub": "Original · 2025",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Lance des jeux de foire et gagne des *lettres Carnival* pour gonfler ton bonus. Vise aussi le *Multiball* chez le clown.",
+    "note": "Commence par réunir 4 lumières « GAME » pour ouvrir la billetterie."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Abats les cibles en forme de dents du clown pour activer le blocage.",
+     "Tire dans la bouche du clown pour bloquer une bille.",
+     "Bloque *3 billes* pour lancer le Multiball."
+    ]
+   },
+   {
+    "title": "Modes de jeu",
+    "tips": [
+     [
+      "Lancer un mode",
+      "Allume 4 lumières « GAME », puis tire dans la billetterie ouverte. À la clé : 5 000 points et une lettre Carnival."
+     ],
+     [
+      "Whac A Mole",
+      "Les taupes sortent au hasard. Abats-en 6. 250 points."
+     ],
+     [
+      "Horse Race",
+      "Tire dans les couloirs de course pour faire avancer ton cheval. Jusqu'à 750 points."
+     ],
+     [
+      "Water Guns",
+      "Touche les bumpers du haut pour arroser les clowns. 150 points."
+     ],
+     [
+      "Skee Ball",
+      "Vise les couloirs de skee ball. Jusqu'à 250 points."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Skill shot",
+      "Dose ton lancer : 1 000 points et des fonctions du jeu s'allument."
+     ],
+     [
+      "Couloirs",
+      "Un couloir intérieur vaut 100 points. Un couloir extérieur allumé en vaut 1 000."
+     ],
+     [
+      "Bonus de fin de bille",
+      "Les coups de bumpers, les modes de jeu et les rampes l'alimentent."
+     ],
+     [
+      "Multiplicateur",
+      "Chaque série de 4 lettres Carnival augmente le bonus de fin de bille, jusqu'à 5X."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

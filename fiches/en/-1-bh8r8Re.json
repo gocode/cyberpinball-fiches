@@ -1,0 +1,68 @@
+{
+ "guide": {
+  "id": "dark-chaos",
+  "vps": [
+   "-1-bh8r8Re"
+  ],
+  "title": "Dark Chaos",
+  "sub": "Original · 2025",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "shots": {},
+    "intro": "Save the Earth: *hold out through the 9 Meteor Waves*, then blast the last asteroid.",
+    "note": "Destroy the meteors before they impact. If the Earth has no life left, your flippers drop out."
+   },
+   {
+    "title": "Final Mode",
+    "steps": [
+     "Survive all 9 waves. A new wave arrives every 45 seconds.",
+     "Protect the Earth's life: every meteor that hits it damages it.",
+     "In the Final Battle, destroy the huge asteroid threatening the planet."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Combo Command",
+      "Wizard mode: chain 8 combos to earn it."
+     ],
+     [
+      "Fully Loaded",
+      "Wizard mode: max out your weapons to earn it."
+     ],
+     [
+      "Training",
+      "Complete the training missions: power-ups become easier to collect."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Power-ups",
+      "Between waves, stock up on weapons and defenses."
+     ],
+     [
+      "Weapons",
+      "Hit meteors with Proton Cannons, Cluster Bombs, Moon Missiles and Nukes."
+     ],
+     [
+      "Nuke",
+      "Earn it with 3 skill shots or 3 training sessions. It wipes out an entire wave."
+     ],
+     [
+      "Defenses",
+      "To stay alive, collect Shields, Ship Savers, Health and Time Warp."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

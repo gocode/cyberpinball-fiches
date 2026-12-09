@@ -1,0 +1,64 @@
+{
+ "guide": {
+  "id": "alien-covenant",
+  "vps": [
+   "voeHmcy2J-"
+  ],
+  "title": "Alien Covenant",
+  "sub": "Original · 2023",
+  "source": "Written for Cyber Pinball from the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Recruit the crew and run the Covenant Missions. They bring you closer to the *Hive Multiball*, where the Flamethrower Jackpot awaits.",
+    "note": "Start with the Crew Targets: they advance missions and raise your score."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Start Hive Multiball: complete mission steps or hit the Hive Target.",
+     "Light the Flamethrower: complete missions or shoot the lit targets.",
+     "During multiball, hit the Flamethrower for a *big jackpot*.",
+     "Keep as many balls in play as possible: they earn more points and rewards."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Facehugger Alert",
+      "Hit the Facehugger Target. Before the timer runs out, make the lit shots: you avoid infection and earn a reward."
+     ],
+     [
+      "Chestburster Bonus",
+      "Complete Facehugger Alert or hit the Chestburster Target. Aim for the lit shots: big points and a multiplier."
+     ],
+     [
+      "Covenant Missions",
+      "Start them and complete them to explore the new world and move toward Hive Multiball."
+     ],
+     [
+      "Mother Computer",
+      "Hit its targets: you collect data, advance missions, light features and discover special rewards."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Extra Ball",
+      "Light it by completing missions, claiming key rewards or reaching score milestones."
+     ],
+     [
+      "Missions",
+      "They do everything: multiball, Flamethrower and Extra Ball. Make them your priority."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

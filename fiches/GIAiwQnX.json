@@ -1,0 +1,64 @@
+{
+ "guide": {
+  "id": "the-avengers-pro",
+  "vps": [
+   "GIAiwQnX"
+  ],
+  "title": "The Avengers (Pro)",
+  "sub": "Stern · 2012",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Réunis les Avengers en jouant leurs tirs allumés. *Rassemble toute l’équipe* pour te qualifier pour le mode final.",
+    "note": "Commence par viser les tirs Avenger allumés : ils font avancer ou démarrent les modes Avengers."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "*Hulk Multiball* : touche les cibles tombantes Hulk pour le préparer.",
+     "Lance-le ensuite en visant Hulk et/ou les flèches Hulk Multiball.",
+     "*Loki Multiball* : épelle L-O-K-I avec les couloirs du bas pour allumer les locks.",
+     "Envoie 3 billes dans le lock de la rampe droite pour démarrer."
+    ]
+   },
+   {
+    "title": "Mode final",
+    "steps": [
+     "Rassemble Thor, Hawkeye, Hulk, Captain America, Black Widow et Iron Man.",
+     "Tu te qualifies ainsi pour le mode final *Assault on the Helicarrier*.",
+     "*Battle for Earth* : termine tout ce que demande le mode final des Avengers."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Avengers Assemble",
+      "Vise les tirs Avenger allumés pour avancer ou lancer un mode."
+     ],
+     [
+      "Tesseract",
+      "Frappe le cube tournant pour épeler C-O-S-M-I-C. Tu lances alors une manche Tesseract Scoring."
+     ],
+     [
+      "Secrets of S.H.I.E.L.D.",
+      "Complète les cibles S.H.I.E.L.D. pour allumer Nick Fury. Touche ensuite sa cible pour prendre le prix."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Skill Shot",
+      "Au lancement, envoie la bille dans le couloir du haut allumé."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

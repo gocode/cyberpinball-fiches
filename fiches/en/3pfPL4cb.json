@@ -1,0 +1,67 @@
+{
+ "guide": {
+  "id": "rollergames",
+  "vps": [
+   "3pfPL4cb"
+  ],
+  "title": "Rollergames",
+  "sub": "Williams · 1990",
+  "source": "Written for Cyber Pinball from the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Chain the targets and the THE WALL ramp. *Aim for Multi-Ball and its jackpots.* Also mark the 6 TEAMS to light the extra ball.",
+    "note": "Start with the W-A-R targets to prepare the lock."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Hit the W-A-R targets to light the lock on the THE WALL ramp.",
+     "Lock your balls through this ramp. With 3 balls locked, Multi-Ball starts.",
+     "During Multi-Ball, shoot the THE WALL ramp: each shot scores a jackpot."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "SUDDEN DEATH",
+      "The MAGNET stays lit. Each shot into the THE WALL ramp is worth 1,000,000."
+     ],
+     [
+      "Drop targets",
+      "During SUDDEN DEATH, knock them all down for 2,000,000."
+     ],
+     [
+      "THE PIT",
+      "Light its features, then shoot it: it activates the MAGNET, pays ROLLERMOTION and the W-I-L-L-I-A-M-S bonus."
+     ],
+     [
+      "ROLLERMOTION",
+      "Hit the 1-2-3 targets to light it at THE PIT."
+     ],
+     [
+      "S-K-A-T-E",
+      "Hit these targets: they light the MAGNET and advance W-I-L-L-I-A-M-S on the fronton."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Extra ball",
+      "Shoot the lit JETWAYS to score TEAMS. The 6 TEAMS light the extra ball."
+     ],
+     [
+      "Bonus X",
+      "Go through the J-E-T lanes for the bonus multiplier."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

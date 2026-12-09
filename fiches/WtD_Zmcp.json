@@ -1,0 +1,66 @@
+{
+ "guide": {
+  "id": "shovel-knight",
+  "vps": [
+   "WtD_Zmcp"
+  ],
+  "title": "Shovel Knight",
+  "sub": "Original · 2017",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Traverse les niveaux et *affronte les boss*. En chemin, vise les deux multiballs : *Shovel Knight* et *Wanderer*.",
+    "note": "Commence par n’importe quel tir : hors combat de boss, chacun fait avancer le niveau."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Shovel Knight : complète les cibles vertes S-H-O-V-E-L et K-N-I-G-H-T pour allumer le lock.",
+     "Bloque deux billes aux tirs verts des rampes gauche et centrale, puis tire le tir vert au saucer droit.",
+     "Pendant ce multiball, vise les tirs ambre, orange et rouges pour les jackpots.",
+     "Complète S-H-O-V-E-L K-N-I-G-H-T pour allumer le super jackpot au trou violet du plateau supérieur.",
+     "Wanderer : touche les bumpers et le spinner, puis tire le tir turquoise pour lancer son multiball.",
+     "Pendant Wanderer, vise les tirs turquoise pour allumer un jackpot au VUK (l’éjecteur vertical)."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Levels",
+      "Termine un niveau, puis tire le tir bleu au saucer droit pour lancer un combat de boss."
+     ],
+     [
+      "Bosses",
+      "Pendant le combat, vise les tirs bleus et les cibles qui clignotent."
+     ],
+     [
+      "Mystery",
+      "Complète les trois cibles rouges au-dessus du saucer droit. Va ensuite chercher le prix au couloir central (tir rose)."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Multiplier 2X",
+      "Complète les lumières blanches des couloirs du bas. Ton tir suivant active le 2X pendant 60 secondes."
+     ],
+     [
+      "Bonus X",
+      "Abats les drop targets pour monter le multiplicateur de bonus."
+     ],
+     [
+      "Combos",
+      "Enchaîne les tirs jaunes pour faire grimper la valeur, puis encaisse-la au tir orange."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

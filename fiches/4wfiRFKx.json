@@ -1,0 +1,72 @@
+{
+ "guide": {
+  "id": "corvette",
+  "vps": [
+   "4wfiRFKx"
+  ],
+  "title": "Corvette",
+  "sub": "Bally · 1994",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "*Collectionne les Corvette* et découvre une Corvette du futur. Gagne des courses pour ajouter des voitures à ta collection.",
+    "note": "Pour commencer : vise la boucle extérieure gauche et prépare le multiball."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Tire dans la boucle extérieure gauche pour allumer LT-5 Lock.",
+     "Tire dans Engine Ramp pour bloquer les billes.",
+     "En Rev Mode, utilise les flippers pour faire monter le moteur en régime.",
+     "Pendant Engine Multi-ball, vise la boucle intérieure et Skid Pad Ramp : Torque et Horsepower Jackpots."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Corvette Challenge",
+      "Termine les tirs bleus pour allumer Start Challenge, puis tire dessus pour lancer la course."
+     ],
+     [
+      "La course",
+      "Enchaîne les tirs pour que ta voiture bleue batte la rouge de la machine. Une victoire te rapporte une voiture."
+     ],
+     [
+      "Route 66",
+      "Tire dans la rampe droite pour activer des modes et ramasser des cartes."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Skill Shot",
+      "Lance la bille pour toucher la cible qui clignote."
+     ],
+     [
+      "Super Skill Shot",
+      "Avant de lancer, appuie sur les flippers : G, G, D, G, G. Une porte s’ouvre et envoie la bille au flipper du haut."
+     ],
+     [
+      "Super Skill Shot : gains",
+      "Vise la boucle (10 millions) ou la rampe latérale (15 millions). Chaque réussite ajoute 5 millions."
+     ],
+     [
+      "Refermer la porte",
+      "Appuie sur D, D, G, D, D."
+     ],
+     [
+      "Spark Plugs",
+      "Tire sur les flèches allumées pour ramasser des bougies. Toutes les 8 : points, Extra Ball ou Race Today allumé."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

@@ -1,0 +1,56 @@
+{
+ "guide": {
+  "id": "flight-2000",
+  "vps": [
+   "uoti2kZZ"
+  ],
+  "title": "Flight 2000",
+  "sub": "Stern · 1980",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Light Apollo 1 and 2, keep two balls in the Apollo lane, and complete *Blast Off* to start the *three-ball multiball*.",
+    "note": "Along the way, also build your bonus and its multiplier."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Light Apollo 1 and Apollo 2.",
+     "Place two balls in the Apollo lane.",
+     "When Blast Off is lit, complete the countdown in order.",
+     "The third ball then releases all three balls into play.",
+     "Avoid tilt: it only disqualifies the ball in play."
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Bonus",
+      "Advance it with the 4 top rollovers, the 2 top fixed targets and the outer lanes. It caps at 10,000."
+     ],
+     [
+      "Multiplier",
+      "Hit the fixed target in the center lane, or clear the 3 drop targets on the right. Maximum: 15X."
+     ],
+     [
+      "Special",
+      "Complete the 40,000/Special light to light it at the center lane target. After the 2nd Blast Off, it lights in the outer lane."
+     ],
+     [
+      "Spot Blast",
+      "After your first Blast Off, the Blast light is lit at the center lane target."
+     ],
+     [
+      "Bumpers",
+      "They are worth 100 points in 5-ball play, 1,000 in 3-ball play."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

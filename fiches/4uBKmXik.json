@@ -1,0 +1,60 @@
+{
+ "guide": {
+  "id": "eight-ball-champ",
+  "vps": [
+   "4uBKmXik"
+  ],
+  "title": "Eight Ball Champ",
+  "sub": "Bally · 1985",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {},
+    "intro": "Rentre toutes tes billes de billard, puis *la 8*. Les joueurs 1 et 3 ont les pleines (1 à 7). Les joueurs 2 et 4 ont les rayées (9 à 15).",
+    "note": "Commence par repérer ta série : pleines ou rayées."
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "8 Ball",
+      "Complète toute ta série pour allumer la cible 8 Ball. Va ensuite la chercher."
+     ],
+     [
+      "Special",
+      "Réussis la 8 pour allumer le couloir de sortie droit. Quand le Special y est allumé, un passage de la bille donne une partie gratuite."
+     ],
+     [
+      "Super Bonus",
+      "Réussir la 8 te qualifie pour le Super Bonus à ta bille suivante."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Extra ball",
+      "Tu peux en avoir une au maximum par bille en jeu."
+     ],
+     [
+      "Tilt",
+      "Secoue avec mesure : un tilt te coûte la bille en cours."
+     ],
+     [
+      "Meilleur score",
+      "Bats le record pour gagner 3 parties gratuites."
+     ],
+     [
+      "Match",
+      "En fin de partie, si les deux derniers chiffres de ton score sortent au fronton, tu gagnes une partie gratuite."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

@@ -1,0 +1,68 @@
+{
+ "guide": {
+  "id": "atari-2600",
+  "vps": [
+   "9D9IPE4kDC"
+  ],
+  "title": "Atari 2600",
+  "sub": "Original · 2022",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {},
+    "intro": "Marque le plus possible : *termine les modes*, *ramasse les cartouches* et *joue le Multiball*. Dépasser le meilleur score de la table donne un bonus spécial.",
+    "note": "Commence par les cibles GAME SELECT : choisis un jeu et lance son mode."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Vise les couloirs à cartouches : gauche, centre et droite.",
+     "Réunis les trois cartouches pour obtenir le Multiball.",
+     "Profite des billes en plus : tu marques davantage et tes modes avancent plus vite."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Lancer un mode",
+      "Touche les cibles GAME SELECT, ou réussis les tirs et cibles demandés pour l’allumer."
+     ],
+     [
+      "Adventure",
+      "Prends la clé, trouve le calice et échappe au dragon. Gros points à la clé."
+     ],
+     [
+      "Asteroids",
+      "Touche la série de cibles en orbite pour détruire les vagues et finir le mode."
+     ],
+     [
+      "Cartouches",
+      "Les couloirs à cartouches font aussi avancer les modes."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Extra Ball",
+      "Allume-la avec un gros objectif : un mode, un jeu de cartouches ou un combo spécial."
+     ],
+     [
+      "La prendre",
+      "Une fois allumée, tire dans la cible éclairée."
+     ],
+     [
+      "High Score",
+      "Bats le record de la table pour décrocher un bonus spécial."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

@@ -1,0 +1,78 @@
+{
+ "guide": {
+  "id": "doctor-who",
+  "vps": [
+   "0wPuijKc"
+  ],
+  "title": "Doctor Who",
+  "sub": "Bally · 1992",
+  "source": "Written for Cyber Pinball from the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Goal",
+    "all": true,
+    "intro": "Prepare the *Multiball*, send the Daleks back in time, then aim for the *Davros Super Jackpot*.",
+    "note": "Before launching, pick a Doctor zone (1 to 7) with the flippers: it can earn you more."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Earn the locks with the center target of the Time Expander.",
+     "Lock 2 balls.",
+     "Light all 15 lamps on the control panel to bring Earth's time to factor 0.",
+     "Then shoot into any door: the *Multiball* starts.",
+     "During the Multiball, shoot into each door to send the Daleks through time.",
+     "At the *Davros Super Jackpot*, cut his force field with 5 targets, then send him through in turn."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Transmat",
+      "Raise the Transmat Power with the bumpers. Then hit the flashing Activate Transmat target to light other Doctors."
+     ],
+     [
+      "Playfield Multiplier",
+      "Chain loops on the top ramp, Cliffhanger: the multiplier rises and applies to all scores."
+     ],
+     [
+      "Unlimited Million",
+      "Raise the multiplier to 4X to access it."
+     ],
+     [
+      "Sonic Boom",
+      "After 10 Cliffhanger loops, spell W-H-O: 10 million each time."
+     ],
+     [
+      "Repair Millions",
+      "Spell R-E-P-A-I-R within the time limit. The REPAIR targets are then worth 1 million too."
+     ],
+     [
+      "Video Mode",
+      "Jump small obstacles with one flipper, big ones with both. ESCAPE relights it."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Extra Ball",
+      "Complete the W-H-O sequence several times to light it. The required number appears in the status report."
+     ],
+     [
+      "Special",
+      "Complete E-S-C-A-P-E until the S lamp is lit."
+     ],
+     [
+      "Doctor Zone",
+      "Change zone at launch depending on what you plan to aim for."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

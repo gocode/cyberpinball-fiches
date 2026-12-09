@@ -1,0 +1,68 @@
+{
+ "guide": {
+  "id": "phantom-of-the-opera",
+  "vps": [
+   "swvDtOfV"
+  ],
+  "title": "Phantom of the Opera",
+  "sub": "Data East · 1990",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Ouvre l’orgue et bloque des billes pour lancer le *multiball à trois billes*, puis va chercher le *Jackpot*.",
+    "note": "Dès le lancement, vise le skill shot : il ouvre l’orgue."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Complète les 3 Phantom notes pour ouvrir l’orgue.",
+     "Bloque 2 billes sans traîner : tu passes à trois billes.",
+     "En multiball, touche une cible Phantom Organ.",
+     "Tire ensuite dans le Phantom Organ pour le Jackpot."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Unlimited Millions",
+      "Épelle PHANTOM à la rampe, puis allume-la. Chaque tir peut alors valoir un million, sans limite de nombre."
+     ],
+     [
+      "Magic Mirror",
+      "Fais monter le miroir de 2x vers 7x. À 6x, l’Extra Ball s’allume. À 7x, c’est le Bonus Hold."
+     ],
+     [
+      "Grasshopper & Scorpion",
+      "Complète les bancs de 3 cibles à gauche et à droite. À gagner : 100K, Bonus Hold, 50K, Extra Ball et Special allumés."
+     ],
+     [
+      "Trap Door",
+      "Elle rapporte une valeur mystère."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Skill shot",
+      "Au lancement, vise la lumière du haut quand elle clignote : 100K × le numéro de la bille, et l’orgue s’ouvre."
+     ],
+     [
+      "Couloirs du haut",
+      "Passe-les pour faire monter le Jackpot et allumer le spinner à 5K."
+     ],
+     [
+      "Double Score",
+      "Sur ta dernière bille, tire deux fois dans la rampe pour doubler les points."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

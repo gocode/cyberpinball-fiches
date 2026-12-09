@@ -1,0 +1,69 @@
+{
+ "guide": {
+  "id": "star-trek",
+  "vps": [
+   "P12wTlyY"
+  ],
+  "title": "Star Trek",
+  "sub": "Data East · 1991",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "shots": {},
+    "intro": "Collect the crystals to open the Transporter and start the *3-ball multiball*. Then go for the *Jackpots*.",
+    "note": "Start by aiming for the Primary Crystal, the moving target."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Collect the crystals to open the Transporter. A green Primary Crystal also opens it.",
+     "Send the ball into the Transporter: the crew is beamed up and the 3-ball multiball starts.",
+     "During multiball, hit the moving Primary Crystal to reopen the Transporter.",
+     "Then shoot into the Transporter for the Jackpot. Values announced: 10, 15, 20, 25, 50 and 100 million."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Primary Crystal",
+      "Yellow, it advances the Phasers. Green, it opens the Transporter for the multiball or the Jackpot."
+     ],
+     [
+      "Million Plus",
+      "Build up the Phasers with the left and right ramps or the Primary Crystal. Once they are complete, hit the Primary Crystal."
+     ],
+     [
+      "Ice Planet",
+      "When it is lit, knock down the remaining drop targets: you earn an Extra Ball or 10 million."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Skill Shot",
+      "When the Launch button flashes, shoot the warships on screen. Aim for the center to score the most."
+     ],
+     [
+      "Multiplier",
+      "The 3 upper lanes raise the multiplier."
+     ],
+     [
+      "Laser Kick",
+      "Pass through the upper right lane to light it."
+     ],
+     [
+      "In-Game Info",
+      "Hold the flippers to display information. The replay value is shown on screen."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

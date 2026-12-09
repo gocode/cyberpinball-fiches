@@ -1,0 +1,86 @@
+{
+ "guide": {
+  "id": "junkyard-cats",
+  "vps": [
+   "wTSxeZeQ"
+  ],
+  "title": "Junkyard Cats",
+  "sub": "Original · 2012",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Rassemble *les 5 chats* pour allumer les locks, puis lance le *Multiball* et décroche le *Jackpot*.",
+    "note": "Commence par les 5 tirs clignotants : boucle gauche, rampe gauche, boucle haute gauche, rampe droite et boucle droite."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Allume les 5 chats avec les 5 tirs. La première fois, compléter les drop targets fait aussi avancer un chat.",
+     "Tire les deux locks, boucle gauche et boucle droite, pour un Multiball à 5 billes.",
+     "Loge une bille dans la Trashcan, à gauche : les deux rampes s’allument pour un temps limité.",
+     "Vise le Jackpot : 2 000 000 à la rampe gauche, 1 000 000 à droite. Un seul par Multiball.",
+     "Après le Jackpot, la rampe gauche vaut 3X la valeur de rampe et la droite 2X.",
+     "Multiball fini sans Jackpot ? Tu as 30 secondes pour le relancer avec l’un des locks."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Quick Multiball",
+      "Complète les couloirs C-L-A-W, puis tire la rampe gauche. Pendant ce mode, elle vaut 3X et la droite 2X."
+     ],
+     [
+      "Quick Multiball, la suite",
+      "Après l’avoir joué, complète C-L-A-W 3 fois pour le rallumer."
+     ],
+     [
+      "BLACKOUT",
+      "Complète les drop targets J-U-N-K-Y-A-R-D pour avancer les lettres. Le mot complet donne un bonus mystère à la perte de la bille."
+     ],
+     [
+      "Lettres gardées",
+      "Les lettres de BLACKOUT restent d’une partie à l’autre."
+     ],
+     [
+      "Super Jets",
+      "Complète les couloirs C-A-T une 5e fois : 100K et Super Jets allumés."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Valeur de rampe",
+      "Chaque rampe réussie la fait monter. Hors multiball, la gauche paie le double. Elle retombe à 50K après un tir à 150K ou une bille perdue."
+     ],
+     [
+      "Trashcan",
+      "Son prix au hasard est allumé au départ. Monte la valeur de rampe à 150K pour le rallumer."
+     ],
+     [
+      "Extra ball",
+      "Touche les bumpers 200 fois, puis 300 fois de plus pour la suivante. Va la chercher dans la Trashcan."
+     ],
+     [
+      "Couloirs C-A-T",
+      "Complète-les pour augmenter le multiplicateur de bonus."
+     ],
+     [
+      "Lane change",
+      "Utilise les flippers pour déplacer les lumières des couloirs C-A-T et C-L-A-W."
+     ],
+     [
+      "État de la partie",
+      "Garde un bouton de flipper enfoncé pour l’afficher."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

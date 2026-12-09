@@ -1,0 +1,48 @@
+{
+ "guide": {
+  "id": "jp-s-world-joker-tour",
+  "vps": [
+   "RRod5gPdAb"
+  ],
+  "title": "JP's World Joker Tour",
+  "sub": "Original · 2024",
+  "source": "Written for Cyber Pinball from the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Progress through the WPT challenges: *take the Flop, the Turn and the River* on the ramps when they are lit.",
+    "note": "Start with the ramps."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "*Ace-in-the-Hole Multiball*: at the top, hit the bars to raise them.",
+     "Then send the ball into the hole: it gets locked.",
+     "Then hit the captive ball to start the multiball.",
+     "*No Limit Multiball*: at the bottom, hit the Light Lock target. The green Lock arrows light up.",
+     "Lock 3 balls to start this second multiball."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Texas Hold 'Em",
+      "Watch the ramps. Each lit card you take brings you closer to the next WPT challenges."
+     ],
+     [
+      "Poker Hands",
+      "Aim for the drop targets to light hands: pair, three of a kind and more."
+     ],
+     [
+      "Extra Ball",
+      "Win cities or countries to light it."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

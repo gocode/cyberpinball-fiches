@@ -1,0 +1,56 @@
+{
+ "guide": {
+  "id": "die-hard-trilogy",
+  "vps": [
+   "p3G02PPK_q"
+  ],
+  "title": "Die Hard Trilogy",
+  "sub": "Original · 2023",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Lance les *multiballs* et affronte les *Villains*. Pour ces derniers, ramasse d’abord des balles de pistolet sur les cibles Bullet.",
+    "note": "Commence par les cibles Bullet ou par les deux cibles devant la rampe principale."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Nakatomi : touche les deux cibles fixes à l’entrée de la rampe principale. Le lock s’allume.",
+     "Airplane : frappe la bille captive sous l’avion, plusieurs fois. Le lock s’allume ensuite au scoop.",
+     "Central Park : monte au parc par la rampe principale.",
+     "Dans le parc, pilote l’aimant avec les flippers. Allume les 3 couloirs pour obtenir le lock."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Villains",
+      "Touche les cibles Bullet pour faire le plein. Vise ensuite le bon insert Villain pour choisir ton mode."
+     ],
+     [
+      "Die Hard",
+      "Si tu rates un mode, tu gardes ta bille. En revanche, le réussir ne donne aucun bonus."
+     ],
+     [
+      "Die Harder",
+      "Si tu rates un mode, la bille est perdue. Si tu le réussis, tu gagnes un bonus qui reste jusqu’à la fin de la partie."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Skill shot",
+      "Lance la bille avec le pistolet en façade de la borne. Pendant la séquence vidéo, tire sur la motoneige."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

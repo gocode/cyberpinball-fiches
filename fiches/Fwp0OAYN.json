@@ -1,0 +1,71 @@
+{
+ "guide": {
+  "id": "pharaoh",
+  "vps": [
+   "Fwp0OAYN"
+  ],
+  "title": "Pharaoh",
+  "sub": "Williams · 1981",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Allume les lettres de *P-H-A-R-A-O-H* avec les cibles hautes, puis encaisse leur valeur. Lance le *multiball* pour jouer avec le score doublé.",
+    "note": "Commence par les bancs de trois cibles du haut : fais tomber les cibles qui se correspondent."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Repère le trou éjecteur dont la flèche est allumée.",
+     "Envoie la bille dedans : elle se verrouille et le multiball s’engage.",
+     "Profite du multiball : le score compte *double*."
+    ]
+   },
+   {
+    "title": "Pharaoh et les tombes",
+    "tips": [
+     [
+      "PHARAOH Bonus",
+      "Touche la bille captive : chaque lettre allumée vaut 5 000 points."
+     ],
+     [
+      "Hidden Tomb / Slaves Tomb",
+      "Complète P-H-A-R-A-O-H pour allumer l’une ou l’autre, en alternance. Une extra ball est alors possible."
+     ],
+     [
+      "Stop & Score",
+      "Hidden Tomb lance un compte à rebours parti de 3X le PHARAOH Bonus, Slaves Tomb de 5X. Une lettre clignote."
+     ],
+     [
+      "Encaisser",
+      "Pendant le compte à rebours, vise l’un des deux trous éjecteurs pour prendre le score affiché. Ne traîne pas."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Magna-Save",
+      "Les cibles des bancs de trois du bas font avancer les lampes du Magna-Save."
+     ],
+     [
+      "Sauver la bille",
+      "Active le Magna-Save avec les boutons rouges sur les côtés de la borne."
+     ],
+     [
+      "Bonus des bancs bas",
+      "Complète les deux bancs du bas pour allumer Hidden Tomb, puis va y chercher le bonus."
+     ],
+     [
+      "Crédits",
+      "Special : 1 crédit. Meilleur score battu : 3 crédits. Match : 1 crédit."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

@@ -1,0 +1,88 @@
+{
+ "guide": {
+  "id": "k-pop-demon-hunters",
+  "vps": [
+   "FEGqqPouWb"
+  ],
+  "title": "K-POP Demon Hunters",
+  "sub": "Original · 2026",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Remplis la grille K-P-O-P pour *faire grossir ton bonus de fin de bille*. Chaque carte complétée allume un bonus plus fort.",
+    "note": "Commence par les cibles et les passages qui allument les lettres de la grille."
+   },
+   {
+    "title": "La grille",
+    "tips": [
+     [
+      "Remplir",
+      "Touche les cibles et les passages correspondants. Vise des rangées K-P-O-P et des colonnes."
+     ],
+     [
+      "Light-A-Line",
+      "Abats toutes les cibles tombantes, ou passe sur Light-A-Line quand il est allumé : une ligne t’est offerte."
+     ],
+     [
+      "Valeurs",
+      "Lettre allumée : 1 000. Flèche orange allumée : 3 000."
+     ],
+     [
+      "Cartes complètes",
+      "1re : Super Bonus, 40 000. 2e : Colossal Bonus, 80 000. 3e : Max Bonus, 120 000."
+     ],
+     [
+      "Bonus de bille",
+      "Le score de la grille tombe quand la bille se perd. 2X Bonus allumé le double, pour cette bille seulement."
+     ]
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "A-B-C-D, début",
+      "Complète les quatre cibles de droite. 1re série : 2X Playfield Multiplier. 2e : Extra Ball."
+     ],
+     [
+      "A-B-C-D, suite",
+      "Dès la 3e série, chacune donne un Special."
+     ],
+     [
+      "K-P-O-P Special",
+      "Quand la lumière KPOP Special est active, complète K-P-O-P pour gagner un Special."
+     ],
+     [
+      "Activation",
+      "KPOP Special ne s’active qu’une fois : avec Colossal Bonus ou à la 3e carte complète."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Porte du haut",
+      "Passe sur le couloir central du haut quand il est allumé : la porte s’ouvre."
+     ],
+     [
+      "Déjà Shoot Again ?",
+      "Si Same Player Shoot Again est allumé, l’Extra Ball d’Outlane Special ou de K-P-O-P devient 50 000 points."
+     ],
+     [
+      "Même cas en A-B-C-D",
+      "L’Extra Ball des cibles A-B-C-D devient alors 25 000 points."
+     ],
+     [
+      "Kid Mode",
+      "Appuie sur le MagnaSave droit pour activer ou couper la protection entre les flippers."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

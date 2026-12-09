@@ -1,0 +1,73 @@
+{
+ "guide": {
+  "id": "iron-man-pro-vault-edition",
+  "vps": [
+   "zgubR4I-j3"
+  ],
+  "title": "Iron Man (Pro Vault Edition)",
+  "sub": "Stern · 2014",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "shots": {},
+    "intro": "Face the characters and start their multiballs. *Collect them all* to reach Do or Die Time.",
+    "note": "To start, aim for the spinners: they power Iron Monger and also raise the value of the bumpers."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Iron Monger: spell MONGER with the spinners to open the battle. Then hit Iron Monger to get Iron Monger Multiball.",
+     "Whiplash: hit the Whiplash standup targets to unlock Whiplash Multiball.",
+     "War Machine: hit the Drone targets (Ground, Air, Tactical, Sea) to light it.",
+     "Then aim for War Machine: War Machine Multiball starts."
+    ]
+   },
+   {
+    "title": "Final Mode",
+    "steps": [
+     "Gather Iron Man, War Machine, Iron Monger, Whiplash and the Drones: you open Do or Die Time.",
+     "Another goal: collect the Mark I to Mark VI armors to play Jericho Missle Mayhem."
+    ],
+    "final": "Do or Die Time"
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "We Got a Bogey",
+      "Go through the left and right ramps to start this timed points round."
+     ],
+     [
+      "Iron Man",
+      "Spell IRON MAN on the left and right standup targets. Time-limited bonuses activate."
+     ],
+     [
+      "Super Pops",
+      "Hit all 3 spinners to start them."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "S.H.I.E.L.D.",
+      "Complete the 2 upper lanes and the 4 lower ones: your bonus multiplier goes up."
+     ],
+     [
+      "Mystery Award",
+      "Once S.H.I.E.L.D. is lit, shoot to War Machine to grab the surprise."
+     ],
+     [
+      "Bumpers",
+      "Each spinner builds a progressive prize tied to the bumpers. Hit them often."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

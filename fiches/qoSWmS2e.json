@@ -1,0 +1,70 @@
+{
+ "guide": {
+  "id": "centaur",
+  "vps": [
+   "qoSWmS2e"
+  ],
+  "title": "Centaur",
+  "sub": "Bally · 1981",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {},
+    "intro": "Libère les *billes captives* pour jouer à plusieurs billes. Fais aussi monter ton *multiplicateur de bonus*.",
+    "note": "Commence par les cibles ORBS et les cibles tombantes 1-4."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Regarde les lampes Captive Orb : elles comptent les billes captives.",
+     "Touche une cible de libération allumée, l’une ou l’autre, pour les relâcher.",
+     "Abats les cibles 1-4 dans l’ordre : la cible de libération de droite s’allume.",
+     "Réussis les cibles ORBS dans l’ordre pour libérer 1 bille.",
+     "Allume les 4 couloirs du bas pour libérer aussi 1 bille."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Cibles 1-4",
+      "Abats-les dans l’ordre pour augmenter leur valeur. Vise ensuite la cible de libération de droite, allumée, pour encaisser le bonus."
+     ],
+     [
+      "ORBS hors ordre",
+      "Une cible touchée dans le désordre fait quand même avancer la prochaine lampe ORB."
+     ],
+     [
+      "Doublés ORBS",
+      "Réussis O et R ensemble, ou B et S ensemble : 10 000 points et 5 avances de bonus."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Couloirs du haut",
+      "Allume-les pour monter le multiplicateur du bonus de fin de bille."
+     ],
+     [
+      "Boutons de flipper",
+      "Sers-t’en pour déplacer les lampes allumées des couloirs du haut."
+     ],
+     [
+      "Extra Ball",
+      "Tu en gagnes 1 au maximum par bille en jeu."
+     ],
+     [
+      "Tilt",
+      "Ne secoue pas trop : le tilt te coûte la bille en cours."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

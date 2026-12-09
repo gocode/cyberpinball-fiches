@@ -1,0 +1,67 @@
+{
+ "guide": {
+  "id": "king-of-the-hill",
+  "vps": [
+   "G2R9RT47DC"
+  ],
+  "title": "King Of The Hill",
+  "sub": "Original · 2025",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Score as many points as you can. Aim for the ramps to *start modes*, set up the *ball lock* and build your multiplier.",
+    "note": "To get started: the left ramp (Beer Ramp), 5 times, starts a mode."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Lawn Mower: make the reverse ramp 5 times.",
+     "The tractor moves, and you can start locking balls.",
+     "In multiball, light all the inlanes and outlanes (Connie): you earn one extra ball, only once per mode."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Beer Ramp",
+      "Make the left ramp 5 times to start one of the 3 modes."
+     ],
+     [
+      "BBQ Feast",
+      "Make the BBQ ramp, on the right, 5 times to start it. Then chain 15 ramps in 3 minutes for a big bonus."
+     ],
+     [
+      "Lady Bird",
+      "Pass through the left inner orbit 8 times to light the Super Spinner."
+     ],
+     [
+      "Connie",
+      "Light all the inlanes and outlanes to collect a bonus."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Multiplier",
+      "Fill the tank with 7 shots in the propane ramp. Then hit the YEP target, and shoot into the BBQ ramp."
+     ],
+     [
+      "Extra Ball",
+      "Complete KING or HILL: the extra ball lights up on the BBQ ramp."
+     ],
+     [
+      "Drink Alamo",
+      "Hit the Alamo beer target 10 times, then shoot into the left ramp to get a Ball Save."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

@@ -1,0 +1,55 @@
+{
+ "guide": {
+  "id": "road-kings",
+  "vps": [
+   "_bWc8eyo"
+  ],
+  "title": "Road Kings",
+  "sub": "Williams · 1986",
+  "source": "Written for Cyber Pinball from the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Light the letters of *ROAD KINGS*. Each of the two words opens the way to *multiball*.",
+    "note": "Start by finishing ROAD or KINGS: the locks light up, along with the lamps to collect the Detour."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Complete ROAD or KINGS to light the locks.",
+     "Shoot balls into 2 lit locks: multiball starts, scores are doubled.",
+     "Lock balls a second time to start Time Lock.",
+     "Get Time Lock: the ramp raises. Aim for it to earn the Extra Ball and Mega Score."
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "ROAD KINGS",
+      "Complete both words to light Power Kick, Extra Ball and Special."
+     ],
+     [
+      "Detour",
+      "Shoot for the center: you earn letters and the Detour value goes up."
+     ],
+     [
+      "Drop target",
+      "When it is lit, hit it to earn a letter."
+     ],
+     [
+      "Lanes 1-2-3-4",
+      "Complete them to raise the bonus multiplier, from 2X up to 5X."
+     ],
+     [
+      "Bonus Holdover",
+      "It also lights when you complete lanes 1-2-3-4."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

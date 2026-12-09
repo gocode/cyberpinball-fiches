@@ -1,0 +1,77 @@
+{
+ "guide": {
+  "id": "transformers-pro",
+  "vps": [
+   "liKT-fsT"
+  ],
+  "title": "Transformers (Pro)",
+  "sub": "Stern · 2011",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Choisis ton camp, Autobot ou Decepticon. Joue les Transformer Modes et les deux multiballs pour atteindre *la bataille de Cybertron*.",
+    "note": "Au départ, change de camp avec les boutons de flipper, puis lance la bille pour valider."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Optimus Prime Multiball : insiste sur la rampe TF jusqu’à ce qu’elle se lève.",
+     "Frappe ensuite la cible Optimus Prime.",
+     "Megatron Multiball : verrouille des billes dans le canon de Megatron.",
+     "Add-A-Ball : touche les cibles Mudflap et Skids pour le qualifier et le lancer."
+    ]
+   },
+   {
+    "title": "Mode final",
+    "steps": [
+     "Passe par les Transformer Modes.",
+     "Joue Megatron Multiball.",
+     "Joue Optimus Prime Multiball.",
+     "Tout est réuni ? À toi la bataille de Cybertron."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Modes Autobot",
+      "Vise les triangles Autobot allumés pour avancer vers ces modes et les démarrer."
+     ],
+     [
+      "Modes Decepticon",
+      "Même principe avec les triangles Decepticon allumés."
+     ],
+     [
+      "Bumblebee",
+      "Cogne la Camaro captive pour épeler BUMBLEBEE. Le mot complet lance une séquence de points doublés."
+     ],
+     [
+      "Allspark",
+      "Complète les cibles bleues Energon, puis tire dans l’éjecteur gauche : prix mystère."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Skill shot",
+      "Dose ton lancer pour passer par un couloir du haut allumé. Il peut démarrer un mode."
+     ],
+     [
+      "Icônes",
+      "Réunis 4 icônes Autobot ou Decepticon grâce aux couloirs du haut et des côtés."
+     ],
+     [
+      "Multiplicateur X",
+      "Les 4 icônes préparent le X. Touche la cible X allumée pour fixer le multiplicateur sur un tir."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

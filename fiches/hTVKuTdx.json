@@ -1,0 +1,67 @@
+{
+ "guide": {
+  "id": "spectrum",
+  "vps": [
+   "hTVKuTdx"
+  ],
+  "title": "Spectrum",
+  "sub": "Bally · 1982",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Trouve les couleurs choisies par le Computor. *Aligne 4 couleurs clignotantes dans une colonne* pour gagner une étoile. Chaque étoile allumée vaut 100 000 points en fin de partie.",
+    "note": "Commence par les cibles colorées et les trous allumés ou clignotants."
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Color Match",
+      "Abats une cible colorée allumée ou clignotante, ou loge la bille dans un trou qui clignote. La couleur s’allume dans la colonne du Computor."
+     ],
+     [
+      "Bonne ou mauvaise couleur",
+      "Dans la colonne, une lampe clignotante signale une couleur juste. Une lampe fixe signale une couleur qui ne correspond pas."
+     ],
+     [
+      "Computor's Clues",
+      "Les spinners changent la couleur des trous latéraux. Dans un trou, une couleur juste fait clignoter ses lampes aux cibles et aux trous. Une fausse l’y éteint."
+     ],
+     [
+      "Spectrum Stars",
+      "Avec 2 étoiles, le couloir SPECIAL droit s’allume. Il en faut 3 pour le gauche."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Bonus",
+      "Quand la bille se perd, chaque lampe fixe ou clignotante rapporte des points. Passe les 4 rollovers du centre pour monter le multiplicateur."
+     ],
+     [
+      "Spectral Curve",
+      "Traverse la courbe dans le bon sens pour allumer une lampe. Avec 4 lampes, tu gagnes une extra ball."
+     ],
+     [
+      "Lampes jaunes",
+      "Dans une même colonne : 3 jaunes clignotantes donnent 1 extra ball, 4 en donnent 3."
+     ],
+     [
+      "Lampes rouges",
+      "Dans une même colonne : 3 rouges clignotantes donnent 1 partie gratuite, 4 en donnent 3."
+     ],
+     [
+      "Tilt",
+      "Ne secoue pas trop la table : le tilt te coûte la bille en cours."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

@@ -1,0 +1,64 @@
+{
+ "guide": {
+  "id": "big-deal",
+  "vps": [
+   "EzOJSRNd"
+  ],
+  "title": "Big Deal",
+  "sub": "Williams · 1963",
+  "source": "Written for Cyber Pinball based on an instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "shots": {},
+    "intro": "Complete the *Ten, Jack, Queen, King, Ace* sequence to win a free game. You also score points to reach the award levels.",
+    "note": "Start by hitting all the targets."
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "The Sequence",
+      "Hit all the targets: you get the next card and a joker."
+     ],
+     [
+      "After the Ace",
+      "Once you have the Ace, each complete set of hit targets is worth a free game."
+     ],
+     [
+      "Special",
+      "Light both jokers to activate the special on the top lane. Send the ball through it: free game."
+     ],
+     [
+      "Kept Cards",
+      "Your cards stay lit from one game to the next, until the sequence is complete."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Score Levels",
+      "Depending on the setting, 1 free game at 1200 or 1300 points, 2 at 1500 or 1600."
+     ],
+     [
+      "Higher Levels",
+      "3 free games at 1700 points, 4 at 1800."
+     ],
+     [
+      "Final Lottery",
+      "At the end of the game, if the last digit of your score matches the number lit on the backglass, you win a free game."
+     ],
+     [
+      "Tilt",
+      "Don't shake the machine too hard: a tilt cancels your score."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

@@ -1,0 +1,66 @@
+{
+ "guide": {
+  "id": "big-bang-bar",
+  "vps": [
+   "ZxOdqKhi"
+  ],
+  "title": "Big Bang Bar",
+  "sub": "Capcom · 1996",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Start the bar's modes and multiballs, then *go for the jackpots*. The ramp is the heart of the game.",
+    "note": "To begin, qualify a mode with the center targets, then climb the ramp."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Looped in Space (2 balls): hit the drop targets to qualify it.",
+     "Then climb the ramp to load the balls into the aliens' mouth.",
+     "During this multiball, aim for the drop targets for the jackpot.",
+     "Multi-Brawl (3 balls): hit the captive balls to spell B-R-A-W-L.",
+     "Then climb the ramp to lock the balls.",
+     "In Multi-Brawl, the ramp gives the jackpot. The inner orbit gives the double jackpot."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Choosing a Mode",
+      "Hit the star bumpers to change the flashing mode."
+     ],
+     [
+      "Starting a Mode",
+      "Qualify it through an inner lane or the center targets. Then climb the ramp."
+     ],
+     [
+      "Tube Dancer",
+      "Hit the three fixed targets on the ramp to activate the Tube Lady. Then climb the ramp to collect the rewards."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Skill Shot",
+      "On launch, aim for the flashing B-A-R lane."
+     ],
+     [
+      "Secret Skill Shot",
+      "There is a second, hidden skill shot. It's up to you to find it."
+     ],
+     [
+      "Bonus",
+      "Light all the B-A-R lanes to raise the bonus multiplier."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

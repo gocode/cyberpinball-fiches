@@ -1,0 +1,59 @@
+{
+ "guide": {
+  "id": "blue-ribbon",
+  "vps": [
+   "nmvKpB4Cb0"
+  ],
+  "title": "Blue Ribbon",
+  "sub": "Bally · 1965",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Light numbers *1, 2, 3 and 4* in the colored lanes: Blue, Red, Yellow and White. A complete lane can award *up to 300 bonus*.",
+    "note": "Check the Sequence Panel. It shows the number to take."
+   },
+   {
+    "title": "Filling the Lanes",
+    "tips": [
+     [
+      "Starting Number",
+      "Before each ball, a number from 1 to 4 is shown on the Sequence Panel."
+     ],
+     [
+      "Rotation",
+      "Each top target or rollover you hit advances the number: 1, 2, 3, 4, then back to 1."
+     ],
+     [
+      "Lighting a Number",
+      "Wait for the number you want. Then hit the top target or rollover of the lane's color."
+     ],
+     [
+      "Bonus",
+      "Collect all four numbers of the same color to go for the bonus."
+     ]
+    ]
+   },
+   {
+    "title": "Free-Ball Gate and Special",
+    "tips": [
+     [
+      "Free-Ball Gate",
+      "Light the same number, 1, 2 or 3, in the Red and Yellow lanes: the gate opens."
+     ],
+     [
+      "Special",
+      "Light the 4 in the Red and Yellow lanes to light the Special."
+     ],
+     [
+      "Score Replays",
+      "Earn 1 replay at each of these scores: 1600, 1800, 1900 and 2000."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

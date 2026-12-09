@@ -1,0 +1,68 @@
+{
+ "guide": {
+  "id": "devil-s-dare",
+  "vps": [
+   "X3Hcurxj"
+  ],
+  "title": "Devil's Dare",
+  "sub": "Gottlieb · 1982",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Abats les bancs de cibles pour *ouvrir le multiball*, puis fais grimper le bonus multiball. Commence par le banc central : il allume le trou."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Complète le banc central de cibles tombantes pour allumer le trou.",
+     "Surveille les couloirs de retour extérieurs : allumés, ils éclairent le trou ou le passage « rollunder », pour un seul tir.",
+     "Bloque une bille dans le trou allumé.",
+     "Une bille capturée dans le trou et le banc gauche complété ? Le kicker s’allume pour une capture.",
+     "En multiball, vise les cibles tombantes et les cibles fixes rouges : chacune ajoute 2 000 au bonus à 2 billes, 3 000 à 3 billes."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Multi-Mode",
+      "Monte le bonus multiball à 50 000 à 2 billes, ou 70 000 à 3 billes. Tu gagnes un tour de multiball en plus."
+     ],
+     [
+      "Chrono",
+      "Pendant ce tour en plus, le bonus multiball sert de compte à rebours. Tout s’arrête quand il tombe à zéro."
+     ],
+     [
+      "Ball-Save",
+      "Complète n’importe quel banc de cibles pour l’allumer. Il se commande au bouton vert, à gauche de la borne."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Special",
+      "Complète deux fois les cibles fixes rouges du haut. Passe ensuite dans le couloir de sortie droit allumé."
+     ],
+     [
+      "Extra Ball",
+      "Complète le banc de cibles fixes rouges à droite. Passe ensuite sous le « rollunder » allumé du couloir central."
+     ],
+     [
+      "Bonus 2X",
+      "Complète le banc de 3 et un des bancs de 5."
+     ],
+     [
+      "Bonus 3X",
+      "Complète tous les bancs."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

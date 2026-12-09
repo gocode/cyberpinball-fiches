@@ -1,0 +1,52 @@
+{
+ "guide": {
+  "id": "heavy-metal-meltdown",
+  "vps": [
+   "8FRYLJJn"
+  ],
+  "title": "Heavy Metal Meltdown",
+  "sub": "Bally · 1987",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Envoie des billes dans le Power Amp pour *monter de niveau*. Vises-en cinq pour déclencher le *Meltdown*.",
+    "note": "Commence par dégager la drop target qui fait obstacle."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Abats la drop target qui te barre la route.",
+     "Garde le bouton inférieur gauche pour la maintenir baissée.",
+     "Charge des billes dans le Power Amp : tu montes de niveau.",
+     "À quatre billes chargées, le Special s’allume.",
+     "À cinq billes chargées, le Meltdown les libère toutes."
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Rampe à 100K",
+      "Touche la cible de niveau qui clignote pour l’allumer."
+     ],
+     [
+      "Power Amp",
+      "Chaque tir réussi fait monter le multiplicateur des points du plateau."
+     ],
+     [
+      "Extra Ball",
+      "Épelle HEAVY ou METAL pour allumer le compte à rebours de l’Extra Ball."
+     ],
+     [
+      "JAM",
+      "Épelle JAM pour augmenter le multiplicateur de bonus."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

@@ -1,0 +1,61 @@
+{
+ "guide": {
+  "id": "volcano",
+  "vps": [
+   "w33q-8UP"
+  ],
+  "title": "Volcano",
+  "sub": "Gottlieb · 1981",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Envoie des billes dans les cratères allumés pour lancer le *multiball*. Visite les 4 cratères pour allumer le *Special*. Commence par viser un cratère allumé."
+   },
+   {
+    "title": "Multiball Eruption",
+    "steps": [
+     "Mets la bille dans un cratère allumé : elle y reste prisonnière.",
+     "Fais capturer 3 billes pour déclencher le multiball."
+    ]
+   },
+   {
+    "title": "Multiplicateurs et bille sauvée",
+    "tips": [
+     [
+      "Lava Flow",
+      "Entre dans le cratère 2, 3 ou 4 : le multiplicateur Lava Flow correspondant s’allume un moment."
+     ],
+     [
+      "Seismic",
+      "Touche une cible tombante allumée seule pour monter le multiplicateur de bonus."
+     ],
+     [
+      "Ball Save",
+      "Ces mêmes cibles allumées activent le voyant Ball-Save. Déclenche-le ensuite avec le bouton MagnaSave gauche."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Special",
+      "Entre dans les 4 cratères pour l’allumer. Va ensuite le chercher dans le trou du haut."
+     ],
+     [
+      "Extra Ball",
+      "Termine les deux rangées de cibles pour l’allumer. Puis vise le Fire Pit pour la gagner."
+     ],
+     [
+      "Shooter Guide",
+      "Appuie sur le MagnaSave droit pour figer un court instant le guide de lancement et toutes les lumières tournantes."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

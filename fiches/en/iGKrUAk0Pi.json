@@ -1,0 +1,109 @@
+{
+ "guide": {
+  "id": "jaws",
+  "vps": [
+   "iGKrUAk0Pi"
+  ],
+  "title": "Jaws",
+  "sub": "Original · 2025",
+  "source": "Written for Cyber Pinball from the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Start the *15 main missions* and complete the side missions. They award bonuses and extra balls.",
+    "note": "Start with the loop ramp: climb to the upper playfield and lock the ball on the flipper in the wheel."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "*Shark Multiball*: wait for the Shark Cage lamp to light. The cage comes out with the plunger.",
+     "Hit the cage 4 times: you rescue the plunger and the multiball starts.",
+     "*Attack Shark Boat*: hit the captive ball on the boat to light its 3 lamps.",
+     "The shark then attacks the boat. This mission can lead to a multiball."
+    ]
+   },
+   {
+    "title": "Missions and Modes",
+    "tips": [
+     [
+      "Main Missions",
+      "Ball locked in the wheel; choose with the LIFEGUARD target, on the right of the boat. Each mission lights other targets."
+     ],
+     [
+      "Beaches",
+      "Close the 5 beaches, then hit the Chum Line fin target: bonus."
+     ],
+     [
+      "Shark Towers",
+      "Light the 10 lamps with the 3 tower targets. Finish on the fin target."
+     ],
+     [
+      "Chum Line",
+      "The captive ball lights the 7 red lamps. Finish on the fin target. The mission then restarts."
+     ],
+     [
+      "Barrels",
+      "Shoot the 3 barrels and aim for the harpoon lamp. Finish on the fin target."
+     ],
+     [
+      "Bounty",
+      "Light the 2 Bounty lamps: one is behind the bumper, the captive ball serves for the other. Bonus and extra ball."
+     ]
+    ]
+   },
+   {
+    "title": "Other Missions",
+    "tips": [
+     [
+      "Night Mission",
+      "Light Night Swim, Beach Panic, Scar, Pond Attack and Raft Attack. Finish on the fin target."
+     ],
+     [
+      "Shark hunt by night",
+      "Light the 5 shark lamps, then hit the fin target: bonus and extra ball."
+     ],
+     [
+      "Quick Shot",
+      "Light the 4 Quick Shot lamps, then aim for the shark: jackpot and extra ball."
+     ],
+     [
+      "Chum Line Blue",
+      "With the 7 blue lamps lit, shoot the fin targets: max bonus and 4 extra balls."
+     ],
+     [
+      "Cast n Catch",
+      "When the harpoon lamp flashes, aim for the shot: big points."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Bonus X",
+      "Light the 4 lamps to multiply your bonus."
+     ],
+     [
+      "Quint's House",
+      "It gives an extra ball, a bonus or a mystery prize."
+     ],
+     [
+      "Super Life",
+      "Hit the Life target to light the buoy. The left lane opens and lets you recover the ball."
+     ],
+     [
+      "Super Buoy",
+      "It enables ball recovery for the left and right lanes."
+     ],
+     [
+      "Lockposts",
+      "The left and right posts activate during certain missions."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

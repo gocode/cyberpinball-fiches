@@ -1,0 +1,55 @@
+{
+ "guide": {
+  "id": "the-champion-pub",
+  "vps": [
+   "2HPDN_tT"
+  ],
+  "title": "The Champion Pub",
+  "sub": "Bally · 1998",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Win *five fights* to become Pub Champion. Train to fill your *LIFE BAR*: once it's full, it lights up START FIGHT.",
+    "note": "Start with training: heavy bag, speed bag and jump rope."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Multi Brawl: lock three balls.",
+     "Raid: win your third fight.",
+     "Fisticuffs: hit the heavy bag to spell BARFLY.",
+     "For jackpots, go through the lit return lanes: they light them."
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Skill shot",
+      "Hold the launch button, then release to collect the highlighted prize."
+     ],
+     [
+      "Jump rope",
+      "Use the flipper buttons to make the ball jump."
+     ],
+     [
+      "Speed bag",
+      "The flipper buttons operate the fists."
+     ],
+     [
+      "Extra ball",
+      "Win your second fight to light it."
+     ],
+     [
+      "If in doubt",
+      "Follow the screen and aim for the flashing light."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

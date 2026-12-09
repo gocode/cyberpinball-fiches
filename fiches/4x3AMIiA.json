@@ -1,0 +1,97 @@
+{
+ "guide": {
+  "id": "basketball",
+  "vps": [
+   "4x3AMIiA"
+  ],
+  "title": "Basketball",
+  "sub": "IDSA · 1986",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {},
+    "intro": "Marque des paniers (*Canasta*) pour monter ton bonus et *relancer le chrono*. S’il tombe à zéro, les flippers se coupent et la bille est perdue.",
+    "note": "Commence par le skill shot, puis vise les paniers à 2 et 3 points."
+   },
+   {
+    "title": "Paniers et chrono",
+    "tips": [
+     [
+      "Chrono",
+      "Après un délai de grâce au lancement, le compte à rebours démarre. Chaque panier réussi le remet à neuf."
+     ],
+     [
+      "Paniers à 2 points",
+      "Passe dans les couloirs du haut, derrière les rampes : 10 000 points, un bonus 2 points et chrono relancé."
+     ],
+     [
+      "Bonus 2 points",
+      "7 paniers à 2 points allument le bonus 200 000. 7 de plus allument *Triple Bonus*."
+     ],
+     [
+      "Paniers à 3 points",
+      "Monte les rampes : 10 000 points, un bonus 3 points et chrono relancé."
+     ],
+     [
+      "Bonus 3 points",
+      "5 paniers à 3 points allument le bonus 300 000. 5 de plus allument *Double Bonus*."
+     ]
+    ]
+   },
+   {
+    "title": "Cibles tombantes",
+    "tips": [
+     [
+      "Special",
+      "Abats les deux cibles rouges : le Special s’allume aux couloirs intérieurs."
+     ],
+     [
+      "Extra Ball",
+      "Abats les deux cibles vertes : l’Extra Ball s’allume aux couloirs extérieurs et aux couloirs à 2 points."
+     ],
+     [
+      "Relever un banc",
+      "Un banc entièrement abattu se relève avec le panier à 3 points qui lui correspond."
+     ],
+     [
+      "1 000 000",
+      "Abats les deux bancs : les deux rampes à 3 points s’allument pour 1 000 000."
+     ],
+     [
+      "Personal : danger",
+      "Les cibles jaunes et le contact derrière les cibles tombantes donnent un *Personal*. À 5, les 50 000, Special et Extra Ball allumés s’éteignent."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Skill shot",
+      "Au lancement, touche le contact du couloir de tir : 10 000, 25 000 ou 50 000 points."
+     ],
+     [
+      "A-B-C",
+      "Chaque passage vaut 10 000. Une fois les trois lettres allumées, le passage central donne 50 000 et les éteint."
+     ],
+     [
+      "Bumpers",
+      "1 000 points, ou 10 000 si la lettre A, B ou C correspondante les a allumés."
+     ],
+     [
+      "Cibles R et W",
+      "10 000 par touche. Allume toutes les lumières R, ou toutes les W, pour mettre le panier correspondant à 50 000."
+     ],
+     [
+      "Couloirs du bas",
+      "5 000 points chacun. Prends-y l’Extra Ball (extérieurs) ou le Special (intérieurs) quand ils sont allumés."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

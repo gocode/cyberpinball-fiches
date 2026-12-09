@@ -1,0 +1,63 @@
+{
+ "guide": {
+  "id": "cobra",
+  "vps": [
+   "STevopwI5I"
+  ],
+  "title": "Cobra",
+  "sub": "Nuova Bell Games · 1987",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Marque le plus de points possible en 3 billes. Vise le *Double Playfield Score* et, à la dernière bille, le *One Million*.",
+    "note": "Commence par les étoiles du haut pour préparer le Double Playfield Score."
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Double Playfield Score",
+      "Complète deux fois la séquence des étoiles du haut. Quand le prix clignote, tire sur le pont vers Oakland pour l’activer."
+     ],
+     [
+      "One Million",
+      "À la bille 3, touche la cible Runaway pendant que la lampe One Million clignote."
+     ],
+     [
+      "Golden Gate Bonus",
+      "Touche les cibles A, B, C et D pour faire monter ce bonus."
+     ],
+     [
+      "Capture",
+      "Frappe la cible tombante trois fois pour allumer Capture."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Replay au score",
+      "Deux paliers de score sont fixés. Chacun donne 1 replay."
+     ],
+     [
+      "High score",
+      "Bats le meilleur score en cours pour gagner 3 replays."
+     ],
+     [
+      "Match",
+      "Si les deux derniers chiffres de ton score égalent le numéro tiré, tu gagnes 1 replay."
+     ],
+     [
+      "Tilt",
+      "Secoue avec mesure : un tilt met fin à la bille en jeu."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

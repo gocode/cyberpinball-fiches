@@ -1,0 +1,64 @@
+{
+ "guide": {
+  "id": "godzilla-remix-limited-edition",
+  "vps": [
+   "garmU1ZC"
+  ],
+  "title": "Godzilla Remix (Limited Edition) ",
+  "sub": "Original · 2021",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "You play Godzilla against the Xiliens, who control monsters. *Hunt the invader* and become King of the Monsters.",
+    "note": "To start, hit the building: you advance toward Godzilla Multiball."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Godzilla Multiball: hit the bottom of the building and its floors via the ramps to fill the damage meter.",
+     "Meter full: shoot through the building. Lock 3 balls to start multiball.",
+     "Mecha-Godzilla Multiball: activate it at the right spinner, knock down its shield on the rollover targets, then hit it.",
+     "Bridge Attack Multiball: contacts light the magnetic captive ball. Use it to attack the bridge.",
+     "Bridge at zero resistance: shoot it up the ramp to start.",
+     "Tank Attack: make the lit tank shots to earn this multiball."
+    ]
+   },
+   {
+    "title": "Final Mode",
+    "steps": [
+     "Clear the 4 cities of the monsters plundering them. You then open Planet X, the mini wizard mode.",
+     "To earn the King of the Monsters title, hunt the Xiliens off Earth and defeat the invading monsters."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Tesla Strike",
+      "Complete the Powerline targets, then aim for the center spinner."
+     ],
+     [
+      "Kaiju Battle",
+      "Shoot the left and right ramps, then go to the scoop."
+     ],
+     [
+      "Monster Rampage",
+      "Advance Rampage through the left spinner lane, all the way to the end."
+     ],
+     [
+      "Fighter Attack",
+      "Go through the lit inner lanes. Collect the 6 missiles to attack."
+     ],
+     [
+      "Godzilla Power-Up",
+      "Complete tasks to gain power. Choose your reward at the scoop."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

@@ -1,0 +1,61 @@
+{
+ "guide": {
+  "id": "dr-dude-and-his-excellent-ray",
+  "vps": [
+   "klXtdvkv"
+  ],
+  "title": "Dr. Dude and His Excellent Ray",
+  "sub": "Bally · 1990",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Réunis les trois atouts du Dude, active l’Excellent Ray et lance le *multiball*. Fais aussi grimper le Dude-O-Meter jusqu’à *Super Dude*.",
+    "note": "Commence par Magnetic Personality, Heart of Rock ’n’ Roll et Gift of Gab."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Termine Magnetic Personality, Heart of Rock ’n’ Roll et Gift of Gab : le Molecular Mixmaster s’active.",
+     "Monte la rampe vers le Mixmaster pour activer l’Excellent Ray.",
+     "Vise l’Excellent Ray : le multiball démarre et le Dude-O-Meter avance.",
+     "Pendant le multiball, abats toutes les cibles tombantes pour doubler le jackpot.",
+     "Encaisse le jackpot par la rampe, dans le Mixmaster."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Gazillion",
+      "Amène le Dude-O-Meter à Super Dude pour l’allumer. Prends-le ensuite par la rampe, dans le Mixmaster."
+     ],
+     [
+      "Reflex",
+      "Touche les lettres R-E-F-L-E-X pour lancer la séquence. Frappe alors Reflex 1, 2 et 3 dans l’ordre pour le Reflex Bonus."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Cibles tombantes",
+      "Surveille-les : elles peuvent faire monter le Bonus X ou donner le Hot Score."
+     ],
+     [
+      "Extra Ball et Million",
+      "Les cibles tombantes peuvent aussi les allumer."
+     ],
+     [
+      "Jackpot",
+      "Les cibles tombantes peuvent le doubler."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

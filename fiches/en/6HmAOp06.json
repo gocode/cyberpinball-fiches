@@ -1,0 +1,89 @@
+{
+ "guide": {
+  "id": "tiki-bob-s-atomic-beach-party",
+  "vps": [
+   "6HmAOp06"
+  ],
+  "title": "Tiki Bob's Atomic Beach Party",
+  "sub": "Original · 2021",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "shots": {},
+    "intro": "Score points, build your bonus, and aim for the extra ball and the special. *The key: the drop targets 1 to 5, in order.*",
+    "note": "Start with the 1-to-5 sequence: it lights the lane that collects the bonus."
+   },
+   {
+    "title": "Sequence 1 to 5",
+    "tips": [
+     [
+      "1 to 5 in order",
+      "Complete the sequence to light the Collect Bonus lane."
+     ],
+     [
+      "Third sequence",
+      "It lights the Extra Ball at the return lane."
+     ],
+     [
+      "Fourth sequence",
+      "It lights the Special at the outlane."
+     ]
+    ]
+   },
+   {
+    "title": "Bonus",
+    "tips": [
+     [
+      "Multiplier, top",
+      "Knock down the three targets of the upper bank to raise it."
+     ],
+     [
+      "Multiplier, middle",
+      "When the center bank lamp is lit, knock down its three targets."
+     ],
+     [
+      "Big advance",
+      "The outlane advances the bonus by 30,000."
+     ],
+     [
+      "Small advances",
+      "The middle return lane gives 10,000 bonus. Each drop target on the middle right also does."
+     ],
+     [
+      "Cap",
+      "The bonus stops at 100,000."
+     ]
+    ]
+   },
+   {
+    "title": "Color Lamps",
+    "tips": [
+     [
+      "3 red",
+      "They light the Special at the side kicker lane."
+     ],
+     [
+      "3 amber",
+      "They light the Extra Ball at the U-turn spinner."
+     ],
+     [
+      "3 blue",
+      "The left spinner scores more."
+     ],
+     [
+      "3 yellow",
+      "The right spinner scores more."
+     ],
+     [
+      "Bumpers and tilt",
+      "Each pop bumper is worth 1,000 points. A tilt only penalizes the ball in play."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

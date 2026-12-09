@@ -1,0 +1,68 @@
+{
+ "guide": {
+  "id": "the-flintstones",
+  "vps": [
+   "Q6mN43lD"
+  ],
+  "title": "The Flintstones",
+  "sub": "Williams · 1994",
+  "source": "Written for Cyber Pinball from the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The goal",
+    "all": true,
+    "shots": {},
+    "intro": "Aim for the *multiballs*, chain the *modes* with the 1-2-3 combo and play *bowling* frame after frame."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Hit the drop targets BED or ROCK to add letters to CONCRETE.",
+     "Complete the CONCRETE sequence: \"Start Multi-ball\" lights up.",
+     "Bowl-O-Rama: hit three strikes in a row (Turkey).",
+     "Dino Frenzy: when it is lit, complete the 1-2-3 combo."
+    ]
+   },
+   {
+    "title": "Other modes",
+    "tips": [
+     [
+      "Starting a mode",
+      "Complete the 1-2-3 combo to start the lit mode."
+     ],
+     [
+      "The four modes",
+      "Fred's Choice, Eat At Joe's, Bedrock Water Buffalos and Dino Frenzy."
+     ],
+     [
+      "Mystery Mode",
+      "Finish all four modes to light it."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Bowling",
+      "Aim for the lit ramp and the bowling target group to score a strike or spare."
+     ],
+     [
+      "Bowling Champ",
+      "Play all 10 frames to access the Bowling Champ score table."
+     ],
+     [
+      "Extra Ball",
+      "Complete the countdown in the center lane to light the Extra Ball."
+     ],
+     [
+      "Drain Save",
+      "Complete one of the two groups of three bottom targets to light the Drain Save."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

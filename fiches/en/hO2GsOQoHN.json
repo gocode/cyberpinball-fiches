@@ -1,0 +1,63 @@
+{
+ "guide": {
+  "id": "baby-shark",
+  "vps": [
+   "hO2GsOQoHN"
+  ],
+  "title": "Baby Shark",
+  "sub": "Original · 2021",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Make big money under the sea: *light up the shark family*, start multiballs and open the treasure chest.",
+    "note": "Start with the Shark Family: it moves you toward multiball."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Light Baby, Mommy, Daddy, Grandma and Grandpa to progress toward multiball.",
+     "Lock balls at the Coral Reef to start *Ocean Multiball*.",
+     "During this multiball, aim for the Jackpots, the Super Jackpots and the family prizes."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Sing-Along Mode",
+      "Complete the Song Targets. Keep the rhythm to score big and light extra prizes."
+     ],
+     [
+      "Treasure Chest",
+      "Open the chest for a Jackpot. Reopen it for bigger Super Jackpots."
+     ],
+     [
+      "Doo Doo Targets",
+      "Hit these targets to spell DOO DOO DOO and light special features."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "School of Fish",
+      "Catch as many fish as you can: your Bonus grows."
+     ],
+     [
+      "Bubble Awards",
+      "Hit the bubble targets for a random prize: Bonus, Score Boost, Multiball or Extra Ball, for example."
+     ],
+     [
+      "Extra Ball",
+      "Make the key shots to light the Extra Ball target, then go get it."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

@@ -1,0 +1,92 @@
+{
+ "guide": {
+  "id": "class-of-1812",
+  "vps": [
+   "Iy9S5EqW"
+  ],
+  "title": "Class of 1812",
+  "sub": "Gottlieb · 1991",
+  "source": "Written for Cyber Pinball from the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Score points by filling *C.O.F.F.I.N.*, starting the *multiball* and raising the *BAT-O-METER*. Don't forget your bonus: it's counted at the end of each ball.",
+    "note": "To start, aim for the left drop targets when they're lit: they set up the lock."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Knock down all the left drop targets when they're lit.",
+     "The right ramp then lights up for the lock: shoot into it.",
+     "A door prize can also start multiball right away."
+    ]
+   },
+   {
+    "title": "C.O.F.F.I.N. and BAT-O-METER",
+    "tips": [
+     [
+      "C.O.F.F.I.N.",
+      "Go through the return lanes to light the ramp. Then shoot the ramp to add a letter."
+     ],
+     [
+      "Jackpot",
+      "Complete the word C.O.F.F.I.N. to collect 2,000,000."
+     ],
+     [
+      "Ramp Value",
+      "Chain the letters: each consecutive letter raises the ramp by 100,000."
+     ],
+     [
+      "BAT-O-METER",
+      "Complete the white targets to raise it. Shoot the spinner to collect the flashing value."
+     ]
+    ]
+   },
+   {
+    "title": "Bonus and Multiplier",
+    "tips": [
+     [
+      "Multiplier",
+      "Complete the top lanes to raise the multiplier."
+     ],
+     [
+      "End of Ball",
+      "The multiplier applies to the bonus and to the lit characters."
+     ],
+     [
+      "Characters",
+      "Push the bonus to its maximum to light a character."
+     ],
+     [
+      "All Lit",
+      "If all characters are already lit, max bonus lights the Special."
+     ]
+    ]
+   },
+   {
+    "title": "Extra Ball and Special",
+    "tips": [
+     [
+      "Top Lanes",
+      "Extra Ball lights there at 6X, Special at 7X."
+     ],
+     [
+      "Spinner",
+      "When the BAT-O-METER flashes Extra Ball or Special, shoot the spinner to take it."
+     ],
+     [
+      "Outlane",
+      "A door prize can light Extra Ball there."
+     ],
+     [
+      "Max Bonus",
+      "When its Special is flashing, max bonus gives it to you."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

@@ -1,0 +1,68 @@
+{
+ "guide": {
+  "id": "devil-s-dare",
+  "vps": [
+   "X3Hcurxj"
+  ],
+  "title": "Devil's Dare",
+  "sub": "Gottlieb · 1982",
+  "source": "Written for Cyber Pinball from the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Clear the target banks to *open multiball*, then build up the multiball bonus. Start with the center bank: it lights the hole."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Complete the center drop target bank to light the hole.",
+     "Watch the outer return lanes: when lit, they light the hole or the rollunder pass, for a single shot.",
+     "Lock a ball in the lit hole.",
+     "Got a ball captured in the hole and the left bank complete? The kicker lights for one capture.",
+     "During multiball, aim for the drop targets and the red standup targets: each adds 2,000 to the bonus at 2 balls, 3,000 at 3 balls."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Multi-Mode",
+      "Raise the multiball bonus to 50,000 at 2 balls, or 70,000 at 3 balls. You earn one extra multiball round."
+     ],
+     [
+      "Chrono",
+      "During this extra round, the multiball bonus acts as a countdown. Everything stops when it reaches zero."
+     ],
+     [
+      "Ball-Save",
+      "Complete any target bank to light it. Activate it with the green button, to the left of the cabinet."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Special",
+      "Complete the top red standup targets twice. Then go through the lit right exit lane."
+     ],
+     [
+      "Extra Ball",
+      "Complete the red standup target bank on the right. Then go under the lit rollunder of the center lane."
+     ],
+     [
+      "Bonus 2X",
+      "Complete the bank of 3 and one of the banks of 5."
+     ],
+     [
+      "Bonus 3X",
+      "Complete all the banks."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

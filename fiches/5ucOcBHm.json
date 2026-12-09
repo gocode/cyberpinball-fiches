@@ -1,0 +1,65 @@
+{
+ "guide": {
+  "id": "batman",
+  "vps": [
+   "5ucOcBHm"
+  ],
+  "title": "Batman",
+  "sub": "Data East · 1991",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {},
+    "intro": "Épelle *B-A-T-M-A-N* pour ouvrir le musée et lancer le multiball. Fais aussi monter les points avec la rampe et le Joker.",
+    "note": "Commence par compléter les lettres B-A-T-M-A-N."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Complète B-A-T-M-A-N : le musée s’ouvre et le premier lock s’allume.",
+     "Envoie la bille dans le musée : une deuxième bille arrive.",
+     "À deux billes, rentre-les toutes les deux dans le musée pour jouer à trois.",
+     "À trois billes, vise encore le musée pour allumer le *Jackpot*."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Joker Jump",
+      "Vise l’œil gauche et l’œil droit du Joker : 2M chacun. Une fois les deux réussis, tire dans sa bouche pour 4M."
+     ],
+     [
+      "Ramp Value",
+      "Tire dans le trou de gauche pour allumer une valeur. Retourne-y pour la changer. Monte la rampe pour l’encaisser."
+     ],
+     [
+      "Joker Targets",
+      "Complète les six cibles Joker. Finis avec la bille sur une cible : 2M. Finis par la rampe : 1M."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Skill Shot",
+      "Réussis le couloir du haut allumé. Tu gagnes 500K multipliés par le numéro de la bille en cours, ou une Extra Ball."
+     ],
+     [
+      "Musée",
+      "Hors multiball, le skill shot peut aussi ouvrir le musée."
+     ],
+     [
+      "Rampe éteinte",
+      "Sans valeur allumée, la rampe te donne une cible Joker."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

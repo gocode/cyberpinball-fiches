@@ -1,0 +1,51 @@
+{
+ "guide": {
+  "id": "bounty-hunter",
+  "vps": [
+   "OQ1VlYZ3"
+  ],
+  "title": "Bounty Hunter",
+  "sub": "Gottlieb · 1985",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Complète *A-B-C* et *H-U-N-T-E-R* pour préparer le Special. Remplis aussi les chambres et fais tirer les balles par la boucle.",
+    "note": "Commence par A-B-C : la série allume le trou."
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Chamber Bonus",
+      "Complète A-B-C pour allumer le trou. Chaque tir dans le trou allume en jaune un numéro de cible de plus."
+     ],
+     [
+      "Les chambres",
+      "Touche une cible allumée en jaune : la chambre du même numéro s’allume."
+     ],
+     [
+      "Barrel Bonus",
+      "Quand la boucle est allumée, prends-la dans le bon sens pour faire tirer les balles du barillet."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Extra Ball",
+      "Complète H-U-N-T-E-R. Va ensuite chercher le passage Extra Ball, qui s’est allumé."
+     ],
+     [
+      "Special",
+      "Réunis A-B-C et H-U-N-T-E-R : le trou clignote. Tire dedans pour allumer le Special."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

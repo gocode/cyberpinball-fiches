@@ -1,0 +1,71 @@
+{
+ "guide": {
+  "id": "dragon",
+  "vps": [
+   "uCpTfqcXKj"
+  ],
+  "title": "Dragon",
+  "sub": "Gottlieb · 1978",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "shots": {},
+    "intro": "Score points and *build up your bonus*, then multiply it up to 5X with the letters A-B-C-D. You have 3 balls. Start by aiming for the A lane."
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "2X and 3X Multiplier",
+      "Complete A to light 2X. With A and B, you move up to 3X."
+     ],
+     [
+      "4X and 5X Multiplier",
+      "With A, B and C, you get 4X. Complete A-B-C-D to reach 5X."
+     ],
+     [
+      "A-B-C-D Lanes",
+      "Each lane scores 5000 points and increases your bonus."
+     ],
+     [
+      "End of Ball",
+      "Collect your bonus when the ball is over. Features then reset to zero: start the letters again."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Lane Buttons",
+      "Roll over them to increase your bonus."
+     ],
+     [
+      "Vari-Targets",
+      "Hit them to earn bonus, based on the value shown on the table."
+     ],
+     [
+      "Pop Bumpers",
+      "Each of their hits scores 1000 points."
+     ],
+     [
+      "Spinning Target",
+      "It moves the light tied to the lanes. Watch it after you hit it."
+     ],
+     [
+      "Lottery Replay",
+      "At the end of the game, if the last two digits of your score match the number shown on the backbox, you win a replay."
+     ],
+     [
+      "Tilt",
+      "A tilt does not eliminate you from the game."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

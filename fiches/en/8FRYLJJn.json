@@ -1,0 +1,52 @@
+{
+ "guide": {
+  "id": "heavy-metal-meltdown",
+  "vps": [
+   "8FRYLJJn"
+  ],
+  "title": "Heavy Metal Meltdown",
+  "sub": "Bally · 1987",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Send balls into the Power Amp to *level up*. Aim for five to trigger the *Meltdown*.",
+    "note": "Start by clearing the drop target that is blocking the way."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Knock down the drop target that is blocking your path.",
+     "Hold the lower left button to keep it down.",
+     "Load balls into the Power Amp: you level up.",
+     "At four loaded balls, the Special lights up.",
+     "At five loaded balls, the Meltdown releases them all."
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "100K Ramp",
+      "Hit the flashing level target to light it."
+     ],
+     [
+      "Power Amp",
+      "Each successful shot raises the playfield point multiplier."
+     ],
+     [
+      "Extra Ball",
+      "Spell HEAVY or METAL to light the Extra Ball countdown."
+     ],
+     [
+      "JAM",
+      "Spell JAM to increase the bonus multiplier."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

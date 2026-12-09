@@ -1,0 +1,55 @@
+{
+ "guide": {
+  "id": "earthshaker",
+  "vps": [
+   "HB-50MQb"
+  ],
+  "title": "Earthshaker",
+  "sub": "Williams · 1989",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Déclenche un *EARTHSHAKER*. Passe d’abord par les zones sismiques annoncées par l’Earthquake Institute, puis va dans The Fault.",
+    "note": "Commence par les zones annoncées."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Réussis un EARTHSHAKER pour activer le lock.",
+     "Bloque 2 billes. La 3e lance le multiball à 3 billes.",
+     "Pour le Jackpot, monte la rampe Earthquake View.",
+     "Va ensuite dans The Fault pour l’encaisser."
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Valeur du Jackpot",
+      "Elle s’affiche sur le panneau du fond. Complète les drop targets pour la faire changer."
+     ],
+     [
+      "Extra Ball",
+      "Cumule des Ramp-Miles avec les 2 rampes. Tu allumes ainsi l’extra ball à l’Earthquake Shelter."
+     ],
+     [
+      "Million",
+      "Pendant un multiball à 2 billes, va dans The Fault : 1 million."
+     ],
+     [
+      "Bonus",
+      "1 000 points par Ramp-Mile, plus 10 000 par passage dans The Fault."
+     ],
+     [
+      "Bonus X",
+      "Le multiplicateur correspond aux immeubles détruits."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

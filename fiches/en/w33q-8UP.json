@@ -1,0 +1,61 @@
+{
+ "guide": {
+  "id": "volcano",
+  "vps": [
+   "w33q-8UP"
+  ],
+  "title": "Volcano",
+  "sub": "Gottlieb · 1981",
+  "source": "Written for Cyber Pinball from the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Shoot balls into the lit craters to start the *multiball*. Visit all 4 craters to light the *Special*. Start by aiming for a lit crater."
+   },
+   {
+    "title": "Multiball Eruption",
+    "steps": [
+     "Put the ball in a lit crater: it gets trapped there.",
+     "Capture 3 balls to start multiball."
+    ]
+   },
+   {
+    "title": "Multipliers and Saved Ball",
+    "tips": [
+     [
+      "Lava Flow",
+      "Enter crater 2, 3 or 4: the matching Lava Flow multiplier lights up for a while."
+     ],
+     [
+      "Seismic",
+      "Hit a single lit drop target to raise the bonus multiplier."
+     ],
+     [
+      "Ball Save",
+      "These same lit targets light the Ball-Save indicator. Then use the left MagnaSave button to activate it."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Special",
+      "Enter all 4 craters to light it. Then go get it from the top hole."
+     ],
+     [
+      "Extra Ball",
+      "Complete both rows of targets to light it. Then aim for the Fire Pit to win it."
+     ],
+     [
+      "Shooter Guide",
+      "Press the right MagnaSave to briefly freeze the launch guide and all spinning lights."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

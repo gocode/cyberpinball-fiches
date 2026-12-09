@@ -1,0 +1,52 @@
+{
+ "guide": {
+  "id": "twister",
+  "vps": [
+   "8uhquNv2"
+  ],
+  "title": "Twister",
+  "sub": "Sega · 1996",
+  "source": "Written for Cyber Pinball from the workshop instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "shots": {},
+    "intro": "Start the *multiballs*: Canister via the locks, CHASE via the ramp. You can also complete the TWISTER targets and the COMPASS POINTS.",
+    "note": "To start, aim for the drop target: it lights the locks."
+   },
+   {
+    "title": "Canister Multiball",
+    "steps": [
+     "Hit the drop target to light the locks.",
+     "Shoot the ball into the newly revealed scoop to lock it.",
+     "Keep locking balls: the multiballs follow one another with 3, then 4, then 5 balls."
+    ]
+   },
+   {
+    "title": "CHASE Multiball",
+    "steps": [
+     "Make the ramp 5 times to start the multiball.",
+     "Then hit as many shots on the playfield as you can to reach score levels.",
+     "Each level you reach adds a ball to you.",
+     "Reach the last level to light the *Super Jackpot*."
+    ]
+   },
+   {
+    "title": "Other Objectives",
+    "tips": [
+     [
+      "TWISTER targets",
+      "Complete all of them to start game features."
+     ],
+     [
+      "COMPASS POINTS",
+      "Complete them to score points, light the Extra Ball, and earn other bonuses."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

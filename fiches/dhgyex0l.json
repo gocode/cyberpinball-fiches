@@ -1,0 +1,66 @@
+{
+ "guide": {
+  "id": "apollo-13",
+  "vps": [
+   "dhgyex0l"
+  ],
+  "title": "Apollo 13",
+  "sub": "Sega · 1995",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Fais tomber le compte à rebours pour lancer le *multiball*, remplis les *missions* et vise le *13 Ball Multiball*.",
+    "note": "Commence par tirer sur la fusée, et suis ce qui clignote."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Tire sur la fusée, encore et encore.",
+     "Amène son compte à rebours à 0 : le multiball démarre."
+    ]
+   },
+   {
+    "title": "13 Ball Multiball",
+    "steps": [
+     "Tire dans la rampe pour gagner les lettres de BLASTOFF.",
+     "Complète le mot BLASTOFF.",
+     "Fais ensuite descendre le compte à rebours des 13 billes jusqu’à 0. Regarde l’afficheur pour savoir quoi viser."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Missions Apollo 13",
+      "Tire dans le trou de droite pour en lancer une. Suis ensuite les consignes de l’afficheur pour la réussir."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Ce qui clignote",
+      "Vise-le pour marquer davantage."
+     ],
+     [
+      "Multiball",
+      "Lance-le aussi souvent que tu peux."
+     ],
+     [
+      "Afficheur",
+      "Jette-y un œil pendant la partie."
+     ],
+     [
+      "Novice",
+      "Choisis les règles novice pour avoir un temps de jeu garanti."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

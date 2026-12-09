@@ -1,0 +1,55 @@
+{
+ "guide": {
+  "id": "riverboat-gambler",
+  "vps": [
+   "1PRYgyhN"
+  ],
+  "title": "Riverboat Gambler",
+  "sub": "Williams · 1990",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "shots": {},
+    "intro": "Fill the *Win Meter* by completing the table's objectives. Once it's full, win the wheel to hit the *Jackpot*.",
+    "note": "Launch the ball, then work on the letters C-A-S-I-N-O and on winning streaks."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Chain shots during a *Win Streak* to lower the slot machine's ramp.",
+     "Then send your balls into the slot machine: it holds them for the multiball.",
+     "Keep your winning streaks going: they also advance the *Win Meter*."
+    ]
+   },
+   {
+    "title": "Jackpot",
+    "steps": [
+     "Complete objectives, such as the letters C-A-S-I-N-O or the *Wins*, to advance the *Win Meter*.",
+     "Fill the *Win Meter* completely: the *Jackpot* becomes available.",
+     "Win the wheel to collect it."
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Wheel",
+      "Lit bumpers and the *Skill Shot* are used to activate the wheel."
+     ],
+     [
+      "Gold Stars",
+      "Collect the 3 gold stars to earn a second chance: you play again."
+     ],
+     [
+      "Casino Code",
+      "The card links the code C-A-S-I-N-O and its three stars to 2,000,000 points."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

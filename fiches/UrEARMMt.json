@@ -1,0 +1,63 @@
+{
+ "guide": {
+  "id": "algar",
+  "vps": [
+   "UrEARMMt"
+  ],
+  "title": "Algar",
+  "sub": "Williams · 1980",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Marque un maximum de points avec *les cibles tombantes* et *la boucle River Styx*. Complète aussi *K-O-R-A* pour monter le multiplicateur.",
+    "note": "Commence par abattre une des deux séries de 3 cibles tombantes."
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "K-O-R-A",
+      "Complète les lettres pour faire monter le multiplicateur, de 2X jusqu’à 5X."
+     ],
+     [
+      "River Styx",
+      "La boucle vaut de 10 000 à 60 000 points, en progressant."
+     ],
+     [
+      "River Styx doublée",
+      "Abats l’une des deux séries de 3 cibles, puis vise la boucle : elle paie le double."
+     ],
+     [
+      "Six cibles",
+      "Abats les six cibles tombantes qui clignotent pour toucher une prime de 10 000 à 100 000 points."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Extra ball",
+      "Quand la lampe 100 000 est allumée, abats les six cibles clignotantes. L’éjecteur du haut s’allume alors pour une chance d’extra ball."
+     ],
+     [
+      "Special",
+      "Monte la boucle River Styx à 60 000. Les couloirs extérieurs s’allument en alternance pour une chance de special."
+     ],
+     [
+      "Récompense du special",
+      "Selon le réglage de la table, il donne 1 crédit ou 1 extra ball."
+     ],
+     [
+      "Tilt",
+      "Tu perds la bille en cours, mais tu restes dans la partie."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

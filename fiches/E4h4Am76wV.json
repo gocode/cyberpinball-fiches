@@ -1,0 +1,109 @@
+{
+ "guide": {
+  "id": "wacky-races",
+  "vps": [
+   "E4h4Am76wV"
+  ],
+  "title": "Wacky Races",
+  "sub": "Original · 2022",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Enchaîne les épreuves *Wacky Mission* et dépasse les boss de *Position Overtake*. Au départ, la station-service des boss et la mine du multiplicateur sont *verrouillées*.",
+    "note": "Joue Detour 3 fois pour ouvrir la station-service. Joue Highway 3 fois pour ouvrir la mine."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "*Bomb Multiball* (Wacky 11) : va 11 fois dans le kicker Wacky Mission.",
+     "Pendant ce multiball, vise Detour et Highway pour 1 million. Fais vite avant que ça disparaisse.",
+     "*Burnout Multiball* : passe 20 fois par le U-turn pour jouer à 5 billes.",
+     "*1 Ton Multiball* : va 3 fois dans le kicker 1 Ton pour jouer à 2 billes."
+    ]
+   },
+   {
+    "title": "Wacky Mission",
+    "tips": [
+     [
+      "Mud et Oil Challenge",
+      "Touche 5 fois la boue pour réussir chacune de ces épreuves."
+     ],
+     [
+      "Cone's, Pigeon, Gas",
+      "Touche 5 cônes, 5 pigeons ou 5 boosters d'essence, selon l'épreuve."
+     ],
+     [
+      "Trophy Mania 1 à 3",
+      "Touche 3 trophées."
+     ],
+     [
+      "Road Closure 1 à 3",
+      "Évite le barrage routier pour réussir l'épreuve."
+     ],
+     [
+      "Smokescreen 1 à 3",
+      "Survis 20 secondes à l'écran de fumée."
+     ]
+    ]
+   },
+   {
+    "title": "Position Overtake",
+    "tips": [
+     [
+      "Lancer un boss",
+      "Station-service ouverte, vas-y 3 fois. Pour chaque boss, réussis 5 fois la séquence : l'objectif demandé, puis sa voiture."
+     ],
+     [
+      "Boss 1 à 3",
+      "1 : 3 rochers. 2 : une chauve-souris. 3 : 2 outils. Touche ensuite la voiture."
+     ],
+     [
+      "Boss 4 à 6",
+      "4 : un avion en papier. 5 : un rouge à lèvres. 6 : les munitions. Puis la voiture."
+     ],
+     [
+      "Boss 7 et 8",
+      "7 : 7 murs dans le U-turn, puis la voiture. 8 : le miel et la bière, puis la voiture."
+     ],
+     [
+      "Boss 9",
+      "Tire Detour ou la boucle Highway pour faire apparaître la voiture, puis touche-la."
+     ],
+     [
+      "Boss 10 et 11",
+      "10 : un castor mobile, puis la voiture. Une tronçonneuse gêne ta vue. 11 : désamorce une bombe en la touchant, puis vise la voiture."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "G-O",
+      "Complète les deux lettres pour 100 000 points."
+     ],
+     [
+      "D-R-A-T",
+      "300 000 points, multipliés par le multiplicateur du plateau et par celui de DRAT (4 au maximum)."
+     ],
+     [
+      "W-A-C-K-Y-R-A-C-E-S",
+      "500 000 points, multipliés par le multiplicateur du plateau et par le Wacky Multiplier, sans limite."
+     ],
+     [
+      "Multiplicateur volé",
+      "Au bout de 30 secondes, on te vole du multiplicateur : 8x tombe à 6x, 6x à 4x, 4x à 2x, et 2x est perdu."
+     ],
+     [
+      "Bonus",
+      "À chaque tour, surveille le bonus de boucles et le bonus de cibles."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

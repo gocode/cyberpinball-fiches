@@ -1,0 +1,71 @@
+{
+ "guide": {
+  "id": "dirty-harry",
+  "vps": [
+   "my2RZ_v_"
+  ],
+  "title": "Dirty Harry",
+  "sub": "Williams · 1995",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Réunis *5 badges* pour allumer le Multiball, puis va chercher les jackpots sur les rampes. En route, lance les modes au *HQ*.",
+    "note": "Pour commencer : passe par une boucle extérieure pour allumer HQ, puis tire dans HQ."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Collecte 5 badges pour allumer le Multiball.",
+     "Tire dans la rampe gauche ou dans le Warehouse pour le lancer.",
+     "Pendant le Multiball, vise les rampes pour les jackpots."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Modes HQ",
+      "Allume HQ avec les boucles extérieures. Tire dans HQ pour lancer le mode dont la cartouche clignote."
+     ],
+     [
+      "Feel Lucky",
+      "Allume-le avec la rampe droite. À l’écran, flipper gauche : points immédiats. Flipper droit : tente de gagner le prix en tirant au pistolet sur la cible clignotante."
+     ],
+     [
+      "Magazine",
+      "Complète les 8 Bullet Targets pour avancer les prix. Tire dans le Warehouse pour prendre le plus bas qui clignote."
+     ],
+     [
+      "Ransom",
+      "Les bumpers font monter la rançon. Passe par le couloir de retour droit pour allumer HQ, puis tire dedans pour l’encaisser."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Skill shot",
+      "Regarde l’écran et appuie sur la gâchette pour choisir : tir de rampe, chargement du pistolet ou prix au hasard."
+     ],
+     [
+      "Bumpers",
+      "Les couloirs du haut augmentent la valeur des bumpers."
+     ],
+     [
+      "Rank",
+      "La rampe gauche te fait monter en grade. Monter en grade allume le prix Safehouse."
+     ],
+     [
+      "Ricochet",
+      "Enchaîne les rampes droites pour l’allumer."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

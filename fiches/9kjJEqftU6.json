@@ -1,0 +1,46 @@
+{
+ "guide": {
+  "id": "alice-in-wonderland",
+  "vps": [
+   "9kjJEqftU6"
+  ],
+  "title": "Alice in Wonderland",
+  "sub": "Gottlieb · 1948",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Tu as 5 billes. *Complète le mot ALICE* pour allumer les chances de Special, et fais grimper ton score pour gagner des parties gratuites."
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "ALICE",
+      "Complète le mot. Le trou du haut s’allume, ainsi que le Special sur les bumpers."
+     ],
+     [
+      "Special",
+      "Quand le Special est allumé, vise le trou, les passages ou les bumpers concernés. Il rapporte 1 partie gratuite."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Premier palier",
+      "Atteins 100 000 points pour gagner 1 partie gratuite."
+     ],
+     [
+      "Paliers suivants",
+      "Ensuite, chaque tranche de 50 000 points en donne une autre, jusqu’à 1 500 000."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

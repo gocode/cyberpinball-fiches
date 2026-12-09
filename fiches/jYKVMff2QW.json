@@ -1,0 +1,109 @@
+{
+ "guide": {
+  "id": "the-a-team",
+  "vps": [
+   "jYKVMff2QW"
+  ],
+  "title": "The A-Team",
+  "sub": "Original · 2023",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {},
+    "intro": "Enchaîne les missions. *Le van lance les principales*, *la Jeep les secondaires*. Chaque mission réussie vaut 10 millions, et Mr. Lee en vaut 25.",
+    "note": "Commence par le van : un coup pour l’ouvrir, un second pour lancer la mission."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Frappe la caisse de TNT 10 fois pour lancer le multiball.",
+     "Autre voie : termine les 10 missions secondaires pour débloquer un multiball.",
+     "En mission secondaire LITTLE MULTIBALL, vise le trou du tonneau."
+    ]
+   },
+   {
+    "title": "Missions principales",
+    "tips": [
+     [
+      "Lancement",
+      "Ouvre le van, puis frappe-le encore. La mission reste active jusqu’à sa réussite."
+     ],
+     [
+      "BARRACUS",
+      "Touche les bumpers 50 fois."
+     ],
+     [
+      "MURDOCK",
+      "Fais tourner les spinners : il en faut 150."
+     ],
+     [
+      "FACEMAN",
+      "Réussis 6 rampes."
+     ],
+     [
+      "HANNIBAL",
+      "Vise les cibles TEAM à gauche."
+     ],
+     [
+      "MR. LEE",
+      "Pendant une mission, tire dans le van pour le contacter. Réussis 10 tirs : 25 millions."
+     ]
+    ]
+   },
+   {
+    "title": "Missions secondaires",
+    "tips": [
+     [
+      "Choix",
+      "Pars de la Jeep. Rampe droite : numéro de mission en hausse. Rampe gauche : en baisse. La mission s’arrête si tu perds la bille."
+     ],
+     [
+      "PUNCH OUT / FIND & SHOOT",
+      "30 secondes à chaque fois : marque sur les cibles B.A., ou touche 20 ennemis."
+     ],
+     [
+      "TRUCK CONVOY / SLOTS",
+      "Trouve la caisse de vivres parmi 4 lieux au hasard. Aux SLOTS, arrête la roulette au flipper pour réunir 4 outils."
+     ],
+     [
+      "RUN AWAY / MURDOCK ESCAPE",
+      "Sème 15 voitures de police. Pour l’évasion, suis les lumières 3 fois."
+     ],
+     [
+      "B.A. WON’T FLY",
+      "Touche 6 cibles du haut."
+     ],
+     [
+      "EXTRA BALL",
+      "Entre dans le tunnel de droite."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Skill shot",
+      "En début de bille, abats les 4 cartes du centre : 1 million par carte."
+     ],
+     [
+      "Back lane",
+      "Épelle THE A TEAM pour 10 millions."
+     ],
+     [
+      "Barrel hole",
+      "Le tonneau de droite donne un prix mystère."
+     ],
+     [
+      "Supertargets",
+      "Après 50 coups de bumpers, des cibles vertes spéciales s’allument."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

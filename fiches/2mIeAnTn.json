@@ -1,0 +1,51 @@
+{
+ "guide": {
+  "id": "beat-time",
+  "vps": [
+   "2mIeAnTn"
+  ],
+  "title": "Beat Time",
+  "sub": "Williams · 1967",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Valide *3, 6, 9 et 12* pour viser ensuite l’EXTRA BALL.",
+    "note": "Commence par les couloirs du haut et les cibles du centre."
+   },
+   {
+    "title": "3-6-9-12 et EXTRA BALL",
+    "steps": [
+     "Passe dans les couloirs du haut pour valider les numéros.",
+     "Tu peux aussi toucher les cibles du centre.",
+     "Complète les quatre numéros : 3, 6, 9 et 12.",
+     "Passe ensuite dans l’un des 3 couloirs concernés quand il est allumé : EXTRA BALL."
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Couloir special",
+      "Vise-le quand il est allumé. Selon le réglage de la table, il donne 1 REPLAY ou une EXTRA BALL."
+     ],
+     [
+      "Tilt",
+      "Un tilt ne t’élimine pas de la partie."
+     ],
+     [
+      "À deux joueurs",
+      "Mets une pièce, attends la remise à zéro, puis mets celle du second joueur."
+     ],
+     [
+      "Ton tour",
+      "Chacun joue une bille à la fois. Suis l’indication du fronton."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

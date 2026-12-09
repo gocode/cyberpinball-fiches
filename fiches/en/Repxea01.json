@@ -1,0 +1,56 @@
+{
+ "guide": {
+  "id": "trailer",
+  "vps": [
+   "Repxea01"
+  ],
+  "title": "Trailer",
+  "sub": "Playmatic · 1985",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "shots": {},
+    "intro": "Drop the targets to light the letters on the central bonus and earn the *Super Bonus lights*. Also aim for the three eject holes to earn the *Special*.",
+    "note": "Start with the targets to drop: each one lights a light on the central bonus."
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Super Bonus",
+      "Each target you drop lights a light on the central bonus. To earn a Super Bonus light, light the letters it shows and leave the others off."
+     ],
+     [
+      "Combinations (1)",
+      "The card shows ten combinations. Here are five: ACDFG, CFG, DCEFG, ABCDG and ABC."
+     ],
+     [
+      "Combinations (2)",
+      "The other five: ABDEG, ABCDEFG, BC, ABCFG and ABCDEF."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Stars",
+      "Send the ball into all 3 eject holes to light a star."
+     ],
+     [
+      "Special",
+      "Succeed at this 3 times to earn the Special."
+     ],
+     [
+      "Tilt",
+      "Nudge with care: a tilt penalizes the current ball."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

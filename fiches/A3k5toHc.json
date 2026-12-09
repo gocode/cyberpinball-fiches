@@ -1,0 +1,51 @@
+{
+ "guide": {
+  "id": "world-cup",
+  "vps": [
+   "A3k5toHc"
+  ],
+  "title": "World Cup",
+  "sub": "Williams · 1978",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Complète *S-T-A-R*, encore et encore. Chaque série réussie te rapproche du bonus multiplié, de l’extra ball et du special.",
+    "note": "Commence par réunir les quatre lettres S-T-A-R."
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Bonus",
+      "Chaque S-T-A-R complété fait monter le multiplicateur du bonus de fin de bille : 2x, puis 3x, puis 5x."
+     ],
+     [
+      "World Cup",
+      "Complète S-T-A-R 3 fois : le voyant World Cup s’allume. Vise alors le couloir central du haut pour l’extra ball."
+     ],
+     [
+      "Super Star",
+      "Complète S-T-A-R une 4e fois : le voyant Super Star s’allume. Le special s’allume aussi aux couloirs de sortie, en alternance."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Special",
+      "Il te donne une extra ball. Surveille quel couloir de sortie est allumé."
+     ],
+     [
+      "Tilt",
+      "Secoue avec mesure : un tilt pénalise la bille en cours, mais ne t’élimine pas de la partie."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

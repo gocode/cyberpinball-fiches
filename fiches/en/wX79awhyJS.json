@@ -1,0 +1,96 @@
+{
+ "guide": {
+  "id": "jumanji",
+  "vps": [
+   "wX79awhyJS"
+  ],
+  "title": "Jumanji",
+  "sub": "Original · 2023",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The goal",
+    "all": true,
+    "intro": "*Complete all 12 missions* to face Mordekai the Summoner in the final mission, Jumanji.",
+    "note": "Start with the central ramp: it launches the chosen mission."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "A mission is drawn at random at the start of the game. The \"Launch DICE\" light flashes.",
+     "Shoot the central ramp to launch the mission.",
+     "After 4 completed missions, Welcome to the Jungle starts. Aim for the central ramp: 3-ball multiball.",
+     "After 8 completed missions, Next LEVEL starts. Aim for the central ramp: 3-ball multiball."
+    ]
+   },
+   {
+    "title": "Final mode",
+    "steps": [
+     "Complete the 12 missions.",
+     "The Jumanji mission then starts, against Mordekai the Summoner.",
+     "Play it in 5-ball multiball."
+    ]
+   },
+   {
+    "title": "The 12 missions",
+    "tips": [
+     [
+      "Missions 1 and 2",
+      "1: make 80 spinner passes, worth 3,000 each on top of their value. 2: hit the bumpers 20 times, with 5,000 bonus per hit."
+     ],
+     [
+      "Missions 3 and 4",
+      "3: complete 6 ramps, worth 100,000 base. 4: chain the left and right orbits, worth 70,000 each, until the mode ends."
+     ],
+     [
+      "Missions 5 and 6",
+      "The mission lights turn on one by one. Complete the 7 shots, worth 100,000 each."
+     ],
+     [
+      "Missions 7, 8 and 11",
+      "7: 16 targets at 10,000. 8: 8 left and right targets at 25,000. 11: 15 hits on the mission targets, worth 50,000."
+     ],
+     [
+      "Missions 9 and 10",
+      "9: hit the captive ball 6 times, worth 50,000 per hit. 10: alternate ramps and orbits, 6 shots at 100,000."
+     ],
+     [
+      "Mission 12",
+      "The upper gates open. Loop 5 full laps through the orbits, worth 140,000 per lap."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Bumper skill shot",
+      "On the launch, hit the lit light above the bumpers."
+     ],
+     [
+      "Captive ball skill shot",
+      "Launch harder, then hit the captive ball within 6 seconds."
+     ],
+     [
+      "Skill shot value",
+      "500,000 to start, then 250,000 more for each skill shot."
+     ],
+     [
+      "Choosing your mission",
+      "Outside a mission, hit the captive ball to change the chosen mission."
+     ],
+     [
+      "Completed missions",
+      "A completed mission cannot be replayed until all 12 are done or a new game starts."
+     ],
+     [
+      "Random reward",
+      "A mission is won by completing all its tasks, or through a randomly drawn reward."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

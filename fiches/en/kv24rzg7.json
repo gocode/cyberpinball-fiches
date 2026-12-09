@@ -1,0 +1,64 @@
+{
+ "guide": {
+  "id": "boomerang",
+  "vps": [
+   "kv24rzg7"
+  ],
+  "title": "Boomerang",
+  "sub": "Bally · 1974",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "shots": {},
+    "intro": "Score as many points as you can and *build up your bonus*. It lights the extra ball and the special, then it is counted for you when the ball leaves the playfield.",
+    "note": "Start with targets A-B-C-D to light the double bonus."
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Double Bonus",
+      "Hit targets A, B, C and D to light the double bonus."
+     ],
+     [
+      "Extra Ball",
+      "Advance the bonus to light the extra ball lanes. Then shoot a lit lane to win a ball."
+     ],
+     [
+      "Special",
+      "Advance the bonus to light the special in the left and right lanes. Hit it while lit: free game or extra ball, depending on the table setting."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Hole",
+      "Send the ball into the hole to score 3000 points."
+     ],
+     [
+      "Tilt",
+      "Nudge with care: after a tilt, the ball in play no longer scores."
+     ],
+     [
+      "Score Levels",
+      "Depending on the card shown, 136 000 and 185 000 points each award an extra ball. Only one extra ball maximum per ball in play."
+     ],
+     [
+      "Your Level",
+      "Benchmarks from another card: 118 000 points Good, 147 000 Excellent, 184 000 Super."
+     ],
+     [
+      "Lottery",
+      "On some settings, if the last digit of your score matches the number lit on the backbox at end of game, you win a free game."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

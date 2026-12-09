@@ -1,0 +1,71 @@
+{
+ "guide": {
+  "id": "wild-west",
+  "vps": [
+   "_HhiKRagIK"
+  ],
+  "title": "Wild West",
+  "sub": "Original · 2024",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "shots": {},
+    "intro": "Attack the *6 missions* of the West: Mine, Bank, Saloon/Poker, Sheriff, Cowgirl and Dynamite."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "There are *2 multiballs* to go for.",
+     "Jail: put 3 balls in jail.",
+     "Cowgirl: each time she evolves, 1 ball counts."
+    ]
+   },
+   {
+    "title": "The Missions",
+    "tips": [
+     [
+      "Mine",
+      "Collect the gold."
+     ],
+     [
+      "Bank",
+      "Empty the vault."
+     ],
+     [
+      "Saloon/Poker",
+      "Gather the 4 aces."
+     ],
+     [
+      "Sheriff",
+      "Knock down the targets."
+     ],
+     [
+      "Cowgirl",
+      "Start her after the rodeo."
+     ],
+     [
+      "Dynamite",
+      "Grab the flashing dynamite."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Extra Ball",
+      "2 are up for grabs: one with Undertaker, the other from the score."
+     ],
+     [
+      "Mystery Award",
+      "It can award Lights On, an Extra Ball, an Outlane Save, a multiball or other prizes."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

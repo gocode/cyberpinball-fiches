@@ -1,0 +1,82 @@
+{
+ "guide": {
+  "id": "haunted-house",
+  "vps": [
+   "q0RmE-GZ"
+  ],
+  "title": "Haunted House",
+  "sub": "Gottlieb · 1982",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "La table se joue sur *trois niveaux*. Fais voyager la bille et termine les cibles pour allumer bonus, EXTRA BALL et SPECIAL.",
+    "note": "Commence par les cibles 1 à 5, dans l’ordre : elles allument EXTRA BALL et SPECIAL."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Selon la version de la table : bloque une première bille au SPECIAL du niveau inférieur.",
+     "Bloque-en une deuxième à l’EXTRA BALL du niveau intermédiaire.",
+     "Marque des points avec la troisième bille : le multiball démarre.",
+     "Pendant le multiball, touche les cibles 1 à 5 du plateau principal, dans l’ordre que tu veux, pour le Jackpot."
+    ],
+    "tips": [
+     [
+      "Scores",
+      "Tout compte triple à 3 billes, double à 2 billes."
+     ],
+     [
+      "Jackpot",
+      "50 000 points multipliés par le nombre de billes en jeu."
+     ]
+    ]
+   },
+   {
+    "title": "Bonus et scores doublés",
+    "tips": [
+     [
+      "Bonus Multiplier",
+      "Change de niveau pour le faire monter. L’up-kicker du bas et la rampe du haut ne comptent pas."
+     ],
+     [
+      "Double Bonus",
+      "Vise les trous de l’entrée quand ils sont allumés. Gauche : niveau supérieur. Centre : inférieur. Droite : intermédiaire."
+     ],
+     [
+      "Double Scoring au milieu",
+      "Vide deux fois la série de cibles du bas, ou trois fois celle du haut."
+     ],
+     [
+      "Double Scoring en bas",
+      "Réussis 11 touches au niveau supérieur."
+     ],
+     [
+      "Double Scoring en haut",
+      "Réussis 11 touches au niveau inférieur."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Extra Ball",
+      "Elle s’allume si tu réussis les cibles 1 à 5 dans l’ordre, ou si tu abats toute une série de cibles tombantes."
+     ],
+     [
+      "Special en bas",
+      "Les cibles 1 à 5 dans l’ordre, ou trois séries complètes en haut, l’allument au trou du niveau inférieur."
+     ],
+     [
+      "Special en haut",
+      "Termine deux fois la série du bas : les cibles du haut s’allument pour le SPECIAL."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

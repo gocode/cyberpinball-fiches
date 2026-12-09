@@ -1,0 +1,62 @@
+{
+ "guide": {
+  "id": "jp-s-mephisto",
+  "vps": [
+   "xdbQS4R-"
+  ],
+  "title": "JP's Mephisto",
+  "sub": "Cirsa · 1987",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "shots": {},
+    "intro": "Lock balls in the ramps, then launch multiball from the center hole. During multiball, return to the hole for the *Progressive Jackpot*.",
+    "note": "Start with the right ramp: one shot lights the arrow, the next one locks the ball."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Right ramp: shoot once to light the arrow, then a second time to lock the ball.",
+     "Left ramp: hit the left drop target to light 3 arrows, then climb the ramp to lock.",
+     "Shoot the center hole to start multiball. It depends on the number of locked balls.",
+     "During multiball, aim for the center hole again to collect the *Progressive Jackpot*.",
+     "With several players, watch out: an opponent can steal your locked balls."
+    ]
+   },
+   {
+    "title": "Targets",
+    "tips": [
+     [
+      "Left targets",
+      "Hit the flashing targets to light the Extra Ball. Then hit the top target again to collect it."
+     ],
+     [
+      "Drop targets",
+      "Knock them down for points that increase. Be quick: they reset after 5 seconds."
+     ],
+     [
+      "Hidden target",
+      "Hit the target behind the center drop target: it opens the right exit lane door and raises the bonus multiplier."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Skill shot",
+      "At launch, time your shot by following the alternating lights to score the top lane."
+     ],
+     [
+      "Special",
+      "Complete the 5 top lanes to light the Special at the bottom of the playfield. It awards a credit."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

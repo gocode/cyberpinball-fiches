@@ -1,0 +1,55 @@
+{
+ "guide": {
+  "id": "operation-thunder",
+  "vps": [
+   "GXB22TEu"
+  ],
+  "title": "Operation Thunder",
+  "sub": "Gottlieb · 1992",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Complete the missions *in order*, up to the twelfth: Final Assault. Succeed at it and you go straight to Five Star General.",
+    "note": "You have 3 balls. Only a successful mission raises your rank."
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Dogfight (mission 3)",
+      "Win this aerial duel: you collect an extra ball and a letter of S-P-E-C-I-A-L."
+     ],
+     [
+      "Mission 10",
+      "Shoot the Radar ramp to collect the flashing jackpot value."
+     ],
+     [
+      "Final Assault (mission 12)",
+      "This is the last mission. Succeed and you earn the highest rank."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Ammo Special",
+      "Raise the multiplier to 5X, 10X or 15X to light it."
+     ],
+     [
+      "Extra Ball at the Targets",
+      "Complete the \"1, 2, Extra Ball\" target. When it flashes, it gives you an extra ball."
+     ],
+     [
+      "Five Star General",
+      "Reach this rank to enter your initials."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

@@ -1,0 +1,70 @@
+{
+ "guide": {
+  "id": "diablo-pinball",
+  "vps": [
+   "pfpSUvBN"
+  ],
+  "title": "Diablo Pinball",
+  "sub": "Original · 2017",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {},
+    "intro": "Affronte les seigneurs démons, puis *bats Malthael*, l’ange de la mort, pour libérer ton monde.",
+    "note": "Vise le Resplendent Chest, en haut à gauche : il lance les actes et les combats."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Bloque des billes dans le Resplendent Chest pour lancer le multiball."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Actes et combats",
+      "Tire dans le Resplendent Chest pour en démarrer un."
+     ],
+     [
+      "Gemmes",
+      "Épelle les mots du plateau pour les ramasser. Elles rendent les seigneurs démons plus faciles à battre."
+     ],
+     [
+      "Act 4 : Diablo",
+      "Alterne boucles et rampes en suivant les lumières clignotantes. Il faut au moins 10 tirs, et sa santé remonte très vite : enchaîne."
+     ],
+     [
+      "Démons",
+      "Tue-les pour décrocher un gros bonus."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Combos",
+      "Enchaîne les deux rampes, de gauche à droite ou l’inverse : 100 000 points, plus 10 % de ton score."
+     ],
+     [
+      "Cibles",
+      "Une cible vaut 25 010. Complète la série pour 250 000."
+     ],
+     [
+      "Couloirs",
+      "Sortie : 50 050. Retour vers le flipper : 10 010. Couloir du haut : 2 870."
+     ],
+     [
+      "Rampes et bumpers",
+      "Une rampe rapporte 20 020, un bumper 2 480."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

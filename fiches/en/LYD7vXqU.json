@@ -1,0 +1,52 @@
+{
+ "guide": {
+  "id": "street-fighter-ii",
+  "vps": [
+   "LYD7vXqU"
+  ],
+  "title": "Street Fighter II",
+  "sub": "Gottlieb · 1993",
+  "source": "Written for Cyber Pinball from an instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Defeat *12 opponents* to open the *Champion Challenge*. A game is played with 3 balls."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "During multiball, aim for the lights that flash.",
+     "Collect the jackpots this way. They are progressive."
+    ]
+   },
+   {
+    "title": "Champion Challenge",
+    "steps": [
+     "First, defeat the 12 opponents to unlock it.",
+     "Then defeat all the opponents that flash.",
+     "Succeed to become Grand Master and claim a big reward."
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Extra ball",
+      "Complete the 3 white targets at the top. The center target then lights up for the extra ball."
+     ],
+     [
+      "FIGHTER",
+      "Complete the red targets at the bottom right to spell FIGHTER. The completed word lights one of the four special lamps at the bottom."
+     ],
+     [
+      "Help pages",
+      "At the end of a game, hold the right flipper button. Turn the pages with the left button."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

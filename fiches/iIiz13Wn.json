@@ -1,0 +1,77 @@
+{
+ "guide": {
+  "id": "maverick",
+  "vps": [
+   "iIiz13Wn"
+  ],
+  "title": "Maverick",
+  "sub": "Data East · 1994",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Joue au poker pour *gagner des jetons* et lancer les Chip Features. Monte aussi vers le *Multiball* et ses jackpots.",
+    "note": "Commence par la rampe pour les Jokers, ou vise les cartes des rangées allumées."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Tire dans la rampe pour marquer des Jokers.",
+     "Avec 3 Jokers, le lock s’allume à la Paddle Wheel.",
+     "Bloque les billes dans le Riverboat pour préparer le Multiball.",
+     "En Multiball, tire dans la rampe pour les Jackpots.",
+     "Abats toutes les cibles tombantes pour allumer le Super Jackpot à la rampe."
+    ]
+   },
+   {
+    "title": "Poker et jetons",
+    "tips": [
+     [
+      "Gagner des jetons",
+      "Touche les cartes des rangées de cibles allumées."
+     ],
+     [
+      "Raise ou Fold",
+      "Tire dans l’Up-Kicker pour relancer ou te coucher."
+     ],
+     [
+      "Défausses",
+      "Les cartes des rangées éteintes comptent comme défausses. Complète ta main avant d’arriver à zéro."
+     ],
+     [
+      "Chip Feature",
+      "Gagne 5 jetons pour en lancer une."
+     ],
+     [
+      "21",
+      "Joue au Blackjack à l’Up-Kicker pour rallumer le 21 Kick Back."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Skill Shot",
+      "Choisis 1, 2 ou 3 pour obtenir un prix."
+     ],
+     [
+      "Flipper Skill Shot",
+      "Choisis 4, puis frappe la Captive Ball sous le Riverboat."
+     ],
+     [
+      "Captive Ball",
+      "Elle se cache derrière les cibles tombantes, sous le bateau."
+     ],
+     [
+      "Extra Ball Buy-In",
+      "Appuie sur son bouton pendant la partie pour activer l’option proposée à la fin."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

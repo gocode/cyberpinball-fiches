@@ -1,0 +1,68 @@
+{
+ "guide": {
+  "id": "dark-chaos",
+  "vps": [
+   "-1-bh8r8Re"
+  ],
+  "title": "Dark Chaos",
+  "sub": "Original · 2025",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {},
+    "intro": "Sauve la Terre : *tiens pendant les 9 Meteor Waves*, puis pulvérise le dernier astéroïde.",
+    "note": "Détruis les météores avant l’impact. Si la Terre n’a plus de vie, tes flippers lâchent."
+   },
+   {
+    "title": "Mode final",
+    "steps": [
+     "Survis aux 9 vagues. Une nouvelle arrive toutes les 45 secondes.",
+     "Protège la vie de la Terre : chaque météore qui la touche l’abîme.",
+     "Dans la Final Battle, détruis l’énorme astéroïde qui menace la planète."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Combo Command",
+      "Mode wizard : enchaîne 8 combos pour l’obtenir."
+     ],
+     [
+      "Fully Loaded",
+      "Mode wizard : monte tes armes au maximum pour l’obtenir."
+     ],
+     [
+      "Training",
+      "Réussis les missions d’entraînement : les power-ups deviennent plus faciles à ramasser."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Power-ups",
+      "Entre deux vagues, fais le plein d’armes et de défenses."
+     ],
+     [
+      "Armes",
+      "Frappe les météores avec les Proton Cannons, Cluster Bombs, Moon Missiles et Nukes."
+     ],
+     [
+      "Nuke",
+      "Gagne-la avec 3 skill shots ou 3 entraînements. Elle efface une vague entière."
+     ],
+     [
+      "Défenses",
+      "Pour rester en vie, ramasse Shields, Ship Savers, Health et Time Warp."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

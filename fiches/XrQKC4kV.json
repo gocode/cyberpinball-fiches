@@ -1,0 +1,49 @@
+{
+ "guide": {
+  "id": "hawkman",
+  "vps": [
+   "XrQKC4kV"
+  ],
+  "title": "Hawkman",
+  "sub": "Taito do Brasil · 1983",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Marque un maximum de points. *Bloque des billes dans la soucoupe* pour lancer le multiball, et complète les cibles.",
+    "note": "Commence par viser la soucoupe et les cibles du centre."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Envoie les billes dans la soucoupe pour les bloquer.",
+     "Fais libérer les billes bloquées : le multiball démarre."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Cibles centrales",
+      "Complète-les toutes pour les allumer. Retouche-les pour faire monter leur valeur."
+     ],
+     [
+      "Cibles de gauche",
+      "Complète la série pour activer des fonctions spéciales."
+     ],
+     [
+      "Couloirs du haut",
+      "Déplace les lumières avec les flippers. Passe dans les couloirs pour allumer les lettres."
+     ],
+     [
+      "Bonus",
+      "Abats les cibles tombantes pour augmenter le multiplicateur de bonus."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

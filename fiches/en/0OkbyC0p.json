@@ -1,0 +1,68 @@
+{
+ "guide": {
+  "id": "spirit-of-76",
+  "vps": [
+   "0OkbyC0p"
+  ],
+  "title": "Spirit of 76",
+  "sub": "Gottlieb · 1975",
+  "source": "Written for Cyber Pinball from an instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "shots": {},
+    "intro": "Score as many points as you can in 3 balls. Complete *the A-B-C-D-E sequence* and *all drop targets* to light the hole rewards.",
+    "note": "Start with the letters and the drop targets."
+   },
+   {
+    "title": "Hole Rewards",
+    "tips": [
+     [
+      "Extra Ball",
+      "Complete A-B-C-D-E. The hole then lights up at times for an extra ball."
+     ],
+     [
+      "Double Bonus",
+      "Knock down all drop targets. The hole then lights up at times for double bonus."
+     ],
+     [
+      "Special",
+      "Complete the A-B-C-D-E sequence and all drop targets. The hole then lights up at times for the Special."
+     ],
+     [
+      "B and D",
+      "Pass through the B or D lane: you validate both letters at once."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Bonus",
+      "It is counted at the end of the ball. The hole also pays it when lit for double bonus."
+     ],
+     [
+      "Bonus x4",
+      "If the double bonus lamps are lit, the hole pays 4 times the displayed bonus value."
+     ],
+     [
+      "Passage buttons",
+      "They give 100 points. When lit, they give 500 and raise the bonus."
+     ],
+     [
+      "Blue bumpers",
+      "Each blue bumper scores 1,000 points."
+     ],
+     [
+      "Lottery and Tilt",
+      "At the end of the game, if the last two digits of your score come up on the backbox, you win a free game. A tilt does not eliminate you."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

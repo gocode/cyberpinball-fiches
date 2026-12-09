@@ -1,0 +1,63 @@
+{
+ "guide": {
+  "id": "the-sopranos",
+  "vps": [
+   "0j2uPCod"
+  ],
+  "title": "The Sopranos",
+  "sub": "Stern · 2005",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "intro": "Monte en grade jusqu’à devenir *Underboss*. Pour cela, force le *Safe* et ramasse les *Envelopes*.",
+    "note": "Envelopes : les deux boucles, les deux rampes et le couloir du spinner."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Touche la cible tombante devant le bateau pour allumer le Lock.",
+     "Bloque deux billes dans le bateau : *Stugots Multiball* démarre.",
+     "Tire la rampe gauche pour lancer *Party at the Bing*.",
+     "Termine Party at the Bing pour démarrer *Bing Multiball*."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Episodes",
+      "Tire dans le couloir du spinner pour les lancer."
+     ],
+     [
+      "Food Fight",
+      "Ramasse les Food Plates aux deux boucles et aux deux rampes."
+     ],
+     [
+      "Truck Heist",
+      "Tire les boucles gauche et droite pour le lancer. Puis tire l’une des deux pour le finir."
+     ],
+     [
+      "Meadowlands",
+      "Tire la rampe droite pour te débarrasser d’objets dans les Meadowlands."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Extra Ball",
+      "Atteins le grade *Acting Capo* grâce au Safe ou aux Envelopes. L’Extra Ball s’allume."
+     ],
+     [
+      "La prendre",
+      "Tire dans le couloir du spinner une fois l’Extra Ball allumée."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

@@ -1,0 +1,56 @@
+{
+ "guide": {
+  "id": "primus",
+  "vps": [
+   "MudNn9NB"
+  ],
+  "title": "Primus",
+  "sub": "Stern · 2018",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "shots": {},
+    "intro": "Score points and aim for *PUDDING TIME*: light all 4 bumpers, then send the ball into the hole.",
+    "note": "Start with the top lanes: each one lights the bumpers and the starred passages of its color."
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "PUDDING TIME",
+      "Light all 4 bumpers using the top lanes. Then aim for the hole to start the mode."
+     ],
+     [
+      "The Hole",
+      "It scores 50 points, or 200 if lit. It also collects the value of the lit bumpers."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Skill shot",
+      "It is worth 50 points. When it flashes, it is worth 200."
+     ],
+     [
+      "Bullseye targets",
+      "Hit the center: 50 points, versus 5 on the sides. Lit center: 200 points."
+     ],
+     [
+      "Moving the 200",
+      "Each score of 5 or 50 points moves the lit shot to 200 points."
+     ],
+     [
+      "Bumpers and stars",
+      "When lit, the bumpers and passages are worth 10 points."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

@@ -1,0 +1,72 @@
+{
+ "guide": {
+  "id": "john-wick-baba-yaga-pinball-edition",
+  "vps": [
+   "7bjYHY-8wv"
+  ],
+  "title": "John Wick - BABA YAGA Pinball Edition",
+  "sub": "Original · 2023",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Bats des ennemis et aide tes alliés pour *gagner des Bullets*. Elles ouvrent les trois modes finaux.",
+    "note": "Commence par le scoop « The Sommelier » : il lance les modes."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Tire dans l’une des deux rampes pour bloquer des billes dans John Wick’s Car ou Weapons Bag.",
+     "Complète les groupes de cibles de couleur pour choisir ton type de multiball.",
+     "Bloque 3 billes pour lancer le multiball principal."
+    ]
+   },
+   {
+    "title": "Mode final",
+    "steps": [
+     "Gagne une Bullet pour chaque ennemi battu ou mode allié réussi.",
+     "À 4 Bullets, HITMAN, à 3 billes : touche 4 jackpots au hasard, puis vise John Wick pour des Super Jackpots.",
+     "À 8 Bullets, ASSASSIN, à 4 billes : touche John Wick 5 fois pour des Super Jackpots en continu.",
+     "Avec toutes les Bullets, BOOGEYMAN, à 5 billes : touche John Wick 6 fois pour battre The High Table et débloquer les Super Jackpots au maximum."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Ennemis",
+      "Il y en a 8. Réussis les 4 à 6 tirs indiqués pour en battre un. Tu as alors 30 secondes pour prendre un Super Jackpot sur John Wick."
+     ],
+     [
+      "Alliés",
+      "Il y en a 4, en modes chronométrés. Réussis-les pour allumer l’Extra Ball à la rampe centrale."
+     ],
+     [
+      "Échec allié",
+      "Si tu rates un mode allié, des lumières du plateau s’éteignent jusqu’à ce que tu battes un ennemi."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Skill shot",
+      "Vise une cible allumée au lancer : basse 750 000, scoop ou couloir intérieur gauche 200 000, haute 80 000."
+     ],
+     [
+      "Add-a-ball",
+      "Tire dans le couloir du spinner droit pour allumer « ADD A BULLET ». Retire dedans en multiball pour ajouter une bille."
+     ],
+     [
+      "Multiplicateurs",
+      "Complète les couloirs du haut, les couloirs intérieurs et extérieurs pour augmenter bonus et score du plateau."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

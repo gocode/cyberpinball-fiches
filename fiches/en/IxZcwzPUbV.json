@@ -1,0 +1,54 @@
+{
+ "guide": {
+  "id": "spawn",
+  "vps": [
+   "IxZcwzPUbV"
+  ],
+  "title": "Spawn",
+  "sub": "Original · 2023",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "*Bats Violator* to take the lead of an army of the dead. Along the way, collect the Gems: they help you defeat your enemies.",
+    "note": "To start, aim for Spawn's head: it launches an act or a battle."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Send the ball into the resplendent chest (resplendent chest).",
+     "Lock it inside to get the multiball."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Acts and Battles",
+      "Shoot Spawn's head to start one."
+     ],
+     [
+      "Gems",
+      "Complete words to earn them. They make enemies easier to beat."
+     ],
+     [
+      "Demons",
+      "Eliminate them to claim a big bonus."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Skill shot",
+      "At launch, aim for the central lane at the top of the playfield."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

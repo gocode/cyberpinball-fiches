@@ -1,0 +1,60 @@
+{
+ "guide": {
+  "id": "atleta",
+  "vps": [
+   "kJdQAB4H"
+  ],
+  "title": "Atleta",
+  "sub": "Inder · 1991",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {},
+    "intro": "Complète les numéros de *1 à 6* pour allumer les récompenses : points, *Special* et *Extra ball*.",
+    "note": "Regarde quels numéros sont allumés, puis vise la paire qui te manque."
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Podium",
+      "Complète 3 et 4 pour obtenir 500 000 points au podium."
+     ],
+     [
+      "Podium central",
+      "Complète 1 et 6 pour allumer le Special du podium."
+     ],
+     [
+      "Abattage total",
+      "Abats les deux séries, 1-2-3 et 4-5-6. Tu vises alors le Special à la plateforme et 500 000 points à la cible inférieure."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Extra ball au podium",
+      "Allume 2 et 5."
+     ],
+     [
+      "Extra ball au couloir haut",
+      "Allume 2 et 3."
+     ],
+     [
+      "Extra ball à la plateforme",
+      "Allume 4 et 5."
+     ],
+     [
+      "Special au score",
+      "Atteins 4 000 000 points."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

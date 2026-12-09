@@ -1,0 +1,60 @@
+{
+ "guide": {
+  "id": "ace-of-speed",
+  "vps": [
+   "oeE2OvEi"
+  ],
+  "title": "Ace of Speed",
+  "sub": "Original · 2019",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Recrute les PILOTS, lance le multiball et vise le *JACKPOT*.",
+    "note": "Commence par les cibles ACE of SPEED : elles préparent les locks."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Touche les cibles ACE of SPEED pour préparer les locks.",
+     "Bloque 2 billes.",
+     "Envoie la 3e : le multiball démarre.",
+     "Pour le JACKPOT, vise le HOT ROD GARAGE avec la dernière bille, après 2 billes bloquées."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "P-I-L-O-T-S",
+      "Épelle le mot avec les rampes PILOT et les cibles. Va ensuite au HOT ROD GARAGE pour un BONUS : 100K à 1M, Extra Ball ou Special."
+     ],
+     [
+      "M-I-L-L-I-O-N",
+      "Passe par la boucle centrale pour allumer les rampes PILOT, qui donnent les lettres. Mot complet : le HOT ROD GARAGE vaut 1M."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Kickback",
+      "Allume-le avec les cibles 1-2-3. La boucle centrale, 3 fois, compte aussi."
+     ],
+     [
+      "Score doublé",
+      "Quand le voyant SCORE est allumé, touche la cible : les points du plateau doublent."
+     ],
+     [
+      "Extra Ball",
+      "Passe par le couloir LOCK de gauche pour avancer vers l’Extra Ball. Surveille ensuite les rampes."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

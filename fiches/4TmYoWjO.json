@@ -1,0 +1,68 @@
+{
+ "guide": {
+  "id": "playboy",
+  "vps": [
+   "4TmYoWjO"
+  ],
+  "title": "Playboy",
+  "sub": "Bally · 1978",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {},
+    "intro": "Marque un maximum de points. Vise trois objectifs : *les 5 keys*, *toutes les cibles à abattre* et *les 5 Playmates*.",
+    "note": "Chaque objectif réussi plusieurs fois fait monter les récompenses."
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "5 keys",
+      "Complète-les pour allumer 2X, puis 3X, puis 5X. À partir de la 4e fois, chaque série donne un Special."
+     ],
+     [
+      "Cibles à abattre",
+      "Fais-les toutes tomber : le Special des cibles s’allume, et les couloirs extérieurs valent 25 000."
+     ],
+     [
+      "Cibles, ensuite",
+      "Quand le Special est allumé, chaque nouvelle série complète rapporte une partie gratuite."
+     ],
+     [
+      "5 Playmates",
+      "Complète-les une fois : le bouton de passage s’allume pour l’Extra Ball."
+     ],
+     [
+      "5 Playmates, 2e fois",
+      "Complète-les à nouveau : le bouton de passage s’allume pour le Special."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Super Bonus",
+      "Monte ton bonus à 20 000 ou plus pour allumer le Super Bonus."
+     ],
+     [
+      "Départ du bonus",
+      "Tant que le Super Bonus est allumé, ton bonus démarre à 20 000."
+     ],
+     [
+      "Extra Ball",
+      "Tu ne peux en gagner qu’une au maximum par bille jouée."
+     ],
+     [
+      "Tilt",
+      "Secoue avec mesure : un tilt te coûte la bille en cours."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

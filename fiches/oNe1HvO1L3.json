@@ -1,0 +1,84 @@
+{
+ "guide": {
+  "id": "alien-nostromo-2",
+  "vps": [
+   "oNe1HvO1L3"
+  ],
+  "title": "Alien Nostromo 2",
+  "sub": "Original · 2024",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Touche les cibles Nostromo et les cibles allumées. *Traque l’Alien*, sauve l’équipage et remplis les tâches du Ship Computer pour ouvrir les modes et les multiballs.",
+    "note": "Commence par les cibles Nostromo : elles alimentent le vaisseau et font avancer vers Hunt the Alien."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Réussis le tir Hangar une première fois : ta bille est bloquée.",
+     "Réussis-le une seconde fois : le multiball démarre.",
+     "Après le multiball, chaque nouveau tir de rampe fait monter le multiplicateur du plateau.",
+     "Self-Destruct Multiball : prépare les charges pour le lancer. Les jackpots grimpent, marque avant la fin du temps."
+    ]
+   },
+   {
+    "title": "Mode final",
+    "steps": [
+     "Sauve tout l’équipage en touchant les cibles allumées. Tu gagnes un gros bonus.",
+     "Termine aussi les tâches du Ship Computer pour allumer l’Escape Shuttle.",
+     "Tire dans l’Escape Shuttle : Escape Multiball démarre, avec une énorme récompense."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Hunt the Alien",
+      "Touche les cibles et tirs allumés. Finis la traque : grosse récompense, jackpots en hausse et progression vers Self-Destruct."
+     ],
+     [
+      "Airlock",
+      "Tire dedans pour avancer Hunt the Alien, aider au Crew Rescue et marquer gros."
+     ],
+     [
+      "Ship Computer",
+      "Complète les séquences de lumières et les cibles pour accéder aux modes, aux blocages et au multiball."
+     ],
+     [
+      "Sentry guns",
+      "Abats les 3 cibles tombantes du Sub-Level 2 : un couloir de retour s’allume et tu touches la valeur clignotante."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "A-B-C-D",
+      "Complète les lettres pour monter le bonus : 2X, 4X, 6X, 8X, puis 50 000 points."
+     ],
+     [
+      "N-O-S-T-R-A-M-O",
+      "Complète les lettres pour allumer la flèche des 3 cibles tombantes, les spinners, X Ball et le Special du plateau."
+     ],
+     [
+      "Bonus Held Over",
+      "Avec la flèche allumée, abats les 3 cibles tombantes pour avancer vers le bonus conservé."
+     ],
+     [
+      "X Ball",
+      "Quand il est allumé, abats les 3 cibles tombantes pour le prendre."
+     ],
+     [
+      "Extra Ball",
+      "Hunt the Alien, Crew Rescue ou Ship Computer peuvent l’allumer. Tire ensuite la cible Extra Ball allumée."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

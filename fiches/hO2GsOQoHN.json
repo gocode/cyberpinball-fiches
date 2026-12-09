@@ -1,0 +1,63 @@
+{
+ "guide": {
+  "id": "baby-shark",
+  "vps": [
+   "hO2GsOQoHN"
+  ],
+  "title": "Baby Shark",
+  "sub": "Original · 2021",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Marque gros sous la mer : *allume la famille requin*, lance les multiballs et ouvre le coffre au trésor.",
+    "note": "Commence par la Shark Family : elle te fait avancer vers le multiball."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Allume Baby, Mommy, Daddy, Grandma et Grandpa pour progresser vers le multiball.",
+     "Bloque des billes au Coral Reef pour lancer *Ocean Multiball*.",
+     "Pendant ce multiball, vise les Jackpots, les Super Jackpots et les prix de la famille."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Sing-Along Mode",
+      "Complète les Song Targets. Garde le rythme pour marquer gros et allumer des prix en plus."
+     ],
+     [
+      "Treasure Chest",
+      "Ouvre le coffre pour un Jackpot. Rouvre-le pour des Super Jackpots plus gros."
+     ],
+     [
+      "Doo Doo Targets",
+      "Touche ces cibles pour épeler DOO DOO DOO et allumer des fonctions spéciales."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "School of Fish",
+      "Attrape un maximum de poissons : ton Bonus grossit."
+     ],
+     [
+      "Bubble Awards",
+      "Touche les cibles bulles pour un prix au hasard : Bonus, Score Boost, Multiball ou Extra Ball, par exemple."
+     ],
+     [
+      "Extra Ball",
+      "Réussis les tirs clés pour allumer la cible Extra Ball, puis va la chercher."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

@@ -1,0 +1,52 @@
+{
+ "guide": {
+  "id": "torpedo-alley",
+  "vps": [
+   "xmZJ6k9Y"
+  ],
+  "title": "Torpedo Alley",
+  "sub": "Data East · 1988",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "shots": {},
+    "intro": "Sink the colored ships. *Four destructions of the same color light the Jackpot.* Also aim for the left and center kickers to start multiball.",
+    "note": "Start with the left and center kickers."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Send the ball into the left or center kicker to lock it.",
+     "At 2 balls: hit the left kicker twice.",
+     "Other way at 2 balls: hit the center kicker, then the left one.",
+     "At 3 balls: hit the left kicker and the center one, then either of them again."
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "S-U-B Lanes",
+      "Pass through them to light the X value and advance the green, blue, and yellow torpedoes."
+     ],
+     [
+      "Jackpot",
+      "Destroy the ships of the same color four times to light it."
+     ],
+     [
+      "One Special",
+      "Complete the four destructions on two colors: a Special lights in an outer lane."
+     ],
+     [
+      "Two Specials",
+      "Complete them on all three colors: the Specials in both outer lanes light up."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

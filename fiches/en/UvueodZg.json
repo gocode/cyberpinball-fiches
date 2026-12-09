@@ -1,0 +1,72 @@
+{
+ "guide": {
+  "id": "space-station",
+  "vps": [
+   "UvueodZg"
+  ],
+  "title": "Space Station",
+  "sub": "Williams · 1987",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Lock your balls to start the *Multi-Ball* and claim the *Rescue Jackpot*. This multiball also extends the time of your *Bonus Ball*.",
+    "note": "Start with lanes 1-2-3: they light the DOCK lamps."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Go through lanes 1-2-3 to light the DOCK lamps.",
+     "Lock 2 balls.",
+     "Then make one of the two Ball Popper shots: the *Multi-Ball* starts.",
+     "During the Multi-Ball, repeat the same sequence to score the *Rescue Jackpot*."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Bonus Ball",
+      "It is played after the last ball, if you qualify. The Multi-Ball increases its timer."
+     ],
+     [
+      "SHUTTLE / STATION",
+      "Complete one of these two words to collect the lit value."
+     ],
+     [
+      "Stop & Score",
+      "Lanes U-S-A raise its multiplier: X2, X3, X4, then X5."
+     ],
+     [
+      "Jet Bumpers",
+      "Lanes 1-2-3 increase the value of the bumpers."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Bonus X",
+      "Knock down the 3 drop targets to raise the bonus multiplier, from 2X up to 7X."
+     ],
+     [
+      "Extra Ball",
+      "Keep hitting the drop targets after 7X: the Extra Ball lights up."
+     ],
+     [
+      "100,000",
+      "Lanes U-S-A are linked to a 100,000 reward. Watch the target that lights up."
+     ],
+     [
+      "Special",
+      "After X5 on Stop & Score, advance again with U-S-A to light the Special."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

@@ -1,0 +1,83 @@
+{
+ "guide": {
+  "id": "america-s-most-haunted",
+  "vps": [
+   "lVlGWK9A"
+  ],
+  "title": "America's Most Haunted",
+  "sub": "Spooky Pinball · 2014",
+  "source": "Written for Cyber Pinball from the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Hunt down the *six ghosts*. Investigate, capture and collect them across the haunted locations."
+   },
+   {
+    "title": "Haunted Locations",
+    "tips": [
+     [
+      "Abandoned Hospital",
+      "Make 3 shots in a row on the Phantom Door to release the Captive Ball."
+     ],
+     [
+      "Historic Theater",
+      "Make the strobe shots to complete the Phantom Stage."
+     ],
+     [
+      "War Fort",
+      "Aim at the lit targets to fight the Phantom Soldiers. Go through the loop to spin the Phantom Army."
+     ],
+     [
+      "Haunted Bar",
+      "Hit the Phantom targets to free the trapped ball. Then fight the Phantom through the loop."
+     ],
+     [
+      "Landmark Hotel",
+      "Find the control box using the lit targets. Activate the Elevator, light the Jackpot, then hit the Phantom to collect it."
+     ],
+     [
+      "Old Prison",
+      "Lock 3 balls on the left loop. Clear the Phantom targets to recover each one. The loops award the Jackpot."
+     ]
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Road Trip",
+      "During a mode, make the 4 lit shots to complete the Road Trip (Tour Location). Big points up for grabs."
+     ],
+     [
+      "Sub-Modes",
+      "During modes, strobe shots start special bonuses. Find them all."
+     ],
+     [
+      "Spirit Guide",
+      "Spell TEAM MEMBERS to light the Spirit Guide."
+     ],
+     [
+      "Video Mode",
+      "Spell TEAM MEMBERS 3 times, then go launch it at the loop."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Combos",
+      "Follow the lit Cameras: they show the next combo."
+     ],
+     [
+      "Captured Ghosts",
+      "Finish the combo shots to bring the Captured Ghosts back."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

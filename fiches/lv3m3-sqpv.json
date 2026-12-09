@@ -1,0 +1,49 @@
+{
+ "guide": {
+  "id": "halloween",
+  "vps": [
+   "lv3m3-sqpv"
+  ],
+  "title": "Halloween",
+  "sub": "Original · 2023",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "intro": "Lance les *15 missions* de la table. Elles s’activent avec les kickers du haut, sur le mini-plateau 2.",
+    "note": "Commence par viser les kickers du haut du mini-plateau 2."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Sur le mini-plateau 1, active le multiball avec les 2 cibles vertes.",
+     "Valide-le ensuite au kicker du haut, sur le mini-plateau 2.",
+     "Joue alors avec *jusqu’à 4 billes*."
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Objets",
+      "Touche les cibles bleues pour ramasser des objets."
+     ],
+     [
+      "Récompenses",
+      "Les objets donnent accès à : points de bonus, extra ball, multiplicateur, mission accomplie et mystery."
+     ],
+     [
+      "Bumpers",
+      "Les 3 bumpers sont liés au « kill » et à l’activation d’une mission."
+     ],
+     [
+      "Multiplicateurs",
+      "Surveille les couteaux : ils activent les bonus multiplicateurs."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

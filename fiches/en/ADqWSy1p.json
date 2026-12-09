@@ -1,0 +1,80 @@
+{
+ "guide": {
+  "id": "pinball-magic",
+  "vps": [
+   "ADqWSy1p"
+  ],
+  "title": "Pinball Magic",
+  "sub": "Capcom · 1995",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Complete the magicians' challenges to *beat MATRA MAGNA*. Along the way, start the *Magic Mayhem* multiball.",
+    "note": "Start with the three MORPH targets: they prepare the multiball lock."
+   },
+   {
+    "title": "Multiball Magic Mayhem",
+    "steps": [
+     "Hit the three MORPH targets to light the lock above the left ramp.",
+     "Lock ball 1, then aim for the MAGIC HAT: Mini Mayhem starts.",
+     "Lock ball 2, then aim for the HAT: Magic Mayhem starts.",
+     "Jackpot from 20M: during multiball, shoot the left ramp, then the right loop to start the \"Build Jackpot timer\".",
+     "Re-take the left ramp before time runs out to collect the total. Repeat as long as the multiball lasts."
+    ]
+   },
+   {
+    "title": "Magician's Challenge",
+    "steps": [
+     "Six magicians will challenge you.",
+     "Complete 3 rounds of challenges to defeat MATRA MAGNA."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Showtime",
+      "Enter the STAGE 5 times to make the ball float."
+     ],
+     [
+      "Presto Change-O",
+      "Hit the COLOR BALL target and match the magician's color."
+     ],
+     [
+      "Critic's Triangle",
+      "Aim for the STAGE, then the left ramp to silence the critics (SILENCE CRITICS)."
+     ],
+     [
+      "Genie Bottle",
+      "Choose with the flippers. Points add up until the first wrong choice."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Skill shot",
+      "Let the ball drop into the HAT: 5M, or start Mayhem if it is lit."
+     ],
+     [
+      "Extra ball",
+      "Light it with the CAPTIVE BALL or the Genie Bottle."
+     ],
+     [
+      "Get it",
+      "Hit the small green target above the Genie Bottle before time runs out."
+     ],
+     [
+      "Kicker",
+      "Complete the three MORPH targets to relight it."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

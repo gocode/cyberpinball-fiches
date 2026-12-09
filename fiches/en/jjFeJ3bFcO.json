@@ -1,0 +1,68 @@
+{
+ "guide": {
+  "id": "big-indian",
+  "vps": [
+   "jjFeJ3bFcO"
+  ],
+  "title": "Big Indian",
+  "sub": "Gottlieb · 1974",
+  "source": "Written for Cyber Pinball from the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "shots": {},
+    "intro": "Score as many points as you can. Aim for two objectives: *the letters B, I and G* and *the drop target series*.",
+    "note": "Start with the letters B, I and G: they light score bonuses and prepare the Special."
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "B-I-G",
+      "Complete the letters B, I and G. They light table features that score more."
+     ],
+     [
+      "Drop Targets",
+      "Clear the whole series: you score 5000 points and the targets reset."
+     ],
+     [
+      "Special",
+      "Finish B-I-G to light the \"Last Target Scores Special\" indicator. The last target can then award the Special."
+     ],
+     [
+      "3-Ball Game",
+      "The 3-ball card shows it: hitting B or G gives you both letters at once."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Bonus",
+      "Your bonus is counted when the ball leaves the playfield."
+     ],
+     [
+      "Last Ball",
+      "The bonus counts double on it. Build it up and play it to the max."
+     ],
+     [
+      "New Ball",
+      "B-I-G and the drop targets start from zero on each ball. Try to finish them on the same ball."
+     ],
+     [
+      "Tilt",
+      "Here, a tilt does not eliminate you from the game."
+     ],
+     [
+      "Lottery",
+      "At the end of the game, if the last two digits of your score match the number shown on the backbox, you win a free game."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

@@ -1,0 +1,84 @@
+{
+ "guide": {
+  "id": "charlie-s-angels",
+  "vps": [
+   "513wiTiu"
+  ],
+  "title": "Charlie's Angels",
+  "sub": "Gottlieb · 1978",
+  "source": "Written for Cyber Pinball from the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "You have 3 balls. *Raise the bonus multiplier* with the C-H-I-C lanes and the red targets.",
+    "note": "Start by completing C-H-I-C or the red targets."
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "C-H-I-C",
+      "Complete all four letters: the multiplier advances and the C lanes reset. The Special also lights up, alternating."
+     ],
+     [
+      "H and I",
+      "Pass through H or I: the white targets reset and are worth more."
+     ],
+     [
+      "White Targets",
+      "Complete them to increase the value of the red targets."
+     ],
+     [
+      "Red Targets",
+      "Each one lights its associated lane button. Complete them all: the multiplier advances and they reset."
+     ]
+    ]
+   },
+   {
+    "title": "Multiplier and Bonus",
+    "tips": [
+     [
+      "At 2X",
+      "Aim for the lit Bullseye target to advance the multiplier."
+     ],
+     [
+      "At 3X",
+      "Aim for the indicated red target to advance it."
+     ],
+     [
+      "At 4X",
+      "Aim for the indicated white target to advance it."
+     ],
+     [
+      "At 5X",
+      "Complete the red targets to score the indicated bonus."
+     ],
+     [
+      "Bonus Score",
+      "From 11,000 bonus, the Bullseye lights up: hit it to collect the bonus."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Extra Ball",
+      "With at least 11,000 bonus, pass through H. The white targets then light up for the Extra Ball: go get it."
+     ],
+     [
+      "Tilt",
+      "A tilt does not eliminate you from the game."
+     ],
+     [
+      "Match",
+      "At the end of the game, if the last two digits of your score match the number shown on the backbox, you win a free game."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

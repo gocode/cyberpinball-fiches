@@ -1,0 +1,58 @@
+{
+ "guide": {
+  "id": "superman",
+  "vps": [
+   "1gd5CaMv"
+  ],
+  "title": "Superman",
+  "sub": "Atari · 1979",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Complete the letters of *S-U-P-E-R-M-A-N* to reach 50,000 points. Also knock down the drop targets to light up the eject hole."
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "S-U-P-E-R",
+      "Complete these letters to light the Special in a lane."
+     ],
+     [
+      "M-A-N",
+      "Complete these letters to light the Extra Ball in a lane."
+     ],
+     [
+      "S-U-P-E-R-M-A-N",
+      "Collect the whole word: 50,000 points."
+     ],
+     [
+      "Eject Hole",
+      "Knock down the drop targets to raise it: 10,000, then Extra Ball, then Special."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Double Bonus",
+      "Complete lanes 1-2-3."
+     ],
+     [
+      "Triple Bonus",
+      "Complete lanes 1-2-3-4."
+     ],
+     [
+      "High Score",
+      "Beat the saved high score: 2 free games."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

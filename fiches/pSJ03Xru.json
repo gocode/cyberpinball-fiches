@@ -1,0 +1,97 @@
+{
+ "guide": {
+  "id": "kiss",
+  "vps": [
+   "pSJ03Xru"
+  ],
+  "title": "KISS",
+  "sub": "Bally · 1979",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Allume les lettres *K-I-S-S* pour remplir la grille, et complète *A-B-C-D*. Ces deux objectifs mènent aux gros bonus, à l’extra ball et au special.",
+    "note": "Commence par les couloirs du haut et les cibles latérales."
+   },
+   {
+    "title": "La grille K-I-S-S",
+    "tips": [
+     [
+      "Lettres",
+      "Passe dans les couloirs du haut ou touche les cibles latérales : la lettre correspondante s’allume."
+     ],
+     [
+      "Coup de pouce",
+      "Abats toutes les cibles, ou prends le couloir central du haut quand il est allumé : K-I-S-S avance."
+     ],
+     [
+      "Flèches bonus",
+      "Termine une ligne, verticale ou horizontale, pour allumer une flèche."
+     ],
+     [
+      "Valeur du bonus",
+      "Chaque lettre allumée vaut 1 000 points de bonus. Une flèche en vaut 3 000."
+     ]
+    ]
+   },
+   {
+    "title": "Grille complète",
+    "tips": [
+     [
+      "1re fois",
+      "Le Super Bonus s’allume."
+     ],
+     [
+      "2e fois",
+      "Le Colossal Bonus et le K-I-S-S Special s’allument."
+     ],
+     [
+      "3e fois",
+      "Le special s’allume à l’outlane."
+     ]
+    ]
+   },
+   {
+    "title": "A-B-C-D",
+    "tips": [
+     [
+      "1re fois",
+      "Complète A-B-C-D pour allumer le 2X."
+     ],
+     [
+      "2e fois",
+      "Tu gagnes une extra ball."
+     ],
+     [
+      "3e fois et après",
+      "Chaque nouvelle série donne un special."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Couloir central",
+      "Passe dedans pour allumer les spinners. Quand c’est allumé, il ouvre aussi la porte de retour de bille."
+     ],
+     [
+      "Bumpers",
+      "Allumés, ils rapportent 1 000 points."
+     ],
+     [
+      "Extra ball",
+      "Une seule au maximum par bille en jeu."
+     ],
+     [
+      "Tilt",
+      "Si tu fais tilt, tu perds la bille en cours."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

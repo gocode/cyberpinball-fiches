@@ -1,0 +1,60 @@
+{
+ "guide": {
+  "id": "the-who-s-tommy-pinball-wizard",
+  "vps": [
+   "p3HP_P2H"
+  ],
+  "title": "The Who's Tommy Pinball Wizard",
+  "sub": "Data East · 1994",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Épelle *T-O-M-M-Y* en tirant dans le Mirror, puis entre dedans pour jouer à *4 billes*. Pendant le multiball, va chercher les Jackpots sur les rampes.",
+    "note": "Commence par viser le Mirror."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Tire sur le Mirror pour épeler T-O-M-M-Y.",
+     "Entre ensuite dans le Mirror : le multiball à 4 billes démarre.",
+     "Tire dans les rampes pour encaisser les Jackpots.",
+     "Épelle de nouveau T-O-M-M-Y au Mirror pour allumer les Super Jackpots."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Union Jack",
+      "Fais une orbite pour allumer Union Jack Collect. Tire-le ensuite pour lancer la fonction qui clignote."
+     ],
+     [
+      "Genius Hole",
+      "Tire dans l’Eject pour recevoir divers Skill Level Awards."
+     ],
+     [
+      "Mystery",
+      "Monte la rampe droite pour allumer le Mystery, puis va le chercher à l’Eject."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Skill Shot",
+      "Au lancement, envoie la bille dans le trou caché derrière le Parachute."
+     ],
+     [
+      "Become Tommy",
+      "Maintiens le bouton Extra Ball enfoncé quand tu démarres ta partie."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

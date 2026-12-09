@@ -1,0 +1,67 @@
+{
+ "guide": {
+  "id": "eight-ball-deluxe",
+  "vps": [
+   "UgwBnCbn"
+  ],
+  "title": "Eight Ball Deluxe",
+  "sub": "Bally · 1981",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Empoche ta série de billes, puis vise la *8 Ball*. Joueurs 1 et 3 : les pleines, de 1 à 7. Joueurs 2 et 4 : les rayées, de 9 à 15.",
+    "note": "Commence par les cibles des billes de ta série."
+   },
+   {
+    "title": "8 Ball et Deluxe",
+    "tips": [
+     [
+      "8 Ball",
+      "Réussis toutes les pleines ou toutes les rayées : la cible 8 Ball s’allume. Vise-la ensuite."
+     ],
+     [
+      "Corner Pocket",
+      "La 8 Ball fait monter la valeur Corner Pocket et te la fait marquer."
+     ],
+     [
+      "Super Bonus",
+      "La 8 Ball te qualifie aussi pour le 8 Ball Super Bonus à la bille suivante."
+     ],
+     [
+      "Deluxe",
+      "La 8 Ball allume Deluxe sur le plateau. Réussis-le : tu marques la valeur allumée et gagnes une lettre au fronton."
+     ],
+     [
+      "3 replays",
+      "Complète le mot DELUXE au fronton pour décrocher 3 parties gratuites."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "A-B",
+      "Complète A-B : les couloirs du haut s’allument en alternance pour 25 000 points."
+     ],
+     [
+      "A-B-C-D",
+      "Complète les quatre lettres : la valeur Corner Pocket monte et des cibles de billes te sont offertes."
+     ],
+     [
+      "Special",
+      "Quand le Special du Corner Pocket est allumé, les couloirs de sortie s’allument aussi pour le Special."
+     ],
+     [
+      "Tilt",
+      "Ne secoue pas trop la borne : le tilt te coûte la bille en cours."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

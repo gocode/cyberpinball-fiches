@@ -1,0 +1,99 @@
+{
+ "guide": {
+  "id": "the-big-lebowski-pinball",
+  "vps": [
+   "4DSwIE5FqV"
+  ],
+  "title": "The Big Lebowski Pinball",
+  "sub": "Original · 2016",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Complete the *six Wizard objectives*, then go to the scoop to start *The Dude Abides*.",
+    "note": "To start, aim for the Light and Lock targets and set up your first multiball."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Hit the Light and Lock targets to light the lock.",
+     "Send the ball up the left ramp to lock it.",
+     "Lock 3 balls to start multiball.",
+     "Collect all the Jackpots, then aim for the left ramp for the Super Jackpot."
+    ]
+   },
+   {
+    "title": "The Dude Abides",
+    "steps": [
+     "Complete Mark It Zero as many times as required.",
+     "Claim the Super Jackpot during multiball.",
+     "Start all Rug Modes and all Car Modes.",
+     "Win all the bowling balls.",
+     "Start every character.",
+     "With all six objectives done, shoot the scoop to start The Dude Abides."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Rug Mode",
+      "Hit the rug several times to unroll it. Then shoot into the hole that is revealed."
+     ],
+     [
+      "Car Mode",
+      "Hit the upper parking targets, then shoot into the upper playfield scoop."
+     ],
+     [
+      "Let's Go Bowling",
+      "Spell BOWLING with the mini ramp. Go to the upper scoop or the saucer. Beat your opponent to win their ball."
+     ],
+     [
+      "Character Multiball",
+      "Spell a character's name, then aim for the saucer. The more you spell, the better."
+     ],
+     [
+      "Mark It Zero",
+      "Spell ZERO, then shoot into the saucer."
+     ],
+     [
+      "Nihilist Showdown",
+      "Hit the Nihilist targets the required number of times, then go to the scoop."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Skill shots",
+      "Aim for the flashing upper lane. Or hold the left flipper up at launch and aim for the rug: it opens."
+     ],
+     [
+      "Bowling Skill Shot",
+      "Hold the right flipper up at launch and aim for the mini ramp: Let's Go Bowling lights up."
+     ],
+     [
+      "White Russian",
+      "Complete the right target bank, then a flashing White Russian shot. Your next shots are multiplied."
+     ],
+     [
+      "Mystery and Bonus X",
+      "Spin the spinner, then go to the scoop for Mystery. Re-spell MAUDE in the upper lanes to raise Bonus X."
+     ],
+     [
+      "Extra Ball",
+      "Take it at the scoop. Mark It Zero, the Rug Modes, or level 3 Mystery lead to it."
+     ],
+     [
+      "Bowling balls",
+      "Each one gives an advantage: easier Car or Rug Modes, Super Jackpot pre-lit, easier BOWLING, or Mark It Zero without a timer."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

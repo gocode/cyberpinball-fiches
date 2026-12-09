@@ -1,0 +1,82 @@
+{
+ "guide": {
+  "id": "popeye-saves-the-earth",
+  "vps": [
+   "2vhzQ1t3"
+  ],
+  "title": "Popeye Saves the Earth",
+  "sub": "Bally · 1994",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {},
+    "intro": "Bats Bluto, réunis les objets, sauve les animaux et joue le multiball. Ensuite, vise *RESCUE OLIVE* et son *SUPER JACKPOT*.",
+    "note": "Commence par les couloirs O-Y-L et les cibles SEA et HAG."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Réussis les JABS gauche et droit pour allumer LOCKJAW.",
+     "Pendant le multiball, tire dans la rampe pour marquer le JACKPOT.",
+     "En multiball, apporte aussi les 4 objets à Popeye, Swee’pea, Wimpy et Olive."
+    ]
+   },
+   {
+    "title": "Mode final",
+    "steps": [
+     "Termine les modes Bluto.",
+     "Réunis les 4 objets et sauve les 5 animaux.",
+     "Joue aussi le multiball à 3 billes.",
+     "Bloque ensuite une bille : le multiball à 6 billes démarre.",
+     "Ramasse 5 boîtes d’épinards, puis réussis RESCUE OLIVE pour le *SUPER JACKPOT*."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "FIGHT BLUTO",
+      "Passe par les couloirs O-Y-L pour l’allumer et monter le multiplicateur de bonus. Bats Bluto pour toucher le bonus du mode."
+     ],
+     [
+      "SEA HAG et objets",
+      "Les cibles SEA et HAG allument la rampe. Récupères-y Can Opener, Baby Bottle, Ketchup et Flower."
+     ],
+     [
+      "Animaux",
+      "Sur l’ANIMAL RAMP, le bouton de flipper gauche envoie la bille vers les animaux. Les tirs ROUND HOUSE allumés les sauvent."
+     ],
+     [
+      "HURRY UP",
+      "Sauve les 5 animaux pour lancer le HURRY UP de la Spinach Can."
+     ],
+     [
+      "Swee’pea",
+      "Cherche-le en passant les portes de la rampe du niveau supérieur. Suis la carte à l’écran."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Skill Wheel",
+      "Envoie la bille dans la roue : tu marques la valeur du trou où elle entre."
+     ],
+     [
+      "Spinach Can",
+      "Épelle POP et EYE pour l’allumer. Elle double le tir correspondant."
+     ],
+     [
+      "Escalator",
+      "Pendant la montée, si SELECT AWARD est allumé, choisis ton prix avec les boutons de flippers."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

@@ -1,0 +1,84 @@
+{
+ "guide": {
+  "id": "space-invaders",
+  "vps": [
+   "0JuaX_LC"
+  ],
+  "title": "Space Invaders",
+  "sub": "Bally · 1980",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Complète les envahisseurs pour viser *Extra Ball et Special*. Les *Red Invaders* font grimper tes bonus.",
+    "note": "Commence par les trois couloirs du haut, ceux des Blue Invaders."
+   },
+   {
+    "title": "Les envahisseurs",
+    "tips": [
+     [
+      "Blue Invaders",
+      "Allume les cinq pour activer les flèches Extra Ball des couloirs du bas."
+     ],
+     [
+      "Red Invaders, séries 1 et 2",
+      "Réunis-en cinq : tu allumes 20,000 de bonus. La deuxième série allume 40,000."
+     ],
+     [
+      "Red Invaders, série 3",
+      "La troisième série allume 60,000 de bonus et le Special."
+     ],
+     [
+      "Red Invaders, ensuite",
+      "Dès la quatrième, chaque série complète te donne un Special."
+     ]
+    ]
+   },
+   {
+    "title": "Clone Chamber",
+    "tips": [
+     [
+      "Couloirs du haut",
+      "Passe dans les trois couloirs Blue Invader. Le couloir central s'allume alors pour la valeur Clone Chamber."
+     ],
+     [
+      "Captive Ball",
+      "Frappe sa cible, dans le couloir Clone Chamber : tu encaisses la valeur allumée et elle progresse."
+     ],
+     [
+      "Bonus Accelerator",
+      "Fais passer la bille dans ce cercle pour marquer la valeur allumée et la faire monter."
+     ],
+     [
+      "Drop Targets",
+      "Abats toutes les cibles : là aussi, tu marques et la valeur allumée avance."
+     ]
+    ]
+   },
+   {
+    "title": "Mystery Ship et astuces",
+    "tips": [
+     [
+      "Cible Mystery Ship",
+      "Elle donne 500 et avance le bonus. Flèche allumée, elle vaut 50,000."
+     ],
+     [
+      "Mystery Ship Lane",
+      "Ce couloir paie la valeur du bonus. Flèche allumée, ajoute 50,000."
+     ],
+     [
+      "Extra Ball",
+      "Tu ne peux en gagner qu'une par bille en jeu."
+     ],
+     [
+      "Tilt",
+      "Secoue avec retenue : un tilt te coûte la bille en cours."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

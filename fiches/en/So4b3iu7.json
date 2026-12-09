@@ -1,0 +1,59 @@
+{
+ "guide": {
+  "id": "king-pin",
+  "vps": [
+   "So4b3iu7"
+  ],
+  "title": "King Pin",
+  "sub": "Williams · 1962",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Turn off *all the lights on the pins* to score a Strike. Chain Strikes to earn replays.",
+    "note": "Start by aiming for the pins that are still lit."
+   },
+   {
+    "title": "Strikes and Spares",
+    "tips": [
+     [
+      "2 Strikes",
+      "The side holes light up alternately for 1 replay. Aim for the one that is active."
+     ],
+     [
+      "3 Strikes",
+      "You win 1 replay. The top center rollover lights up: pass over it for 1 replay."
+     ],
+     [
+      "Next Strikes",
+      "After the third, each new Strike gives you 1 replay."
+     ],
+     [
+      "10 Spares",
+      "The bottom rollovers light up alternately for 1 replay."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Score: 1100",
+      "Reach this level for 1 replay."
+     ],
+     [
+      "Score: 1500 to 1700",
+      "The card shows 2 replays at 1500, 3 at 1600, and 4 at 1700."
+     ],
+     [
+      "Match",
+      "At the end of the game, a number lights up on the backglass. If it matches the last digit of your score, you win 1 replay."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

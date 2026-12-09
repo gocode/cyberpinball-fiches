@@ -1,0 +1,75 @@
+{
+ "guide": {
+  "id": "the-machine-bride-of-pin-bot",
+  "vps": [
+   "MKZNH4Rl"
+  ],
+  "title": "The Machine - Bride of Pin-bot",
+  "sub": "Williams · 1991",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "La mariée de Pin-Bot n’a plus de batterie. Livre-lui des piles, active-la, puis *fais-la vivre* : c’est la Metamorphosis.",
+    "note": "Commence par la Shuttle Ramp ou par un Scoop."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Tire dans la Shuttle Ramp pour ouvrir la phase de lock.",
+     "Bloque 3 billes avec cette rampe : le multiball démarre.",
+     "Multiball 1 : charge la navette et livre les batteries à la planète Pin-Bot.",
+     "Multiball 2 : décharge les batteries, insère-les et active la mariée."
+    ]
+   },
+   {
+    "title": "Mode final",
+    "steps": [
+     "Après avoir activé la mariée, fais monter son rythme cardiaque.",
+     "Donne-lui vie pour réussir la *Metamorphosis*."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Wheel Modes",
+      "Tire dans un Scoop, gauche ou droit, pour en lancer un."
+     ],
+     [
+      "Big Wheel",
+      "Termine un mode de la Small Wheel pour allumer un mode de la Big Wheel."
+     ],
+     [
+      "1 milliard",
+      "Le dernier mode Big Wheel terminé t’offre une chance de marquer 1 milliard de points."
+     ],
+     [
+      "P-I-N-B-O-T",
+      "Quand rien n’est allumé, tire dans la Shuttle Ramp pour épeler le mot sur le mini-plateau."
+     ],
+     [
+      "Video Mode",
+      "Une fois P-I-N-B-O-T épelé, va le chercher au Scoop."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Jackpot",
+      "Il part de 1 million et peut monter jusqu’à 8 millions."
+     ],
+     [
+      "Faire grimper",
+      "Joue les Wheel Modes et les multiballs pour augmenter le Jackpot."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

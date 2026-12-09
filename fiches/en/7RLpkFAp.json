@@ -1,0 +1,66 @@
+{
+ "guide": {
+  "id": "nascar",
+  "vps": [
+   "7RLpkFAp"
+  ],
+  "title": "NASCAR",
+  "sub": "Stern · 2005",
+  "source": "Written for Cyber Pinball based on an instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Earn the letters *C-H-A-M-P-#1* to start *CHAMPION CHALLENGE*. Along the way, play multiball and the garage rewards.",
+    "note": "Start with the drop targets: they open the path to multiball."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Clear all the drop targets to light the R-A-C-E shots.",
+     "Make the lit shots until you have all 4 letters of RACE. LOCK lights up.",
+     "Lock 2 balls, then shoot the left ramp to start multiball.",
+     "In multiball, aim for the lit Jackpot shots.",
+     "Shoot the lit Bonus Jackpot to put balls back into play.",
+     "As soon as a ball is in play, hit the captive ball: you freeze a new Jackpot value."
+    ]
+   },
+   {
+    "title": "Final Mode",
+    "steps": [
+     "Earn C-H-A-M-P-#1 letters with the Speed Shots, Hard Racing, Road Course and Victory Lap.",
+     "Bonus Mode can also give you some.",
+     "Complete C-H-A-M-P-#1 to start *CHAMPION CHALLENGE*."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Garage Awards",
+      "Hit the Test Car to open the garage. Enter, then follow the display's instructions."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Hauler Miles",
+      "Both ramps earn them. Combine them to light the Extra Ball shot."
+     ],
+     [
+      "Other Extra Balls",
+      "Garage Awards and Scanner Awards can also give one."
+     ],
+     [
+      "CHAMP #1 Tracking",
+      "Check the Instant Info to see the CHAMP #1 list."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

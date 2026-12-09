@@ -1,0 +1,56 @@
+{
+ "guide": {
+  "id": "atlantis",
+  "vps": [
+   "16d-A4m6"
+  ],
+  "title": "Atlantis",
+  "sub": "Gottlieb · 1975",
+  "source": "Written for Cyber Pinball from the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The goal",
+    "all": true,
+    "shots": {},
+    "intro": "Advance the sequence *up to number 9* to light the specials. Each special awards a free game.",
+    "note": "Start with the lit yellow lanes and targets, and with the drop targets."
+   },
+   {
+    "title": "Other modes",
+    "tips": [
+     [
+      "Sequence",
+      "Advance it with a lit yellow element, or by knocking down all the drop targets."
+     ],
+     [
+      "Yellows",
+      "Yellow lanes and targets are worth 500. When lit, they advance the sequence and are worth 3000 in a 5-ball game, 5000 in a 3-ball game."
+     ],
+     [
+      "Drop targets",
+      "Knock them all down: you score 5000, the sequence advances and they stand back up."
+     ],
+     [
+      "Special",
+      "Pass number 9 of the sequence, then aim for the lit specials."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Free game",
+      "At the end of a game, a number appears on the backbox. If it matches the last two digits of your score, you win a free game."
+     ],
+     [
+      "3 or 5 ball setting",
+      "Check the number of balls in your game: it changes the value of the lit yellow elements."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

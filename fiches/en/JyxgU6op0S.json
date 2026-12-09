@@ -1,0 +1,79 @@
+{
+ "guide": {
+  "id": "batman-66-premium",
+  "vps": [
+   "JyxgU6op0S"
+  ],
+  "title": "Batman (66 Premium)",
+  "sub": "Stern · 2016",
+  "source": "Written for Cyber Pinball from the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Take on the big bads of Gotham City. *Beat them all* to light the BAT SIGNAL WIZARD MODE.",
+    "note": "Each fight has its target: CATWOMAN on the ramps, THE PENGUIN at the crane, THE JOKER on the Villain Vision targets, THE RIDDLER on the left and right orbits."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Complete the Batcomputer / Crime Analyzer targets to light the locks and the ATOMIC PILE.",
+     "Answer the BAT PHONE to open access to the Batcave.",
+     "Lock three balls in the Batcave: multiball starts."
+    ]
+   },
+   {
+    "title": "Final Modes",
+    "steps": [
+     "Beat all the big bads to light the BAT SIGNAL WIZARD MODE.",
+     "Complete the TV targets, then play the Minor Villain Scenes at the top eject.",
+     "Finish steps 1, 2 and 3 to light the BATMAN WIZARD MODE."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "ATOMIC PILE",
+      "When it is lit, hit it: the playfield is multiplied for a limited time."
+     ],
+     [
+      "Shot Multipliers",
+      "Hit the X target to light them. They start at 2X, then 3X, up to 6X."
+     ],
+     [
+      "GADGETS",
+      "Complete the GADGET targets to earn some. Activate them with the Fire button. Their effect depends on the situation in play."
+     ],
+     [
+      "Commissioner Gordon",
+      "Aim for his target to add time and points."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "SKILL SHOT",
+      "Launch the ball in rhythm with the lit arrows."
+     ],
+     [
+      "SUPER SKILL SHOT",
+      "It goes through the left flipper button."
+     ],
+     [
+      "EXTRA BALL",
+      "Beat two big bads to light it."
+     ],
+     [
+      "Combos",
+      "Chain your shots: you score points and move toward an EXTRA BALL."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

@@ -1,0 +1,82 @@
+{
+ "guide": {
+  "id": "pulp-fiction",
+  "vps": [
+   "A5ui4Fdlml"
+  ],
+  "title": "Pulp Fiction",
+  "sub": "Original · 2023",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "intro": "Complete the *5 main objectives* to qualify the final mode, *Divine Intervention*. Along the way, start the multiballs and modes.",
+    "note": "At launch, aim for the Character saucer: it's the skill shot."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "*Briefcase Boogie*: knock down the 3 targets in a row.",
+     "Then lock 3 balls through the lane near these targets to start the multiball.",
+     "*Pawn Shop Panic*: knock down the Front Door targets.",
+     "When Lock is lit, lock 3 balls in the Pawn Shop hole to start the multiball."
+    ]
+   },
+   {
+    "title": "Final Mode",
+    "steps": [
+     "Complete the 5 main objectives.",
+     "You then qualify the final mode *Divine Intervention*."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Roll Scene",
+      "When lit, shoot the saucer. Make the scene shots to raise the points."
+     ],
+     [
+      "Cast Chaos",
+      "Activate all 5 characters. Make their 5 reward shots, then aim for the Character saucer."
+     ],
+     [
+      "Pulp Fiction Frenzy",
+      "Hit the red-arrow targets to spell PULP FICTION, then shoot into the Pawn Shop hole."
+     ],
+     [
+      "Drive Fast",
+      "Go through a return lane with 3 or 4 lit. Build speed through the orbits, then make the center cash-in shot."
+     ],
+     [
+      "Royale W/Cheese",
+      "During Hurry Up, hit its target in time. This lights Collect Gun Bonus and Super Spinner."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Skill shot",
+      "Adjust your launch to land the ball in the Character saucer."
+     ],
+     [
+      "1234 Lanes",
+      "Complete lanes 1 to 4: this starts Royale W/Cheese and raises the bonus multiplier."
+     ],
+     [
+      "Big Kahuna Bonus",
+      "Hit both Big Kahuna targets, then the Bullseye. Table points double, stacking up to 6×."
+     ],
+     [
+      "Gun Bonus",
+      "When lit, go through the Bullseye magnet trigger. Hit the target: you score points multiplied by your bonus multiplier."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

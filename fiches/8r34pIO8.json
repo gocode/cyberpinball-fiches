@@ -1,0 +1,63 @@
+{
+ "guide": {
+  "id": "close-encounters-of-the-third-kind",
+  "vps": [
+   "8r34pIO8"
+  ],
+  "title": "Close Encounters of the Third Kind",
+  "sub": "Gottlieb · 1978",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Marque des points et fais monter ton *multiplicateur de bonus*. Vise l’*Extra Ball* et le *Special*. Tu as 5 billes.",
+    "note": "Commence par les couloirs A-B-C : ils augmentent des valeurs et allument l’Extra Ball."
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "A-B-C",
+      "Passe dans ces couloirs pour augmenter la valeur indiquée de la cible Roto et celle des cibles tombantes jaunes. Complète les trois pour allumer l’Extra Ball."
+     ],
+     [
+      "Star Roto Target",
+      "Touche la cible rotative : tu marques la valeur qu’elle indique et ton multiplicateur de bonus monte. L’étoile vaut 500 points."
+     ],
+     [
+      "Cibles tombantes",
+      "Les noires valent 500 points. Les jaunes valent 500 points, ou 5000 quand elles sont allumées."
+     ],
+     [
+      "Special",
+      "Abats les cibles tombantes pour gagner 5000 points, monter le multiplicateur et allumer le Special. Les cibles se relèvent ensuite."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Prix du Special",
+      "Réussir le Special te donne une Extra Ball."
+     ],
+     [
+      "Limite",
+      "Tu ne peux gagner qu’une bille supplémentaire au maximum par bille jouée."
+     ],
+     [
+      "Fin de bille",
+      "Ton bonus est compté, puis les fonctions repartent à zéro. Termine tes séries sur la même bille."
+     ],
+     [
+      "Tilt",
+      "Un tilt ne t’élimine pas de la partie."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

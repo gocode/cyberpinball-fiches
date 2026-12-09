@@ -1,0 +1,70 @@
+{
+ "guide": {
+  "id": "aaron-spelling",
+  "vps": [
+   "7O0Ir6NU"
+  ],
+  "title": "Aaron Spelling",
+  "sub": "Data East · 1992",
+  "source": "Written for Cyber Pinball from the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Start *Tri-Ball* and collect the Jackpots at the ramp. Also aim for *5 stunts* to earn the Super Stunt Spectacular.",
+    "note": "Start with the drop target banks: they prepare Tri-Ball."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Knock down the drop target banks to light the ICS Building (Hole 2).",
+     "Send the ball into the ICS Building: Tri-Ball starts.",
+     "During Tri-Ball, shoot the ramp for the Jackpot.",
+     "Make LW 1, 2 and 3 to light the Double Jackpot.",
+     "Hit the ramp again for the Double Jackpot.",
+     "Keep chaining the ramp for the Quadruple Jackpot."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Stunts",
+      "Complete LW 1, 2 and 3 to collect the Stunt Value. The stunt appears on the score display."
+     ],
+     [
+      "Super Stunt Spectacular",
+      "Collect all 5 stunts: it is worth 50 million."
+     ],
+     [
+      "UZI Values",
+      "Fill the Gun Clip with orbits. Once full, shoot the magazine on the front of the cabinet to score the flashing value."
+     ],
+     [
+      "Gunman",
+      "For the maximum bonus, shoot him after his eyes flash, but before he fires."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Skill Shot",
+      "Using the gun on the front of the cabinet, hit the lit target: 2 million at stake."
+     ],
+     [
+      "Extra Ball",
+      "Climb the Freeway several times to light the Extra Ball."
+     ],
+     [
+      "Millions",
+      "These repeated shots in the Freeway also earn millions."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

@@ -1,0 +1,59 @@
+{
+ "guide": {
+  "id": "space-race",
+  "vps": [
+   "VgVurMOsQU"
+  ],
+  "title": "Space Race",
+  "sub": "Recel · 1977",
+  "source": "Written for Cyber Pinball from the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Build up your *bonus*: it is added to your score at the end of each ball. Aim for the two rows of five drop targets, on the left and right.",
+    "note": "Start by clearing one row of drop targets."
+   },
+   {
+    "title": "Double Bonus and Extra Ball",
+    "tips": [
+     [
+      "Drop targets",
+      "Clear them to advance the bonus. They also light lanes and one target on the opposite side."
+     ],
+     [
+      "Double Bonus",
+      "Complete a row to light the center target. Hit it to double the bonus."
+     ],
+     [
+      "Extra Ball",
+      "Completing a row also lights the top lane, on the same side. Shoot into it to win a ball."
+     ],
+     [
+      "Reset",
+      "When you earn Double Bonus, the target rows come back up."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Fixed targets",
+      "Fixed targets behind the drop targets also advance the bonus."
+     ],
+     [
+      "Return lanes",
+      "The ball rolls slowly through them. Trap it on the flipper or send it back right away, without trying a transfer."
+     ],
+     [
+      "Outlanes",
+      "The upper separator can kick a bouncing ball into them. Nudge the table early to save it."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

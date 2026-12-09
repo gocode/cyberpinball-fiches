@@ -1,0 +1,55 @@
+{
+ "guide": {
+  "id": "hot-racers",
+  "vps": [
+   "ODECFTMF61"
+  ],
+  "title": "Hot Racers",
+  "sub": "Original · 2026",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Éteins les rollovers et abats les cibles tombantes. Tu avances ainsi vers *l’extra ball* et le *special*, et tu gagnes du temps de jeu.",
+    "note": "Commence par les rollovers X, Y et Z : ils servent à l’extra ball et au bonus."
+   },
+   {
+    "title": "Extra Time",
+    "tips": [
+     [
+      "Gagner du temps",
+      "Éteins toutes les lampes des rollovers du haut pour ajouter des unités de temps."
+     ],
+     [
+      "Banque de droite",
+      "Abats toutes ses cibles : cela ajoute aussi du temps."
+     ],
+     [
+      "Quand ça se joue",
+      "Ton temps supplémentaire démarre après la perte de ta dernière bille."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Extra ball",
+      "Éteins les trois rollovers X, Y et Z pour faire progresser les lampes d’extra ball."
+     ],
+     [
+      "Special",
+      "Abats toutes les cibles tombantes pour faire progresser les lampes du special."
+     ],
+     [
+      "Bonus dragon flame",
+      "Pour encaisser tout le bonus dragon flame accumulé, éteins les rollovers du haut et X, Y, Z, ou passe par le couloir de droite."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

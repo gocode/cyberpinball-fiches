@@ -1,0 +1,64 @@
+{
+ "guide": {
+  "id": "indiana-jones",
+  "vps": [
+   "NqaGRv8k"
+  ],
+  "title": "Indiana Jones",
+  "sub": "Stern · 2008",
+  "source": "Written for Cyber Pinball based on an instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Start the *multiballs* of the Ark and Temple of Doom, and go hunting for movie rewards.",
+    "note": "To start, aim for the Ark: it launches Raiders Multiball."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Raiders Multiball: shoot into the Ark to start it.",
+     "During this multiball, collect the Jackpots, then return to the Ark to finish the movie scenes.",
+     "Temple of Doom Multiball: gather the Sankara Stones to start it.",
+     "Hit the bottom captive balls (Stone) until the opening, then send your ball into the hole."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Last Crusade",
+      "Shoot into the Holy Grail hole (the cup) to start it. Then aim for the flashing shots."
+     ],
+     [
+      "Cairo Swordsman",
+      "Hit the top captive balls, in the Map Room, to start this Hurry-Up. Hit them again to collect."
+     ],
+     [
+      "Crystal Skull Movie Awards",
+      "Climb the Crystal Skull ramp to win these awards. The Extra Ball is one of them."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Skill Shot",
+      "When launching the ball, aim for the lit reward."
+     ],
+     [
+      "Mystery",
+      "When it is lit, shoot into the Holy Grail hole."
+     ],
+     [
+      "Indy Jones",
+      "Complete I-N-D-Y or J-O-N-E-S to relight the Indy Jones score targets."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

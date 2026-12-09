@@ -1,0 +1,76 @@
+{
+ "guide": {
+  "id": "the-brady-bunch",
+  "vps": [
+   "DnIncpKuqs"
+  ],
+  "title": "The Brady Bunch",
+  "sub": "Original · 2025",
+  "source": "Written for Cyber Pinball from the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "shots": {},
+    "intro": "Light the flowers to activate *Carol’s Vase* and raise your *bonus*. Aim for extra balls and specials.",
+    "note": "Start with the item lanes and the Brady House targets."
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Flowers",
+      "When a flower is flashing, hit the Brady House targets to light it."
+     ],
+     [
+      "Carol’s Vase",
+      "Light 3 flowers to activate it. It gives, in order: bonus collection, Home Sweet Home, then the next bonus multiplier."
+     ],
+     [
+      "B-R-A-D-Y",
+      "Complete the letters: the Carol’s Vase value goes up and the passage buttons light up."
+     ],
+     [
+      "Vase Value",
+      "Carol’s Vase can award an extra ball or 25,000 points."
+     ],
+     [
+      "Peter Sing",
+      "Hit the flashing targets to help Peter sing."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Item Lanes",
+      "Complete them to raise the bonus multiplier and light the Special: extra ball or 50,000 points."
+     ],
+     [
+      "Right Button",
+      "Use the right flipper button to move the lit item lanes."
+     ],
+     [
+      "Exit Lanes",
+      "At the 4th B-R-A-D-Y, the Special lights up there: extra ball or 50,000 points."
+     ],
+     [
+      "A-B",
+      "Complete A-B to light the spinner."
+     ],
+     [
+      "Big Bonus",
+      "Raise the bonus to 70,000: extra ball or 50,000 points."
+     ],
+     [
+      "Limits",
+      "Only one extra ball per ball in play. A tilt costs you the current ball."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

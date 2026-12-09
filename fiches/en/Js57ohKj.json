@@ -1,0 +1,63 @@
+{
+ "guide": {
+  "id": "gold-ball",
+  "vps": [
+   "Js57ohKj"
+  ],
+  "title": "Gold Ball",
+  "sub": "Bally · 1983",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Light the *P-L-A-Y* lanes and the *1-2-3* targets, and complete *G-O-L-D-B-A-L-L*. Each series awards the lit reward.",
+    "note": "Start with the upper lanes: they can also give an extra ball when it is lit."
+   },
+   {
+    "title": "The Gold Ball",
+    "tips": [
+     [
+      "Gold Ball",
+      "While it is on the playfield, *everything you score is tripled*. Make the most of it."
+     ],
+     [
+      "Gold Ball Special",
+      "The Gold Ball lights it. Then complete G-O-L-D-B-A-L-L with it to win a free game."
+     ],
+     [
+      "Upper button",
+      "The Gold Ball also lights the special on an upper passage button. Go get it, on the right."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Lane change",
+      "Use the right flipper button to move the lights in the upper lanes."
+     ],
+     [
+      "1-2-3 Targets",
+      "The lit reward can be 2X, 3X, 100,000 or Special. Check it before you aim."
+     ],
+     [
+      "Special",
+      "Upper lanes, 1-2-3 targets, G-O-L-D-B-A-L-L and the upper right button: each gives a free game when it is lit for it."
+     ],
+     [
+      "Extra ball",
+      "Light the upper lanes when the extra ball is lit."
+     ],
+     [
+      "Tilt",
+      "Don't shake the machine too much: a tilt costs you the current ball."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

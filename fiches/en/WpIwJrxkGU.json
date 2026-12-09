@@ -1,0 +1,55 @@
+{
+ "guide": {
+  "id": "the-godfather",
+  "vps": [
+   "WpIwJrxkGU"
+  ],
+  "title": "The Godfather",
+  "sub": "Original · 2024",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Complete the table missions to *become The Godfather*. Start multiballs along the way. Begin by opening the Portal."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Open the Portal to light Multiball Island and start Family Multiball.",
+     "Finish New York Neighborhood to light two balls at Multiball Island.",
+     "Complete the family and light three balls: this is the goal of Family Multiball.",
+     "Find the hidden tunnel and aim for the Corleone house door to light two balls."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Ramp Mission",
+      "Hit the yellow and green targets. Then aim for the Lock Ball to start the mission."
+     ],
+     [
+      "Three multiballs",
+      "The card also asks you to complete multiball three times."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Jackpots",
+      "Light the bonus lamps to qualify the Jackpots."
+     ],
+     [
+      "Secret passage",
+      "Look for the hidden tunnel: it is one of the table's objectives."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

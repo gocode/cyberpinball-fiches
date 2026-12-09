@@ -1,0 +1,70 @@
+{
+ "guide": {
+  "id": "phil-collins",
+  "vps": [
+   "33Ncg3xiUl"
+  ],
+  "title": "Phil Collins",
+  "sub": "Original · 2023",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {},
+    "intro": "Lance des multiballs en visant les cibles de couleur, et fais monter ton bonus avec les étoiles. *Commence par les cibles vertes* : elles ouvrent le Standard Multiball.",
+    "note": "Termine ensuite les lettres PHIL, COLLINS, CONCERT et les X pour gonfler ton bonus."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Touche les cibles vertes pour allumer le verrou (ball lock).",
+     "Verrouille 3 billes : le Standard Multiball démarre.",
+     "Touche les cibles vertes et les rouges pour activer l'Oscar Disk.",
+     "Tire ensuite dans le disque central : l'Oscar Multiball démarre.",
+     "Pendant un multiball, rallume le verrou, puis vise le Bonus Multiplier pour un Super Jackpot."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Concert Mission",
+      "Complète les lumières CONCERT pour lancer une mission. Suis les consignes affichées sur le DMD."
+     ],
+     [
+      "Mystery",
+      "Touche les cibles bleues pour activer le Mystery. Il peut donner Extra Ball, Multiball, Playfield X, Bonus ou Active Save Ball."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Active Save Ball",
+      "Complète les étoiles PHIL : le couloir de Save Ball s'active et ton bonus augmente."
+     ],
+     [
+      "Collins Stars",
+      "Complète les étoiles COLLINS pour augmenter ton bonus."
+     ],
+     [
+      "Multiplicateurs",
+      "Complète les lumières X pour monter le Bonus Multiplier. Passe ensuite par le couloir désigné pour activer Playfield X."
+     ],
+     [
+      "Musique",
+      "Les deux flippers changent la piste musicale de fond."
+     ],
+     [
+      "Éclairage",
+      "Appuie sur les deux boutons MagnaSave ensemble pour changer l'ambiance lumineuse de la table."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

@@ -1,0 +1,72 @@
+{
+ "guide": {
+  "id": "harlem-globetrotters-on-tour",
+  "vps": [
+   "ZrSKKrc4"
+  ],
+  "title": "Harlem Globetrotters on Tour",
+  "sub": "Bally · 1979",
+  "source": "Written for Cyber Pinball from the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Score points and *complete G-L-O-B-E*: each finished set is worth 50 000 points and opens the way to the Special.",
+    "note": "Start with the G-L-O-B-E saucers and the Free Throw targets in a row."
+   },
+   {
+    "title": "G-L-O-B-E",
+    "tips": [
+     [
+      "G-L-O-B-E saucers",
+      "Drop the ball into the saucer to take the lit letter. You score 3 000 points and your bonus advances."
+     ],
+     [
+      "Free Throw targets",
+      "Hit these targets in a row: they also give the lit letter. Each is worth 5 000 points and builds up the Trotter Fast Break and the bonus."
+     ],
+     [
+      "1st completed set",
+      "Take 50 000 points. The G-L-O-B-E Special lights up, and the outer left lane changes to 25 000 points."
+     ],
+     [
+      "Later sets",
+      "From the 2nd set on, each completed set gives 50 000 points and a Special."
+     ]
+    ]
+   },
+   {
+    "title": "Other Shots",
+    "tips": [
+     [
+      "Free Throw saucer",
+      "Drop the ball in to collect the lit value: 25 000 points or Special."
+     ],
+     [
+      "Player targets",
+      "Hit all 5: you score 10 000 points and the right Slam Dunk target gains value."
+     ],
+     [
+      "Thumper bumpers",
+      "Each hit is worth 100 points, or 1 000 when the bumper is lit."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Extra ball",
+      "You can win only one per ball in play."
+     ],
+     [
+      "Tilt",
+      "Nudge gently: a tilt costs you the current ball."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

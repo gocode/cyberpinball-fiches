@@ -1,0 +1,68 @@
+{
+ "guide": {
+  "id": "bmx",
+  "vps": [
+   "0IrC6S2bwi"
+  ],
+  "title": "BMX",
+  "sub": "Bally · 1983",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "shots": {},
+    "intro": "Drop the *top targets*, complete the *colour target banks* and light the *Sprocket Special* to win the big rewards.",
+    "note": "Start by hitting a top drop target: the scrolling light stops."
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Top Targets",
+      "Hit one of them to freeze the scrolling light. Drop them all: you win the flashing value and the extra ball arrow lights up."
+     ],
+     [
+      "Colour Banks",
+      "Complete a flashing bank. You add a bonus light of the same colour, up to 4."
+     ],
+     [
+      "Sprocket Special",
+      "Light the Sprocket lights on the wheel. The wheel Special lights at 8 or 11 lights, depending on the setting."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Special: Top Saucer",
+      "Send the ball into it when the Sprocket Special light is flashing."
+     ],
+     [
+      "Special: Target Banks",
+      "Complete a flashing bank when the Sprocket Special is lit or flashing."
+     ],
+     [
+      "Special: Other Ways",
+      "Light all the value lights of the top targets. Or put the ball in the centre saucer when it is lit for the special."
+     ],
+     [
+      "Special Value",
+      "Depending on the table setting: a free game, an extra ball or 50,000 points."
+     ],
+     [
+      "Extra Ball",
+      "Hit the top target when it is lit for the extra ball. Depending on the setting, you win a ball or 25,000 points."
+     ],
+     [
+      "Outlanes",
+      "When the outlane buttons are lit, you control those outlanes. Also avoid tilt: it penalises you on the ball in play."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

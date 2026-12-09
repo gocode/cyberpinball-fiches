@@ -1,0 +1,61 @@
+{
+ "guide": {
+  "id": "hollywood-heat",
+  "vps": [
+   "8aVmENVL"
+  ],
+  "title": "Hollywood Heat",
+  "sub": "Gottlieb · 1986",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {},
+    "intro": "Fais monter ton *multiplicateur de bonus*, puis profite du *multiball* pour marquer gros. Vise aussi l’extra ball et le special.",
+    "note": "Commence par la séquence de cibles 1-7 et les trois rollovers du haut."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Avant le multiball, monte le multiplicateur : termine la séquence de cibles 1-7 ou les trois rollovers du haut.",
+     "Surveille la rampe rouge : elle intervient dans la libération du multiball.",
+     "En multiball, touche tout ce que tu peux. Chaque contact ajoute une prime, multipliée par ton multiplicateur de bonus.",
+     "Cette prime s’ajoute aux points habituels. Elle s’affiche pendant le multiball."
+    ]
+   },
+   {
+    "title": "Extra ball et special",
+    "tips": [
+     [
+      "Extra ball",
+      "Abats les deux bancs de cibles tombantes qui clignotent pour monter de niveau, jusqu’à allumer « EXTRA BALL ». Termine alors le banc clignotant."
+     ],
+     [
+      "PINBALL",
+      "Fais avancer ce mot avec les rollovers du haut ou la rampe rouge, quand elle ne libère pas le multiball."
+     ],
+     [
+      "Special",
+      "Complète « PINBALL » pour allumer le special. Va ensuite chercher le passage allumé qui le donne."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Heat Bumper",
+      "Enchaîne les coups : sa valeur grimpe à chaque touche. Elle repart du départ quand la bille s’immobilise."
+     ],
+     [
+      "Voir la prime",
+      "Quand une bille arrive au lanceur, appuie sur le bouton de flipper droit pour afficher la prime de multiball."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

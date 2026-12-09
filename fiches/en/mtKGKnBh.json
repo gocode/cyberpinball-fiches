@@ -1,0 +1,71 @@
+{
+ "guide": {
+  "id": "no-fear-dangerous-sports",
+  "vps": [
+   "mtKGKnBh"
+  ],
+  "title": "No Fear - Dangerous Sports",
+  "sub": "Williams · 1995",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Face the dangerous sports: *launch the Challenges and complete them all*. The skull tells you what to do.",
+    "note": "Start with the Start Challenge shot, then listen closely to the skull."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Hit the cards to light the locks.",
+     "During multiball, aim for the Skull Jackpot to light the Super Jackpot.",
+     "The Tube Shot holds your ball during multiball."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Challenges",
+      "Shoot the Start Challenge to launch one. Follow the skull's instructions."
+     ],
+     [
+      "Payback Time",
+      "Alternate the Supercross ramps to start it. Make every shot to score big."
+     ],
+     [
+      "Jump This",
+      "Chain the Jump Ramp as many times as you can."
+     ],
+     [
+      "The Summit",
+      "Each shot at the Summit gives you the next advantage of the series."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Skill Shot",
+      "Send the ball into the Jump Ramp to collect the selected reward."
+     ],
+     [
+      "Extra Ball",
+      "Chain shots through the Raceways to light it. It is taken at the skull."
+     ],
+     [
+      "Kickback",
+      "Make progress on the Cliff targets to light it."
+     ],
+     [
+      "Tube Shot",
+      "Shoot into it to receive a random bonus."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

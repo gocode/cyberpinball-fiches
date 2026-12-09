@@ -1,0 +1,75 @@
+{
+ "guide": {
+  "id": "vector",
+  "vps": [
+   "RYtjolrX"
+  ],
+  "title": "Vector",
+  "sub": "Bally · 1982",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Marque un maximum de points. *Qualifie la captive ball*, bats le record de vitesse au FLIP-O-METER et allume les flèches de bonus avec H-Y-P-E.",
+    "note": "Commence par les cibles H-Y-P-E, dans l’ordre."
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Captive ball",
+      "Abats dans l’ordre les 3 cibles Vectorscan du haut du FLIP-O-METER pour la qualifier."
+     ],
+     [
+      "Ordre raté",
+      "Les cibles Vectorscan du bas se réarment. Tu dois alors les abattre pour qualifier la captive ball."
+     ],
+     [
+      "FLIP-O-METER",
+      "Bats la meilleure vitesse pour gagner 1 replay. La bille marque aussi la valeur allumée : ses 2 premiers chiffres × 1 000."
+     ],
+     [
+      "Vitesse 750",
+      "Atteins 750 ou plus pour allumer 1 extra ball et les specials des couloirs extérieurs."
+     ],
+     [
+      "H-Y-P-E",
+      "Dans l’ordre, tu allumes toutes les flèches de bonus du haut. Dans le désordre, une seule."
+     ],
+     [
+      "Flèches de bonus",
+      "Encaisse-les dans la cuvette en haut à droite : 3 000 points par flèche allumée."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Cibles X-Y-Z",
+      "Abats-les : tu marques des points et tu obtiens la valeur allumée."
+     ],
+     [
+      "Bonus",
+      "Il s’encaisse sur le plateau aux endroits indiqués, puis à la perte de la bille."
+     ],
+     [
+      "Multiplicateurs",
+      "Ils comptent seulement quand la bille tombe dans le trou de sortie."
+     ],
+     [
+      "Extra ball",
+      "Tu peux en gagner 1 au maximum par bille en jeu."
+     ],
+     [
+      "Tilt",
+      "Ne secoue pas trop : le tilt te coûte la bille en cours."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

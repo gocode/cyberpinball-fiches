@@ -1,0 +1,95 @@
+{
+ "guide": {
+  "id": "alice-through-the-looking-glass",
+  "vps": [
+   "Azi5AuLro3"
+  ],
+  "title": "Alice Through the Looking Glass",
+  "sub": "Original · 2026",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "intro": "Abats les groupes de cibles pour *allumer les captures de bille, les specials et le bonus*. Cumule aussi les *Alice units* : elles ouvrent le Mini-Playfield.",
+    "note": "Commence par les cibles vertes 1-2-3 : elles allument les boutons de passage à gauche."
+   },
+   {
+    "title": "Captures et Extra Ball",
+    "tips": [
+     [
+      "Extra Ball",
+      "Capture les deux billes pour la gagner. Une seule au maximum par bille en jeu."
+     ],
+     [
+      "Flèche du haut",
+      "Touche les cibles 4-5-6 pour allumer la capture en haut."
+     ],
+     [
+      "Flèche du bas",
+      "Complète les 5 cibles bleues. Tu allumes la capture en bas et le couloir extérieur gauche."
+     ],
+     [
+      "Flèche de la cuvette",
+      "Au 5e palier des cibles rouges, la capture s’allume à la cuvette."
+     ],
+     [
+      "Mini-Playfield",
+      "Réunis au moins 6 Alice units. Il s’active alors quand ta bille se perd."
+     ]
+    ]
+   },
+   {
+    "title": "Cibles rouges",
+    "tips": [
+     [
+      "1er palier",
+      "La porte de retour de bille à droite s’ouvre."
+     ],
+     [
+      "2e palier",
+      "La flèche du retour de bille s’allume : va y encaisser le bonus."
+     ],
+     [
+      "3e et 4e paliers",
+      "Chacun allume 2 lampes des cibles bleues."
+     ],
+     [
+      "5e palier",
+      "Les specials des couloirs extérieurs s’allument, avec la capture à la cuvette."
+     ],
+     [
+      "10 Alice units",
+      "Le 5e palier allume aussi cette valeur au couloir extérieur gauche."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Flèches 4-5-6",
+      "Passe sur les boutons allumés dans le sens du défilement des lumières, ou abats les cibles 2X-3X-5X."
+     ],
+     [
+      "Double Bonus",
+      "Fais 1-2-3 ou 4-5-6 dans l’ordre, ou 1 à 6 dans n’importe quel ordre. Touche la cible 2X tant qu’elle clignote."
+     ],
+     [
+      "Special en haut",
+      "Après les cibles 4-5-6, le passage en haut à droite s’allume par intermittence."
+     ],
+     [
+      "Special extérieur",
+      "Les 3 cibles du milieu allument aussi le special de couloir extérieur."
+     ],
+     [
+      "Tilt",
+      "Ne secoue pas trop : un tilt te coûte la bille en jeu."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

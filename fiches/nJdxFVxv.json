@@ -1,0 +1,55 @@
+{
+ "guide": {
+  "id": "baseball",
+  "vps": [
+   "nJdxFVxv"
+  ],
+  "title": "Baseball",
+  "sub": "Gottlieb · 1970",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Marque un maximum de points et *place des joueurs sur les bases* en visant ce qui est allumé.",
+    "note": "Commence par repérer les cibles baseball et les passages du haut allumés."
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Les bases",
+      "Touche une cible baseball allumée : un joueur se place sur la base qui lui correspond."
+     ],
+     [
+      "Passages du haut",
+      "Passe dans un couloir du haut allumé pour placer aussi un joueur sur sa base."
+     ],
+     [
+      "Boutons au sol",
+      "Roule sur un bouton allumé : il vaut 10 points."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Replay à la loterie",
+      "En fin de partie, un numéro s’affiche au fronton. S’il correspond au dernier chiffre de ton score, tu gagnes un replay."
+     ],
+     [
+      "Billes par partie",
+      "La table peut être réglée sur 3 ou 5 billes."
+     ],
+     [
+      "Valeur des coups",
+      "Pour les autres points, fie-toi aux valeurs indiquées sur la table."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

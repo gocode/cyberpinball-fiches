@@ -1,0 +1,55 @@
+{
+ "guide": {
+  "id": "banzai-run",
+  "vps": [
+   "D7db6H4M"
+  ],
+  "title": "Banzai Run",
+  "sub": "Williams · 1988",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Bats les 4 pilotes, puis affronte le King of the Hill pour *devenir #1*.",
+    "note": "Commence en bas : vise les trois cibles d’une même couleur."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "En bas, complète les 3 cibles d’une couleur (Green, Yellow, Blue ou Red) pour provoquer ce pilote.",
+     "Monte ensuite réussir la même couleur au plateau supérieur : le pilote est battu.",
+     "Élimine ainsi les 4 adversaires.",
+     "Bloque alors une bille en haut : *le multiball démarre*."
+    ]
+   },
+   {
+    "title": "King of the Hill",
+    "steps": [
+     "Pendant le multiball, loge d’abord une bille dans le trou central.",
+     "Avec l’autre, va en haut et bats le King of the Hill.",
+     "Réussis, et *la place de #1 est à toi*."
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Skill shot",
+      "Réussis-le au lancer : les 4 pilotes sont provoqués d’un coup."
+     ],
+     [
+      "Kickback",
+      "Passe par le trou central pour allumer la relance du couloir de sortie gauche."
+     ],
+     [
+      "Laps",
+      "Enchaîne les tours de rampe : la bille captive du bas vaut alors plus."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

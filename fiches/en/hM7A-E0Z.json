@@ -1,0 +1,60 @@
+{
+ "guide": {
+  "id": "kingpin",
+  "vps": [
+   "hM7A-E0Z"
+  ],
+  "title": "Kingpin",
+  "sub": "Capcom · 1996",
+  "source": "Written for Cyber Pinball from the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Complete *7 Crimesprees* at the Hotel Lex. Then enter *Kingpin’s Vault* and grab its treasures.",
+    "note": "For your first multiball, aim for the K-I-N-G or P-I-N targets."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "3-Ball Raid: complete the K-I-N-G or P-I-N targets to light the lock.",
+     "Send the ball up the ramp, then lock the ball.",
+     "2-Ball Fury: lock 1 ball under the ramp.",
+     "Then hit the upper right target."
+    ]
+   },
+   {
+    "title": "Final Mode",
+    "steps": [
+     "Finish Crimesprees at the Hotel Lex. You need 7.",
+     "After a Crimespree, look for the clues on screen for Kingpin’s Vault.",
+     "Shoot the lit arrows.",
+     "Enter Kingpin’s Vault and collect the treasures."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Big Time Bonus",
+      "During play, shoot Power Up Payola and collect the lit power-ups."
+     ],
+     [
+      "Bonus Time",
+      "At the end of the game, play the time you earned on the counter. Hit the blue targets or lit shots."
+     ],
+     [
+      "Gunwheel",
+      "Knock down all the Kingpin targets to advance its features. Follow the on-screen instructions."
+     ],
+     [
+      "Captive ball",
+      "Lit return lanes activate the captive ball: Jackpot Jump, a multiplier for all scores, and Arms Race."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

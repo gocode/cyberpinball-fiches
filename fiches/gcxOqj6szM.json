@@ -1,0 +1,71 @@
+{
+ "guide": {
+  "id": "the-shining",
+  "vps": [
+   "gcxOqj6szM"
+  ],
+  "title": "The Shining",
+  "sub": "Original · 2025",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Vise le *kicker central* pour avancer : d’abord Hallorann, puis Danny, et enfin *Wendy*.",
+    "note": "Commence par 4 coups dans le kicker central : ils activent les kickbacks."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Envoie 4 billes dans la Left Multiball Chamber, à gauche. Tu lances un multiball à 5 billes ou plus, selon celles que tu as déjà.",
+     "Repère les flèches vertes : elles marquent la rampe droite, pour un multiball à 2 billes.",
+     "Pendant un multiball, « corrige » Wendy pour obtenir encore plus de billes : c’est le Special Multiball."
+    ]
+   },
+   {
+    "title": "Mode final",
+    "steps": [
+     "Touche 4 fois le kicker central : Hallorann est neutralisé et les kickbacks s’activent.",
+     "Touche-le encore 4 fois pour t’occuper de Danny.",
+     "Affronte ensuite ton ultime adversaire : Wendy."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Bumpers",
+      "Cumule 100 coups de bumpers pour 32 000 points. Le cercle de lumières du plateau montre où tu en es."
+     ],
+     [
+      "Overlook Hotel",
+      "Quand l’image de l’hôtel clignote, touche-la : 10 000, puis 25 000, puis 75 000 points."
+     ],
+     [
+      "Chambre en bas à gauche",
+      "Vise-la pour une récompense au hasard."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Extra ball",
+      "Atteins 400 000 points pour la gagner."
+     ],
+     [
+      "Cibles tombantes",
+      "Vide toute la rangée : les cibles valent plus à chaque fois."
+     ],
+     [
+      "Batte",
+      "Quand la batte frappe la bille, tu marques 10 000 points."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

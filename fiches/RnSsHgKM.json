@@ -1,0 +1,71 @@
+{
+ "guide": {
+  "id": "barb-wire",
+  "vps": [
+   "RnSsHgKM"
+  ],
+  "title": "Barb Wire",
+  "sub": "Gottlieb · 1996",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Vise les flèches qui clignotent pour allumer les triangles. *Allume-les tous pour lancer Firefight.*",
+    "note": "Commence par suivre les flèches clignotantes."
+   },
+   {
+    "title": "Mode final",
+    "steps": [
+     "Tire là où une flèche clignote : le triangle correspondant s’allume.",
+     "Complète tous les triangles pour jouer la manche Firefight.",
+     "Guette ta chance de marquer 100 millions avec le triangle Firefight."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Hideout",
+      "Cette manche te donne une chance de gagner une extra ball."
+     ],
+     [
+      "Hammerhead Bar",
+      "Là aussi, une extra ball est à gagner."
+     ],
+     [
+      "Retinal Scan",
+      "C’est le prix mystère. Il peut allumer l’extra ball dans les couloirs du bas."
+     ],
+     [
+      "Mind Read",
+      "Il peut allumer l’extra ball en bas, ou préparer un special sur Retinal Scan."
+     ],
+     [
+      "Consolation",
+      "Elle peut allumer un couloir d’extra ball, ou préparer un special sur Retinal Scan."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "High ball",
+      "Battre le record sur une seule bille peut rapporter un special."
+     ],
+     [
+      "Match",
+      "Si ton numéro de match est dévoilé, guette-le, puis laisse filer la bille."
+     ],
+     [
+      "Aide en jeu",
+      "Partie terminée, maintiens le bouton de flipper droit. Fais défiler les conseils avec le gauche."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

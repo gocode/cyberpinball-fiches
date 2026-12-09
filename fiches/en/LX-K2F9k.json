@@ -1,0 +1,69 @@
+{
+ "guide": {
+  "id": "batman",
+  "vps": [
+   "LX-K2F9k"
+  ],
+  "title": "Batman",
+  "sub": "Stern · 2008",
+  "source": "Written for Cyber Pinball from the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Take on the Joker and Scarecrow. Start their *multiballs* and go for the *Super Jackpots*. Also light the *Bat Missions*.",
+    "note": "At launch, aim for the lit *Skill Shot*."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "*Joker Multiball*: shoot the drop target and the fixed targets to start it.",
+     "During this multiball, collect the Jackpots and fight the Joker for the *Super Jackpot*.",
+     "*Scarecrow Multiball*: shoot into the Scarecrow hole to activate the crane.",
+     "Hit the crane's moving ball to start the multiball.",
+     "Hit the crane's ball again to defeat Scarecrow. The *Super Jackpot* lights at the Scarecrow hole: go get it."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Bat Gadgets",
+      "Shoot the center ramp to collect them on the mini-playfield."
+     ],
+     [
+      "Bat-Pod Hurry-Up",
+      "Every third shot up the center ramp activates the Batmobile ramp and starts this mode."
+     ],
+     [
+      "Bat Missions",
+      "Complete the fixed B-A-T-M-A-N targets, then go to the Bat Bunker."
+     ],
+     [
+      "Mystery",
+      "Complete the bottom lanes, then go to the Bat Bunker."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Bat Bunker",
+      "It's the upper right ejector hole. Go through the left loop to reach it."
+     ],
+     [
+      "Extra Ball",
+      "The center ramp lights it."
+     ],
+     [
+      "Skill Shot",
+      "Time your launch to take the lit option."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

@@ -1,0 +1,64 @@
+{
+ "guide": {
+  "id": "brave-team",
+  "vps": [
+   "9CtvDBsLmj"
+  ],
+  "title": "Brave Team",
+  "sub": "Inder · 1985",
+  "source": "Written for Cyber Pinball from the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "shots": {},
+    "intro": "*Knock down the drop targets.* Each color, then each completed group, unlocks a reward: Triple Bonus, extra ball, 50,000 points, or Special.",
+    "note": "Start by finishing one color, then aim for the spot it rewards."
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Blue targets",
+      "Knock down the blue ones to aim for Triple Bonus at the left saucer."
+     ],
+     [
+      "Yellow targets",
+      "Knock down the yellow ones, then go for the extra ball at the right saucer."
+     ],
+     [
+      "Green targets",
+      "Knock down the green ones to earn the extra ball at the upper lanes."
+     ],
+     [
+      "Red targets",
+      "Knock down the red ones: 50,000 lights up alternately at the upper lane and the side targets."
+     ],
+     [
+      "Green and red",
+      "Knock down both colors, then aim for the captive targets: they alternately offer 50,000 points or Special."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Left group",
+      "Knock down all the left targets: the extra ball then plays at the left outlane."
+     ],
+     [
+      "Right group",
+      "Knock down all the right targets: the extra ball then plays at the right outlane."
+     ],
+     [
+      "All targets",
+      "Knock down everything, then aim for the side targets: 50,000 points or Special, alternately."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

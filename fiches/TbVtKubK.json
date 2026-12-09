@@ -1,0 +1,85 @@
+{
+ "guide": {
+  "id": "star-wars-the-empire-strikes-back",
+  "vps": [
+   "TbVtKubK"
+  ],
+  "title": "Star Wars - The Empire Strikes Back",
+  "sub": "Hankin · 1980",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {},
+    "intro": "Marque un maximum de points. *Abats les six cibles centrales* pour préparer les planètes Dagobah et Bespin, et *complète les couloirs du haut* pour multiplier ton bonus.",
+    "note": "Commence par les six cibles centrales qui clignotent."
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Six cibles centrales",
+      "1 000 points chacune. 1re série : deux bumpers et les deux spinners s’allument, les couloirs de retour intérieurs clignotent. 2e série : les autres bumpers s’allument, les couloirs extérieurs clignotent."
+     ],
+     [
+      "Allumer les planètes",
+      "Passe dans un couloir de retour allumé : 5 000 points et 3 avances de bonus. Un couloir intérieur allume Dagobah, un extérieur allume Bespin."
+     ],
+     [
+      "Dagobah",
+      "Le trou paie la valeur actuelle des trois cibles tombantes. S’il est allumé, il décompte aussi ton bonus, puis te le rend."
+     ],
+     [
+      "Bespin",
+      "Le trou paie 10 000, 20 000, 30 000, puis 50 000 points à partir de la 4e fois. Quand son voyant est allumé, tu gagnes une Extra Ball."
+     ],
+     [
+      "Trois cibles tombantes",
+      "La série complète vaut 10 000, 15 000, 20 000 puis 25 000 points. Dès la 5e fois : 25 000 et un Special."
+     ]
+    ]
+   },
+   {
+    "title": "Bonus et cible du haut",
+    "tips": [
+     [
+      "Couloirs du haut",
+      "Complète les quatre pour monter le multiplicateur : x2, x3, x4 puis x5."
+     ],
+     [
+      "Déplacer les lampes",
+      "Appuie sur le flipper droit : les lampes allumées des couloirs du haut se décalent d’un cran vers la droite. La 4e revient en 1re place."
+     ],
+     [
+      "Cible du haut",
+      "Les trois premières séries de couloirs y allument 10 000, 20 000 puis 30 000 points. Sans voyant allumé, elle vaut 1 000 points et 1 avance de bonus."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Cible tombante seule",
+      "Abats-la pour ouvrir le couloir de sortie de bille. Quand son voyant 50 000 clignote, elle paie 50 000 points."
+     ],
+     [
+      "Couloir de lancement",
+      "Il relève la cible seule, décompte le bonus puis te le rend. Cible abattue et voyant 50 000 clignotant : 50 000 points."
+     ],
+     [
+      "Sorties extérieures",
+      "Les outlanes rapportent 5 000 points."
+     ],
+     [
+      "Bumpers et spinners",
+      "Ils valent 100 points, et 1 000 quand ils sont allumés."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

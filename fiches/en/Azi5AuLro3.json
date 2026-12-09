@@ -1,0 +1,95 @@
+{
+ "guide": {
+  "id": "alice-through-the-looking-glass",
+  "vps": [
+   "Azi5AuLro3"
+  ],
+  "title": "Alice Through the Looking Glass",
+  "sub": "Original · 2026",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "intro": "Clear the target banks to *light the ball captures, the specials and the bonus*. Also collect *Alice units*: they open the Mini-Playfield.",
+    "note": "Start with the green targets 1-2-3: they light the left passage buttons."
+   },
+   {
+    "title": "Captures and Extra Ball",
+    "tips": [
+     [
+      "Extra Ball",
+      "Capture both balls to win it. Only one at most per ball in play."
+     ],
+     [
+      "Top arrow",
+      "Hit targets 4-5-6 to light the top capture."
+     ],
+     [
+      "Bottom arrow",
+      "Complete the 5 blue targets. You light the bottom capture and the outer left lane."
+     ],
+     [
+      "Scoop arrow",
+      "At the 5th level of the red targets, the capture lights at the scoop."
+     ],
+     [
+      "Mini-Playfield",
+      "Gather at least 6 Alice units. It then activates when your ball drains."
+     ]
+    ]
+   },
+   {
+    "title": "Red Targets",
+    "tips": [
+     [
+      "1st level",
+      "The right-hand ball return gate opens."
+     ],
+     [
+      "2nd level",
+      "The ball return arrow lights: go there to collect the bonus."
+     ],
+     [
+      "3rd and 4th levels",
+      "Each lights 2 of the blue target lamps."
+     ],
+     [
+      "5th level",
+      "The specials in the outer lanes light, along with the scoop capture."
+     ],
+     [
+      "10 Alice units",
+      "The 5th level also lights this value in the outer left lane."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Arrows 4-5-6",
+      "Pass over the lit buttons in the direction of the light chase, or hit the 2X-3X-5X targets."
+     ],
+     [
+      "Double Bonus",
+      "Hit 1-2-3 or 4-5-6 in order, or 1 to 6 in any order. Hit the 2X target while it flashes."
+     ],
+     [
+      "Top special",
+      "After targets 4-5-6, the top right passage lights intermittently."
+     ],
+     [
+      "Outer special",
+      "The 3 middle targets also light the outer lane special."
+     ],
+     [
+      "Tilt",
+      "Don't shake too much: a tilt costs you the ball in play."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

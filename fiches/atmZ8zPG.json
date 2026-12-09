@@ -1,0 +1,62 @@
+{
+ "guide": {
+  "id": "black-belt",
+  "vps": [
+   "atmZ8zPG"
+  ],
+  "title": "Black Belt",
+  "sub": "Bally · 1986",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "intro": "Monte en grade en complétant *toutes les cibles Body*. Fais aussi grimper les récompenses de *la rampe* et le multiplicateur avec *K-A-R-A-T-E*.",
+    "note": "Commence par les cibles Body pour faire avancer ta ceinture."
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Belt level",
+      "Touche toutes les cibles Body pour passer au niveau de ceinture suivant."
+     ],
+     [
+      "Extra ball chronométrée",
+      "Garde le coup Body pour la fin de la série. Tu allumes alors le chrono de l’extra ball."
+     ],
+     [
+      "La rampe",
+      "Emprunte la rampe pour marquer les côtés droit et gauche."
+     ],
+     [
+      "Échanges gauche-droite",
+      "Enchaîne sans coupure les tirs d’un côté à l’autre. Tu allumes Collect Bonus et tu fais monter les gains de la rampe."
+     ],
+     [
+      "Gains de la rampe",
+      "En progressant, vise Hold Bonus et l’extra ball, puis allume le Special."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "K-A-R-A-T-E",
+      "Abats les cibles tombantes qui forment ce mot pour augmenter le multiplicateur."
+     ],
+     [
+      "Dragon lanes",
+      "Passe dans les couloirs Dragon pour ouvrir les portillons."
+     ],
+     [
+      "Shot of Tranquility",
+      "Au lanceur, dose ton tir tout en douceur : il peut rapporter gros."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

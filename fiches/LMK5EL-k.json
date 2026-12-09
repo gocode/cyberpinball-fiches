@@ -1,0 +1,69 @@
+{
+ "guide": {
+  "id": "red-ted-s-road-show",
+  "vps": [
+   "LMK5EL-k"
+  ],
+  "title": "Red & Ted's Road Show",
+  "sub": "Williams · 1994",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Démolis les routes des U.S.A. d’est en ouest avec Red & Ted. *Visite un maximum de villes* et atteins la côte ouest.",
+    "note": "Commence par frapper l’avant du bulldozer de Ted pour préparer le multiball."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Frappe l’avant du bulldozer de Ted : chaque coup avance d’un jour dans la semaine.",
+     "Le vendredi, empoche la paie (Paycheck) et verrouille une bille.",
+     "Une fois 2 billes verrouillées, envoie la troisième dans la bouche ouverte de Ted : le multiball démarre.",
+     "Jackpot : quand Ted dort, tire dans sa bouche ouverte.",
+     "Pour rallumer le Jackpot, frappe Red à la mâchoire."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "City Event",
+      "Tes tirs rapportent des miles. Quand tu as assez roulé jusqu’à la ville suivante, tire dans le trou Start City allumé."
+     ],
+     [
+      "Bridge Out",
+      "Les 2 couloirs des flippers allument les panneaux Bridge Out des rampes. Réussis ces tirs pour faire monter le Bonus X."
+     ],
+     [
+      "Blast Wheel",
+      "Quand les panneaux de danger clignotent, un tir Bridge Out allume la roue."
+     ],
+     [
+      "Valeur de la roue",
+      "Le tir au spinner change la valeur en cours. Le tir au Blast Hole te la fait gagner."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Extra ball",
+      "Cherche-la sur la Blast Wheel ou sur la rampe Flying Rock."
+     ],
+     [
+      "Blast Zone",
+      "Touche-la encore et encore : elle donne aussi une extra ball."
+     ],
+     [
+      "Super Payday",
+      "Pousse ton voyage jusqu’à la côte ouest pour le décrocher."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

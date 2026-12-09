@@ -1,0 +1,75 @@
+{
+ "guide": {
+  "id": "jack-bot",
+  "vps": [
+   "hLb8ANDt"
+  ],
+  "title": "Jack-Bot",
+  "sub": "Williams · 1995",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Joue aux quatre jeux de la Game Saucer : Poker, Slots, Dice et Keno. *Termine-les tous pour allumer Casino Run.* Vise aussi le multiball en ouvrant la visière de Pin-Bot.",
+    "note": "Commence par la Game Saucer. La rampe active ensuite le jeu suivant."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Allume toutes les lampes sur le torse de Pin-Bot pour ouvrir la visière.",
+     "Tire dans les deux yeux pour lancer le multiball.",
+     "Vise les yeux de Pin-Bot et les tirs Jack-Bot quand ils sont allumés.",
+     "Envoie la bille dans la Game Saucer pour rallumer les tirs Jack-Bot."
+    ]
+   },
+   {
+    "title": "Casino Run",
+    "steps": [
+     "Termine les quatre jeux pour allumer Casino Run.",
+     "Lance-le dans la Game Saucer.",
+     "Vise les trous pour remplir ta banque de prix.",
+     "Flipper gauche : encaisse la banque. Flipper droit : remets-la en jeu.",
+     "Encaisse avant la fin du chrono.",
+     "Méfie-toi des bombes : elles mettent fin à la manche."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Double or Nothing",
+      "À la Game Saucer, prends tes points au flipper gauche ou tente le pari au flipper droit."
+     ],
+     [
+      "Doubler la mise",
+      "Pendant le pari, tire sous la rampe avant la fin du chrono pour doubler les points."
+     ],
+     [
+      "Keno Arrow",
+      "La flèche se déplace. Touche la cible de visière placée devant elle pour gagner son prix."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Bonus X",
+      "Touche la cible tombante marquée par la lumière mobile pour monter le multiplicateur."
+     ],
+     [
+      "Billboard",
+      "Réussis une rampe qui revient au couloir du flipper droit : tu gagnes la valeur affichée, qui change sans cesse."
+     ],
+     [
+      "Tricher",
+      "Pendant l’écran titre d’un jeu, appuie vite et plusieurs fois sur le bouton Extra Ball pour tenter de tricher."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

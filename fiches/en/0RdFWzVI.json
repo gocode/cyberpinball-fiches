@@ -1,0 +1,76 @@
+{
+ "guide": {
+  "id": "alien-star",
+  "vps": [
+   "0RdFWzVI"
+  ],
+  "title": "Alien Star",
+  "sub": "Gottlieb · 1984",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Complete the *A-L-I-E-N* targets to light the lock, then start the *multiball* with the biggest multiplier you can.",
+    "note": "Start with the A-L-I-E-N targets, on the right."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Hit all the A-L-I-E-N targets to light the lock, in the left-hand scoop.",
+     "Spin the spinner to change the playfield multiplier: 2X, 3X or 5X.",
+     "Put the ball in the lit lock, preferably when 5X is shown. The 2-ball multiball starts.",
+     "The multiplier then stays frozen. Aim for the spinner, especially if it is lit."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Super Spinner",
+      "Go through the right return lane: the spinner is worth 10X for a short time. In multiball, it's the very big score."
+     ],
+     [
+      "Top Rollover",
+      "Completing A-L-I-E-N lights a prize on the top pass. Repeat to light others. The matching S-T-A-R letter must also be lit."
+     ],
+     [
+      "Extra Ball",
+      "Pass the top rollover when \"R\" and \"Extra Ball\" are lit."
+     ],
+     [
+      "Bonus Multiplier",
+      "Pass the top rollover when \"T\" and \"Advance Multiplier\" are lit. The bonus caps at 5X."
+     ],
+     [
+      "Special",
+      "Complete A-L-I-E-N and S-T-A-R, then pass through the outlane where the Special is lit."
+     ],
+     [
+      "Hold Bonus",
+      "It restores your bonus level after it has been collected."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "N Target",
+      "It's the hardest. Aim beyond the slingshot."
+     ],
+     [
+      "Lock Ejection",
+      "Nudge the table as the ball ejects to avoid the left outlane."
+     ],
+     [
+      "Priority",
+      "Raising the bonus is secondary. Focus on multiball and the spinner first."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

@@ -1,0 +1,63 @@
+{
+ "guide": {
+  "id": "cobra",
+  "vps": [
+   "STevopwI5I"
+  ],
+  "title": "Cobra",
+  "sub": "Nuova Bell Games · 1987",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Score as many points as you can in 3 balls. Aim for the *Double Playfield Score* and, on the last ball, the *One Million*.",
+    "note": "Start with the top rollovers to prepare the Double Playfield Score."
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Double Playfield Score",
+      "Complete the top rollover sequence twice. When the prize flashes, shoot the ramp toward Oakland to activate it."
+     ],
+     [
+      "One Million",
+      "On ball 3, hit the Runaway target while the One Million lamp flashes."
+     ],
+     [
+      "Golden Gate Bonus",
+      "Hit targets A, B, C and D to raise this bonus."
+     ],
+     [
+      "Capture",
+      "Hit the drop target three times to light Capture."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Score Replay",
+      "Two score levels are set. Each one awards 1 replay."
+     ],
+     [
+      "High Score",
+      "Beat the current high score to win 3 replays."
+     ],
+     [
+      "Match",
+      "If the last two digits of your score match the number drawn, you win 1 replay."
+     ],
+     [
+      "Tilt",
+      "Nudge with care: a tilt ends the ball in play."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

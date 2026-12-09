@@ -1,0 +1,45 @@
+{
+ "guide": {
+  "id": "spongebob",
+  "vps": [
+   "5lbYdmFV"
+  ],
+  "title": "SpongeBob",
+  "sub": "Original · 2020",
+  "source": "Written for Cyber Pinball from the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "shots": {},
+    "intro": "Hit a shot *3 times* to activate the modes, then aim for the *Vault* to start one.",
+    "note": "Start by choosing one shot and repeating it."
+   },
+   {
+    "title": "Ball Lock",
+    "steps": [
+     "Go to SpongeBob's house to *lock balls*."
+    ]
+   },
+   {
+    "title": "Modes",
+    "tips": [
+     [
+      "Activate",
+      "Hit your chosen shot 3 times."
+     ],
+     [
+      "Start",
+      "Once the mode is active, send the ball into the Vault."
+     ],
+     [
+      "Surprises",
+      "Stay on your toes: the table is holding a surprise."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

@@ -1,0 +1,60 @@
+{
+ "guide": {
+  "id": "black-gold",
+  "vps": [
+   "OGFVTn0d"
+  ],
+  "title": "Black Gold",
+  "sub": "Williams · 1975",
+  "source": "Written for Cyber Pinball from an instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Goal",
+    "all": true,
+    "shots": {},
+    "intro": "Score points and complete the *1-TO-10* series. It lights the Special in the lower lanes.",
+    "note": "Aim for the drop targets A-B-C-D and the top eject hole to raise the bonus."
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "A-B-C-D",
+      "Clear all four drop targets: you light DOUBLE and advance the bonus."
+     ],
+     [
+      "Top hole",
+      "Get the ball into the top eject hole to advance the bonus."
+     ],
+     [
+      "1-TO-10",
+      "Complete the series once: the Special lights in the lower lanes."
+     ],
+     [
+      "Special",
+      "Shoot a lower lane while its Special is lit: you win an Extra Ball."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Repeated series",
+      "After the first one, each new 1-TO-10 series completed gives an Extra Ball."
+     ],
+     [
+      "Tilt",
+      "Nudge with care. A tilt penalizes the current ball but does not end your game."
+     ],
+     [
+      "Lottery",
+      "At game end, if your score's last two digits match the number lit on the backbox, you win a credit."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

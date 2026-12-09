@@ -1,0 +1,51 @@
+{
+ "guide": {
+  "id": "big-valley",
+  "vps": [
+   "XuJjquBx"
+  ],
+  "title": "Big Valley",
+  "sub": "Bally · 1970",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "shots": {},
+    "intro": "Score as many points as you can. Aim for the *Fox* and *Gopher* holes to *open the gates*."
+   },
+   {
+    "title": "Fox and Gopher",
+    "tips": [
+     [
+      "Open the gates",
+      "Send the ball into the Fox and Gopher holes."
+     ],
+     [
+      "Release the balls",
+      "Send a ball through the central lane. The Fox and Gopher holes then eject the balls they are holding."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Tilt",
+      "Don't shake the table too much. After a tilt, the ball in play no longer scores."
+     ],
+     [
+      "Match",
+      "At the end of the game, a number lights up on the backboard. If it matches the last digit of your score, you win 1 REPLAY."
+     ],
+     [
+      "Multiplayer",
+      "The game can be played by 1 to 4 players."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

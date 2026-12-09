@@ -1,0 +1,77 @@
+{
+ "guide": {
+  "id": "beastie-boys",
+  "vps": [
+   "HUSCRwFAXS"
+  ],
+  "title": "Beastie Boys",
+  "sub": "Original · 2025",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {},
+    "intro": "Abats les *cibles tombantes* pour allumer les locks et lancer le multiball. Fais monter les valeurs, puis encaisse-les au *U-Turn* et aux saucers.",
+    "note": "Commence par la banque de cibles de gauche, dans l’ordre."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Frappe les cibles tombantes dans l’ordre de leurs lettres.",
+     "À 2 billes : vide la banque gauche, puis bloque une bille dans le saucer inférieur gauche.",
+     "À 3 billes : vide les deux banques. Bloque une bille dans le saucer supérieur gauche, puis dans l’inférieur gauche.",
+     "Pendant le multiball, n’attends ni jackpot ni nouveau lock allumé."
+    ]
+   },
+   {
+    "title": "Valeurs à encaisser",
+    "tips": [
+     [
+      "U-Turn",
+      "Il paie la valeur des cibles centrales, multipliée. La cible gauche monte la valeur (25k max), la droite le multiplicateur (10x max)."
+     ],
+     [
+      "Couloirs de gauche",
+      "Ils font grimper la valeur du saucer gauche, jusqu’à 90k."
+     ],
+     [
+      "Couloirs de droite",
+      "Ils font progresser la cible de droite, jusqu’à l’Extra Ball."
+     ],
+     [
+      "Les deux séries",
+      "Termine-les pour allumer Collect Bonus et le saucer supérieur gauche."
+     ],
+     [
+      "Spinner",
+      "100 par tour. Après une banque vidée, il vaut brièvement 1k : vise-le vite."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Bonus X",
+      "Chaque banque vidée le fait avancer. Il monte jusqu’à 25x, pour un bonus de 29k au plus."
+     ],
+     [
+      "Super Bonus",
+      "Vide les deux banques de cibles tombantes."
+     ],
+     [
+      "Kickbacks",
+      "Toucher les cibles tombantes active les kickbacks des deux couloirs extérieurs."
+     ],
+     [
+      "Couloirs du bas",
+      "Intérieurs comme extérieurs font avancer le bonus. Les extérieurs donnent 5k ou le Special."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

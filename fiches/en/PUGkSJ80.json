@@ -1,0 +1,86 @@
+{
+ "guide": {
+  "id": "jaws",
+  "vps": [
+   "PUGkSJ80"
+  ],
+  "title": "Jaws",
+  "sub": "Original · 2013",
+  "source": "Written for Cyber Pinball from the instruction card (shop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Objective",
+    "all": true,
+    "intro": "Complete the *three multiballs* to face the great white shark in the final duel. On the way, protect the swimmers.",
+    "note": "Start with the orbits: the left one prepares Barrel Multiball, the right one Orca Multiball."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Barrel: shoot the left orbit, then lock 3 balls in the left scoop.",
+     "Each falling target you knock down scores the Jackpot, the whole series scores the Super Jackpot. One series adds a barrel; at 3 barrels, targets are worth double.",
+     "Orca: shoot the right orbit, then lock 4 balls at the right ramp. The multiball plays with 4 balls.",
+     "Orca: the orbit lights the Jackpot. The Orca ramp scores it and speeds up the boat. Reach 25 MPH to light the Super Jackpot.",
+     "Jaws Multiball (4 balls): collect all the flashing jackpots, then shoot Jaws for the Super Jackpot. Start over.",
+     "You can combine Barrel and Orca. During these two multiballs, avoid Jaws: it swallows the ball and costs a swimmer's life."
+    ]
+   },
+   {
+    "title": "Final mode",
+    "steps": [
+     "Successfully finish the three multiballs: Barrel, Orca and Jaws.",
+     "On normal difficulty, collect the Super Jackpot from each one.",
+     "Then face the shark in Smile You Son of a Bitch."
+    ]
+   },
+   {
+    "title": "Other modes",
+    "tips": [
+     [
+      "Panic Hurry Up",
+      "Hit Jaws on the snout, then shoot the left scoop. Hit the target that pops up at random to score. If you miss: swimmer eaten or false alarm."
+     ],
+     [
+      "Panic: stakes",
+      "3 successful Hurry Ups award an Extra Ball. 3 swimmers eaten in a row lead to a penalty."
+     ],
+     [
+      "Shark Cage Attack",
+      "Shoot the orbits to light it, then the left scoop to launch it. Repel the attacks with the flashing shots. Survive them all: Extra Ball."
+     ],
+     [
+      "Super/Mega Pops",
+      "Hit the bumpers again and again to increase their points."
+     ],
+     [
+      "Super/Mega Ramps",
+      "Chain passes through the right ramp to increase its points."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Super Harpoon",
+      "Complete the Bell targets 3 times. Then, a lost ball loads into the harpoon: shoot it to put it back in play."
+     ],
+     [
+      "Harpoon button",
+      "At the end of the ball bonus, if it flashes, press quickly to launch a new ball. You only have 1.5 seconds."
+     ],
+     [
+      "Saved by the Bell",
+      "Hit the two right Bell targets, then the outlane targets: the ball is saved for a limited time."
+     ],
+     [
+      "Killer Shark",
+      "Finish the game without any civilian victims to unlock this mini-game. Earn bonuses there for the next game."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

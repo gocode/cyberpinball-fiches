@@ -1,0 +1,55 @@
+{
+ "guide": {
+  "id": "bumper-pool",
+  "vps": [
+   "3rp82EhC"
+  ],
+  "title": "Bumper Pool",
+  "sub": "Gottlieb · 1969",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Marque des points et *complète la séquence de 1 à 10*. Elle allume le gros score et te donne une bille en plus.",
+    "note": "Commence par les passages et les cibles numérotés."
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Séquence 1 à 10",
+      "Valide les numéros avec les passages et les cibles. Chacun rapporte 100 points."
+     ],
+     [
+      "Séquence complète",
+      "Tu gagnes une bille supplémentaire. Le bumper s’allume à 1000 points et les deux « WOW » s’allument."
+     ],
+     [
+      "WOW",
+      "Touche un « WOW » pour gagner une bille supplémentaire."
+     ],
+     [
+      "Remise à zéro",
+      "Au retour de bille, la séquence, le bumper et les deux « WOW » repartent à zéro. Profite d’eux avant."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Points",
+      "Les autres coups rapportent la valeur indiquée sur la table."
+     ],
+     [
+      "Tilt",
+      "Secoue avec mesure : un tilt te coûte la bille en jeu et une bille de plus."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

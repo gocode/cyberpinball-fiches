@@ -1,0 +1,78 @@
+{
+ "guide": {
+  "id": "star-craft-pinball",
+  "vps": [
+   "x_MAfnPT2z"
+  ],
+  "title": "Star Craft Pinball",
+  "sub": "Original · 2026",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Nettoie les cartes de leurs ennemis et lance les *trois multiballs* : Warrior, Map et Orbit.",
+    "note": "Commence par éliminer les ennemis de la carte, ou frappe le Warrior pour allumer son multiball."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Warrior Multiball : cogne le Warrior pour allumer ce multiball à 4 billes.",
+     "Vise ensuite les deux rampes pour les jackpots. Termine les coups sur le Warrior ou encaisse des jackpots, puis prends le Super Jackpot au Warrior.",
+     "Map Multiball : tire dans ARM NUKES (trou de gauche), une fois allumé, pour jouer à 2 billes.",
+     "Réussis tous les tirs nucléaires et le Double Nuke pour qualifier le Live Fire Assault Range.",
+     "Orbit Multiball : les couloirs intérieurs allument l’orbite opposée. Fais 4 orbites d’un côté pour bloquer une bille.",
+     "Bloque 2 billes pour lancer le multiball. Les orbites donnent des jackpots de 5M et jusqu’à 2 billes en plus."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Maps",
+      "Élimine tous les ennemis pour allumer ARM NUKES (trou de gauche) et ADVANCE MAP (centre). Tire l’un des deux : encaisse le hurry-up et passe à la carte suivante."
+     ],
+     [
+      "ADVANCE MAP",
+      "Choisis-le pour augmenter les valeurs nucléaires du prochain Map Multiball. Plus tu finis de cartes, plus elles montent."
+     ],
+     [
+      "Recon",
+      "Passe par les deux rampes pour allumer le trou Recon au centre. Tires-y pour un prix mystère. Qualifie-le de nouveau pour améliorer les prix possibles."
+     ],
+     [
+      "Rank Up",
+      "Tire dans le trou ARM NUKES pour monter en grade : Squad Leader à 4 tirs, Corporal à 10."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Skill Shot",
+      "Vise le rollover allumé."
+     ],
+     [
+      "Skill Shot caché",
+      "Garde le flipper gauche levé pour couper l’aimant. Tire alors la rampe gauche (5M) ou le trou d’Orbit Multiball."
+     ],
+     [
+      "Extra Ball au hasard",
+      "Recon peut te l’offrir."
+     ],
+     [
+      "Extra Ball à gagner",
+      "Réussis 15 tirs Nuke Capture non allumés, ou 50 rampes, ou toutes les cibles ennemies pendant un multiball."
+     ],
+     [
+      "Extra Ball de rattrapage",
+      "Tu l’obtiens aussi si tu commences la bille 3 avec moins de 25M."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

@@ -1,0 +1,76 @@
+{
+ "guide": {
+  "id": "cyclone",
+  "vps": [
+   "bMuvS7Qz"
+  ],
+  "title": "Cyclone",
+  "sub": "Williams · 1988",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Fais le tour de la fête foraine et *fais grimper tes points* à chaque attraction. Vise le *Gate Bonus Jackpot* en passant par le CYCLONE.",
+    "note": "Commence par les couloirs 1-2-3 pour faire monter le jackpot."
+   },
+   {
+    "title": "Les montagnes russes",
+    "tips": [
+     [
+      "COMET",
+      "Touche le BALL TOSS pour l’allumer, puis monte dedans. La valeur progresse : 20K, 40K, 60K, 80K, 100K, puis 1 Million."
+     ],
+     [
+      "SHOOTING GALLERY",
+      "Marque des points et allume le CYCLONE. Sa valeur progresse : 25K, 50K, puis extra ball allumée."
+     ],
+     [
+      "CYCLONE",
+      "Une fois allumé, prends-le : 50K, puis 100K, puis le Gate Bonus Jackpot."
+     ]
+    ]
+   },
+   {
+    "title": "Autres attractions",
+    "tips": [
+     [
+      "1-2-3 Lanes",
+      "Elles font monter le Gate Bonus Jackpot. Réussis les trois pour allumer Double Scores."
+     ],
+     [
+      "Ferris Wheel Bonus",
+      "Les bumpers le font grimper. Passe par le retour de flipper droit, puis va à la grande roue pour l’encaisser."
+     ],
+     [
+      "SPOOKHOUSE",
+      "Entre dedans pour lancer la Mystery Wheel et gagner une récompense surprise."
+     ],
+     [
+      "BOOMERANG",
+      "Quand il est allumé, il fait avancer la valeur « X ». Si le « X » clignote, il donne le Special."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Skill shot",
+      "Dose ton lancer pour entrer dans un trou : tu marques sa valeur."
+     ],
+     [
+      "Skill shot en série",
+      "Réussis-le plusieurs fois de suite : sa valeur est multipliée."
+     ],
+     [
+      "Extra ball",
+      "Insiste sur la SHOOTING GALLERY jusqu’à l’allumer."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

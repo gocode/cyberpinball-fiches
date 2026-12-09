@@ -1,0 +1,86 @@
+{
+ "guide": {
+  "id": "the-mandalorian",
+  "vps": [
+   "qp3J9TyOkj"
+  ],
+  "title": "The Mandalorian",
+  "sub": "Original · 2023",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Tu es le Mandalorian. Pars en chasse, déjoue les embuscades, sauve l’enfant et élimine les Impériaux. Au bout du chemin, *gagne ton Signet*.",
+    "note": "Commence par la cible Razor Crest pour le multiball, ou par les rampes gauche et droite pour les missions."
+   },
+   {
+    "title": "Multiball et missions",
+    "steps": [
+     "Razor Crest Multiball : touche la cible Razor Crest pour dévoiler la rampe centrale.",
+     "Tire ensuite dans la rampe centrale pour lancer le multiball.",
+     "Missions : tire les rampes gauche et droite pour en qualifier une.",
+     "Lance la mission au scoop gauche."
+    ]
+   },
+   {
+    "title": "Mode final",
+    "steps": [
+     "Precious Cargo : termine 3 Razor Crest Multiballs, puis tire la rampe centrale.",
+     "You Have What I Want : termine 5 Encounters, puis tire la rampe centrale.",
+     "I Like Those Odds : termine 5 missions, puis tire la rampe centrale.",
+     "Termine ces trois modes pour qualifier This Is The Way."
+    ],
+    "final": "Termine This Is The Way pour gagner ton Signet."
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Encounter",
+      "Tire la rampe gauche pour qualifier, puis encore pour jouer sur le plateau supérieur."
+     ],
+     [
+      "Hunter",
+      "Complète les 3 cibles de gauche pour l’allumer aux couloirs de retour. Réussis-le pour gagner du Beskar."
+     ],
+     [
+      "Foundry",
+      "Avec du Beskar, tire le scoop gauche : échange-le contre équipement, armes, armure ou autres bonus."
+     ],
+     [
+      "Ambush",
+      "Elle peut surgir à tout moment. Échappe-toi par le scoop droit ou en bouclant la rampe droite."
+     ],
+     [
+      "The Child",
+      "Tire les orbites pour le lancer et recevoir un prix au hasard."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Heal",
+      "The Child peut l’allumer. Quand Heal est allumé, ta bille t’est rendue."
+     ],
+     [
+      "Extra Ball",
+      "Termine des missions pour l’allumer."
+     ],
+     [
+      "Scope",
+      "Les flèches bleues l’allument au couloir de retour gauche. Passe par ce couloir, puis vise une flèche bleue clignotante : un prix parmi 3."
+     ],
+     [
+      "Multiplicateur",
+      "Compléter Scope, Hunter ou Boba Fett ajoute +1x chacun au plateau."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

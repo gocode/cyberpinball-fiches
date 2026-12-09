@@ -1,0 +1,53 @@
+{
+ "guide": {
+  "id": "wwf-royal-rumble",
+  "vps": [
+   "oswLU1El"
+  ],
+  "title": "WWF Royal Rumble",
+  "sub": "Data East · 1994",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Joue les *9 modes* pour lancer le *Rumble*. Réunis aussi les *9 catcheurs* pour préparer le multiball.",
+    "note": "Choisis ton Special Power avec le bouton TAG. Puis vise la rampe du milieu pour allumer les trous « Start Mode »."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Réunis les 9 catcheurs en tirant dans les rampes et les orbites.",
+     "Lance ensuite le multiball : vise l’éjecteur du plateau supérieur, l’up-kicker de droite ou la boucle du plateau supérieur.",
+     "Pendant le multiball, prends les Royal Rumble Jackpots allumés devant les rampes et les orbites.",
+     "Réunis de nouveau les 9 catcheurs pendant le multiball pour allumer le Super Jackpot.",
+     "Va chercher le Super Jackpot sur le plateau supérieur."
+    ]
+   },
+   {
+    "title": "Mode final",
+    "steps": [
+     "Tire dans la rampe du milieu pour allumer les trous « Start Mode ».",
+     "Change le mode qui clignote avec les rampes ou l’orbite.",
+     "Entre dans un trou allumé pour démarrer le mode.",
+     "Enchaîne ainsi les 9 modes : le *Rumble* commence."
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Bouton TAG",
+      "Au début, il te sert à choisir ton Special Power."
+     ],
+     [
+      "Cibles T-A-G",
+      "Abats-les toutes, puis appuie sur le bouton TAG pour un bonus en plus."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

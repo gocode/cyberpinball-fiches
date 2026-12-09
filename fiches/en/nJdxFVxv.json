@@ -1,0 +1,55 @@
+{
+ "guide": {
+  "id": "baseball",
+  "vps": [
+   "nJdxFVxv"
+  ],
+  "title": "Baseball",
+  "sub": "Gottlieb · 1970",
+  "source": "Written for Cyber Pinball based on an instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Score as many points as you can and *place players on the bases* by aiming at what is lit.",
+    "note": "Start by spotting the lit baseball targets and the upper lanes."
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "The Bases",
+      "Hit a lit baseball target: a player is placed on the matching base."
+     ],
+     [
+      "Upper Lanes",
+      "Shoot through a lit upper lane to also place a player on its base."
+     ],
+     [
+      "Floor Buttons",
+      "Roll over a lit button: it is worth 10 points."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Lottery Replay",
+      "At the end of the game, a number appears on the backbox. If it matches the last digit of your score, you win a replay."
+     ],
+     [
+      "Balls Per Game",
+      "The table can be set to 3 or 5 balls."
+     ],
+     [
+      "Shot Values",
+      "For other points, go by the values shown on the table."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

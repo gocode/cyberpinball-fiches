@@ -1,0 +1,52 @@
+{
+ "guide": {
+  "id": "elektra",
+  "vps": [
+   "tT-FJX5A"
+  ],
+  "title": "Elektra",
+  "sub": "Bally · 1981",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {},
+    "intro": "Joue sur trois niveaux : haut, centre et bas. *Gagne des ELEKTRA UNITS* en haut et au centre, puis fais grimper ton score sur le mini-plateau du bas.",
+    "note": "Commence par les séries de cibles des plateaux du haut et du centre."
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Lower Playfield",
+      "Réunis au moins 6 ELEKTRA UNITS. Le mini-plateau du bas s’ouvre alors après la perte de la bille."
+     ],
+     [
+      "Elektra Bonus",
+      "Tant que le plateau du bas est actif, fais monter ce bonus et marque gros."
+     ],
+     [
+      "Center Playfield",
+      "Appuie sur le bouton du flipper gauche pour déplacer la lumière bleue clignotante. Vise-la pour gagner plus d’ELEKTRA UNITS."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Flèches du haut",
+      "Termine deux fois les cibles d’un côté pour allumer ses trois flèches. Chaque cible de ce côté donne alors un bonus de 5 000."
+     ],
+     [
+      "Doubler le bonus",
+      "Fais 1-2-3 ou 4-5-6 dans l’ordre, ou touche les six cibles. Frappe ensuite la cible centrale clignotante à 10 000."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

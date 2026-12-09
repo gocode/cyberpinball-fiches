@@ -1,0 +1,67 @@
+{
+ "guide": {
+  "id": "millionaire",
+  "vps": [
+   "dXfRkYp4"
+  ],
+  "title": "Millionaire",
+  "sub": "Williams · 1987",
+  "source": "Written for Cyber Pinball from the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Lock both balls for the *multiball* and spin the *Wheel of Riches*. Complete the words MONEY, BANK and GOLD to open doors and light up prizes.",
+    "note": "Start with the letters of MONEY and BANK."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Lock both balls to start the *multiball*.",
+     "During multiball, lock both balls again.",
+     "Then collect the Emerald, Ruby and Diamond winnings."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "MONEY",
+      "Complete the word to open the left door."
+     ],
+     [
+      "BANK",
+      "Complete the word to open the right door and light up SILVER & GOLD."
+     ],
+     [
+      "GOLD",
+      "Complete the word to light CASH HELD."
+     ],
+     [
+      "Wheel of Riches",
+      "Pass through the return lane to the flippers: the SPIN arrows light up for a short time. Then aim for the eject hole to launch the wheel."
+     ],
+     [
+      "Millionaire Status",
+      "Reach this status to win a wheel spin."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Extra Ball",
+      "Complete MONEY and GOLD to light it."
+     ],
+     [
+      "Bonus X",
+      "The moving ball guide can steer the ball to the Gold Bars. Pick your moment well to raise the multiplier."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

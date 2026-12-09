@@ -1,0 +1,60 @@
+{
+ "guide": {
+  "id": "terrifier",
+  "vps": [
+   "52p0QnVVAH"
+  ],
+  "title": "Terrifier",
+  "sub": "Original · 2024",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Lance le *multiball*, puis va chercher les *jackpots* sur les tirs allumés en jaune. Commence par la grosse cible rouge à gauche."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Touche 3 fois la grosse cible rouge de gauche pour allumer le lock.",
+     "Envoie la bille à l’intérieur pour la verrouiller.",
+     "Verrouille 3 billes pour lancer le multiball.",
+     "Pendant le multiball, vise les tirs jaunes : *Jackpots* et *Super Jackpots*.",
+     "Tu peux lancer un multiball pendant un mode.",
+     "Avec plus de 2 billes en jeu, aucun mode ne peut démarrer."
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Skill Shot",
+      "Au lancement, envoie la bille dans le couloir du haut correspondant."
+     ],
+     [
+      "Super Skill Shot",
+      "Lance doucement, puis tire la rampe gauche avec le flipper supérieur droit."
+     ],
+     [
+      "Ball save",
+      "Allume les 4 couloirs du haut : +5 s sur la sauvegarde de bille (10 s de base)."
+     ],
+     [
+      "Activer le ball save",
+      "Allume tous les voyants des couloirs de retour et de sortie pour l’obtenir."
+     ],
+     [
+      "Combos",
+      "Enchaîne rampes et orbites : le multiplicateur du combo monte jusqu’à 7x."
+     ],
+     [
+      "Varie tes tirs",
+      "Refaire aussitôt le même tir ne compte pas pour le combo."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

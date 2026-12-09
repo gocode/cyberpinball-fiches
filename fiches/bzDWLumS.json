@@ -1,0 +1,86 @@
+{
+ "guide": {
+  "id": "the-shadow",
+  "vps": [
+   "bzDWLumS"
+  ],
+  "title": "The Shadow",
+  "sub": "Bally · 1994",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Bats Khan dans *The Final Battle* pour sauver le monde. Pour l’allumer, termine Shadow Multiball, Khan Multiball, le Battlefield et toutes les scènes.",
+    "note": "Commence par les scènes : vise l’éjecteur gauche ou droit quand Start Scene est allumé."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Shadow Multiball : frappe le mur de briques du Sanctum pour allumer les locks. Bloque ensuite les billes dans le Sanctum.",
+     "Pendant Shadow Multiball, vise la boucle haute pour les jackpots.",
+     "Khan Multiball : épelle KHAN dans les couloirs de retour, puis tire dans l’éjecteur gauche.",
+     "Pendant Khan Multiball, vise les tirs majeurs dont le jackpot est allumé.",
+     "Sers-toi des éjecteurs gauche et droit pour les jackpots doubles et triples."
+    ]
+   },
+   {
+    "title": "Mode final",
+    "steps": [
+     "Termine Shadow Multiball et Khan Multiball.",
+     "Termine le Battlefield.",
+     "Joue toutes les scènes.",
+     "The Final Battle s’allume alors : bats Khan."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Scènes",
+      "Les rampes permettent d’en changer. Leurs points tombent en fin de bille : ne fais pas tilt !"
+     ],
+     [
+      "Battlefield",
+      "Vise la cible tombante en haut à gauche. Déplace le kicker avec les flippers, réussis les coups demandés, puis perce le mur du fond. Au moins 30M et extra ball allumée."
+     ],
+     [
+      "Vengeance",
+      "Allume les 4 anneaux (les deux entrées des deux rampes). Refais-les dans le temps imparti pour 50M. Les rampes paient gros pendant ce mode."
+     ],
+     [
+      "Mongol Attack",
+      "Épelle MONGOL sur les cibles. Tu allumes le mystère Who Knows? et un hurry-up de 30M sur les orbites."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Skill shot",
+      "Choisis le prix avec le bouton bleu gauche, puis réussis la rampe gauche."
+     ],
+     [
+      "Diverters",
+      "Les boutons bleus latéraux déplacent les diverters Phurba pour atteindre les anneaux des rampes."
+     ],
+     [
+      "Bonus",
+      "Épeler KHAN augmente aussi le multiplicateur de bonus."
+     ],
+     [
+      "Combos",
+      "Enchaîne orbite gauche et boucle haute, dans les deux sens. Les combos à la boucle haute allument l’extra ball."
+     ],
+     [
+      "Prudence",
+      "Le Battlefield est risqué : sur certaines machines, la bille est dure à rattraper ensuite."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

@@ -1,0 +1,84 @@
+{
+ "guide": {
+  "id": "space-invaders",
+  "vps": [
+   "0JuaX_LC"
+  ],
+  "title": "Space Invaders",
+  "sub": "Bally · 1980",
+  "source": "Written for Cyber Pinball from an instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Complete the invaders to aim for *Extra Ball and Special*. *Red Invaders* raise your bonus.",
+    "note": "Start with the three top lanes, the ones for the Blue Invaders."
+   },
+   {
+    "title": "The Invaders",
+    "tips": [
+     [
+      "Blue Invaders",
+      "Light all five to activate the Extra Ball arrows of the bottom lanes."
+     ],
+     [
+      "Red Invaders, sets 1 and 2",
+      "Collect five of them: you light 20,000 of bonus. The second set lights 40,000."
+     ],
+     [
+      "Red Invaders, set 3",
+      "The third set lights 60,000 of bonus and the Special."
+     ],
+     [
+      "Red Invaders, after that",
+      "From the fourth set on, each completed set gives you a Special."
+     ]
+    ]
+   },
+   {
+    "title": "Clone Chamber",
+    "tips": [
+     [
+      "Top lanes",
+      "Pass through the three Blue Invader lanes. The center lane then lights for the Clone Chamber value."
+     ],
+     [
+      "Captive Ball",
+      "Hit its target, in the Clone Chamber lane: you collect the lit value and it goes up."
+     ],
+     [
+      "Bonus Accelerator",
+      "Send the ball through this circle to score the lit value and raise it."
+     ],
+     [
+      "Drop Targets",
+      "Knock down all the targets: here too, you score and the lit value advances."
+     ]
+    ]
+   },
+   {
+    "title": "Mystery Ship and Tips",
+    "tips": [
+     [
+      "Mystery Ship Target",
+      "It gives 500 and advances the bonus. With the arrow lit, it is worth 50,000."
+     ],
+     [
+      "Mystery Ship Lane",
+      "This lane pays the bonus value. With the arrow lit, add 50,000."
+     ],
+     [
+      "Extra Ball",
+      "You can only win one per ball in play."
+     ],
+     [
+      "Tilt",
+      "Nudge with care: a tilt costs you the current ball."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

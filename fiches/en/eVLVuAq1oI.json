@@ -1,0 +1,69 @@
+{
+ "guide": {
+  "id": "radical-prototype",
+  "vps": [
+   "eVLVuAq1oI"
+  ],
+  "title": "Radical! (prototype)",
+  "sub": "Bally · 1990",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "shots": {},
+    "intro": "Complete *R-A-D-I-C-A-L* to light the locks and start *multiball*. Then aim for the *Mega-Million* shot.",
+    "note": "At launch, make the skill shot toward the left ramp: it gives you a letter."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Complete R-A-D-I-C-A-L: the first lock lights up.",
+     "Complete it again: the second lock lights up.",
+     "Lock two balls to start multiball.",
+     "During multiball, lock one ball: the Mega-Million shot lights up."
+    ]
+   },
+   {
+    "title": "Filling R-A-D-I-C-A-L",
+    "tips": [
+     [
+      "Benefits",
+      "Completing the word also lights the kickback and 1 million, and raises the end-of-ball bonus."
+     ],
+     [
+      "Bottom drop targets",
+      "Knock down all of them to light the C."
+     ],
+     [
+      "Knockout Target",
+      "When it is lit, shoot it: one letter and one million."
+     ],
+     [
+      "The two A's",
+      "The first lights 50K on the loop. The second lights Tail Slider."
+     ]
+    ]
+   },
+   {
+    "title": "Snake Run and Extra Ball",
+    "tips": [
+     [
+      "Top drop targets",
+      "Knock down all of them: Snake Run and the million light up, and the bonus multiplier goes up."
+     ],
+     [
+      "Snake Run",
+      "Once lit, it can give: Skate or Die, extra ball, 1 million, Mystery Score, Tail Slider to collect, or Verticals to collect."
+     ],
+     [
+      "Extra ball",
+      "Complete SNAKE to light it."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

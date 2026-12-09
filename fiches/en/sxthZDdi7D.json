@@ -1,0 +1,74 @@
+{
+ "guide": {
+  "id": "american-dad",
+  "vps": [
+   "sxthZDdi7D"
+  ],
+  "title": "American Dad",
+  "sub": "Original · 2026",
+  "source": "Written for Cyber Pinball from an instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Advance the levels, then *fight the enemies*. Also aim for both multiballs: *Roger Multiball* and *Smiths Multiball*.",
+    "note": "Start by making the shots of your choice to finish a level. Then go to the blue shot of the right saucer."
+   },
+   {
+    "title": "Roger Multiball",
+    "steps": [
+     "Complete the green targets S-M-I-T-H-S and R-O-G-E-R-S to light the lock.",
+     "Lock two balls in the green shots: left ramp and center ramp.",
+     "Shoot the green shot of the right saucer to start the multiball.",
+     "Aim for the amber, orange and red shots for jackpots.",
+     "Complete the S-M-I-T-H-S and R-O-G-E-R-S targets, then aim for the upper playfield hole for the super jackpot."
+    ]
+   },
+   {
+    "title": "Smiths Multiball",
+    "steps": [
+     "Hit the bumpers and the spinner to light it.",
+     "Launch it at the turquoise shot.",
+     "During the multiball, hit the turquoise shots to light a jackpot at the Bar.",
+     "Go collect this jackpot at the Bar."
+    ]
+   },
+   {
+    "title": "Levels and Enemies",
+    "tips": [
+     [
+      "Levels",
+      "Outside combat, every shot moves you forward. Level done? Shoot the blue shot at the right saucer."
+     ],
+     [
+      "Enemies",
+      "In combat, aim for the blue shots and the flashing targets."
+     ],
+     [
+      "Mystery",
+      "Complete the three red targets above the right saucer. Then take the prize at the central lane (pink shot)."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Multiplier 2X",
+      "Complete the white lights in the lower lanes. Your next shot activates 2X for 60 seconds."
+     ],
+     [
+      "Combos",
+      "Chain yellow shots to raise the value. Collect it at the orange shot."
+     ],
+     [
+      "Bonus X",
+      "Complete the drop targets to increase the bonus multiplier."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

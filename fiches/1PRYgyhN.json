@@ -1,0 +1,55 @@
+{
+ "guide": {
+  "id": "riverboat-gambler",
+  "vps": [
+   "1PRYgyhN"
+  ],
+  "title": "Riverboat Gambler",
+  "sub": "Williams · 1990",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {},
+    "intro": "Fais monter le *Win Meter* en réussissant les objectifs de la table. Une fois rempli, gagne à la roulette pour toucher le *Jackpot*.",
+    "note": "Lance la bille, puis travaille les lettres C-A-S-I-N-O et les séries gagnantes."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Enchaîne les tirs d’une *Win Streak* pour faire descendre la rampe de la machine à sous.",
+     "Envoie ensuite tes billes dans la machine à sous : elle les bloque pour le multiball.",
+     "Soigne tes séries gagnantes : elles font aussi avancer le *Win Meter*."
+    ]
+   },
+   {
+    "title": "Jackpot",
+    "steps": [
+     "Complète des objectifs, comme les lettres C-A-S-I-N-O ou les *Wins*, pour faire avancer le *Win Meter*.",
+     "Remplis le *Win Meter* en entier : le *Jackpot* devient disponible.",
+     "Gagne à la roulette pour l’empocher."
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Roulette",
+      "Les bumpers allumés et le *Skill Shot* servent à activer la roulette."
+     ],
+     [
+      "Gold Stars",
+      "Réunis les 3 étoiles dorées pour obtenir une seconde chance : tu rejoues."
+     ],
+     [
+      "Casino Code",
+      "La carte associe le code C-A-S-I-N-O et ses trois étoiles à 2 000 000 points."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

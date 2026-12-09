@@ -1,0 +1,63 @@
+{
+ "guide": {
+  "id": "fanny-petanque-world-tour",
+  "vps": [
+   "fnytSHH1CQ"
+  ],
+  "title": "Fanny - Petanque World Tour",
+  "sub": "Original · 2026",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "intro": "Complete the letters *F-A-N-N-Y* to light *Le Cercle*. Then shoot into Le Cercle to start multiball. You can also aim for the ramp to travel around the world."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Hit all five F-A-N-N-Y targets.",
+     "Le Cercle lights up.",
+     "Shoot into Le Cercle to start 3-ball multiball.",
+     "During multiball, shoot the ramp to collect Jackpots.",
+     "Collect 3 Jackpots to earn the Super Jackpot."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "T-O-U-R Bonus",
+      "Complete the T-O-U-R targets to raise the bonus multiplier: 2×, 3×, then 5×."
+     ],
+     [
+      "Extra Ball",
+      "Reach the 5× multiplier to light Extra Ball in Le Cercle."
+     ],
+     [
+      "World Tour",
+      "Shoot the ramp to visit the stops of the world tour. Complete 7 stops for the Grand Slam, a huge bonus."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Bouchon",
+      "Hit the small ball for special rewards."
+     ],
+     [
+      "Carreau",
+      "Aim for the pig's-eye jack to earn bonus points."
+     ],
+     [
+      "Biberon",
+      "Hit the Biberon for big rewards."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

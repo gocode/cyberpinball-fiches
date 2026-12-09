@@ -1,0 +1,96 @@
+{
+ "guide": {
+  "id": "mighty-morphin-power-rangers",
+  "vps": [
+   "9L3tkzCYrc"
+  ],
+  "title": "Mighty Morphin Power Rangers",
+  "sub": "Original · 2024",
+  "source": "Written for Cyber Pinball from an instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Goal",
+    "all": true,
+    "intro": "Book the Battles to face Lord Zedd, then *finish them all* to challenge Ivan Ooze.",
+    "steps": [
+     "Spell M-E-G-A on the Megazord targets to light the Battle.",
+     "Shoot the Command Center when it is lit."
+    ],
+    "note": "Start with the Megazord targets."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Morphin Grid: spell Z-O-R-D on the Megazord targets to light the lock.",
+     "Lock 3 balls to start Morphin Grid Multiball.",
+     "Pop bumpers create Energy. Aim for the blue shots to raise the Morphin Grid Jackpot.",
+     "Alpha: hit Alpha 5 to start Alpha Multiball."
+    ]
+   },
+   {
+    "title": "Final mode",
+    "steps": [
+     "Light the Battle with M-E-G-A, then launch it at the Command Center.",
+     "Finish 3 Battles to face Lord Zedd.",
+     "Finish all Battles to reach Wizard Mode against Ivan Ooze."
+    ]
+   },
+   {
+    "title": "Other modes",
+    "tips": [
+     [
+      "Teenagers with Attitude",
+      "Shoot the black spinner to start the mode."
+     ],
+     [
+      "Rita Moon Palace",
+      "Shoot the yellow Ranger spinner to light it."
+     ],
+     [
+      "Team-ups",
+      "Aim for the yellow, blue, black and pink shots to collect them."
+     ],
+     [
+      "Yellow and Blue",
+      "Yellow: 20 extra seconds on a timer or hurry up. Blue: points doubled in Battle."
+     ],
+     [
+      "Black and Pink",
+      "Black: damage doubled in Battle. Pink: 10,000 extra points in some Battles."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Ball save",
+      "Spell M-E-G-A-Z-O-R-D in full to light it."
+     ],
+     [
+      "Morph",
+      "Complete the lower lanes D-I-N-O, then press the lit Morph button."
+     ],
+     [
+      "Bonus",
+      "Complete the upper lanes M-M-P-R to raise the bonus multiplier."
+     ],
+     [
+      "Power Crystals",
+      "Take crystals through the right orbit to raise the playfield multiplier."
+     ],
+     [
+      "Dinozord Power",
+      "Shoot the ramps to pick up Power Coins and charge Dino Power."
+     ],
+     [
+      "Power Blaster",
+      "Make its lit shots to light the jackpot."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

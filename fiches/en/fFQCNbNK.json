@@ -1,0 +1,47 @@
+{
+ "guide": {
+  "id": "jp-s-space-cadet",
+  "vps": [
+   "fFQCNbNK"
+  ],
+  "title": "JP's Space Cadet",
+  "sub": "Original · 2021",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "shots": {},
+    "intro": "Rank up, from Space Cadet all the way to *Fleet Admiral*. To do this, *choose missions and complete them*.",
+    "note": "Start with the mission targets, on the left side of the playfield."
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Choose a mission",
+      "Aim for the mission target group on the left."
+     ],
+     [
+      "Start the mission",
+      "Then send the ball into the launch ramp."
+     ],
+     [
+      "Complete the mission",
+      "Shoot the lit shots. Once the mission is done, one or more progress lights turn on."
+     ],
+     [
+      "Rank up",
+      "Light all the progress lights to advance to the next rank."
+     ],
+     [
+      "Depending on your rank",
+      "The types of missions to complete change with your current rank."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

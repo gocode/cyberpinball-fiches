@@ -1,0 +1,53 @@
+{
+ "guide": {
+  "id": "ripley-s-believe-it-or-not",
+  "vps": [
+   "MBiAY_Tg"
+  ],
+  "title": "Ripley's Believe it or Not!",
+  "sub": "Stern · 2004",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Parcours *les sept continents* et ramasse des objets étranges. Chaque objet sert à gagner les lettres R-I-P-L-E-Y-S.",
+    "note": "Commence par viser la Variable Push Target pour partir en voyage."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Vise la Shrunken Head jusqu’à allumer LOCK sur la rampe droite.",
+     "Verrouille 2 balles avec la rampe droite.",
+     "Vise ensuite la Shrunken Head pour lancer le multiball.",
+     "Pendant le multiball, prends les Jackpots sur les rampes et la boucle latérale.",
+     "Après 2 Jackpots, va chercher le Super Jackpot au tir latéral du haut."
+    ]
+   },
+   {
+    "title": "Mode final",
+    "steps": [
+     "Envoie la bille dans la Variable Push Target pour visiter un continent.",
+     "Suis les consignes de l’écran pour ramasser les objets.",
+     "Gagne les 7 lettres R-I-P-L-E-Y-S grâce à ces objets.",
+     "Avec les 7 lettres, pars pour le *Mystery 8th Continent*."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Temple Code",
+      "Tire dans le Temple, la rampe centrale, pour allumer des cases du tic-tac-toe."
+     ],
+     [
+      "Trois à la suite",
+      "Aligne 3 cases allumées, dans n’importe quelle ligne, pour toucher la récompense."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

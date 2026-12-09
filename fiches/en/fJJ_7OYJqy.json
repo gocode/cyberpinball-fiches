@@ -1,0 +1,63 @@
+{
+ "guide": {
+  "id": "alaska",
+  "vps": [
+   "fJJ_7OYJqy"
+  ],
+  "title": "Alaska",
+  "sub": "Interflip · 1978",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Build up your *bonus* and hit the targets to win the *Extra Ball* and the *Special*.",
+    "note": "Start with the centre ramps: they multiply the bonus and strengthen the bumpers."
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Extra Ball",
+      "Hit all the drop targets, and also hit the centre target."
+     ],
+     [
+      "Left Special",
+      "Hit the 5 left targets, then aim for the left eject hole."
+     ],
+     [
+      "Right Special",
+      "Hit the 5 right targets, then aim for the right eject hole."
+     ],
+     [
+      "Double Bonus",
+      "Pass through the left centre ramp. The side bumpers then score more."
+     ],
+     [
+      "Triple Bonus",
+      "Pass through the right centre ramp. The centre bumper then scores more."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Advance the Bonus",
+      "Pass through the upper side ramps."
+     ],
+     [
+      "Useful Targets",
+      "The centre target and the targets on both sides also advance the bonus."
+     ],
+     [
+      "End-Game Special",
+      "At the end of the game, a number appears. If it matches the last two digits of your score, you win a Special."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

@@ -1,0 +1,67 @@
+{
+ "guide": {
+  "id": "big-brave",
+  "vps": [
+   "q_KJTTqJ"
+  ],
+  "title": "Big Brave",
+  "sub": "Gottlieb · 1974",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Marque un maximum de points. *Complète la séquence B-I-G* et *la série de drop targets* : ce sont tes deux grands objectifs.",
+    "note": "Commence par les lettres B, I et G : elles allument de quoi marquer davantage."
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "B-I-G",
+      "Valide B, I et G pour allumer des éléments qui rapportent des points en plus."
+     ],
+     [
+      "Drop targets",
+      "Complète la série : tu marques 5000 points et les cibles se relèvent."
+     ],
+     [
+      "Special",
+      "Termine B-I-G pour allumer le voyant « Last Target Scores Special ». La dernière cible peut alors donner le Special."
+     ],
+     [
+      "Remise à zéro",
+      "À chaque nouvelle bille, B-I-G et les drop targets repartent de zéro. Essaie de les finir avec la même bille."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Bonus",
+      "Ton bonus est compté quand la bille quitte le plateau."
+     ],
+     [
+      "Dernière bille",
+      "Le bonus y compte double. Soigne-la."
+     ],
+     [
+      "B et G liés",
+      "Sur la carte à 3 billes, toucher B ou G te donne les deux lettres."
+     ],
+     [
+      "Tilt",
+      "Un tilt ne t’élimine pas de la partie."
+     ],
+     [
+      "Loterie",
+      "En fin de partie, si les deux derniers chiffres de ton score égalent le nombre affiché au fronton, tu gagnes 1 partie gratuite."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

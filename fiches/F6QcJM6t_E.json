@@ -1,0 +1,81 @@
+{
+ "guide": {
+  "id": "american-graffiti",
+  "vps": [
+   "F6QcJM6t_E"
+  ],
+  "title": "American Graffiti",
+  "sub": "Original · 2024",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Marque un maximum en ville. *Allume les couloirs 1-9-6-2* pour la Drag Race, vise les plaques et les bonus X-E-R-B.",
+    "note": "Commence par les couloirs 1-9-6-2."
+   },
+   {
+    "title": "Multiball Drag Race",
+    "steps": [
+     "Allume les quatre couloirs 1-9-6-2 pour lancer le mode Drag Race.",
+     "Quand le voyant Drag Race est allumé, vise l’outlane gauche : le multiball démarre.",
+     "La bille 2 attend au lanceur pour courir contre la bille 1.",
+     "Surveille la lampe torche entre les flippers : le départ est au 3e éclat.",
+     "Gagne la course pour toucher le Car Bonus. Faux départ ou défaite : aucun point."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Cruise Loop Mode",
+      "Touche toutes les cibles de nourriture chez Mels. Pendant 30 secondes, chaque boucle vaut 300 points."
+     ],
+     [
+      "Blue Moon Modes",
+      "Termine le mode tant que ça clignote : 20 000 points de bonus."
+     ],
+     [
+      "X-E-R-B",
+      "Le spinner fait défiler plaque, 500, 400 et 300. Les cibles X-E-R-B décalent le choix. La soucoupe donne le bonus allumé."
+     ],
+     [
+      "License Plates",
+      "Réunis les quatre plaques pour 10 000 points de bonus."
+     ],
+     [
+      "Phone Booth",
+      "Le téléphone sonne ? Touche la cible : 2 000 points."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Extra Ball",
+      "Chaque Starlite touché allume un feu arrière de plus. Allume les 6 pour une bille supplémentaire."
+     ],
+     [
+      "Slings",
+      "Ils éteignent ou rallument le Starlite du côté opposé."
+     ],
+     [
+      "Jimmy Pinballs",
+      "Frappe les mini-flippers pour payer l’essence : 50 points chacun, 500 quand tous sont allumés."
+     ],
+     [
+      "Old Harper",
+      "Sa valeur monte à chaque coup. Cherry Coke allumé : 100 points de plus par coup."
+     ],
+     [
+      "Outlane droit",
+      "Rester en ville rapporte 50 points, partir à la fac en rapporte 500."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

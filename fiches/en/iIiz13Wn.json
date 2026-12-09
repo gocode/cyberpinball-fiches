@@ -1,0 +1,77 @@
+{
+ "guide": {
+  "id": "maverick",
+  "vps": [
+   "iIiz13Wn"
+  ],
+  "title": "Maverick",
+  "sub": "Data East · 1994",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Play poker to *earn chips* and start the Chip Features. Also work your way up to the *Multiball* and its jackpots.",
+    "note": "Start with the ramp for the Jokers, or aim for the cards in the lit rows."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Shoot the ramp to score Jokers.",
+     "With 3 Jokers, the lock lights at the Paddle Wheel.",
+     "Lock balls in the Riverboat to prepare the Multiball.",
+     "In Multiball, shoot the ramp for the Jackpots.",
+     "Clear all the drop targets to light the Super Jackpot at the ramp."
+    ]
+   },
+   {
+    "title": "Poker and Chips",
+    "tips": [
+     [
+      "Earning Chips",
+      "Hit the cards in the lit target rows."
+     ],
+     [
+      "Raise or Fold",
+      "Shoot the Up-Kicker to raise or fold."
+     ],
+     [
+      "Discards",
+      "Cards in unlit rows count as discards. Complete your hand before you reach zero."
+     ],
+     [
+      "Chip Feature",
+      "Earn 5 chips to start one."
+     ],
+     [
+      "21",
+      "Play Blackjack at the Up-Kicker to relight the 21 Kick Back."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Skill Shot",
+      "Choose 1, 2 or 3 to win a prize."
+     ],
+     [
+      "Flipper Skill Shot",
+      "Choose 4, then hit the Captive Ball under the Riverboat."
+     ],
+     [
+      "Captive Ball",
+      "It hides behind the drop targets, under the boat."
+     ],
+     [
+      "Extra Ball Buy-In",
+      "Press its button during play to activate the option offered at the end."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

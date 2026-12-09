@@ -1,0 +1,78 @@
+{
+ "guide": {
+  "id": "special-force",
+  "vps": [
+   "hovL5QwV"
+  ],
+  "title": "Special Force",
+  "sub": "Bally · 1986",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Arm yourself with rockets and bombs, then *free the hostages* to start multiball. During multiball, plant the explosives and shoot up the helicopter ramp.",
+    "note": "Start with the hostage target, then aim for the capture."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Hit the Hostage target to open access to the hostage ball.",
+     "Complete Collect Bonus while it is lit: you capture the hostage, collect the bonus, and a new ball enters play.",
+     "Hit the left lane target to light the hostage release.",
+     "Release them through the lit right ramp: multiball starts. Hitting the target 5 times also starts it.",
+     "In multiball, go through the left lane or a ramp: you plant the explosives and light the escape.",
+     "Climb the lit helicopter ramp to collect the Escape Bonus, which grows during multiball."
+    ]
+   },
+   {
+    "title": "Rockets and Bombs",
+    "tips": [
+     [
+      "R-O-C-K-E-T",
+      "Complete the word to earn a rocket."
+     ],
+     [
+      "Rocket Fire",
+      "Press the yellow buttons to knock down the tank's drop targets."
+     ],
+     [
+      "B-O-M-B",
+      "Complete the word to earn a bomb. You can load up to 3."
+     ],
+     [
+      "Village",
+      "Climb the helicopter ramp to drop the loaded bombs. The huts light up."
+     ],
+     [
+      "Bumpers",
+      "Bombings raise their value from 100 to 1000. Keep going to climb up to 3000."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Tank Ramp",
+      "Behind the tank target alone, it gives a rocket and advances the Weapon Bonus."
+     ],
+     [
+      "Right Ramp",
+      "It scores the Weapon Bonus."
+     ],
+     [
+      "Extra Ball",
+      "Once qualified, light it with the left lane target. Then collect it on the tank ramp."
+     ],
+     [
+      "Bonus X",
+      "Light it with the left lane target, then hit it to multiply your bonus."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

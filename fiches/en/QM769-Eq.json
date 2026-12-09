@@ -1,0 +1,54 @@
+{
+ "guide": {
+  "id": "the-witcher",
+  "vps": [
+   "QM769-Eq"
+  ],
+  "title": "The Witcher",
+  "sub": "Original · 2020",
+  "source": "Written for Cyber Pinball from the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "shots": {},
+    "intro": "Collect *all the Equipment* to qualify for The Last Challenge. Then beat the *3 monsters* to earn a Special.",
+    "note": "Also aim for Yennifer of Vengerberg: it's the route to multiball."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Complete \"Yennifer of Vengerberg\" to light the lock at the eject hole.",
+     "Lock the balls to start the Multi-Ball."
+    ]
+   },
+   {
+    "title": "The Last Challenge",
+    "steps": [
+     "Collect all the Equipment to qualify.",
+     "Play your last regular ball: the Last Challenge ball comes next.",
+     "Beat the 3 monsters during this challenge to score a Special."
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Bonus X",
+      "Shoot the left eject hole to light the right side lane. It raises the bonus: 2X, 3X, 4X, 5X."
+     ],
+     [
+      "Extra Ball",
+      "Beat the 3 monsters, or collect all the Equipment twice: the Extra Ball lights at the eject hole. None during The Last Challenge."
+     ],
+     [
+      "Credits",
+      "Special: 1 credit. Best score beaten: 3 credits. Match: 1 credit."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

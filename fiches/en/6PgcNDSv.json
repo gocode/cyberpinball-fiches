@@ -1,0 +1,55 @@
+{
+ "guide": {
+  "id": "straight-flush",
+  "vps": [
+   "6PgcNDSv"
+  ],
+  "title": "Straight Flush",
+  "sub": "Williams · 1970",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Collect the *ACE, KING, QUEEN, JACK and TEN* cards to win an extra ball. *Jokers* award another one.",
+    "note": "Aim for ACE and TEN first: each one also lights a bottom lane worth 5,000 points."
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Straight",
+      "Complete ACE, KING, QUEEN, JACK and TEN: you win 1 extra ball."
+     ],
+     [
+      "3 JOKERS",
+      "Get three jokers to win 1 extra ball."
+     ],
+     [
+      "SPECIAL",
+      "When the left roll-up lane is lit for SPECIAL, shoot the ball through it: 1 extra ball."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "ACE",
+      "Complete ACE to light the bottom-left rollover. It is then worth 5,000 points."
+     ],
+     [
+      "TEN",
+      "Complete TEN to light the bottom-right rollover. It is then worth 5,000 points."
+     ],
+     [
+      "TILT",
+      "Nudge gently: a tilt costs you the ball in play and your jokers."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

@@ -1,0 +1,58 @@
+{
+ "guide": {
+  "id": "quick-draw",
+  "vps": [
+   "pGBjFrni"
+  ],
+  "title": "Quick Draw",
+  "sub": "Gottlieb · 1975",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Marque un maximum de points. *Abats les cibles tombantes* pour monter ton bonus et complète *A-B-C* pour rendre la table plus généreuse. Commence par ces deux objectifs."
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Cibles tombantes",
+      "Chaque cible abattue et comptée fait avancer le bonus, jusqu’à 15 000."
+     ],
+     [
+      "Special aux trous",
+      "Fais tomber 5 cibles : les trous éjecteurs s’allument pour le Special."
+     ],
+     [
+      "Cibles noires",
+      "Abats les 10 cibles. Elles se relèvent, puis les 8 jaunes retombent. Vise les 2 noires du centre : 5 000 points chacune."
+     ],
+     [
+      "A-B-C",
+      "Complète les couloirs du haut. Tu augmentes la valeur des trous et tu passes les bumpers à 100 points."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Trous éjecteurs",
+      "Vise le trou de gauche et celui de droite : jusqu’à 4 000 points, ou le Special s’il est allumé."
+     ],
+     [
+      "Extra Ball et bonus",
+      "La séquence A-B-C sert aussi à allumer l’Extra Ball, le Double Bonus et le Triple Bonus."
+     ],
+     [
+      "Couloirs extérieurs",
+      "Quand leur Special est allumé, un passage dans un couloir extérieur le donne."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

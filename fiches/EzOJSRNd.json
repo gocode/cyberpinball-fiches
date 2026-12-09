@@ -1,0 +1,64 @@
+{
+ "guide": {
+  "id": "big-deal",
+  "vps": [
+   "EzOJSRNd"
+  ],
+  "title": "Big Deal",
+  "sub": "Williams · 1963",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {},
+    "intro": "Complète la suite *Ten, Jack, Queen, King, Ace* pour gagner une partie gratuite. Marque aussi des points pour atteindre les paliers.",
+    "note": "Commence par abattre toutes les cibles."
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "La suite",
+      "Abats toutes les cibles : tu obtiens la carte suivante et un joker."
+     ],
+     [
+      "Après l’Ace",
+      "Une fois l’Ace obtenu, chaque série complète de cibles abattues vaut une partie gratuite."
+     ],
+     [
+      "Special",
+      "Allume les deux jokers pour activer le special du passage du haut. Fais-y passer la bille : partie gratuite."
+     ],
+     [
+      "Cartes gardées",
+      "Tes cartes restent allumées d’une partie à l’autre, tant que la suite n’est pas terminée."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Paliers de score",
+      "Selon le réglage, 1 partie gratuite à 1200 ou 1300 points, 2 à 1500 ou 1600."
+     ],
+     [
+      "Hauts paliers",
+      "3 parties gratuites à 1700 points, 4 à 1800."
+     ],
+     [
+      "Loterie finale",
+      "En fin de partie, si le dernier chiffre de ton score égale le numéro allumé au fronton, tu gagnes une partie gratuite."
+     ],
+     [
+      "Tilt",
+      "Ne secoue pas trop la borne : un tilt annule le score."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

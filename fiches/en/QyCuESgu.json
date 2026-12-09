@@ -1,0 +1,64 @@
+{
+ "guide": {
+  "id": "shrek",
+  "vps": [
+   "QyCuESgu"
+  ],
+  "title": "Shrek",
+  "sub": "Stern · 2008",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Aim for *the multiballs and the mini-playfield*. Hit the drop targets, hit the captive balls, and complete the character names.",
+    "note": "Start with the 4 drop targets: they advance you toward multiball."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Hit the 4 aligned drop targets to advance toward Multiball.",
+     "On the mini-playfield, each shot adds a letter to a character's name.",
+     "Complete a name to light the character's face on the playfield.",
+     "Light all the faces to start Donkey Multiball."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Donkey Pinball",
+      "Hit the captive balls to spell PINBALL. Then shoot into the Shrek's Swamp hole: the game is played on the mini-playfield."
+     ],
+     [
+      "Castle Guard",
+      "Hit the Puss In Boots target, top left. It lowers the Castle Guard target and advances its prize."
+     ],
+     [
+      "Repay Your Debt",
+      "Collect the 5 Castle Guard prizes to start it."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Extra Ball",
+      "Make the left ramp several times to light the Extra Ball shot."
+     ],
+     [
+      "Pinocchio",
+      "Hit his drop target: the ball save post rises and Pinocchio lies."
+     ],
+     [
+      "Shrek's Swamp",
+      "Shoot into the spinner on the right orbit to light it."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

@@ -1,0 +1,86 @@
+{
+ "guide": {
+  "id": "the-mandalorian",
+  "vps": [
+   "qp3J9TyOkj"
+  ],
+  "title": "The Mandalorian",
+  "sub": "Original · 2023",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "You are the Mandalorian. Go hunting, dodge ambushes, save the child and eliminate the Imperials. At the end of the path, *earn your Signet*.",
+    "note": "Start with the Razor Crest target for the multiball, or with the left and right ramps for the missions."
+   },
+   {
+    "title": "Multiball and Missions",
+    "steps": [
+     "Razor Crest Multiball: hit the Razor Crest target to reveal the center ramp.",
+     "Then shoot the center ramp to start the multiball.",
+     "Missions: shoot the left and right ramps to qualify one.",
+     "Start the mission at the left scoop."
+    ]
+   },
+   {
+    "title": "Final Mode",
+    "steps": [
+     "Precious Cargo: complete 3 Razor Crest Multiballs, then shoot the center ramp.",
+     "You Have What I Want: complete 5 Encounters, then shoot the center ramp.",
+     "I Like Those Odds: complete 5 missions, then shoot the center ramp.",
+     "Complete these three modes to qualify This Is The Way."
+    ],
+    "final": "Complete This Is The Way to earn your Signet."
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Encounter",
+      "Shoot the left ramp to qualify, then again to play on the upper playfield."
+     ],
+     [
+      "Hunter",
+      "Complete the 3 left targets to light it at the return lanes. Succeed to earn Beskar."
+     ],
+     [
+      "Foundry",
+      "With Beskar, shoot the left scoop: trade it for equipment, weapons, armor or other bonuses."
+     ],
+     [
+      "Ambush",
+      "It can appear at any time. Escape through the right scoop or by completing the right ramp loop."
+     ],
+     [
+      "The Child",
+      "Shoot the orbits to start it and receive a random prize."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Heal",
+      "The Child can light it. When Heal is lit, your ball is returned to you."
+     ],
+     [
+      "Extra Ball",
+      "Complete missions to light it."
+     ],
+     [
+      "Scope",
+      "The blue arrows light it at the left return lane. Go through this lane, then aim for a flashing blue arrow: one prize out of 3."
+     ],
+     [
+      "Multiplier",
+      "Completing Scope, Hunter or Boba Fett adds +1x each to the playfield."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

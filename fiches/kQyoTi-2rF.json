@@ -1,0 +1,77 @@
+{
+ "guide": {
+  "id": "horde",
+  "vps": [
+   "kQyoTi-2rF"
+  ],
+  "title": "HORDE",
+  "sub": "Original · 2026",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {},
+    "intro": "Tu as 3 billes par partie. *Remplis ton compteur BLOOD* en prenant des cerveaux, empêche les humains d'appeler à l'aide, puis élimine toutes les mutations.",
+    "note": "Commence par rouler sur les cerveaux : ils font monter le BLOOD, qui mène au multiball."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Roule sur un cerveau éteint pour le laisser, puis sur un cerveau allumé pour le prendre. Chaque cerveau pris fait monter ton BLOOD.",
+     "Allume les 20 voyants BLOOD pour éclairer le triangle vert.",
+     "Tire dans la soucoupe droite : ça ajoute une bille en jeu (Binary Fission)."
+    ],
+    "phases": []
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Brain Race",
+      "Touche la cible RACE allumée pour lancer le chrono. Ramasse tous les cerveaux bleus avant la fin du temps pour activer BRAIN RAGE."
+     ],
+     [
+      "Butchery",
+      "Touche 5 fois la FIRE DOOR pour l'abattre. Tire ensuite dans la soucoupe gauche pour monter à l'appartement : BUTCHERY se joue à 2 billes. Touche les 3 coureurs pour un HIDDEN JACKPOT. Évite les grenades."
+     ],
+     [
+      "H-O-R-D-E",
+      "Roule sur les cerveaux roses clignotants pour allumer les lettres. Complète HORDE pour un MEGA JACKPOT et rejouer."
+     ],
+     [
+      "Mutation",
+      "Laisse les billes mutantes tomber dans le drain : ce ne sont pas des tiennes."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Graffiti Hero",
+      "À chaque apparition, il peint une lettre de HELP. Quand HELP est complet, la prochaine cible violette clignotante appelle à l'aide : évite ça."
+     ],
+     [
+      "SWAT Team",
+      "Des renforts ajoutent 2 billes. Abats les 6 cibles SWAT pour les écraser."
+     ],
+     [
+      "Fire Door Repairs",
+      "Le pompier répare la FIRE DOOR. Touche-le avant la fin des réparations."
+     ],
+     [
+      "Brain Sweepers",
+      "Les balayeuses effacent tes cerveaux allumés. Touche la balayeuse pour l'arrêter."
+     ],
+     [
+      "Helicopter Rescue",
+      "Touche la cible RESCUE avant le départ de l'hélicoptère. Fais-le s'écraser pour faire tomber la FIRE DOOR."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

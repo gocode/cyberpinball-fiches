@@ -1,0 +1,63 @@
+{
+ "guide": {
+  "id": "algar",
+  "vps": [
+   "UrEARMMt"
+  ],
+  "title": "Algar",
+  "sub": "Williams · 1980",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Score as many points as you can with *the drop targets* and *the River Styx loop*. Also complete *K-O-R-A* to raise the multiplier.",
+    "note": "Start by knocking down one of the two sets of 3 drop targets."
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "K-O-R-A",
+      "Complete the letters to raise the multiplier, from 2X up to 5X."
+     ],
+     [
+      "River Styx",
+      "The loop is worth 10,000 to 60,000 points, increasing as you progress."
+     ],
+     [
+      "Double River Styx",
+      "Knock down one of the two sets of 3 targets, then aim for the loop: it pays double."
+     ],
+     [
+      "Six Targets",
+      "Knock down the six flashing drop targets to win a bonus of 10,000 to 100,000 points."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Extra Ball",
+      "When the 100,000 lamp is lit, knock down the six flashing targets. The upper eject then lights up, giving you a chance at an extra ball."
+     ],
+     [
+      "Special",
+      "Raise the River Styx loop to 60,000. The outer lanes light up alternately, giving you a chance at a special."
+     ],
+     [
+      "Special Reward",
+      "Depending on the table setting, it gives 1 credit or 1 extra ball."
+     ],
+     [
+      "Tilt",
+      "You lose the current ball, but you stay in the game."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

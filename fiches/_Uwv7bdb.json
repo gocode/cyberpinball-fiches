@@ -1,0 +1,58 @@
+{
+ "guide": {
+  "id": "big-ben",
+  "vps": [
+   "_Uwv7bdb"
+  ],
+  "title": "Big Ben",
+  "sub": "Williams · 1975",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Marque des points en complétant *B-I-G* dans les couloirs du haut et *B-E-N* sur les cibles tombantes. Chaque série réussie deux fois allume une récompense."
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "B-I-G",
+      "Passe par les couloirs du haut B, I et G. Tu marques 5 000 et tu allumes 5 000 au trou éjecteur (Eject Hole)."
+     ],
+     [
+      "B-I-G, 2e fois",
+      "Complète-le à nouveau pour allumer le Special au trou éjecteur."
+     ],
+     [
+      "B-E-N",
+      "Abats les cibles tombantes B, E et N pour allumer le Double Bonus."
+     ],
+     [
+      "B-E-N, 2e fois",
+      "Recommence. Selon le réglage, tu allumes l’étoile du bas pour une Extra Ball, ou le Special au trou éjecteur."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Special",
+      "Quand il est allumé, vise le trou éjecteur. Selon le réglage, il donne 1 crédit, 10 000 points, ou 10 000 points et une Extra Ball."
+     ],
+     [
+      "Extra Ball",
+      "Sur certains réglages, tu n’en gagnes qu’une seule par bille jouée."
+     ],
+     [
+      "Tilt",
+      "Secoue avec prudence. Selon le réglage, un tilt met fin à la partie ou ne pénalise que la bille en cours."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

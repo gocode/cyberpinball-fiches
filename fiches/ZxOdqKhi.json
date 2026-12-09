@@ -1,0 +1,66 @@
+{
+ "guide": {
+  "id": "big-bang-bar",
+  "vps": [
+   "ZxOdqKhi"
+  ],
+  "title": "Big Bang Bar",
+  "sub": "Capcom · 1996",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Lance les modes et les multiballs du bar, puis *va chercher les jackpots*. La rampe est au cœur du jeu.",
+    "note": "Pour commencer, qualifie un mode avec les cibles centrales, puis monte la rampe."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Looped in Space (2 billes) : touche les cibles tombantes pour le qualifier.",
+     "Monte ensuite la rampe pour charger les billes dans la bouche des aliens.",
+     "Pendant ce multiball, vise les cibles tombantes pour le jackpot.",
+     "Multi-Brawl (3 billes) : frappe les billes captives pour épeler B-R-A-W-L.",
+     "Monte ensuite la rampe pour verrouiller les billes.",
+     "En Multi-Brawl, la rampe donne le jackpot. L’orbite intérieure donne le double jackpot."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Choisir un mode",
+      "Touche les bumpers étoilés pour changer le mode qui clignote."
+     ],
+     [
+      "Lancer un mode",
+      "Qualifie-le par un couloir intérieur ou les cibles centrales. Puis monte la rampe."
+     ],
+     [
+      "Tube Dancer",
+      "Touche les trois cibles fixes de la rampe pour activer la Tube Lady. Monte ensuite la rampe pour empocher les récompenses."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Skill shot",
+      "Au lancement, vise le couloir B-A-R qui clignote."
+     ],
+     [
+      "Secret Skill Shot",
+      "Il existe un second skill shot, caché. À toi de le trouver."
+     ],
+     [
+      "Bonus",
+      "Allume tous les couloirs B-A-R pour augmenter le multiplicateur de bonus."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

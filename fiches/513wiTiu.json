@@ -1,0 +1,84 @@
+{
+ "guide": {
+  "id": "charlie-s-angels",
+  "vps": [
+   "513wiTiu"
+  ],
+  "title": "Charlie's Angels",
+  "sub": "Gottlieb · 1978",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Tu as 3 billes. *Fais monter le multiplicateur de bonus* avec les couloirs C-H-I-C et les cibles rouges.",
+    "note": "Commence par compléter C-H-I-C ou les cibles rouges."
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "C-H-I-C",
+      "Complète les quatre lettres : le multiplicateur avance et les passages C se réarment. Le Special s’allume aussi, en alternance."
+     ],
+     [
+      "H et I",
+      "Passe par H ou I : les cibles blanches se réarment et valent plus."
+     ],
+     [
+      "Cibles blanches",
+      "Complète-les pour augmenter la valeur des cibles rouges."
+     ],
+     [
+      "Cibles rouges",
+      "Chacune allume le bouton de passage associé. Complète-les toutes : le multiplicateur avance et elles se réarment."
+     ]
+    ]
+   },
+   {
+    "title": "Multiplicateur et bonus",
+    "tips": [
+     [
+      "À 2X",
+      "Vise la cible Bullseye allumée pour faire avancer le multiplicateur."
+     ],
+     [
+      "À 3X",
+      "Vise la cible rouge indiquée pour le faire avancer."
+     ],
+     [
+      "À 4X",
+      "Vise la cible blanche indiquée pour le faire avancer."
+     ],
+     [
+      "À 5X",
+      "Complète les cibles rouges pour marquer le bonus indiqué."
+     ],
+     [
+      "Score Bonus",
+      "Dès 11 000 de bonus, la Bullseye s’allume : touche-la pour encaisser le bonus."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Extra Ball",
+      "Avec au moins 11 000 de bonus, passe par H. Les cibles blanches s’allument alors pour l’Extra Ball : va la chercher."
+     ],
+     [
+      "Tilt",
+      "Un tilt ne t’élimine pas de la partie."
+     ],
+     [
+      "Match",
+      "En fin de partie, si les deux derniers chiffres de ton score égalent le nombre affiché au fronton, tu gagnes une partie gratuite."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

@@ -1,0 +1,76 @@
+{
+ "guide": {
+  "id": "halloween-1978-1981",
+  "vps": [
+   "Z1VtPy29uh"
+  ],
+  "title": "Halloween 1978-1981",
+  "sub": "Original · 2022",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {},
+    "intro": "Fais grimper le bonus puis *encaisse-le*. Allume A et B pour le *multiball*.",
+    "note": "Commence par les cibles tombantes « SHAPE », en haut."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Touche les cibles fixes orange du haut pour allumer les triangles A et B.",
+     "Avec A et B allumés, le multiball est prêt. La valeur ajoutée au bonus « SHAPE » est aussi doublée.",
+     "Envoie la bille dans la cuvette en haut à droite pour lancer le multiball."
+    ]
+   },
+   {
+    "title": "Bonus et Extra Ball",
+    "tips": [
+     [
+      "Bonus SHAPE",
+      "Abats les cibles « SHAPE » pour monter le bonus. Va ensuite l’encaisser dans la cuvette allumée en haut à gauche."
+     ],
+     [
+      "Cibles 1-2-3",
+      "À gauche, touche-les dans l’ordre : bonus avancé et encaissé, 10 unités d’Extended Play, nombre gauche arrêté."
+     ],
+     [
+      "4 cibles droites",
+      "Abats les quatre : bonus avancé et encaissé, 5 unités d’Extended Play, nombre droit arrêté."
+     ],
+     [
+      "Extra Ball",
+      "Arrête les deux nombres sur la même valeur. Une seule Extra Ball au maximum par bille en jeu."
+     ],
+     [
+      "Extended Play",
+      "Cumule des unités : cette fonction t’offre des billes en plus après ta dernière bille."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Gun Bullets",
+      "Tu en as 5 au départ. Monte par un couloir latéral jusqu’à la zone « SHAPE » pour en gagner."
+     ],
+     [
+      "Balles restantes",
+      "Quand le bonus est encaissé en fin de partie, chaque balle de pistolet restante vaut 10 000 points."
+     ],
+     [
+      "Ball save",
+      "Au début de chaque bille, la sortie extérieure gauche est protégée pendant 60 secondes."
+     ],
+     [
+      "Tilt",
+      "Ne secoue pas trop : un tilt te coûte la bille en cours."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

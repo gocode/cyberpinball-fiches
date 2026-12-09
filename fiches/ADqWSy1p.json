@@ -1,0 +1,80 @@
+{
+ "guide": {
+  "id": "pinball-magic",
+  "vps": [
+   "ADqWSy1p"
+  ],
+  "title": "Pinball Magic",
+  "sub": "Capcom · 1995",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Relève les défis des magiciens pour aller *battre MATRA MAGNA*. En route, lance le multiball *Magic Mayhem*.",
+    "note": "Commence par les trois cibles MORPH : elles préparent le lock du multiball."
+   },
+   {
+    "title": "Multiball Magic Mayhem",
+    "steps": [
+     "Touche les trois cibles MORPH pour allumer le lock au-dessus de la rampe gauche.",
+     "Bloque la bille 1, puis vise le MAGIC HAT : Mini Mayhem démarre.",
+     "Bloque la bille 2, puis vise le HAT : Magic Mayhem démarre.",
+     "Jackpot à partir de 20M : en multiball, tire la rampe gauche, puis la boucle droite pour lancer le « Build Jackpot timer ».",
+     "Reprends la rampe gauche avant la fin du temps pour encaisser le total. Recommence tant que le multiball dure."
+    ]
+   },
+   {
+    "title": "Magician's Challenge",
+    "steps": [
+     "Six magiciens te lancent des défis.",
+     "Termine 3 manches de défis pour vaincre MATRA MAGNA."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Showtime",
+      "Entre 5 fois dans le STAGE pour faire flotter la bille."
+     ],
+     [
+      "Presto Change-O",
+      "Touche la cible COLOR BALL et fais correspondre la couleur du magicien."
+     ],
+     [
+      "Critic's Triangle",
+      "Vise le STAGE, puis la rampe gauche pour faire taire les critiques (SILENCE CRITICS)."
+     ],
+     [
+      "Genie Bottle",
+      "Choisis avec les flippers. Les points s'ajoutent jusqu'au premier mauvais choix."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Skill shot",
+      "Laisse la bille tomber dans le HAT : 5M, ou départ de Mayhem si c'est allumé."
+     ],
+     [
+      "Extra ball",
+      "Allume-la avec la CAPTIVE BALL ou la Genie Bottle."
+     ],
+     [
+      "La prendre",
+      "Touche la petite cible verte au-dessus de la Genie Bottle avant la fin du temps."
+     ],
+     [
+      "Kicker",
+      "Complète les trois cibles MORPH pour le rallumer."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

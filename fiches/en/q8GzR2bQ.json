@@ -1,0 +1,83 @@
+{
+ "guide": {
+  "id": "jp-s-friday-the-13th",
+  "vps": [
+   "q8GzR2bQ"
+  ],
+  "title": "JP's Friday the 13th",
+  "sub": "Original · 2021",
+  "source": "Written for Cyber Pinball from the workshop copy of the instruction card.",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Hunt the *counselors* and the *teenagers* at camp. Your victims unlock multiballs, timed challenges and the extra ball.",
+    "note": "Start with the ramps to spot a counselor, then aim for the scoop to chase him off."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Jason Multiball: lock 3 balls in the cabin. Then shoot the lights for the jackpot.",
+     "Freddy Multiball: eliminate 3 counselors. Follow the blue arrows, then shoot the cabin for the jackpot.",
+     "Michael Multiball: eliminate 6 counselors. Build up the jackpot with the spinners, then collect it in the right lane."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Camp Counselors",
+      "Ramps to spot, scoop to chase. Follow the flashing orange arrows or the blue lights to take them out: 3.5 million."
+     ],
+     [
+      "Teenagers",
+      "Eliminate the teenagers moving across the lake lamps: 250,000 points or more."
+     ],
+     [
+      "Police",
+      "2 counselors or 4 teenagers start a hurry up. Escape with 3 ramps, or taunt the police: 5 hits on their target."
+     ],
+     [
+      "Tommy Jarvis",
+      "Eliminate 6 teenagers to start his hurry up. You have 30 seconds to hit the right ramp."
+     ],
+     [
+      "Weapons Multiplier",
+      "Hit the green targets to spell WEAPON. Once you have the weapon, shoot the cabin for the Super Jackpot."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Skill shot",
+      "Feed a short launch that stays in the launch lane, or send the ball into the left spinner lane."
+     ],
+     [
+      "Mystery",
+      "Complete the return and exit lanes, then shoot the scoop."
+     ],
+     [
+      "Extra Ball",
+      "Eliminate 10 teenagers, then aim for the magnetic post."
+     ],
+     [
+      "Special",
+      "Spin the right spinner until Special lights up."
+     ],
+     [
+      "Add-a-Ball",
+      "The right spinner can also earn you an extra ball."
+     ],
+     [
+      "Bonus",
+      "The center spinner raises the multiplier. Weapons, counselors, teenagers, loops, combos and bumpers all count."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

@@ -1,0 +1,69 @@
+{
+ "guide": {
+  "id": "star-trek-the-next-generation",
+  "vps": [
+   "eKpfZo80"
+  ],
+  "title": "Star Trek - The Next Generation",
+  "sub": "Williams · 1993",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "At the controls of the Enterprise, *complete missions*. Aim for START MISSION to start one, then the flashing emblems to complete it.",
+    "note": "Start with START MISSION."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Borg Multi-ball: aim for the flashing Lock lights to lock balls. You then play with 3 balls: go for the Jackpots.",
+     "Neutral Zone: hit the 3 Neutral Zone targets to start an encounter.",
+     "Ferengi: hit the Neutral Zone targets to add balls. Score the Jackpots.",
+     "Romulan: during multiball, aim for the lit emblems to chase the Warbirds off quickly.",
+     "Cardassians: during multiball, shoot into the Neutral Zone for the Jackpots."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Command Decision",
+      "Choose your mission with the flipper buttons, then launch it with the trigger."
+     ],
+     [
+      "Holodeck",
+      "Climb the Beta Quadrant Ramp to light Holodeck. Then aim for Holodeck to start Video Mode."
+     ],
+     [
+      "Warp Factor",
+      "Chain the Warp Loop and the Delta Quadrant Ramp: your Warp speed rises and lights special bonuses."
+     ],
+     [
+      "Explosive Millions",
+      "Hit the lit ramps in a row to score millions."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Skill Shot",
+      "Press the handle trigger to launch the ball and choose the item lit on screen."
+     ],
+     [
+      "Advance in Rank",
+      "The upper lanes light Advance in Rank. Aim for it while it is lit."
+     ],
+     [
+      "Bonus",
+      "The higher your rank, the bigger your bonus. Remember to rank up."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

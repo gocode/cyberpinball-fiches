@@ -1,0 +1,54 @@
+{
+ "guide": {
+  "id": "the-blizzard-of-ozz",
+  "vps": [
+   "8CVzv2wI_z"
+  ],
+  "title": "The Blizzard Of Ozz",
+  "sub": "Original · 2025",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Reclaim the title of *Prince of Darkness*. Collect *albums* to advance the modes.",
+    "note": "Follow the lights and complete the objectives to score big."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Lock balls to start *Multiball*.",
+     "Light the Blizzard (*Light the Blizzard*) to start *Super Multiball*."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Mr. Crowley Combo",
+      "Chain the ramps one after the other."
+     ],
+     [
+      "Madman Mystery",
+      "Find the burritos: they light the mystery."
+     ],
+     [
+      "Power Pulse Hurry-Up",
+      "Aim for the ramps to collect before it's too late."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Bonus Multiplier",
+      "Pass through the upper lanes and the inlanes to raise your bonus."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

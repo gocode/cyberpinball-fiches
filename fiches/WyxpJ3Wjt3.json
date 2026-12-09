@@ -1,0 +1,98 @@
+{
+ "guide": {
+  "id": "the-matrix",
+  "vps": [
+   "WyxpJ3Wjt3"
+  ],
+  "title": "The Matrix",
+  "sub": "Original · 2026",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Entre dans la Matrix, *enchaîne les modes* et vise le Wizard Mode « The One ».",
+    "note": "Commence par les tirs White Rabbit, puis vise l’orbite droite pour lancer un mode."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "*Zion* : envoie les billes dans la rampe du haut pour les verrouiller.",
+     "*Sentinel* : touche Sentinel pour allumer les locks.",
+     "Tire ensuite vers l’aimant pour verrouiller les billes.",
+     "*EMP* : charge la jauge avec les spinners et les bumpers.",
+     "À 100 %, maintiens le bouton d’action pour lancer l’EMP Multiball."
+    ]
+   },
+   {
+    "title": "Mode final",
+    "steps": [
+     "Réunis les tirs White Rabbit pour allumer la cabine téléphonique, sur l’orbite droite.",
+     "Dans le mode, suis les tirs allumés, puis finis à la cabine.",
+     "Termine un triangle de modes pour obtenir un Mini-Wizard.",
+     "Épelle M-A-T-R-I-X et termine tous les modes pour qualifier le Wizard Mode « The One »."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Training",
+      "En bas à droite. Termine les programmes : tu gagnes des perks et un multiplicateur de mode permanent."
+     ],
+     [
+      "Hack",
+      "Pendant un mode, tire sur Hack pour activer des capacités."
+     ],
+     [
+      "Agents",
+      "Pendant les modes, abats les cibles tombantes Agent pour qualifier Battle Agent Smith."
+     ],
+     [
+      "Believe",
+      "Frappe la bille captive pour épeler BELIEVE, puis encore une fois pour lancer la suite."
+     ],
+     [
+      "Upgrades",
+      "Complète les cibles du plateau supérieur pour améliorer les personnages."
+     ],
+     [
+      "Red / Blue Pill",
+      "À ton premier mode, choisis : bleue pour le jeu normal, rouge pour plus dur et le high score."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Skill shots",
+      "Lance vers le couloir du haut qui clignote. Super : tiens le flipper gauche en lançant, puis vise la boucle extérieure gauche."
+     ],
+     [
+      "Spoons et Kickback",
+      "Au bon moment, le bouton d’action active l’aimant central et sauve la bille. Les cibles HELP et TRINITY rallument le kickback."
+     ],
+     [
+      "Oracle",
+      "Complète les couloirs F-A-T-E pour allumer le scoop : récompense mystère."
+     ],
+     [
+      "Playfield X",
+      "Passe 3 fois par la boucle gauche et Bullet Trail pour allumer le plateau 2x / 3x."
+     ],
+     [
+      "The One",
+      "Touche NEO 3 fois, puis prends l’inlane gauche allumé : le tir suivant compte double."
+     ],
+     [
+      "Deja-Vu",
+      "Enchaîne la boucle intérieure en combo pour marquer les Deja-Vu Jackpots."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

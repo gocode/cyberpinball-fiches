@@ -1,0 +1,55 @@
+{
+ "guide": {
+  "id": "tropic-isle",
+  "vps": [
+   "Iv1LxZ3NQx"
+  ],
+  "title": "Tropic Isle",
+  "sub": "Gottlieb · 1962",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "*Fais grimper les singes en haut du palmier* pour gagner des replays. Les cibles A-B-C-D les font avancer.",
+    "note": "Commence par viser les cibles A, B, C et D."
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Singes",
+      "Réussis la série de cibles A-B-C-D : un singe avance et tu marques 200 points."
+     ],
+     [
+      "Palmier",
+      "Amène 1, 2 ou 3 singes au sommet : cela vaut 1, 2 ou 3 replays."
+     ],
+     [
+      "Special",
+      "Passe les couloirs 1 à 5 pour allumer le trou de sortie et les couloirs Special."
+     ],
+     [
+      "Special allumé",
+      "Passe dans un couloir Special quand il est allumé : tu gagnes 1 replay."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Paliers de score",
+      "Gagne 1 replay à 1100, 1300, 1500 et 1600 points."
+     ],
+     [
+      "Match",
+      "En fin de partie, si le dernier chiffre de ton score égale le numéro allumé au fronton, tu gagnes 1 replay."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

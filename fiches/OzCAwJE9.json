@@ -1,0 +1,67 @@
+{
+ "guide": {
+  "id": "star-gazer",
+  "vps": [
+   "OzCAwJE9"
+  ],
+  "title": "Star Gazer",
+  "sub": "Stern · 1980",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Complète les *12 cibles du zodiaque*. C’est la clé de l’extra ball et du special.",
+    "note": "Commence par les signes du zodiaque qui te manquent."
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Zodiac",
+      "Une cible allumée vaut 1 000. Chaque série des 12 ajoute 1 000 à cette valeur, jusqu’à 4 000."
+     ],
+     [
+      "Extra Ball",
+      "Complète le zodiaque. Touche ensuite la cible tombante centrale du bas quand elle est allumée."
+     ],
+     [
+      "Special",
+      "Allume tout le zodiaque une deuxième fois. Le special s’allume alors en haut et dans les couloirs de sortie."
+     ],
+     [
+      "Top 3 Bank",
+      "Touche une de ses cibles pour figer la lumière clignotante. Elle fixe le prix des trois cibles abattues et la valeur du spinner du haut."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Multiplicateur de bonus",
+      "Abats toutes les cibles de l’un des deux bancs du bas pour l’augmenter."
+     ],
+     [
+      "Bonus",
+      "Une cible du zodiaque fait avancer le bonus seulement quand elle est éteinte."
+     ],
+     [
+      "Spinners du bas",
+      "Passe sur le contacteur de couloir quand sa lumière est allumée : les spinners rapportent plus."
+     ],
+     [
+      "Bumpers",
+      "Chaque coup de bumper vaut 100."
+     ],
+     [
+      "Tilt",
+      "Un tilt te coûte seulement la bille en cours."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

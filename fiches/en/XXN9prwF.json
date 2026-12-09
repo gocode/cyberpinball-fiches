@@ -1,0 +1,82 @@
+{
+ "guide": {
+  "id": "the-legend-of-zelda",
+  "vps": [
+   "XXN9prwF"
+  ],
+  "title": "The Legend of Zelda",
+  "sub": "Original · 2015",
+  "source": "Written for Cyber Pinball from an instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "shots": {},
+    "intro": "Hit the guards to raise Ganondorf, then hit him to *open the castle door*. Then aim for the towers and start the *multiballs*.",
+    "note": "At launch, aim for the castle's back entrance for the skill shot."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Door open: hit the right tower 4 times to light the Triforce lights.",
+     "Triforce lights lit: hit the left tower for a 4-ball multiball.",
+     "During multiball, return to the left tower for the Jackpot.",
+     "Ocarina ramp: light its 4 lights with the left corridor sensor, then climb the ramp for a multiball.",
+     "Hit the 11 rollovers: Score Madness Multiball, 2 balls, x2 scores and a 20-second ball saver."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Shield",
+      "The 7 targets and the right hole light its 8 lights. Full shield: aim for the hole for the Jackpot or the Extra Life score."
+     ],
+     [
+      "Triforce",
+      "Door open and 4 Triforce lights lit: a new shot at the right tower scores 5,000 points."
+     ],
+     [
+      "Back Entrance",
+      "It is worth 5,000 points. On the 5th shot, the monsters (left drop targets) rise and the Jackpot lights up."
+     ],
+     [
+      "Left Castle Corridor",
+      "Its 3 lights pay more and more. The 4th pass lights the Jackpot at the bottom-right hole."
+     ],
+     [
+      "Captive Ball",
+      "Hit target 4 four times: the monsters rise and the Jackpot activates on the left drop target."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Super skill shot",
+      "Aim for the castle's back entrance with the upper-right flipper."
+     ],
+     [
+      "Extra ball",
+      "10 shots into the Ocarina ramp light the left extra ball. Go get it on the left drop targets."
+     ],
+     [
+      "Shoot Again",
+      "5 shots into the Ocarina ramp light Shoot Again for 20 seconds."
+     ],
+     [
+      "Mystery",
+      "The castle targets alternate kickback and Mystery. Mystery lit: try the right hole or, door open, the left tower."
+     ],
+     [
+      "Bonus",
+      "The sword lanes increase the bonus. Light them all for the multiplier."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

@@ -1,0 +1,63 @@
+{
+ "guide": {
+  "id": "paragon",
+  "vps": [
+   "ntPRAsXy"
+  ],
+  "title": "Paragon",
+  "sub": "Bally · 1979",
+  "source": "Written for Cyber Pinball from the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Complete the letters *P-A-R-A-G-O-N*. The Paragon Saucer then lights up for the *Special* and 28,000 points.",
+    "note": "Start with the Paragon Saucer and the Valley of Demons targets."
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Paragon Saucer / Valley of Demons",
+      "Hit the targets or lock the ball in the saucer: 3,000 points, advanced bonus and a lit letter earned."
+     ],
+     [
+      "Treasure Chamber",
+      "Lock the ball: 5,000 points and the lit reward. The reward sequence advances."
+     ],
+     [
+      "Golden Cliffs",
+      "Lock the ball to score the lit value and advance it."
+     ],
+     [
+      "Waterfall Lane",
+      "Go through this lane: 1,000 points or the lit value, and the bonus advances."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Bonus",
+      "Raise the ladder in the center of the playfield. Aim for the Super Bonus and the multipliers."
+     ],
+     [
+      "Bumpers and spinner",
+      "They score 100 points per hit. Prefer the saucers and the letters."
+     ],
+     [
+      "Extra ball",
+      "You can earn at most one extra ball per ball in play."
+     ],
+     [
+      "Tilt",
+      "Nudge with care: a tilt costs you the current ball, not the game."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

@@ -1,0 +1,83 @@
+{
+ "guide": {
+  "id": "marilyn-manson-and-the-spooky-kids",
+  "vps": [
+   "HX5Ph68UVy"
+  ],
+  "title": "Marilyn Manson and the Spooky Kids",
+  "sub": "Original · 2026",
+  "source": "Written for Cyber Pinball from the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The goal",
+    "intro": "Complete the four conditions for the *Spooky Show*, then start the 60-second *Finale* from the Center Scoop. Start with the ramps and the spinner. The locks lead to multiball.",
+    "all": true,
+    "shots": {}
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Hit two different targets in the same group, then shoot the scoop to lock a ball.",
+     "Repeat until you have three locks. Make a ramp before the last lock.",
+     "The third lock starts *Spooky Riot* with 3 balls.",
+     "Shoot the ramp or the scoop to score jackpots.",
+     "Your third jackpot raises *Spooky Riot* to 6 balls. The sculpted head opens and spits the balls onto the playfield."
+    ]
+   },
+   {
+    "title": "Final mode",
+    "steps": [
+     "First complete 3 ramps, 30 spinner turns, one multiball, and the ×5 bonus multiplier.",
+     "Keep only one ball in play.",
+     "Shoot the Center Scoop to start the 60-second *Finale*.",
+     "During the finale, the scoop is worth 100 000 base points and the ramp 75 000."
+    ],
+    "final": "60-second Finale: scoop 100 000, ramp 75 000."
+   },
+   {
+    "title": "Other modes",
+    "tips": [
+     [
+      "Multiplier",
+      "Complete the 3 top lanes. The flippers shift the lights. The multiplier goes up from ×2 to ×8 and drops back to ×1 on the next ball."
+     ],
+     [
+      "Extra ball",
+      "Complete the left SPOOKY KIDS target pair 5 times, then shoot the scoop. The yellow lamp flashes when you've earned it."
+     ],
+     [
+      "Kickbacks",
+      "Complete 3 targets on one side twice to arm that side. 3 ramps or 2 top-lane sets recharge both sides."
+     ],
+     [
+      "Scoop",
+      "Its value rises from 5 000 to 50 000 base points. It also activates a spiral magnet for 10 seconds."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Skill shot",
+      "Before shooting, use the flippers to choose a lit lane, then launch the ball into that lane."
+     ],
+     [
+      "Jukebox",
+      "Press Magna-Save to switch tracks among the 11 demos. Left: previous, right: next."
+     ],
+     [
+      "Start",
+      "Press Start to add up to 4 players before the first shot. A game has 3 balls."
+     ],
+     [
+      "Bonus",
+      "Press a flipper or Start to skip the bonus countdown."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

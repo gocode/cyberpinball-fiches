@@ -1,0 +1,101 @@
+{
+ "guide": {
+  "id": "star-wars-trilogy-special-edition",
+  "vps": [
+   "utPtyR_5"
+  ],
+  "title": "Star Wars Trilogy Special Edition",
+  "sub": "Sega · 1997",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Light the *6 objectives* above the flippers to advance toward *Return of the Jedi*. Multiballs, modes and Hurry-Ups all lead you there.",
+    "note": "To start, aim for the TIE Fighters: they set up the Star Wars Multiball."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Star Wars: destroy all the TIE Fighters. The ramp and/or the top hole then offer “Load X-Wing”.",
+     "Load the X-Wing, then go through the drop target opening: the multiball starts.",
+     "Take the Jackpot at the ramp. Then complete F-O-R-C-E and aim for the X-Wing for the Super Jackpot.",
+     "Millennium Falcon: chain the ramps to spell F-A-L-C-O-N.",
+     "During this multiball, hit targets until you reach the required threshold. Then shoot the ramp: Falcon Jackpot."
+    ]
+   },
+   {
+    "title": "Return of the Jedi",
+    "steps": [
+     "Super Jackpot: collect it in Star Wars Multiball.",
+     "Falcon Jackpot: collect it in Millennium Falcon Multiball.",
+     "Heroic: start a Heroic Mode and complete it.",
+     "Hurry-Up: start one and see it through.",
+     "Thaw Han Solo: light all of Han Solo's lamps.",
+     "Land Speeder: go through the loops to take the displayed prize."
+    ],
+    "final": "The 6 objectives lead to the final mode, Return of the Jedi."
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Heroic Modes",
+      "Top hole off: you qualify a mode. On: you start it. Play them all for an Extra Ball."
+     ],
+     [
+      "F-O-R-C-E",
+      "Complete the targets to light a prize at the big center hole. Finish it to advance the Hurry-Up objective."
+     ],
+     [
+      "Thaw Han Solo",
+      "Shoot the center hole to free Han. At the threshold, answer a quiz with the flippers for big points."
+     ],
+     [
+      "Cantina Hurry-Up",
+      "Take the decreasing value at the big ramp. Repeat this shot without missing to build up the value."
+     ],
+     [
+      "Droid Probes",
+      "2-ball multiball: aim for the lit drop target for jackpots, as long as both balls stay in play."
+     ],
+     [
+      "Bounty Hunter",
+      "On the screen, steer your Speeder Bike with the flippers. Avoid the trees and collect the bonuses."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Skill shot",
+      "Choose your prize on screen with the flippers, then press the launch button."
+     ],
+     [
+      "Land Speeder",
+      "After a return lane, shoot the orbit on the opposite side. Each threshold you pass earns a prize."
+     ],
+     [
+      "Pop bumpers",
+      "1,000 points per hit at the start. Thresholds raise this value, up to 10,000."
+     ],
+     [
+      "Super Pops",
+      "When they are active, each bumper is worth 20,000 points."
+     ],
+     [
+      "Extra Ball Hurry-Up",
+      "You have 15 seconds to reach the Heroic VUK and win an extra ball."
+     ],
+     [
+      "Special Hurry-Up",
+      "You have 15 seconds to pass under the X-Wing and win the Special."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

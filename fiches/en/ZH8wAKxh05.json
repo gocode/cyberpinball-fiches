@@ -1,0 +1,75 @@
+{
+ "guide": {
+  "id": "carnival-games",
+  "vps": [
+   "ZH8wAKxh05"
+  ],
+  "title": "Carnival Games",
+  "sub": "Original · 2025",
+  "source": "Written for Cyber Pinball from an instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Launch the carnival games and collect *Carnival letters* to boost your bonus. Also aim for *Multiball* at the clown.",
+    "note": "First, light up 4 \"GAME\" lights to open the ticket booth."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Hit the clown's tooth-shaped targets to activate the lock.",
+     "Shoot into the clown's mouth to lock a ball.",
+     "Lock *3 balls* to start Multiball."
+    ]
+   },
+   {
+    "title": "Game Modes",
+    "tips": [
+     [
+      "Start a mode",
+      "Light 4 \"GAME\" lights, then shoot into the open ticket booth. Reward: 5,000 points and a Carnival letter."
+     ],
+     [
+      "Whac A Mole",
+      "The moles pop up at random. Hit 6 of them. 250 points."
+     ],
+     [
+      "Horse Race",
+      "Shoot into the race lanes to move your horse forward. Up to 750 points."
+     ],
+     [
+      "Water Guns",
+      "Hit the top bumpers to soak the clowns. 150 points."
+     ],
+     [
+      "Skee Ball",
+      "Aim for the skee ball lanes. Up to 250 points."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Skill shot",
+      "Time your launch: 1,000 points and some game features light up."
+     ],
+     [
+      "Lanes",
+      "An inner lane is worth 100 points. A lit outer lane is worth 1,000."
+     ],
+     [
+      "End-of-ball bonus",
+      "Bumper hits, game modes and ramps all feed it."
+     ],
+     [
+      "Multiplier",
+      "Each set of 4 Carnival letters raises the end-of-ball bonus, up to 5X."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

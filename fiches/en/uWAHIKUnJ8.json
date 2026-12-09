@@ -1,0 +1,74 @@
+{
+ "guide": {
+  "id": "doctor-strange",
+  "vps": [
+   "uWAHIKUnJ8"
+  ],
+  "title": "Doctor Strange",
+  "sub": "Original · 2023",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Score big with *multiball* and its jackpots, and raise the *playfield multiplier*. At the start of each ball, use the flippers to choose a Doctor zone (1 to 7), then launch: it may award more.",
+    "note": "Start with the Time Expander centre target to prepare your locks."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Hit the Time Expander centre target to get the locks.",
+     "Lock 2 balls.",
+     "Light all 15 lamps on the control panel to bring Earth time to factor 0.",
+     "Then send the ball through any ramp.",
+     "Jackpots: go through each ramp to send the Daleks back in time.",
+     "Davros Super Jackpot: cut through the force field with 5 targets, then send Davros in turn."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Transmat",
+      "Charge Transmat Power at the bumpers. Then hit the flashing \"Active Transmat\" target to light other Doctors."
+     ],
+     [
+      "Sonic Boom",
+      "Complete 10 loops on the cliffhanger ramp, at the top. Then spell W-H-O: 10 million each time."
+     ],
+     [
+      "Repair Millions",
+      "Complete R-E-P-A-I-R within the time limit. The REPAIR targets then also worth 10 million each."
+     ],
+     [
+      "Video Mode",
+      "ESCAPE relights it. Jump the small obstacles with one flipper, the big ones with both."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Playfield Multiplier",
+      "Chain loops on the cliffhanger ramp. The multiplier applies to all your points."
+     ],
+     [
+      "Unlimited Millions",
+      "Go past the x4 multiplier stage to access it."
+     ],
+     [
+      "Extra Ball",
+      "Complete the W-H-O sequence several times, as many as requested, to light it."
+     ],
+     [
+      "Special",
+      "Complete E-S-C-A-P-E until the \"5\" lamp is lit."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

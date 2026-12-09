@@ -1,0 +1,45 @@
+{
+ "guide": {
+  "id": "spongebob",
+  "vps": [
+   "5lbYdmFV"
+  ],
+  "title": "SpongeBob",
+  "sub": "Original · 2020",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {},
+    "intro": "Réussis un tir *3 fois* pour activer les modes, puis vise le *Vault* pour en lancer un.",
+    "note": "Commence par choisir un tir et répète-le."
+   },
+   {
+    "title": "Blocage de billes",
+    "steps": [
+     "Va à la maison de SpongeBob pour *bloquer des billes*."
+    ]
+   },
+   {
+    "title": "Modes",
+    "tips": [
+     [
+      "Activer",
+      "Touche 3 fois le tir de ton choix."
+     ],
+     [
+      "Lancer",
+      "Une fois le mode activé, envoie la bille dans le Vault."
+     ],
+     [
+      "Surprises",
+      "Reste sur tes gardes : la table en réserve."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

@@ -1,0 +1,65 @@
+{
+ "guide": {
+  "id": "knight-rider",
+  "vps": [
+   "S1vj0FjT"
+  ],
+  "title": "Knight Rider",
+  "sub": "Original · 2021",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Monte au mini-plateau et vise les cibles du panneau de commande. *Trois lumières d’une même couleur* lancent un mode.",
+    "note": "Commence par choisir ta couleur : rouge pour le multiball, vert pour K.I.T.T., jaune pour K.A.R.R."
+   },
+   {
+    "title": "Multiball Superpursuit",
+    "steps": [
+     "Complète les rouges du mini-plateau pour allumer le lock.",
+     "Touche le kicker placé sous le camion : la rampe descend.",
+     "Envoie la bille dans le camion pour la bloquer.",
+     "La rampe remonte : retouche le kicker avant le lock suivant.",
+     "Bloque 3 billes pour démarrer le multiball et ses jackpots."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Rampe de K.I.T.T.",
+      "Allume les 3 vertes, puis tire la rampe. Après chaque réussite, relance le mode au mini-plateau pour marquer davantage."
+     ],
+     [
+      "Vaincre K.A.R.R.",
+      "Allume les 3 jaunes. Tu as 60 secondes pour réussir tous les tirs."
+     ],
+     [
+      "K.A.R.R. raté",
+      "Retourne au mini-plateau et relance le mode."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Kickback",
+      "Touche les 3 cibles rouges du plateau pour armer le kickback du couloir de sortie gauche."
+     ],
+     [
+      "Special",
+      "Il s’allume avec le kickback. Prends-le ensuite dans un couloir de sortie allumé."
+     ],
+     [
+      "Extra ball",
+      "Bats K.A.R.R. pour l’allumer, puis va la chercher au kicker qui mène au mini-plateau."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

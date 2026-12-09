@@ -1,0 +1,69 @@
+{
+ "guide": {
+  "id": "radical-prototype",
+  "vps": [
+   "eVLVuAq1oI"
+  ],
+  "title": "Radical! (prototype)",
+  "sub": "Bally · 1990",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {},
+    "intro": "Complète *R-A-D-I-C-A-L* pour allumer les locks et lancer le *multiball*. Vise ensuite le tir *Mega-Million*.",
+    "note": "Au lancement, réussis le skill shot vers la rampe gauche : il te donne une lettre."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Complète R-A-D-I-C-A-L : un premier lock s’allume.",
+     "Complète-le encore : le second lock s’allume.",
+     "Bloque deux billes pour lancer le multiball.",
+     "Pendant le multiball, bloque une bille : le tir Mega-Million s’allume."
+    ]
+   },
+   {
+    "title": "Remplir R-A-D-I-C-A-L",
+    "tips": [
+     [
+      "Bénéfices",
+      "Compléter le mot allume aussi le kickback et 1 million, et augmente le bonus de fin de bille."
+     ],
+     [
+      "Drop targets du bas",
+      "Abats-les toutes pour allumer le C."
+     ],
+     [
+      "Knockout Target",
+      "Quand elle est allumée, tire-la : une lettre et un million."
+     ],
+     [
+      "Les deux A",
+      "Le premier allume 50K sur la boucle. Le second allume Tail Slider."
+     ]
+    ]
+   },
+   {
+    "title": "Snake Run et extra ball",
+    "tips": [
+     [
+      "Drop targets du haut",
+      "Abats-les toutes : Snake Run et le million s’allument, et le multiplicateur de bonus monte."
+     ],
+     [
+      "Snake Run",
+      "Allumé, il peut donner : Skate or Die, extra ball, 1 million, Mystery Score, Tail Slider à encaisser ou Verticals à encaisser."
+     ],
+     [
+      "Extra ball",
+      "Complète SNAKE pour l’allumer."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

@@ -1,0 +1,82 @@
+{
+ "guide": {
+  "id": "queen-the-game",
+  "vps": [
+   "vvQOBeBJ"
+  ],
+  "title": "Queen - The Game",
+  "sub": "Original · 2021",
+  "source": "Written for Cyber Pinball from an instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Play the modes of each *album banner* to light the *wizard modes*. Along the way, set up the *multiball*.",
+    "note": "To start, aim for the left ramp: it lights and starts the Magic modes."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Shoot the green-lit loops to light the lock.",
+     "Then go up the ramps to lock balls.",
+     "During multiball, aim for the green lights."
+    ]
+   },
+   {
+    "title": "Final Mode",
+    "steps": [
+     "Finish the modes of all the album banners.",
+     "The wizard modes then light up."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "The Game",
+      "Knock down the left drop targets, then shoot the center saucer. Then aim for orange."
+     ],
+     [
+      "Magic",
+      "The left ramp lights it and starts it. Then aim for white."
+     ],
+     [
+      "Miracle",
+      "The spinner lights it and starts it. Then aim for purple."
+     ],
+     [
+      "Opera",
+      "The right ramp lights it and starts it. Then aim for yellow."
+     ],
+     [
+      "Classic Queen",
+      "Aim for the right saucer, behind the drop targets, to light and start it. Then aim for blue."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Music notes",
+      "Collect them to light the extra ball, the mystery, and the X in the inner lanes."
+     ],
+     [
+      "X",
+      "Pass through the inner lane where the X is lit: your next shot is multiplied."
+     ],
+     [
+      "Mystery",
+      "On the upper playfield, hit the red arrows. Collect the prize at the center saucer."
+     ],
+     [
+      "Double scoring",
+      "At the top, hit the turquoise targets, then aim for the upper playfield hole."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

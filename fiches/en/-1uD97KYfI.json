@@ -1,0 +1,54 @@
+{
+ "guide": {
+  "id": "split-second",
+  "vps": [
+   "-1uD97KYfI"
+  ],
+  "title": "Split Second",
+  "sub": "Stern · 1981",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Light up the letters *S-P-L-I-T S-E-C-O-N-D*, release the *captive balls*, and raise your bonus multiplier.",
+    "note": "Start by knocking down the targets of both 3-target banks."
+   },
+   {
+    "title": "Captive Balls",
+    "steps": [
+     "Get the 50,000-point light: it lights \"Release All Captive Balls\" in a return lane.",
+     "Or complete S-P-L-I-T S-E-C-O-N-D: both \"Release All Captive Balls\" lights turn on.",
+     "On the last ball, if you did not release the captive balls and this light is on, you receive a bonus multiplier."
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Bonus",
+      "Knock down all the targets of one of the 3-target banks to raise the multiplier, up to 15X."
+     ],
+     [
+      "Extra Ball",
+      "When \"Blue Star Extra Ball\" is lit, leave the blue star target as the only one standing. The extra ball lane lights up."
+     ],
+     [
+      "Red Star Special",
+      "When \"Red Star Special\" is lit, leave the red star target as the only one standing. The ground star button lights up."
+     ],
+     [
+      "Outer Lanes Special",
+      "Light up all the letters of SPLIT SECOND and the numbers 1 to 5."
+     ],
+     [
+      "Tilt",
+      "A tilt only costs you the ball in play."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

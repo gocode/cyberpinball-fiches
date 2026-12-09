@@ -1,0 +1,83 @@
+{
+ "guide": {
+  "id": "time-lord",
+  "vps": [
+   "jeV03l4H3j"
+  ],
+  "title": "Time Lord",
+  "sub": "Original · 2022",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Light up all the letters of *TIME LORD* to start the *Glory Table* and aim for the billions.",
+    "note": "Start with the Slay Dragon award: it lights the letters T, I, M and E."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Start Meteor Shower: you play with 3 balls, the Worm Hole Jackpots light up and you earn the L.",
+     "Make a Worm Hole Jackpot to light the R.",
+     "Aim for the Worm Hole Super Jackpot: 350 million.",
+     "Finish Reverse Time: you play with 2 balls and you earn the O.",
+     "Then make the most of the Time Warp Jackpots for 60 seconds: 300 and 400 million."
+    ]
+   },
+   {
+    "title": "Glory Table",
+    "steps": [
+     "Collect T, I, M, E with the Slay Dragon award.",
+     "Earn L with Meteor Shower and O with Reverse Time.",
+     "Earn R with a Worm Hole Jackpot and D with the Super Loops.",
+     "Complete TIME LORD: the Glory Table starts for 60 seconds.",
+     "Chain your shots: each one is worth 1, 2 or 3 billion."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Super Loops",
+      "They are worth 50 million and light the D."
+     ],
+     [
+      "Super Jets",
+      "Each bumper hit is worth 10 million."
+     ],
+     [
+      "Chained Lightning",
+      "Its jackpot is worth 100 million."
+     ],
+     [
+      "Wheel Award",
+      "When the wheel kicker is lit, send the ball into it to take the award."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Skill shot",
+      "Make it to pocket 50 million."
+     ],
+     [
+      "Ball save",
+      "You are protected for 20 seconds."
+     ],
+     [
+      "Extra ball",
+      "You can earn at most one per ball."
+     ],
+     [
+      "Easy or Hard",
+      "Choose your game: Easy with 3 balls, Hard with 5 balls."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

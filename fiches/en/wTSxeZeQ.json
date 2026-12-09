@@ -1,0 +1,86 @@
+{
+ "guide": {
+  "id": "junkyard-cats",
+  "vps": [
+   "wTSxeZeQ"
+  ],
+  "title": "Junkyard Cats",
+  "sub": "Original · 2012",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Collect *the 5 cats* to light the locks, then start *Multiball* and claim the *Jackpot*.",
+    "note": "Start with the 5 flashing shots: left loop, left ramp, upper left loop, right ramp and right loop."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Light the 5 cats with the 5 shots. The first time, completing the drop targets also advances a cat.",
+     "Shoot both locks, left loop and right loop, for a 5-ball Multiball.",
+     "Get a ball into the Trashcan, on the left: both ramps light up for a limited time.",
+     "Aim for the Jackpot: 2,000,000 at the left ramp, 1,000,000 at the right. Only one per Multiball.",
+     "After the Jackpot, the left ramp is worth 3X the ramp value and the right one 2X.",
+     "Multiball over without a Jackpot? You have 30 seconds to restart it with one of the locks."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Quick Multiball",
+      "Complete the C-L-A-W lanes, then shoot the left ramp. During this mode, it is worth 3X and the right one 2X."
+     ],
+     [
+      "Quick Multiball, Part 2",
+      "After playing it, complete C-L-A-W 3 times to relight it."
+     ],
+     [
+      "BLACKOUT",
+      "Complete the J-U-N-K-Y-A-R-D drop targets to advance the letters. The full word gives a mystery bonus when the ball drains."
+     ],
+     [
+      "Kept Letters",
+      "The BLACKOUT letters stay from one game to the next."
+     ],
+     [
+      "Super Jets",
+      "Complete the C-A-T lanes a 5th time: 100K and Super Jets light up."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Ramp Value",
+      "Each successful ramp raises it. Outside multiball, the left one pays double. It drops back to 50K after a 150K shot or a lost ball."
+     ],
+     [
+      "Trashcan",
+      "Its random prize is lit at the start. Raise the ramp value to 150K to relight it."
+     ],
+     [
+      "Extra Ball",
+      "Hit the bumpers 200 times, then 300 more for the next one. Collect it from the Trashcan."
+     ],
+     [
+      "C-A-T Lanes",
+      "Complete them to increase the bonus multiplier."
+     ],
+     [
+      "Lane Change",
+      "Use the flippers to move the lights on the C-A-T and C-L-A-W lanes."
+     ],
+     [
+      "Game Status",
+      "Hold a flipper button down to display it."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

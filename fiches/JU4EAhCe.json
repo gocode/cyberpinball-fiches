@@ -1,0 +1,75 @@
+{
+ "guide": {
+  "id": "starship-troopers",
+  "vps": [
+   "JU4EAhCe"
+  ],
+  "title": "Starship Troopers",
+  "sub": "Sega · 1997",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {},
+    "intro": "Élimine les insectes et *avance de planète en planète*. Vise aussi les multiballs et leurs jackpots.",
+    "note": "Commence par frapper le Warrior du Live Fire Assault Range."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Cogne le Warrior du Live Fire Assault Range jusqu’à allumer « Multiball ».",
+     "En multiball, tire dans l’une des rampes pour le Jackpot.",
+     "Termine les « Hits » sur le Warrior ou prends des Jackpots pour allumer le Super Jackpot.",
+     "Va chercher le Super Jackpot au Live Fire Assault Range."
+    ]
+   },
+   {
+    "title": "Planètes et Planet Multiball",
+    "steps": [
+     "Élimine tous les insectes de la planète.",
+     "Choisis : trou gauche « Arm Nukes » ou trou central « Advance Planet ». Les deux donnent la Hurry-Up Value et la planète suivante.",
+     "« Arm Nukes » lance en plus le Planet Multiball à 2 billes.",
+     "Réussis tous les Nuke Shots et le Double Nuke Shot.",
+     "Frappe ensuite le Warrior pour le SUPER NUKE."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Orbit",
+      "Passe par les couloirs de retour, près des flippers, pour allumer la fonction. Quatre Orbit Shots bloquent une bille."
+     ],
+     [
+      "Orbit Multiball",
+      "Bloque deux billes pour le lancer. Tire ensuite les Orbit Shots pour les Jackpots."
+     ],
+     [
+      "Recon",
+      "Réussis les deux rampes, puis tire dans le trou central : prix mystère. Les prix possibles augmentent à chaque qualification."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Nukes plus fortes",
+      "« Advance Planet » augmente la valeur des Nukes du prochain Planet Multiball. Plus tu sauves de planètes, plus elles montent."
+     ],
+     [
+      "Tirs clignotants",
+      "Surveille les tirs qui clignotent et les fonctions spéciales."
+     ],
+     [
+      "Missions",
+      "Termine les missions pour gonfler ton score."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

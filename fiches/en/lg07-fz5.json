@@ -1,0 +1,97 @@
+{
+ "guide": {
+  "id": "austin-powers",
+  "vps": [
+   "lg07-fz5"
+  ],
+  "title": "Austin Powers",
+  "sub": "Stern · 2001",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Start all *six Evil Modes*. Once all are started, they light Virtucon Multiball. *Once all are finished*, they light Moonbase Multiball.",
+    "note": "Start by aiming at the flashing shots, and look up at the display for instructions."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "MOJO Multiball: hit all the MOJO targets on the left, then aim for the lit hole.",
+     "During MOJO Multiball, hit Dr. Evil to get your MOJO back.",
+     "Fat Bastard Multiball: shoot into the toilets. Then chain the six main shots, turn after turn, for the jackpots.",
+     "Time Machine Multiball: shoot into the central ramp. Then aim for the six main shots for the jackpots.",
+     "Virtucon Multiball: start all six modes to light it."
+    ]
+   },
+   {
+    "title": "Final Mode",
+    "steps": [
+     "Finish all six Evil Modes, not just start them.",
+     "You then light Moonbase Multiball.",
+     "It is also linked to lighting the Special."
+    ]
+   },
+   {
+    "title": "The Evil Modes",
+    "tips": [
+     [
+      "Mini Me Hurryup",
+      "Start from the left orbit. During the time limit, aim for the spinner."
+     ],
+     [
+      "Fat Bastard Multiball",
+      "Start from the toilets."
+     ],
+     [
+      "Frickin' Laser Beam Destruction",
+      "Start from the left ramp. Charge the laser, aim, then shoot toward the hole."
+     ],
+     [
+      "Time Machine Multiball",
+      "Start from the central ramp."
+     ],
+     [
+      "Subterranean Drill",
+      "Start from the right ramp."
+     ],
+     [
+      "Evil Henchmen Round-Up",
+      "Start from the right orbit."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Skill Shot",
+      "Launch the ball into the flashing upper lane."
+     ],
+     [
+      "Bonus",
+      "Everything you hit feeds the end-of-ball bonus. The upper lanes raise its multiplier."
+     ],
+     [
+      "SHAG",
+      "Spell S-H-A-G in the lower lanes to win the SHAG prizes."
+     ],
+     [
+      "Mystery",
+      "Hit the Austin Powers targets on the right to light it."
+     ],
+     [
+      "Extra Ball",
+      "Light it by starting modes, with S-H-A-G, by finishing Fat Bastard Multiball, or via Mystery."
+     ],
+     [
+      "Special",
+      "Look for it through Mystery and Moonbase Multiball."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

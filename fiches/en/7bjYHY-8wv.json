@@ -1,0 +1,72 @@
+{
+ "guide": {
+  "id": "john-wick-baba-yaga-pinball-edition",
+  "vps": [
+   "7bjYHY-8wv"
+  ],
+  "title": "John Wick - BABA YAGA Pinball Edition",
+  "sub": "Original · 2023",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Hit enemies and help your allies to *earn Bullets*. They open the three final modes.",
+    "note": "Start with the « The Sommelier » scoop: it starts the modes."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Shoot into one of the two ramps to lock balls in John Wick’s Car or Weapons Bag.",
+     "Complete the colored target groups to choose your multiball type.",
+     "Lock 3 balls to start the main multiball."
+    ]
+   },
+   {
+    "title": "Final Mode",
+    "steps": [
+     "Earn one Bullet for each enemy defeated or allied mode completed.",
+     "At 4 Bullets, HITMAN, with 3 balls: hit 4 random jackpots, then aim for John Wick for Super Jackpots.",
+     "At 8 Bullets, ASSASSIN, with 4 balls: hit John Wick 5 times for continuous Super Jackpots.",
+     "With all Bullets, BOOGEYMAN, with 5 balls: hit John Wick 6 times to defeat The High Table and unlock maximum Super Jackpots."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Enemies",
+      "There are 8. Complete the 4 to 6 indicated shots to defeat one. You then have 30 seconds to take a Super Jackpot on John Wick."
+     ],
+     [
+      "Allies",
+      "There are 4, in timed modes. Complete them to light the Extra Ball at the center ramp."
+     ],
+     [
+      "Ally Failure",
+      "If you miss an ally mode, the playfield lights go out until you defeat an enemy."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Skill Shot",
+      "Aim for a lit target on the launch: lower 750,000, scoop or left inner lane 200,000, upper 80,000."
+     ],
+     [
+      "Add-a-Ball",
+      "Shoot the right spinner lane to light « ADD A BULLET ». Shoot into it during multiball to add a ball."
+     ],
+     [
+      "Multipliers",
+      "Complete the upper lanes, and the inner and outer lanes, to increase bonus and playfield score."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

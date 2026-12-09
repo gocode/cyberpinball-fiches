@@ -1,0 +1,66 @@
+{
+ "guide": {
+  "id": "shovel-knight",
+  "vps": [
+   "WtD_Zmcp"
+  ],
+  "title": "Shovel Knight",
+  "sub": "Original · 2017",
+  "source": "Written for Cyber Pinball from the workshop instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Go through the levels and *face the bosses*. Along the way, aim for the two multiballs: *Shovel Knight* and *Wanderer*.",
+    "note": "Start with any shot: outside boss fights, each one advances the level."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Shovel Knight: complete the green targets S-H-O-V-E-L and K-N-I-G-H-T to light the lock.",
+     "Lock two balls at the green shots on the left and center ramps, then shoot the green shot at the right saucer.",
+     "During this multiball, aim for the amber, orange and red shots for jackpots.",
+     "Complete S-H-O-V-E-L K-N-I-G-H-T to light the super jackpot at the purple hole on the upper playfield.",
+     "Wanderer: hit the bumpers and the spinner, then shoot the turquoise shot to start its multiball.",
+     "During Wanderer, aim for the turquoise shots to light a jackpot at the VUK (the vertical popper)."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Levels",
+      "Finish a level, then shoot the blue shot at the right saucer to start a boss fight."
+     ],
+     [
+      "Bosses",
+      "During the fight, aim for the blue shots and the flashing targets."
+     ],
+     [
+      "Mystery",
+      "Complete the three red targets above the right saucer. Then go get the prize in the center lane (pink shot)."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "2X Multiplier",
+      "Complete the white lights in the bottom lanes. Your next shot activates 2X for 60 seconds."
+     ],
+     [
+      "Bonus X",
+      "Knock down the drop targets to raise the bonus multiplier."
+     ],
+     [
+      "Combos",
+      "Chain yellow shots to raise the value, then collect it at the orange shot."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

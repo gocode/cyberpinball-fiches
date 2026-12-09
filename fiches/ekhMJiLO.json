@@ -1,0 +1,59 @@
+{
+ "guide": {
+  "id": "iron-maiden-virtual-time",
+  "vps": [
+   "ekhMJiLO"
+  ],
+  "title": "Iron Maiden Virtual Time",
+  "sub": "Original · 2020",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Complète les cibles E-D-W-A-R-D, puis bloque *trois billes* pour lancer le multiball. Travaille aussi I-R-O-N et MAIDEN pour faire grimper ton bonus.",
+    "note": "Commence par les cibles E-D-W-A-R-D."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Touche toutes les cibles E-D-W-A-R-D. Tu allumes les locks Prisoner, le spinner et les bumpers.",
+     "Quand le trou Prisoner clignote, envoie la bille dedans pour la bloquer.",
+     "Bloque *trois billes* : le multiball démarre."
+    ]
+   },
+   {
+    "title": "Autres objectifs",
+    "tips": [
+     [
+      "I-R-O-N",
+      "Complète I-R-O-N pour augmenter le multiplicateur de bonus. Le bouton du flipper droit déplace les couloirs allumés."
+     ],
+     [
+      "MAIDEN",
+      "Complète les cibles : tu marques 10 000 et tu allumes les couloirs de retour aux flippers."
+     ],
+     [
+      "PEACE OF MIND",
+      "Allume IRON et MAIDEN : tu marques, la valeur du bonus Peace of Mind monte et les couloirs extérieurs s’allument pour le Special."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Extra Ball",
+      "Atteins le multiplicateur de bonus 5x. L’Extra Ball s’allume ensuite sur I-R-O-N."
+     ],
+     [
+      "Tilt",
+      "Secoue avec mesure : le tilt pénalise la bille en cours, mais ne t’élimine pas de la partie."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

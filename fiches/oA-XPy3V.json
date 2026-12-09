@@ -1,0 +1,55 @@
+{
+ "guide": {
+  "id": "old-coney-island",
+  "vps": [
+   "oA-XPy3V"
+  ],
+  "title": "Old Coney Island!",
+  "sub": "Game Plan · 1979",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Fais monter le multiplicateur de bonus jusqu’à *5x*, puis va chercher le *Special*.",
+    "note": "Commence par les couloirs C-O-N-E-Y et les cibles I-S-L-A-N-D-!."
+   },
+   {
+    "title": "Bonus et Special",
+    "tips": [
+     [
+      "Bonus 2x à 5x",
+      "Complète les couloirs C-O-N-E-Y ou les cibles I-S-L-A-N-D-!, ou vise le Kickout Hole. Le multiplicateur avance : 2x, 3x, 4x, 5x."
+     ],
+     [
+      "Allumer le Special",
+      "Quand 5x est allumé, refais C-O-N-E-Y ou I-S-L-A-N-D-!."
+     ],
+     [
+      "Special",
+      "Il rapporte 1 crédit."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Highest Score",
+      "Bats le meilleur score pour gagner 3 crédits."
+     ],
+     [
+      "Match",
+      "Après « Game Over », si les deux derniers chiffres de ton score sont ceux affichés au fronton, tu gagnes 1 crédit."
+     ],
+     [
+      "Tilt",
+      "Secoue avec mesure : en cas de tilt, la bille en jeu ne marque plus rien."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

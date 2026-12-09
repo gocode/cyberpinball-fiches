@@ -1,0 +1,92 @@
+{
+ "guide": {
+  "id": "home-alone",
+  "vps": [
+   "ZzOnIwEd"
+  ],
+  "title": "Home Alone",
+  "sub": "Original · 2021",
+  "source": "Written for Cyber Pinball from an instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "shots": {},
+    "intro": "Catch the Wet Bandits: *lay all 15 traps* to open the final mode, Home Defend. You have 3 balls, and a 15-second ball saver at the start.",
+    "note": "Start with Trap 'Em: enter the Cellar Hole when hole light 5 is lit."
+   },
+   {
+    "title": "Wet Bandits Multiball",
+    "steps": [
+     "Hit both Wet Bandits lock targets.",
+     "Send the ball into the Wet Bandits hole (the van) to lock it.",
+     "On the 3rd lock, multiball starts with 4 balls.",
+     "Aim for the ramps, including the center ramp: Jackpots and Super Jackpots, multiplied by the Trap Level. The Jackpot starts at 250,000.",
+     "Hit the Marv target 3 times and the Harry target 3 times to win."
+    ]
+   },
+   {
+    "title": "Home Defend",
+    "steps": [
+     "Start Trap 'Em at the Cellar Hole when hole light 5 is lit.",
+     "Lay the traps one at a time by making the shots requested on the playfield.",
+     "Complete all 15 traps to trigger Home Defend.",
+     "Other ways in: reach Trap Level 4, or win it at Secret Santa.",
+     "For 60 seconds, shoot everywhere: targets, ramps and loops pay big. The Pizza Hole is worth 1,000,000."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Pizza Mode",
+      "Hit the 4 Pizza targets on the left, then aim for the lit Pizza Hole: 1,000,000."
+     ],
+     [
+      "White Christmas",
+      "Starts every 3 pizza deliveries. A short, timed mode with high points."
+     ],
+     [
+      "Christmas Chaos",
+      "Complete the 7 Christmas targets: 2-ball multiball. Careful, no ball saver during the target phase."
+     ],
+     [
+      "Secret Santa",
+      "When hole light 6 is lit: go to the Cellar. Win points, a mode, a ball saver or an extra ball."
+     ],
+     [
+      "Ramp/Loop Bonus",
+      "During the time limit, ramps and loops give Jackpots."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Lanes",
+      "Pass through all 5 lanes to raise the bonus multiplier. The flipper buttons move their lights."
+     ],
+     [
+      "Trap Level",
+      "It is played at the left loop. Level 2: trap shots x2. Level 3: x3. It resets to zero on every ball."
+     ],
+     [
+      "Extra Ball",
+      "Get it at the center ramp when it is lit. Secret Santa can also award it."
+     ],
+     [
+      "Coin Frenzy",
+      "Complete sequences to win coins, converted on the last ball."
+     ],
+     [
+      "End-of-Ball Bonus",
+      "Targets, Cellar visits, traps, Trap Level and pizzas count. The total is multiplied by your multiplier."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

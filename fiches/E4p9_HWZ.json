@@ -1,0 +1,97 @@
+{
+ "guide": {
+  "id": "escape-from-monkey-island",
+  "vps": [
+   "E4p9_HWZ"
+  ],
+  "title": "Escape from Monkey Island",
+  "sub": "Original · 2021",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Termine les modes de l’île, puis *évade-toi* en touchant les 5 panneaux de sortie.",
+    "note": "Commence par les 3 cibles au-dessus de IN SU LT : bonus d’insulte et accès à la voodoo lady. Vise aussi 3 fois la rampe gauche pour ouvrir le Scumm Bar."
+   },
+   {
+    "title": "Mode final",
+    "steps": [
+     "Termine les modes jusqu’à ce que la lumière d’évasion clignote.",
+     "Touche alors les 5 panneaux de sortie.",
+     "Tu t’échappes et la table repart à zéro."
+    ],
+    "final": "Escape from Monkey Island"
+   },
+   {
+    "title": "Voodoo, bar et LeChuck",
+    "tips": [
+     [
+      "5 modes voodoo",
+      "Réunis 5 yeux (VoodooMagic), poulets (VoodooChicken), champignons (VoodooMushroom), poupées (VoodooDolls) et oreilles (VoodooEars). Tu as 90 s."
+     ],
+     [
+      "Spitting et BarFight",
+      "Spitting : dose la puissance du crachat avec les flippers. BarFight : touche 5 poings."
+     ],
+     [
+      "Treasure",
+      "Frappe le coffre coincé dans le mur, sur le plateau du dessous, pour obtenir le trésor et un nouveau coffre."
+     ],
+     [
+      "CoinFrenzy et Duels",
+      "CoinFrenzy : ramasse 5 pièces. Duels : tire 3 fois dans le couloir signalé par la lumière clignotante."
+     ],
+     [
+      "Objets de LeChuck",
+      "Réunis-les en 60 s : os, livre de pirate, crâne, épée, chope, compas, clés…"
+     ],
+     [
+      "Attention au drain",
+      "Modes du bar : 90 s. Si la bille tombe, tu perds les objets, au bar comme chez la voodoo lady ou LeChuck."
+     ]
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "High Dive",
+      "Joue 3 fois dans le volcan pour le lancer. La bille plonge puis remonte : une chance sur deux de réussir."
+     ],
+     [
+      "Swords Master",
+      "Monte ton épée au niveau 10. Passe par le volcan et la machine à grog pour progresser."
+     ],
+     [
+      "Grave Digger",
+      "Tire 3 fois dans le couloir derrière le Scumm Bar pour creuser au cimetière."
+     ],
+     [
+      "Dainty Lady",
+      "Touche le poopdeck : chaque coup amène un membre d’équipage. Rassembles-en 5."
+     ],
+     [
+      "Monkey battle",
+      "Touche les trois singes pour les énerver et gagner une manche."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Multiplicateur des singes",
+      "5 manches de Monkey battle donnent un multiplicateur pour toute la partie. À 10 manches, il passe à 12x."
+     ],
+     [
+      "Fin de bille",
+      "Des bonus s’ajoutent : Target bonus, Ramp bonus et Barrel bonus."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

@@ -1,0 +1,72 @@
+{
+ "guide": {
+  "id": "space-station",
+  "vps": [
+   "UvueodZg"
+  ],
+  "title": "Space Station",
+  "sub": "Williams · 1987",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Amarre tes billes pour lancer le *Multi-Ball* et décrocher le *Rescue Jackpot*. Ce multiball allonge aussi le temps de ta *Bonus Ball*.",
+    "note": "Commence par les couloirs 1-2-3 : ils allument les lampes DOCK."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Passe par les couloirs 1-2-3 pour allumer les lampes DOCK.",
+     "Amarre 2 billes.",
+     "Réussis ensuite l’un des deux tirs Ball Popper : le *Multi-Ball* démarre.",
+     "Pendant le Multi-Ball, refais la même séquence pour marquer le *Rescue Jackpot*."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Bonus Ball",
+      "Elle se joue après la dernière bille, si tu es qualifié. Le Multi-Ball augmente son chronomètre."
+     ],
+     [
+      "SHUTTLE / STATION",
+      "Complète l’un de ces deux mots pour empocher la valeur allumée."
+     ],
+     [
+      "Stop & Score",
+      "Les couloirs U-S-A font monter son multiplicateur : X2, X3, X4, puis X5."
+     ],
+     [
+      "Jet Bumpers",
+      "Les couloirs 1-2-3 augmentent la valeur des bumpers."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Bonus X",
+      "Abats les 3 cibles tombantes pour faire monter le multiplicateur de bonus, de 2X jusqu’à 7X."
+     ],
+     [
+      "Extra Ball",
+      "Continue les cibles tombantes après 7X : l’Extra Ball s’allume."
+     ],
+     [
+      "100,000",
+      "Les couloirs U-S-A sont liés à une récompense de 100,000. Surveille la cible qui s’allume."
+     ],
+     [
+      "Special",
+      "Après X5 au Stop & Score, avance encore avec U-S-A pour allumer le Special."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

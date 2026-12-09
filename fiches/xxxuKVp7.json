@@ -1,0 +1,72 @@
+{
+ "guide": {
+  "id": "baywatch",
+  "vps": [
+   "xxxuKVp7"
+  ],
+  "title": "Baywatch",
+  "sub": "Sega · 1995",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Lance le *Multiball* et démarre des *Features*. Complète les séries de lampes, chasse les requins et vise les véhicules.",
+    "note": "Commence par les 3 cibles tombantes : elles ouvrent la voie au Multiball."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Abats les 3 cibles tombantes pour allumer le lock.",
+     "Bloque ta bille dans la trappe de la rampe gauche.",
+     "Réussis les 3 locks pour lancer le *Multiball*.",
+     "Marque cinq Jackpots pour allumer les *Super Jackpots*."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Features",
+      "Complète les séries de lampes verticales et horizontales pour les démarrer."
+     ],
+     [
+      "Shark",
+      "Avec le flipper en haut à droite, vise le Shark Super Scoop. Collecte les requins pour démarrer des Features."
+     ],
+     [
+      "Shark Flips",
+      "Épelle SHARK pour l’allumer. Le tir vers les requins part alors automatiquement."
+     ],
+     [
+      "Search & Rescue",
+      "Hors multiball, touche les 5 cibles véhicules. Va ensuite chercher la Feature allumée au spinner."
+     ],
+     [
+      "Les véhicules",
+      "ATV et Rescue Truck : rampe gauche. Helicopter : rampe centrale. Wave Runner et Scarab : rampe droite."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Skill shot",
+      "Choisis avec les flippers l’un des 3 skill shots affichés à l’écran."
+     ],
+     [
+      "Bonus skill shot",
+      "Réussis-en 3 d’affilée, ou un de chaque, pour un bonus en plus."
+     ],
+     [
+      "Laser Kick",
+      "Touche les 2 cibles fixes du banc double pour le rallumer."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

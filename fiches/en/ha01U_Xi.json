@@ -1,0 +1,68 @@
+{
+ "guide": {
+  "id": "bank-shot",
+  "vps": [
+   "ha01U_Xi"
+  ],
+  "title": "Bank Shot",
+  "sub": "Gottlieb · 1976",
+  "source": "Written for Cyber Pinball from the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "shots": {},
+    "intro": "Complete the *balls 1 to 15* series to light the *WOW* at shot no. 1 and at the holes. Each WOW is worth 50,000 points.",
+    "note": "Start by lighting the balls in the series: they also raise the holes and the bonus."
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Holes",
+      "Aim for them: each lit ball they name is worth 10,000 points. Take the WOW too if it is lit."
+     ],
+     [
+      "Bonus",
+      "It counts 10,000 points per lit ball."
+     ],
+     [
+      "Shots and Targets",
+      "Each one is worth 5,000 points."
+     ],
+     [
+      "Pop Bumpers",
+      "Each hit is worth 1,000 points."
+     ],
+     [
+      "Tilt",
+      "Shake with care: a tilt costs you the ball in play and one more ball."
+     ]
+    ]
+   },
+   {
+    "title": "Extra Ball Version",
+    "tips": [
+     [
+      "WOW",
+      "With this card, the WOW awards an extra ball instead of points."
+     ],
+     [
+      "WOW Duration",
+      "At the holes, it stays lit until the end of the ball. At the shot, it waits for you to hit it, even after the series is reset."
+     ],
+     [
+      "New Series",
+      "After the current ball, the series restarts with numbers 2, 3, 7, 8, 13 and 14 already collected."
+     ],
+     [
+      "Points",
+      "Holes and bonus: 1,000 per lit ball. Shots and targets: 500. Pop bumpers: 100."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

@@ -1,0 +1,81 @@
+{
+ "guide": {
+  "id": "american-graffiti",
+  "vps": [
+   "F6QcJM6t_E"
+  ],
+  "title": "American Graffiti",
+  "sub": "Original · 2024",
+  "source": "Written for Cyber Pinball from the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Score as much as you can in town. *Light the lanes 1-9-6-2* for the Drag Race, aim for the plates and the X-E-R-B bonuses.",
+    "note": "Start with the 1-9-6-2 lanes."
+   },
+   {
+    "title": "Multiball Drag Race",
+    "steps": [
+     "Light all four 1-9-6-2 lanes to start the Drag Race mode.",
+     "When the Drag Race light is on, aim for the left outlane: multiball starts.",
+     "Ball 2 waits at the plunger to race against ball 1.",
+     "Watch the flashlight between the flippers: the start is on the 3rd flash.",
+     "Win the race to hit the Car Bonus. False start or loss: no points."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Cruise Loop Mode",
+      "Hit all the food targets at Mels. For 30 seconds, each loop is worth 300 points."
+     ],
+     [
+      "Blue Moon Modes",
+      "Finish the mode while it flashes: 20,000 bonus points."
+     ],
+     [
+      "X-E-R-B",
+      "The spinner cycles through plate, 500, 400 and 300. The X-E-R-B targets shift the choice. The saucer gives the lit bonus."
+     ],
+     [
+      "License Plates",
+      "Collect all four plates for 10,000 bonus points."
+     ],
+     [
+      "Phone Booth",
+      "Is the phone ringing? Hit the target: 2,000 points."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Extra Ball",
+      "Each Starlite you hit lights one more tail light. Light all 6 for an extra ball."
+     ],
+     [
+      "Slings",
+      "They turn off or relight the Starlite on the opposite side."
+     ],
+     [
+      "Jimmy Pinballs",
+      "Hit the mini-flippers to pay for gas: 50 points each, 500 when all are lit."
+     ],
+     [
+      "Old Harper",
+      "Its value goes up with every shot. Cherry Coke lit: 100 extra points per shot."
+     ],
+     [
+      "Right Outlane",
+      "Staying in town earns 50 points, leaving for college earns 500."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

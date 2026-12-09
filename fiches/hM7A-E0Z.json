@@ -1,0 +1,60 @@
+{
+ "guide": {
+  "id": "kingpin",
+  "vps": [
+   "hM7A-E0Z"
+  ],
+  "title": "Kingpin",
+  "sub": "Capcom · 1996",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Boucle *7 Crimesprees* au Hotel Lex. Entre ensuite dans *Kingpin’s Vault* et rafle ses trésors.",
+    "note": "Pour un premier multiball, vise les cibles K-I-N-G ou P-I-N."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "3-Ball Raid : complète les cibles K-I-N-G ou P-I-N pour allumer le lock.",
+     "Fais monter la rampe, puis bloque la bille.",
+     "2-Ball Fury : bloque 1 bille sous la rampe.",
+     "Touche ensuite la cible en haut à droite."
+    ]
+   },
+   {
+    "title": "Mode final",
+    "steps": [
+     "Termine des Crimesprees au Hotel Lex. Il en faut 7.",
+     "Après un Crimespree, cherche les indices à l’écran pour Kingpin’s Vault.",
+     "Tire sur les flèches allumées.",
+     "Entre dans Kingpin’s Vault et ramasse les trésors."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Big Time Bonus",
+      "En jeu, tire sur Power Up Payola et ramasse les power ups allumés."
+     ],
+     [
+      "Temps de bonus",
+      "En fin de partie, joue le temps gagné au compteur. Touche les cibles bleues ou les tirs allumés."
+     ],
+     [
+      "Gunwheel",
+      "Abats toutes les cibles Kingpin pour faire avancer ses fonctions. Suis les consignes à l’écran."
+     ],
+     [
+      "Captive ball",
+      "Les couloirs de retour allumés activent la bille captive : Jackpot Jump, multiplicateur de tous les scores et Arms Race."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

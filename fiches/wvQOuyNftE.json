@@ -1,0 +1,59 @@
+{
+ "guide": {
+  "id": "slugfest",
+  "vps": [
+   "wvQOuyNftE"
+  ],
+  "title": "SlugFest",
+  "sub": "Williams · 1991",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Joue au baseball : frappe la balle avec le bouton BAT et fais avancer tes coureurs. Quand les bases se remplissent, *vise le Heckler* pour un grand slam.",
+    "note": "Commence par bien caler ton coup de batte."
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Hit the Heckler",
+      "Bases pleines, un chahuteur s’affiche. Envoie la balle par la rampe jusque dans les gradins pour le toucher et marquer un grand slam."
+     ],
+     [
+      "Steal a Base",
+      "Une base occupée clignote ? Tapote STEAL BASE pour faire avancer ton coureur à la base suivante."
+     ],
+     [
+      "Pinch Hit",
+      "Appuie sur PINCH HIT pour éteindre toutes les lampes OUT et relever la rampe. Tu en as un seul par crédit payé."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Lancer en solo",
+      "Appuie sur n’importe quel bouton de lancer. La machine choisit le type de lancer au hasard."
+     ],
+     [
+      "Lancer à deux",
+      "Au lancer, choisis toi-même chacun de tes lancers."
+     ],
+     [
+      "Throw Out Runner",
+      "À deux joueurs, ton adversaire tente de voler une base ? Tapote THROW OUT RUNNER pour l’arrêter."
+     ],
+     [
+      "Boo",
+      "Pendant que tu lances, le bouton BOO te permet de chambrer le batteur."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

@@ -1,0 +1,51 @@
+{
+ "guide": {
+  "id": "krull",
+  "vps": [
+   "mWXjww7y"
+  ],
+  "title": "Krull",
+  "sub": "Gottlieb · 1983",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Tu as 3 billes et plusieurs niveaux de jeu. *Vise les extra balls et le Special*, et fais monter ton bonus sur les différents niveaux.",
+    "note": "Surveille la lampe TRANSFER : quand elle clignote, tu peux envoyer la bille au niveau inférieur."
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "TRANSFER",
+      "Attends que la lampe clignote. Quatre endroits différents permettent alors de passer au niveau inférieur."
+     ],
+     [
+      "Lower level extra ball",
+      "Abats toute la rangée de cibles tombantes en haut. Puis, au niveau du milieu, vise le couloir de gauche ou le trou de droite quand il est allumé."
+     ],
+     [
+      "Main level extra ball",
+      "En bas, complète deux fois les cibles fixes. Passe ensuite sous le portillon de droite, au même niveau."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Special",
+      "Fais la boucle gauche du niveau inférieur. Une fois sur deux, elle allume le Special au niveau principal."
+     ],
+     [
+      "Bonus",
+      "Le bonus du niveau principal est multiplié par ceux des niveaux supérieur et inférieur. Travaille-les aussi."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

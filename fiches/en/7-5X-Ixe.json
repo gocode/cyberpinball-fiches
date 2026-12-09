@@ -1,0 +1,55 @@
+{
+ "guide": {
+  "id": "night-rider",
+  "vps": [
+   "7-5X-Ixe"
+  ],
+  "title": "Night Rider",
+  "sub": "Bally · 1976",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Knock down *all 10 targets*. You score 6,000 points and open the chances for Special and extra ball.",
+    "note": "Start with the targets."
+   },
+   {
+    "title": "After the 10 Targets",
+    "tips": [
+     [
+      "Special",
+      "The Special lamps on the targets light up. Then knock down all 5 targets on one side, your choice, to win a free game."
+     ],
+     [
+      "Extra Ball",
+      "The bottom lanes light up. When the exit lane is lit, send the ball through it to win an extra ball."
+     ],
+     [
+      "Limit",
+      "You can win only one extra ball per ball in play."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Tilt",
+      "Nudge with care: a tilt costs you the current ball."
+     ],
+     [
+      "Match",
+      "At the end of the game, compare the last two digits of your score with the number shown on the backbox. If they match, you win a free game."
+     ],
+     [
+      "High Score",
+      "Beat the table's high score to win 3 free games."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

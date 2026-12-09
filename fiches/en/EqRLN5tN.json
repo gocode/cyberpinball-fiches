@@ -1,0 +1,90 @@
+{
+ "guide": {
+  "id": "scarface-balls-and-power",
+  "vps": [
+   "EqRLN5tN"
+  ],
+  "title": "Scarface - Balls and Power",
+  "sub": "Original · 2020",
+  "source": "Written for Cyber Pinball from the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Goal",
+    "all": true,
+    "intro": "Play the *Main Events* and the *5 Side Events* to reach the finale, the Mansion Shootout (Main Event 11).",
+    "steps": [
+     "Complete the three center drop targets to open the Main Hole and play the Main Events.",
+     "When it is lit, aim for the Back Hole through the mini-loop to start a Side Event."
+    ],
+    "note": "Start with the drop targets in the center."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "HIT MAN: climb the left ramp 5 times. At 2 balls, the same ramp gives the jackpot, starting at 300,000. Each center drop target adds 10,000.",
+     "THE WORLD IS YOURS: do the mini-loop 3 times to light the locks, one by one, at the right outer loop. Lock 3 balls.",
+     "In 3-ball multiball, the mini-loop lights both ramps at 500,000. Take both, then do the mini-loop again.",
+     "YEYO RUN: 50 spinner shots light a pack at the right ramp. Collect 5 of them, then start the mode at the mini-loop.",
+     "At 2 balls, the right ramp is worth 500,000. Relight the jackpot via the left outer loop, toward the spinner."
+    ]
+   },
+   {
+    "title": "Final mode",
+    "steps": [
+     "Finish the previous Main Events and the Side Events to light the Mansion Shootout, at 4 balls.",
+     "Shoot the Main Hole 10 times: 200,000 each time.",
+     "Finish with the mini-loop: *Super Jackpot of 10,000,000*.",
+     "Keep at least two balls in play."
+    ]
+   },
+   {
+    "title": "Other modes",
+    "tips": [
+     [
+      "BANK RUN",
+      "Hit the 4 bank targets, then the Back Hole. A 20-second hurry-up starts."
+     ],
+     [
+      "GET CAR",
+      "Hit the car 10 times, then aim for the Back Hole. You have 20 seconds to take 500,000."
+     ],
+     [
+      "DISCO",
+      "Hit the bumpers 100 times: Super Bumpers for 60 seconds, at 100 times their value."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Skill shot",
+      "Launch the ball into the car: 25,000 and a free shot at the spinner."
+     ],
+     [
+      "Extra Ball",
+      "Complete the lanes 10 times, then go to the right outer loop. Another at 40."
+     ],
+     [
+      "At scores",
+      "Extra Ball also at 2,000,000, at 6,000,000, and by beating the Grand Champion."
+     ],
+     [
+      "Stacking",
+      "If a Side Event multiball is lit, start a Main Event first."
+     ],
+     [
+      "Bonus",
+      "The spinner boosts the bonus. The multiplier follows the number of Main Events played."
+     ],
+     [
+      "Nudge",
+      "Nudge the table to save the ball, especially near the spinner."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

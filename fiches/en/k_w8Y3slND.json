@@ -1,0 +1,63 @@
+{
+ "guide": {
+  "id": "futurama",
+  "vps": [
+   "k_w8Y3slND"
+  ],
+  "title": "Futurama",
+  "sub": "Original · 2024",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Score as many points as you can. *Start modes* at the bottom scoop and aim for multiballs: Multibaseball and Bender Multiball.",
+    "note": "Start with the bottom scoop to launch a mode."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Multibaseball: shoot the outer orbits to light the lock.",
+     "Then go to the top scoop, where the lock lights up.",
+     "Bender Multiball: aim for the lane past the three drop targets."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Blast",
+      "Complete the BLAST targets to earn blasts. The action button uses one and gives you your most profitable shot."
+     ],
+     [
+      "Playfield X",
+      "Shoot the spinner above the right bumper to multiply your points."
+     ],
+     [
+      "Mystery",
+      "Hit the target below the right bumper three times. Then go to the bottom scoop to collect the prize."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Combos",
+      "Chain shots together to light prizes at the bottom scoop."
+     ],
+     [
+      "Extra Ball",
+      "It is one of the prizes that combos can light."
+     ],
+     [
+      "Blast",
+      "Use the action button when a shot is worth a lot."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

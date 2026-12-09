@@ -1,0 +1,67 @@
+{
+ "guide": {
+  "id": "bond-60th-limited-edition",
+  "vps": [
+   "xccGDTCzML"
+  ],
+  "title": "Bond 60th (Limited Edition)",
+  "sub": "Original · 2023",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "shots": {},
+    "intro": "Start the *multiballs*: Mission, Bond and Gadget. Also play the *Villain Modes* to light Villain Multiball.",
+    "note": "Start with the B-O-N-D targets or the Inline Targets."
+   },
+   {
+    "title": "Mission Multiball",
+    "steps": [
+     "Hit the Inline Targets to light Ball Lock.",
+     "Green action button? Press it: the Inline Targets drop and Ball Lock lights up.",
+     "Lock 2 balls to start the 3-ball multiball.",
+     "During multiball, lock 1 ball, then aim for the Captive Ball: Jackpot.",
+     "Lock 2 balls to light the Double Jackpot."
+    ]
+   },
+   {
+    "title": "Bond and Gadget",
+    "steps": [
+     "Complete the B-O-N-D targets: Collect Bond lights up, and so does the Oddjob Disc.",
+     "Collect 6 Bonds to start Bond Multiball.",
+     "Aim for the lit Oddjob Disc for the Gadget Awards.",
+     "Collect 4 Gadgets to start Gadget Multiball."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Villain Modes",
+      "Hit the Oddjob Disc to choose a mode. Then complete the MI-6 targets to play it."
+     ],
+     [
+      "Villain Multiball",
+      "Finish all the Villain Modes to light it."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "007 Lanes",
+      "Complete them to light the Pop Bumpers and earn rewards."
+     ],
+     [
+      "Bonus Multiplier",
+      "Complete the A-B-C targets to increase the bonus multiplier."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

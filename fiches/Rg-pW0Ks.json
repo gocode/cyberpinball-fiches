@@ -1,0 +1,77 @@
+{
+ "guide": {
+  "id": "iron-man",
+  "vps": [
+   "Rg-pW0Ks"
+  ],
+  "title": "Iron Man",
+  "sub": "Stern · 2010",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Affronte les personnages du jeu. *Réunis-les tous* (Iron Man, War Machine, Iron Monger, Whiplash et les Drones) pour ouvrir le mode final, Do or Die Time.",
+    "note": "Pour commencer, vise les spinners : ils épellent MONGER et font aussi monter une prime des bumpers."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Iron Monger : épelle MONGER aux spinners pour lancer la bataille.",
+     "Pendant la bataille, cogne Iron Monger pour démarrer Iron Monger Multiball.",
+     "Whiplash : touche les cibles fixes Whiplash pour obtenir Whiplash Multiball.",
+     "War Machine : touche les cibles Drone (Ground, Air, Tactical, Sea) pour l’allumer.",
+     "Tire ensuite sur War Machine pour démarrer War Machine Multiball."
+    ]
+   },
+   {
+    "title": "Mode final",
+    "steps": [
+     "Obtiens Iron Man et War Machine.",
+     "Obtiens aussi Iron Monger, Whiplash et les Drones.",
+     "Les cinq réunis ouvrent *Do or Die Time*."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "We Got a Bogey",
+      "Tire dans les rampes gauche et droite pour lancer cette manche de points chronométrée."
+     ],
+     [
+      "Iron Man",
+      "Épelle IRON MAN avec les cibles fixes de gauche et de droite pour lancer des bonus chronométrés."
+     ],
+     [
+      "Super Pops",
+      "Passe par les 3 spinners pour les démarrer."
+     ],
+     [
+      "Jericho Missle Mayhem",
+      "Réunis les armures Mark I à VI pour y accéder."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Multiplicateur de bonus",
+      "Complète les couloirs S.H.I.E.L.D. (2 en haut, 4 en bas) pour l’allumer et le faire monter."
+     ],
+     [
+      "Mystery Award",
+      "Quand S.H.I.E.L.D. est allumé, tire sur War Machine pour l’encaisser."
+     ],
+     [
+      "Bumpers",
+      "Chaque spinner augmente la valeur d’une prime progressive aux bumpers."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

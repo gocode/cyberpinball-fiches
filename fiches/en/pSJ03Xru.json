@@ -1,0 +1,97 @@
+{
+ "guide": {
+  "id": "kiss",
+  "vps": [
+   "pSJ03Xru"
+  ],
+  "title": "KISS",
+  "sub": "Bally · 1979",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Light the letters *K-I-S-S* to fill the grid, and complete *A-B-C-D*. These two objectives lead to big bonuses, the extra ball and the special.",
+    "note": "Start with the top lanes and the side targets."
+   },
+   {
+    "title": "The K-I-S-S Grid",
+    "tips": [
+     [
+      "Letters",
+      "Shoot through the top lanes or hit the side targets: the matching letter lights up."
+     ],
+     [
+      "Boost",
+      "Clear all the targets, or take the top center lane when it is lit: K-I-S-S advances."
+     ],
+     [
+      "Bonus Arrows",
+      "Complete a line, vertical or horizontal, to light an arrow."
+     ],
+     [
+      "Bonus Value",
+      "Each lit letter is worth 1,000 bonus points. An arrow is worth 3,000."
+     ]
+    ]
+   },
+   {
+    "title": "Full Grid",
+    "tips": [
+     [
+      "1st time",
+      "Super Bonus lights up."
+     ],
+     [
+      "2nd time",
+      "Colossal Bonus and K-I-S-S Special light up."
+     ],
+     [
+      "3rd time",
+      "The special lights up at the outlane."
+     ]
+    ]
+   },
+   {
+    "title": "A-B-C-D",
+    "tips": [
+     [
+      "1st time",
+      "Complete A-B-C-D to light the 2X."
+     ],
+     [
+      "2nd time",
+      "You win an extra ball."
+     ],
+     [
+      "3rd time and after",
+      "Each new series gives a special."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Center Lane",
+      "Shoot through it to light the spinners. When lit, it also opens the ball return gate."
+     ],
+     [
+      "Bumpers",
+      "When lit, they score 1,000 points."
+     ],
+     [
+      "Extra Ball",
+      "No more than one per ball in play."
+     ],
+     [
+      "Tilt",
+      "If you tilt, you lose the current ball."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

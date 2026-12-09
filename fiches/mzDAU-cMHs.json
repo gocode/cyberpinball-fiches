@@ -1,0 +1,70 @@
+{
+ "guide": {
+  "id": "punk-park",
+  "vps": [
+   "mzDAU-cMHs"
+  ],
+  "title": "Punk Park",
+  "sub": "Original · 2025",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Enchaîne les rampes, allume les lettres et lance les modes. *Écris PUNKPARK* pour allumer l’extra ball. Commence par les rampes : elles nourrissent aussi ton bonus."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Complète les lettres *SKATE*.",
+     "La porte LockBall s’ouvre alors : vise-la pour aller vers le multiball.",
+     "Réussis chaque rampe à répétition, au fil de la partie, pour obtenir Jackpot, Add 1 Ball et Super Jackpot."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Special Mode",
+      "Complète les lettres SPECIAL, puis touche la cible de lancement du mode."
+     ],
+     [
+      "Night Mode",
+      "Frappe les billes pour le démarrer, puis défie la police."
+     ],
+     [
+      "Crane Mode",
+      "Passe 2 fois sous le flipper droit, fais 20 spinners et 20 bumpers. La grue bouge et te donne une bille."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Skill shot",
+      "Dose un petit tir au lancement."
+     ],
+     [
+      "Ball save",
+      "Touche plusieurs fois la cible dédiée, côté gauche : tu gagnes 15 secondes de protection."
+     ],
+     [
+      "Extra Ball",
+      "Gagne les lettres de PUNKPARK avec 10 passages sur une rampe ou en terminant des modes. Tu débloques aussi une nouvelle musique."
+     ],
+     [
+      "Bonus de bille",
+      "Les rampes débloquent des figures, payées en fin de bille. Une série complète les multiplie."
+     ],
+     [
+      "Suivi",
+      "Appuie sur le MagnaSave droit pour voir où en sont tes figures."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

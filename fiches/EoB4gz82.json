@@ -1,0 +1,69 @@
+{
+ "guide": {
+  "id": "xenon",
+  "vps": [
+   "EoB4gz82"
+  ],
+  "title": "Xenon",
+  "sub": "Bally · 1980",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Envoie la bille dans la cuvette du haut pour faire avancer les « X » au centre du plateau. *Trois « X » préparent puis lancent le multiball.*",
+    "note": "Commence par viser la cuvette du haut."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Fais avancer les « X » avec la cuvette du haut, jusqu’à en avoir 3.",
+     "Passe ensuite par le tube : ta bille reste prisonnière dans le trou.",
+     "Obtiens 3 « X » une deuxième fois : la bille captive est éjectée. Joue à 2 billes !",
+     "En multiball, réussis 3 « X » : les specials des couloirs extérieurs s’allument et le spinner passe à 1 000 points.",
+     "Réussis 3 « X » une deuxième fois en multiball pour gagner une extra ball ou 50 000 points."
+    ]
+   },
+   {
+    "title": "Cibles et tube",
+    "tips": [
+     [
+      "Cibles tombantes",
+      "Passe sur le bouton du haut quand il est allumé : la cible allumée tombe."
+     ],
+     [
+      "Série complète",
+      "Abats toutes les cibles : tu marques la valeur allumée et elle augmente."
+     ],
+     [
+      "Couloirs de retour",
+      "La série complète les allume aussi à 10 000 points."
+     ],
+     [
+      "Tube",
+      "Chaque passage marque la valeur de sortie allumée et la fait monter."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Special",
+      "Quand un couloir extérieur est allumé, y passer rapporte une extra ball ou 50 000 points."
+     ],
+     [
+      "Extra ball",
+      "Tu n’en gagnes qu’une au maximum par bille en jeu."
+     ],
+     [
+      "Tilt",
+      "Ne secoue pas trop : un tilt te coûte la bille en cours."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

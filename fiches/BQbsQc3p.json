@@ -1,0 +1,51 @@
+{
+ "guide": {
+  "id": "breakshot",
+  "vps": [
+   "BQbsQc3p"
+  ],
+  "title": "Breakshot",
+  "sub": "Capcom · 1996",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Joue au billard sur le flipper : *ramasse des billes* et lance les multiballs *BREAKSHOT FRENZY* et *BALL-O-RAMA*.",
+    "note": "Commence par viser les poches centrales."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Tire dans les poches centrales pour lancer *BREAKSHOT FRENZY*, à 3 billes.",
+     "Pendant ce multiball, vise la poche centrale : elle donne la valeur Nine-Ball clignotante et le *JACKPOT*.",
+     "Tire dans la poche latérale pour lancer *BALL-O-RAMA*, à 2 billes.",
+     "Pendant BALL-O-RAMA, retourne dans la poche latérale pour toucher le *BALL-O-RAMA BONUS*."
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Billes de billard",
+      "Vise les poches centrales, SUPER CUE et BANK SHOT pour en obtenir."
+     ],
+     [
+      "Extra ball",
+      "Frappe la bille captive pour progresser vers l’EXTRA BALL et la ramasser."
+     ],
+     [
+      "Outlane kicker",
+      "Abats toutes les cibles tombantes pour obtenir le kicker du couloir extérieur."
+     ],
+     [
+      "Bonus",
+      "Passe dans les couloirs du haut pour faire monter le multiplicateur de bonus."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

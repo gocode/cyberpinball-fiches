@@ -1,0 +1,65 @@
+{
+ "guide": {
+  "id": "high-speed",
+  "vps": [
+   "QaXyjXzr"
+  ],
+  "title": "High Speed",
+  "sub": "Williams · 1986",
+  "source": "Written for Cyber Pinball from an instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Turn the light red, then shoot it up the ramp. Drop the police to start the *multiball* and aim for the *Hideout Jackpot*.",
+    "note": "Start with the Stoplight targets."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Hit the Stoplight targets: the ramp light goes from green to yellow, then to red.",
+     "To help you, the eject hole and the ramp also give you a light on the signal.",
+     "When it's red, go up the ramp: the *Police Chase* starts.",
+     "During the chase, go back up the ramp: you escape the police and the *multiball* begins.",
+     "In multiball, go up the ramp again to win the *Hideout Jackpot*."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Freeway Arrow",
+      "Go through a return lane to the flippers: the Freeway arrow lights up for a limited time."
+     ],
+     [
+      "Extra Ball",
+      "Shoot the Freeway while it's lit. You score points and its value builds toward the *Extra Ball*."
+     ],
+     [
+      "Targets 1 to 6",
+      "Hit the ones that are flashing: the ramp value goes up and the *Kickback* lights up."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "1st Freeway Shot",
+      "On each ball, it lights the flipper lanes."
+     ],
+     [
+      "2nd Freeway Shot",
+      "On the same ball, it lights the spinners."
+     ],
+     [
+      "3rd Freeway Shot",
+      "Still on the same ball, it lights *Hold Bonus*."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

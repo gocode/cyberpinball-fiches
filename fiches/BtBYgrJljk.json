@@ -1,0 +1,56 @@
+{
+ "guide": {
+  "id": "bad-girls-from-space",
+  "vps": [
+   "BtBYgrJljk"
+  ],
+  "title": "Bad Girls from Space",
+  "sub": "Original · 2026",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "intro": "Marque des points, monte ton bonus et prépare le *multiball à 3 billes*.",
+    "steps": [
+     "Fais monter le bonus avec les 4 couloirs à contact du haut, les 2 cibles fixes du haut et les couloirs de sortie.",
+     "Le bonus plafonne à 10 000 et son multiplicateur à 15X.",
+     "Chaque pop bumper rapporte 100 points."
+    ]
+   },
+   {
+    "title": "Multiball",
+    "intro": "Réunis toutes les conditions pour jouer à *3 billes*.",
+    "steps": [
+     "Allume Apollo 1 et Apollo 2.",
+     "Place 2 billes dans le couloir Apollo.",
+     "Allume BAD GIRLS.",
+     "Réussis le compte à rebours dans l’ordre : 3, 2, 1.",
+     "La troisième bille libère alors les autres : les 3 sont en jeu."
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Spot Girls",
+      "Complète BAD GIRLS une première fois. Ensuite, vise la cible fixe du couloir central quand sa lampe BAD GIRLS est allumée."
+     ],
+     [
+      "Special en sortie",
+      "Complète BAD GIRLS une deuxième fois pour allumer le Special au couloir de sortie."
+     ],
+     [
+      "Special au centre",
+      "Obtiens la lampe 40 000 / Special, puis surveille la cible fixe du couloir central."
+     ],
+     [
+      "Tilt",
+      "Le tilt ne te fait perdre que la bille en cours."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

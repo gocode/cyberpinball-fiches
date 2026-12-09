@@ -1,0 +1,64 @@
+{
+ "guide": {
+  "id": "rescue-911",
+  "vps": [
+   "W8KNgel5"
+  ],
+  "title": "Rescue 911",
+  "sub": "Gottlieb · 1994",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Hit *CALL 911* to start a rescue. Then complete the requested objective to *save lives* and score big.",
+    "note": "Start with CALL 911."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Lock two balls to start multiball. Some rescues also award it.",
+     "For the first Jackpot, hit the Heli-Lift or the top-left shot.",
+     "For the next Jackpots, hit only the top-left shot.",
+     "When the Heli-Lift flashes, shoot it to increase the Jackpot."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Rescues",
+      "Complete your missions to advance and light other rescues. Each has its own objective and timed multiball."
+     ],
+     [
+      "Heli-Lift",
+      "When the helicopter holds the ball, press a flipper button to release it toward the flashing zone."
+     ],
+     [
+      "Life Force",
+      "Save lives to qualify for Life Force, then Super Life Force. Follow the display."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Extra Ball",
+      "Go for it during rescues and special events."
+     ],
+     [
+      "Special",
+      "Complete the special objectives to earn big rewards."
+     ],
+     [
+      "On-Screen Help",
+      "When the game is over, hold the right button. Turn the pages with the left button."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

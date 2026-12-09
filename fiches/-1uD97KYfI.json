@@ -1,0 +1,54 @@
+{
+ "guide": {
+  "id": "split-second",
+  "vps": [
+   "-1uD97KYfI"
+  ],
+  "title": "Split Second",
+  "sub": "Stern · 1981",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Allume les lettres *S-P-L-I-T S-E-C-O-N-D*, libère les *billes captives* et fais monter ton multiplicateur de bonus.",
+    "note": "Commence par abattre les cibles des deux bancs de 3."
+   },
+   {
+    "title": "Billes captives",
+    "steps": [
+     "Obtiens la lumière des 50 000 points : elle allume « Release All Captive Balls » dans un couloir de retour.",
+     "Ou complète S-P-L-I-T S-E-C-O-N-D : les deux lumières « Release All Captive Balls » s’allument.",
+     "À la dernière bille, si tu n’as pas réussi les billes captives et que cette lumière est allumée, tu reçois un multiplicateur de bonus."
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Bonus",
+      "Abats toutes les cibles d’un des bancs de 3 pour augmenter le multiplicateur, jusqu’à 15X."
+     ],
+     [
+      "Extra ball",
+      "Quand « Blue Star Extra Ball » est allumé, laisse la cible à étoile bleue seule debout. Le couloir d’extra ball s’allume."
+     ],
+     [
+      "Special étoile rouge",
+      "Quand « Red Star Special » est allumé, laisse la cible à étoile rouge seule debout. Le bouton étoile au sol s’allume."
+     ],
+     [
+      "Special couloirs extérieurs",
+      "Allume toutes les lettres de SPLIT SECOND et les numéros 1 à 5."
+     ],
+     [
+      "Tilt",
+      "Un tilt ne te coûte que la bille en jeu."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

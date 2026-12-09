@@ -1,0 +1,56 @@
+{
+ "guide": {
+  "id": "flight-2000",
+  "vps": [
+   "uoti2kZZ"
+  ],
+  "title": "Flight 2000",
+  "sub": "Stern · 1980",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Allume Apollo 1 et 2, garde deux billes dans le couloir Apollo et réussis le *Blast Off* pour lancer le *jeu à trois billes*.",
+    "note": "Monte aussi ton bonus et son multiplicateur en chemin."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Allume Apollo 1 et Apollo 2.",
+     "Place deux billes dans le couloir Apollo.",
+     "Quand Blast Off est allumé, réalise le compte à rebours dans l’ordre.",
+     "La troisième bille libère alors les trois billes en jeu.",
+     "Évite le tilt : il ne disqualifie que la bille en jeu."
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Bonus",
+      "Fais-le avancer avec les 4 passages du haut, les 2 cibles fixes du haut et les couloirs extérieurs. Il plafonne à 10 000."
+     ],
+     [
+      "Multiplicateur",
+      "Touche la cible fixe du couloir central ou abats les 3 cibles tombantes de droite. Maximum : 15X."
+     ],
+     [
+      "Special",
+      "Réussis la lumière 40 000/Special pour l’allumer à la cible du couloir central. Au 2e Blast Off, il s’allume en couloir extérieur."
+     ],
+     [
+      "Spot Blast",
+      "Après ton premier Blast Off, la lumière Blast est allumée à la cible du couloir central."
+     ],
+     [
+      "Bumpers",
+      "Ils valent 100 points en partie à 5 billes, 1 000 en partie à 3 billes."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

@@ -1,0 +1,70 @@
+{
+ "guide": {
+  "id": "defender",
+  "vps": [
+   "MBZPVX6p"
+  ],
+  "title": "Defender",
+  "sub": "Williams · 1982",
+  "source": "Written for Cyber Pinball based on an instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "The Landers are the drop targets. *Hit all 15 Landers and Mutants* to finish the wave and score the Humanoid value.",
+    "note": "Start with the drop targets, and flashing ones first."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Lock 3 balls to start multiball.",
+     "Other way in: hit the Bull's Eye when it is lit."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Humanoids",
+      "When the Humanoid and Mutant lamps flash, a Lander captures a Humanoid. Hit the flashing Lander to save it, otherwise it mutates."
+     ],
+     [
+      "Smart Bomb",
+      "Its button destroys the Landers, Pods and Baiters on the playfield, and nothing else. Each odd wave you finish gives you one more."
+     ],
+     [
+      "Pods and Swarmers",
+      "Aim for the Pod targets to light the Swarmers. Hit both Pods to open the Gate."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Bomber Lanes",
+      "Complete them to raise the Bonus X and light Reverse. The right flipper moves the lane lamps."
+     ],
+     [
+      "Reverse",
+      "Once lit, use the Reverse button to save your ball."
+     ],
+     [
+      "Extra Ball",
+      "Every 5 waves, you earn an Extra Ball and the Humanoids come back."
+     ],
+     [
+      "Special",
+      "Finish the 10th wave: 1 credit."
+     ],
+     [
+      "Credits",
+      "Beating the high score earns 3 credits. The end-of-game lottery (match) gives 1."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

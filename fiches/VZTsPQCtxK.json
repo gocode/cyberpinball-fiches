@@ -1,0 +1,63 @@
+{
+ "guide": {
+  "id": "adventure",
+  "vps": [
+   "VZTsPQCtxK"
+  ],
+  "title": "Adventure",
+  "sub": "Sega · 1979",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Allume les lampes *Special Chance* avec les cibles, puis passe dans une *Special Gate* allumée pour gagner une partie gratuite.",
+    "note": "Commence par les 4 cibles fixes du milieu et les deux séries de cibles tombantes."
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Special Chance",
+      "Touche les 4 cibles fixes du milieu. Abats deux fois les séries de 3 et de 4 cibles tombantes. Une lampe s’allume."
+     ],
+     [
+      "Deux lampes",
+      "Termine les cibles une troisième fois pour allumer les deux lampes Special Chance."
+     ],
+     [
+      "Special Gate",
+      "Quand elle est allumée, fais-y passer la bille : tu gagnes 1 partie gratuite."
+     ],
+     [
+      "Final-Ball Timer",
+      "Fais durer la dernière bille : le chrono donne 10 points par seconde, jusqu’à 900 points."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Choisis ton chiffre",
+      "À la dernière bille, le chiffre du plateau revient à 0. Règle-le avec les boutons Magna-Save : gauche pour descendre, droit pour monter."
+     ],
+     [
+      "Verrouillage",
+      "Choisis avant de marquer : le premier contact qui rapporte des points fige ton chiffre."
+     ],
+     [
+      "Dernier chiffre",
+      "Ensuite, chaque contact fait avancer d’un cran le dernier chiffre de ton score."
+     ],
+     [
+      "Special",
+      "Finis la partie avec un score terminant par ton chiffre : tu gagnes 1 crédit. Ne garde pas 0, il ne gagne jamais."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

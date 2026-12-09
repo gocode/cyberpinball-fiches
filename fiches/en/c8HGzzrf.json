@@ -1,0 +1,64 @@
+{
+ "guide": {
+  "id": "aliens",
+  "vps": [
+   "c8HGzzrf"
+  ],
+  "title": "Aliens",
+  "sub": "Original · 2020",
+  "source": "Written for Cyber Pinball from the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The goal",
+    "all": true,
+    "shots": {},
+    "intro": "Lock a ball in the Hangar and start the *multiball*. Also complete the letters and drop targets to light the rewards.",
+    "note": "Start with the Hangar shot and the letters USC-M-A-R-I-N-E-S."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Make the Hangar shot once: the ball is locked.",
+     "Make it a second time: the multiball starts.",
+     "After the multiball, chain the ramp shots: each one raises the playfield multiplier."
+    ]
+   },
+   {
+    "title": "Other modes",
+    "tips": [
+     [
+      "USC-M-A-R-I-N-E-S",
+      "Complete the letters to light HIVE at the 3 drop targets, the spinners, X BALL and the playfield SPECIAL."
+     ],
+     [
+      "Sentry guns (Sub-Level 3)",
+      "Clear the 3 drop targets: you light a return lane to the flippers and collect the flashing value."
+     ],
+     [
+      "X BALL",
+      "If it is lit, clear the 3 drop targets to collect it."
+     ],
+     [
+      "BONUS HELD OVER",
+      "When HIVE is lit, clear the 3 drop targets to advance toward this held bonus."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "A-B-C-D",
+      "Complete these letters to raise the bonus multiplier: 2X, 4X, 6X, then 8X."
+     ],
+     [
+      "After 8X",
+      "The A-B-C-D letters then award 50,000 points."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

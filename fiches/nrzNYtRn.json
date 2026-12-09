@@ -1,0 +1,70 @@
+{
+ "guide": {
+  "id": "space-jam",
+  "vps": [
+   "nrzNYtRn"
+  ],
+  "title": "Space Jam",
+  "sub": "Sega · 1996",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Allume les *7 planètes* pour avancer vers le *Final Jam Mode*. En chemin, lance le *Multiball* et marque des points de basket.",
+    "note": "Pour débuter, vise les tirs qui clignotent et regarde l’afficheur quand tu le peux."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Tire sur la JUMP BALL pour allumer les locks et avancer vers le *Multiball*.",
+     "Pendant le Multiball, vise les tirs clignotants pour marquer des *Jackpots*.",
+     "Avance ensuite vers le *Super Jackpot*, puis le *Super Duper Jackpot*."
+    ]
+   },
+   {
+    "title": "Final Jam Mode",
+    "steps": [
+     "SPACE JAM : complète les cibles S-P-A-C-E J-A-M.",
+     "FIRE : complète la rampe droite. IN YER FACE : complète la bille captive.",
+     "SUPER JACKPOT : marque un Super Jackpot pendant le Multiball.",
+     "REBOUNDS : atteins le palier demandé aux pop bumpers.",
+     "FASTBREAK : complète les orbites Taz et Roadrunner.",
+     "SLAM : complète les 4 couloirs S-L-A-M du bas."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Basketball Points",
+      "Le panier de la rampe gauche vaut 3 points de basket, la bille captive 2."
+     ],
+     [
+      "Bonus Features",
+      "Atteins les paliers de points affichés pour gagner des bonus, comme l’allumage de l’Extra Ball."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Skill Shot",
+      "Choisis ta récompense avec les flippers, puis lance la bille à travers le panier du couloir de lancement."
+     ],
+     [
+      "Bonus Multiplier",
+      "Compléter S-L-A-M augmente le multiplicateur de bonus."
+     ],
+     [
+      "Couloirs S-L-A-M",
+      "Utilise les boutons de flippers pour décaler les couloirs allumés."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

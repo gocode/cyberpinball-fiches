@@ -1,0 +1,51 @@
+{
+ "guide": {
+  "id": "krull",
+  "vps": [
+   "mWXjww7y"
+  ],
+  "title": "Krull",
+  "sub": "Gottlieb · 1983",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "You have 3 balls and several levels of play. *Aim for the extra balls and the Special*, and raise your bonus across the different levels.",
+    "note": "Watch the TRANSFER lamp: when it flashes, you can send the ball to the lower level."
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "TRANSFER",
+      "Wait for the lamp to flash. Four different spots then let you drop to the lower level."
+     ],
+     [
+      "Lower level extra ball",
+      "Clear the whole row of drop targets at the top. Then, on the middle level, aim for the left lane or the right hole when it is lit."
+     ],
+     [
+      "Main level extra ball",
+      "At the bottom, complete the standup targets twice. Then pass under the right gate, on the same level."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Special",
+      "Make the left loop on the lower level. Every other time, it lights the Special on the main level."
+     ],
+     [
+      "Bonus",
+      "The main level bonus is multiplied by those of the upper and lower levels. Work on them too."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

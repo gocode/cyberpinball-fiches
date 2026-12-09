@@ -1,0 +1,60 @@
+{
+ "guide": {
+  "id": "mars-god-of-war",
+  "vps": [
+   "EbJjSpOr"
+  ],
+  "title": "Mars God of War",
+  "sub": "Gottlieb · 1981",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Clear the target banks, capture balls in the Warbases and start the *Hyperforce multiball* to multiply your points.",
+    "note": "Start by completing a target bank: it activates the matching Warbase."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Complete a target bank to activate its Warbase.",
+     "When the Warbase flashes, enter it to capture the ball.",
+     "When the launch lane flashes, go through it: the Warbases release their balls. That's Hyperforce!",
+     "Hyperscore: the playfield is worth 3× with 2 balls and 5× with 3 balls."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Stargate",
+      "With no ball captured, go through the right return lane to lower the Stargate. Then reach the launch lane without hitting any pop bumper: 50,000 points."
+     ],
+     [
+      "Extra Ball",
+      "Enter a Warbase when the pink light is on. Then go for the lit target or rollover."
+     ],
+     [
+      "Special",
+      "Enter a Warbase when the red light is on. Then go for the lit rollover."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Multipliers",
+      "Complete M-A-R-S or go through the launch lane. This raises the multipliers for the Bonus Blasters and Warbases."
+     ],
+     [
+      "Right button",
+      "Use the right flipper button to spin the M-A-R-S lights and the pop bumper lights."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

@@ -1,0 +1,59 @@
+{
+ "guide": {
+  "id": "heavy-metal-remastered",
+  "vps": [
+   "FoV04dro_z"
+  ],
+  "title": "Heavy Metal Remastered ",
+  "sub": "Original · 2026",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Abats les cibles pour allumer les prix. Vise *SPECIAL* aux couloirs extérieurs et *EXTRA BALL* au kicker.",
+    "note": "Commence par les bancs de cibles : chacun fait avancer un objectif."
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "SPECIAL des côtés",
+      "Abats les cibles du centre et de droite jusqu’à allumer toute l’orbite gauche. Abats-les encore une fois : SPECIAL s’allume aux couloirs extérieurs."
+     ],
+     [
+      "Prix du kicker",
+      "Abats le banc gauche pour avancer les lumières du kicker. EXTRA BALL s’allume d’abord, SPECIAL ensuite."
+     ],
+     [
+      "Encaisser",
+      "Envoie la bille dans le kicker pour prendre le prix allumé. Il relève aussi le banc gauche."
+     ],
+     [
+      "Orbite et tunnel",
+      "Abats les bancs gauche et central pour allumer l’orbite gauche et le tunnel."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Valeur du banc gauche",
+      "Tire dans les orbites gauche et droite pour augmenter sa valeur."
+     ],
+     [
+      "Cibles allumées",
+      "Une cible allumée et non protégée donne du bonus et 1 000 points."
+     ],
+     [
+      "Bonus multiplié",
+      "Éteins les lumières 1, 2 et 3 pour multiplier ton bonus."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

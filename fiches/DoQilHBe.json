@@ -1,0 +1,84 @@
+{
+ "guide": {
+  "id": "ace-ventura-pet-detective",
+  "vps": [
+   "DoQilHBe"
+  ],
+  "title": "Ace Ventura - Pet Detective",
+  "sub": "Original · 2019",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Marque un maximum de points. Ton grand défi : *ouvrir la bille captive* puis la frapper fort pour battre le record de vitesse du Flip-O-Meter.",
+    "note": "Commence par les cibles tombantes VENTURA du haut, dans l’ordre."
+   },
+   {
+    "title": "Flip-O-Meter",
+    "tips": [
+     [
+      "Ouvrir la bille captive",
+      "Abats dans l’ordre les 3 cibles VENTURA du haut."
+     ],
+     [
+      "Ordre raté",
+      "Les cibles VENTURA du bas se relèvent. Abats-les pour ouvrir la bille captive."
+     ],
+     [
+      "Points de vitesse",
+      "Frappe la bille captive. Tu marques les 2 premiers chiffres de la valeur VENTURA allumée, multipliés par 1000."
+     ],
+     [
+      "Record",
+      "Bats la meilleure vitesse pour gagner 1 replay."
+     ],
+     [
+      "750 ou plus",
+      "Atteins cette vitesse pour allumer 1 extra ball et les specials des couloirs de sortie."
+     ]
+    ]
+   },
+   {
+    "title": "Cibles et bonus",
+    "tips": [
+     [
+      "A-C-E",
+      "Abats ces cibles pour marquer des points et obtenir la valeur allumée."
+     ],
+     [
+      "R-A-Y-F dans l’ordre",
+      "Toutes les flèches de bonus du haut s’allument. Dans le désordre, tu n’en allumes qu’une."
+     ],
+     [
+      "Encaisser les flèches",
+      "Va dans la coupelle en haut à droite : 3000 points par flèche allumée."
+     ],
+     [
+      "Bonus",
+      "Encaisse-le sur le plateau aux endroits indiqués. Il compte aussi quand la bille se perd."
+     ],
+     [
+      "Multiplicateurs",
+      "Ils ne s’appliquent qu’à la perte de la bille."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Extra ball",
+      "Tu n’en gagnes qu’une au maximum par bille jouée."
+     ],
+     [
+      "Tilt",
+      "Secoue avec mesure : un tilt te coûte la bille en cours."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

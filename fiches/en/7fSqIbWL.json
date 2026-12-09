@@ -1,0 +1,82 @@
+{
+ "guide": {
+  "id": "fathom",
+  "vps": [
+   "7fSqIbWL"
+  ],
+  "title": "Fathom",
+  "sub": "Bally · 1981",
+  "source": "Written for Cyber Pinball from the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Trap balls in *Lagoon* and *Cave*, then release them to play multiball. Table points are then *doubled or tripled*.",
+    "note": "Start by shooting a ball into the Lagoon or Cave hole."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Shoot the ball into the Lagoon or Cave hole: it stays trapped there.",
+     "Hit the 3 targets in front of that hole to release it.",
+     "The 3 left-side targets, blue or green, also drop one of the targets of the captive ball of the same colour.",
+     "In multiball, a ball that enters a hole is trapped again.",
+     "To eject it, hit the 3 left-side targets of the wanted colour, once the targets in front of the hole are down.",
+     "Take advantage: with 2 balls the table scores double, with 3 balls it scores triple."
+    ]
+   },
+   {
+    "title": "Other Objectives",
+    "tips": [
+     [
+      "Bonus Multiplier",
+      "Hit the captive ball's targets, or the 3 left-side blue or green targets, to climb toward 3X, 4X and 5X."
+     ],
+     [
+      "Targets 1-2-3",
+      "Hit the centre targets in the order 1, 2, 3. Then hit the yellow target while it flashes: Extra Ball or 25,000."
+     ],
+     [
+      "Bonus Special",
+      "It lights up when the green and blue bonuses reach 55,000."
+     ],
+     [
+      "Bonus at 110,000",
+      "Push the green or blue bonus up to 110,000: Extra Ball or 50,000."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "A-B-C Lanes",
+      "The right flipper button moves the lit lamps. Use it to complete the three letters."
+     ],
+     [
+      "A-B-C: 1st and 2nd time",
+      "The 1st series lights the left return lane at 50,000. The 2nd lights the other return lane at 50,000."
+     ],
+     [
+      "A-B-C: 3rd and 4th time",
+      "The 3rd series lights the Special on the exit lanes. The 4th lights the Special on the A-B-C lanes."
+     ],
+     [
+      "Special",
+      "Complete A-B-C or pass through an exit lane when its Special is lit: Extra Ball or 50,000."
+     ],
+     [
+      "Limit",
+      "You win at most one Extra Ball per ball played."
+     ],
+     [
+      "Tilt",
+      "Nudge with care: a tilt costs you the current ball."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

@@ -1,0 +1,60 @@
+{
+ "guide": {
+  "id": "301-bullseye",
+  "vps": [
+   "jJ-U4acSur"
+  ],
+  "title": "301 Bullseye",
+  "sub": "Grand Products · 1986",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {},
+    "intro": "Épelle D-A-R-T pour allumer *GRAND WIN*, puis loge la bille dans la coupelle du haut : tu gagnes une partie *« 301 »*.",
+    "note": "Commence par compléter les lettres D-A-R-T."
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "BULLSEYE",
+      "Vise la coupelle du haut : le Bullseye rapporte 50 000 points."
+     ],
+     [
+      "Numéros de fléchette",
+      "Vise les coupelles gauche et droite ou les cibles. Chaque numéro obtenu vaut de 1 000 à 20 000 points."
+     ],
+     [
+      "GRAND WIN",
+      "Une fois D-A-R-T épelé, retourne à la coupelle du haut pour valider ta partie « 301 »."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Extra ball",
+      "Gagne 2 parties « 301 » pour allumer l’extra ball aux couloirs intérieurs. Selon le réglage de la machine."
+     ],
+     [
+      "Special",
+      "Gagne 5 parties « 301 » pour allumer le special aux couloirs extérieurs. Selon le réglage de la machine."
+     ],
+     [
+      "« 301 » special",
+      "À la 6e partie « 301 » gagnée, il t’est attribué. Selon le réglage de la machine."
+     ],
+     [
+      "Tilt",
+      "Secoue avec retenue : le tilt te pénalise sur la bille en cours."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

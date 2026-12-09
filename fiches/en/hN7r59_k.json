@@ -1,0 +1,46 @@
+{
+ "guide": {
+  "id": "planet-of-the-apes",
+  "vps": [
+   "hN7r59_k"
+  ],
+  "title": "Planet of the Apes",
+  "sub": "Original · 2021",
+  "source": "Written for Cyber Pinball from an instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Goal",
+    "all": true,
+    "shots": {},
+    "intro": "Play on two playfields, upper and lower. Aim for the *3-Ball Multiball*, raise your *Bonus Multiplier* and light *Extra Ball* and *Special*.",
+    "note": "Your flipper buttons control both playfields."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Lock 3 balls by playing on both the upper and lower playfields.",
+     "Once all 3 balls are locked, enjoy the 3-Ball Multiball."
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Bonus Multiplier",
+      "Hit the drop targets A-P-E-S to raise the multiplier, up to 5X."
+     ],
+     [
+      "Extra Ball and Special",
+      "Spell F-I-R-E in the lanes to light Extra Ball and Special."
+     ],
+     [
+      "Center Targets",
+      "You can also hit the center row of targets to light Extra Ball and Special."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

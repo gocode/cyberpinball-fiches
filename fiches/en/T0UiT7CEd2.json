@@ -1,0 +1,83 @@
+{
+ "guide": {
+  "id": "ac-dc-remastered",
+  "vps": [
+   "T0UiT7CEd2"
+  ],
+  "title": "AC/DC Remastered",
+  "sub": "Stern · 2026",
+  "source": "Written for Cyber Pinball from the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Choose your song and score where it pays. Start multiballs with the cannon. *Play all the songs to reach Encore.*",
+    "note": "On the Jukebox, change songs with the flipper buttons. Confirm with the FIRE button."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Jam Multiball: shoot the left and right ramps to light it.",
+     "Tour Multiball: shoot the left loop (spinner) or the right loop (Jukebox) to light it.",
+     "Album Multiball: shoot “AC/DC”, “T.N.T.” or “ROCK” to light it.",
+     "Multiball lit? Shoot the right ramp to load the cannon and start it."
+    ]
+   },
+   {
+    "title": "Final Mode",
+    "steps": [
+     "Play all the songs to start Encore.",
+     "Finish Encore to collect its Progressive Jackpot."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Super Features",
+      "During a song, shoot the flashing music notes. This starts Super Targets, Super Lanes, Super Loops or Super Combos."
+     ],
+     [
+      "Cannon Features",
+      "Spell FIRE to qualify Cannon Fodder, Cannon Volley or Cannon Chaos. Shoot the right ramp to load the cannon, then fire."
+     ],
+     [
+      "Lower Playfield",
+      "Complete the flashing devil horns. The lower playfield then qualifies at the Jukebox."
+     ],
+     [
+      "Extra Ball",
+      "Complete “AC/DC”, “T.N.T.” and “ROCK” to light it at the right loop."
+     ],
+     [
+      "Special",
+      "Complete these three words to light it. Complete them again to collect it."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Choosing Your Song",
+      "Each song raises the points of one area of the playfield. Aim for that area while it plays."
+     ],
+     [
+      "Ramps and Loops",
+      "Highway to Hell: right ramp. Rock n Roll Train: left ramp. War Machine: left loop. Hell Ain’t a Bad Place to Be: right loop."
+     ],
+     [
+      "Words",
+      "Back in Black: “AC/DC”. T.N.T.: “T.N.T.”. Let There Be Rock: “ROCK”. Whole Lotta Rosie: “AXE”."
+     ],
+     [
+      "Other Targets",
+      "You Shook Me All Night Long: bumpers. Hells Bells: bell. Thunderstruck: lightning bolts. For Those About to Rock: “FIRE” and cannon."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

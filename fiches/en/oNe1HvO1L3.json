@@ -1,0 +1,84 @@
+{
+ "guide": {
+  "id": "alien-nostromo-2",
+  "vps": [
+   "oNe1HvO1L3"
+  ],
+  "title": "Alien Nostromo 2",
+  "sub": "Original · 2024",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Hit the Nostromo targets and the lit targets. *Hunt the Alien*, rescue the crew and complete the Ship Computer tasks to open the modes and multiballs.",
+    "note": "Start with the Nostromo targets: they power the ship and move you toward Hunt the Alien."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Make the Hangar shot once: your ball gets locked.",
+     "Make it a second time: the multiball starts.",
+     "After the multiball, every new ramp shot raises the playfield multiplier.",
+     "Self-Destruct Multiball: prepare the charges to start it. Jackpots go up, so score before time runs out."
+    ]
+   },
+   {
+    "title": "Final Mode",
+    "steps": [
+     "Rescue the whole crew by hitting the lit targets. You earn a big bonus.",
+     "Also complete the Ship Computer tasks to light the Escape Shuttle.",
+     "Shoot the Escape Shuttle: Escape Multiball starts, with a huge reward."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Hunt the Alien",
+      "Hit the lit targets and shots. Finish the hunt: big reward, jackpots go up, and progress toward Self-Destruct."
+     ],
+     [
+      "Airlock",
+      "Shoot into it to advance Hunt the Alien, help with Crew Rescue and score big."
+     ],
+     [
+      "Ship Computer",
+      "Complete the light sequences and targets to access the modes, locks and multiball."
+     ],
+     [
+      "Sentry guns",
+      "Knock down the 3 drop targets on Sub-Level 2: a return lane lights up and you hit the flashing value."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "A-B-C-D",
+      "Complete the letters to raise the bonus: 2X, 4X, 6X, 8X, then 50,000 points."
+     ],
+     [
+      "N-O-S-T-R-A-M-O",
+      "Complete the letters to light the arrow for the 3 drop targets, the spinners, X Ball and the playfield Special."
+     ],
+     [
+      "Bonus Held Over",
+      "With the arrow lit, knock down the 3 drop targets to advance toward the held bonus."
+     ],
+     [
+      "X Ball",
+      "When it is lit, knock down the 3 drop targets to take it."
+     ],
+     [
+      "Extra Ball",
+      "Hunt the Alien, Crew Rescue or Ship Computer can light it. Then shoot the lit Extra Ball target."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

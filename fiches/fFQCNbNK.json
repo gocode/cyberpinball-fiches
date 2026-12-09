@@ -1,0 +1,47 @@
+{
+ "guide": {
+  "id": "jp-s-space-cadet",
+  "vps": [
+   "fFQCNbNK"
+  ],
+  "title": "JP's Space Cadet",
+  "sub": "Original · 2021",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {},
+    "intro": "Monte en grade, de Space Cadet jusqu’à *Fleet Admiral*. Pour cela, *choisis des missions et réussis-les*.",
+    "note": "Commence par les cibles de mission, à gauche du plateau."
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Choisir une mission",
+      "Vise le groupe de cibles de mission, à gauche."
+     ],
+     [
+      "Lancer la mission",
+      "Envoie ensuite la bille dans la rampe de lancement (launch ramp)."
+     ],
+     [
+      "Réussir la mission",
+      "Tire les coups allumés. Une fois la mission finie, un ou plusieurs voyants de progression s’allument."
+     ],
+     [
+      "Monter en grade",
+      "Allume tous les voyants de progression pour passer au grade suivant."
+     ],
+     [
+      "Selon ton grade",
+      "Les types de missions à réussir changent avec ton grade actuel."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

@@ -1,0 +1,47 @@
+{
+ "guide": {
+  "id": "asterix-the-twelve-tasks",
+  "vps": [
+   "Yb7wHXAcQV"
+  ],
+  "title": "Asterix the Twelve Tasks",
+  "sub": "Original · 2022",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "shots": {},
+    "intro": "Beat Caesar and his Roman legions by *completing all 12 tasks*. Every task you finish brings you closer to victory.",
+    "note": "Start by aiming for the captive ball: it chooses the task you play next."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Lock balls until you have *3* in reserve.",
+     "The third lock starts the multiball.",
+     "Some tasks also start a *2-ball* multiball."
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Captive ball",
+      "Hit it to choose your next task instead of being assigned one."
+     ],
+     [
+      "Mystery",
+      "Tasks can give you surprise rewards (mystery awards)."
+     ],
+     [
+      "Ramps",
+      "Chain the ramps together for combos: your multipliers go up."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

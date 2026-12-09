@@ -1,0 +1,48 @@
+{
+ "guide": {
+  "id": "red-hot-pinball",
+  "vps": [
+   "jQ3Ck1gu"
+  ],
+  "title": "Red Hot Pinball",
+  "sub": "Original · 2021",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Allume des *albums* en abattant des séries de 4 cibles. Lance aussi les *deux multiballs* : par le kicker ou par les couloirs du bas.",
+    "note": "Commence par les séries de 4 cibles : le 8e album donne une extra ball."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Multiball du kicker : allume les 4 lumières.",
+     "Bloque ensuite la bille dans le kicker pour lancer le multiball.",
+     "Multiball des couloirs : allume les 3 couloirs du bas pour gagner une lettre.",
+     "Réunis les 4 lettres R, H, C, P : 4 cibles tombantes sortent du plateau.",
+     "Touche ces 4 cibles pour déclencher le multiball."
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Albums",
+      "Touche les 4 cibles d’une série pour allumer un album."
+     ],
+     [
+      "Extra ball",
+      "Va jusqu’au 8e album pour la décrocher."
+     ],
+     [
+      "Bonus",
+      "Vise les 3 couloirs du haut pour travailler ton multiplicateur de bonus."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

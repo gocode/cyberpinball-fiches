@@ -1,0 +1,67 @@
+{
+ "guide": {
+  "id": "the-atarians",
+  "vps": [
+   "Hb0407JkU3"
+  ],
+  "title": "The Atarians",
+  "sub": "Atari · 1976",
+  "source": "Written for Cyber Pinball from the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The goal",
+    "all": true,
+    "intro": "Score as many points as you can. *Build up the bonus*, then collect it. Complete the sequences to go for SPECIAL and EXTRA BALL.",
+    "note": "Start with the targets and the lanes marked “Advance Bonus”."
+   },
+   {
+    "title": "Other modes",
+    "tips": [
+     [
+      "Bonus",
+      "Hit the targets and pass over the “Advance Bonus” rollovers to raise it."
+     ],
+     [
+      "A-T-A-R-I",
+      "Light all five letters to double the bonus."
+     ],
+     [
+      "Collect",
+      "Send the ball into the “Collect Bonus” hole. The bonus is also counted when the ball leaves the playfield."
+     ],
+     [
+      "Sequence 1-9",
+      "Light it from 1 to 9 to activate a spinning SPECIAL."
+     ],
+     [
+      "Extra ball",
+      "Advance the extra ball sequence. It lights the “Extra Ball When Lit” hole: aim for it then."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "SPECIAL",
+      "Depending on the table setting, it is worth 10,000 points or a free game."
+     ],
+     [
+      "Balls",
+      "A game is played with 3 or 5 balls, depending on the setting."
+     ],
+     [
+      "Tilt",
+      "Shake with care: after a tilt, the ball in play scores nothing more."
+     ],
+     [
+      "Match",
+      "If the feature is on, the last two digits of your score that match the “Match Display” at the end of the game win a free game."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

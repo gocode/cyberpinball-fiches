@@ -1,0 +1,59 @@
+{
+ "guide": {
+  "id": "the-incredible-hulk",
+  "vps": [
+   "VrMnwhl6"
+  ],
+  "title": "The Incredible Hulk",
+  "sub": "Gottlieb · 1979",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Marque des points et termine les suites *1-2-3* et *A-B-C*. La première allume l’*Extra Ball*, la seconde le *Special*.",
+    "note": "Commence par les cibles tombantes : la série complète te donne le C."
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Cibles tombantes",
+      "Abats-les toutes : tu gagnes le C et 5000 points, puis elles se relèvent."
+     ],
+     [
+      "Suite 1-2-3",
+      "Termine-la pour allumer le couloir « Extra Ball » et la cible tournante."
+     ],
+     [
+      "Suite A-B-C",
+      "Termine-la pour allumer les couloirs « Special »."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Points",
+      "Chaque cible tombante vaut 3000 points. Les bumpers et les boutons au sol en valent 1000."
+     ],
+     [
+      "Tilt",
+      "Un tilt ne t’élimine pas de la partie."
+     ],
+     [
+      "Loterie",
+      "En fin de partie, si les deux derniers chiffres de ton score égalent le nombre affiché au fronton, tu gagnes une partie gratuite."
+     ],
+     [
+      "Billes",
+      "La carte annonce 3 billes par joueur."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

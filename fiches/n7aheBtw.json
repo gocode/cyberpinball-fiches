@@ -1,0 +1,64 @@
+{
+ "guide": {
+  "id": "who-dunnit",
+  "vps": [
+   "n7aheBtw"
+  ],
+  "title": "WHO dunnit",
+  "sub": "Bally · 1995",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Démasque puis *attrape le coupable* de l’affaire en cours. Quatre suspects, un seul tueur.",
+    "note": "Commence par compléter T-A-X-I."
+   },
+   {
+    "title": "Mode final : THE ROOF",
+    "steps": [
+     "Complète T-A-X-I : tu ramasses des indices et le Phone s’allume.",
+     "Réponds au Phone pour interroger un suspect. WHO DUNNIT s’allume.",
+     "Tire sur WHO DUNNIT et désigne le tueur.",
+     "Si tu vois juste, la poursuite démarre sur THE ROOF. Attrape le coupable pour boucler l’affaire."
+    ]
+   },
+   {
+    "title": "L’ascenseur",
+    "tips": [
+     [
+      "UP",
+      "Tire dessus pour monter d’un étage."
+     ],
+     [
+      "DOWN",
+      "Tire dessus pour descendre d’un étage."
+     ],
+     [
+      "EXIT",
+      "Tire dessus pour empocher le prix de l’étage où tu es."
+     ],
+     [
+      "THE ROOF",
+      "Termine tous les autres étages pour pouvoir sortir sur le toit."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Interrogatoires",
+      "Un suspect parle toujours du tueur, sauf si c’est lui. Écoute bien qui se tait sur le sujet."
+     ],
+     [
+      "Extra Ball",
+      "Ramasse tous les indices pour l’allumer."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

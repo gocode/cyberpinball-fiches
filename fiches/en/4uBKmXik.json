@@ -1,0 +1,60 @@
+{
+ "guide": {
+  "id": "eight-ball-champ",
+  "vps": [
+   "4uBKmXik"
+  ],
+  "title": "Eight Ball Champ",
+  "sub": "Bally · 1985",
+  "source": "Written for Cyber Pinball from an instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "shots": {},
+    "intro": "Pocket all your balls, then *the 8*. Players 1 and 3 have solids (1 to 7). Players 2 and 4 have stripes (9 to 15).",
+    "note": "Start by finding your group: solids or stripes."
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "8 Ball",
+      "Complete your whole group to light the 8 Ball target. Then go hit it."
+     ],
+     [
+      "Special",
+      "Make the 8 to light the right exit lane. When Special is lit there, a ball passing through gives a free game."
+     ],
+     [
+      "Super Bonus",
+      "Making the 8 qualifies you for the Super Bonus on your next ball."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Extra ball",
+      "You can have at most one per ball in play."
+     ],
+     [
+      "Tilt",
+      "Nudge carefully: a tilt costs you the current ball."
+     ],
+     [
+      "High Score",
+      "Beat the record to win 3 free games."
+     ],
+     [
+      "Match",
+      "At the end of the game, if the last two digits of your score come up on the backbox, you win a free game."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

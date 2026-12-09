@@ -1,0 +1,58 @@
+{
+ "guide": {
+  "id": "super-mario-bros",
+  "vps": [
+   "fM3IOgUK"
+  ],
+  "title": "Super Mario Bros.",
+  "sub": "Gottlieb · 1992",
+  "source": "Written for Cyber Pinball from an instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The goal",
+    "all": true,
+    "intro": "Spell *S-U-P-E-R* to turn into Super Mario. In this form, knock down the castle to move to the next world. Your goal: *save the princess* in world 7.",
+    "note": "Start with the letters S-U-P-E-R. You get 3 balls per game."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Complete the 1-2-3-4 sequence to light multiball.",
+     "Once multiball is running, aim for the castle to collect the jackpots."
+    ]
+   },
+   {
+    "title": "Final mode",
+    "steps": [
+     "Become Super Mario by spelling S-U-P-E-R.",
+     "As Super Mario, destroy the castle to win the next world.",
+     "In world 7, knock down the castle: the princess is free.",
+     "Then enter your initials. Finishing this world also earns 1 special."
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Extra ball: coins",
+      "Collect 4 coins to light the extra ball."
+     ],
+     [
+      "CASTLE EXTRA BALL",
+      "During this round, shoot the castle for the extra ball."
+     ],
+     [
+      "Quick shot",
+      "Watch this quick shot: it can award an extra ball."
+     ],
+     [
+      "CASTLE SPECIAL",
+      "Finish the six rounds to light it."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

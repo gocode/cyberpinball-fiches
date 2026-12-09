@@ -1,0 +1,51 @@
+{
+ "guide": {
+  "id": "beat-time",
+  "vps": [
+   "2mIeAnTn"
+  ],
+  "title": "Beat Time",
+  "sub": "Williams · 1967",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Complete *3, 6, 9 and 12* to then aim for the EXTRA BALL.",
+    "note": "Start with the upper lanes and the center targets."
+   },
+   {
+    "title": "3-6-9-12 and EXTRA BALL",
+    "steps": [
+     "Pass through the upper lanes to register the numbers.",
+     "You can also hit the center targets.",
+     "Complete all four numbers: 3, 6, 9 and 12.",
+     "Then pass through one of the 3 relevant lanes when it is lit: EXTRA BALL."
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Special lane",
+      "Aim for it when it is lit. Depending on the table setting, it awards 1 REPLAY or an EXTRA BALL."
+     ],
+     [
+      "Tilt",
+      "A tilt does not eliminate you from the game."
+     ],
+     [
+      "Two players",
+      "Insert a coin, wait for the reset, then insert the second player's coin."
+     ],
+     [
+      "Your turn",
+      "Each player plays one ball at a time. Follow the backbox prompts."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

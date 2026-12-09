@@ -1,0 +1,50 @@
+{
+ "guide": {
+  "id": "big-house",
+  "vps": [
+   "EjsYroU0"
+  ],
+  "title": "Big House",
+  "sub": "Gottlieb · 1989",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Évade-toi de la prison. Vise *ESCAPE* quand il clignote pour lancer le multiball, et complète *JAILBREAK* pour viser le Special.",
+    "note": "Commence par les cibles Cell Block et les lettres de JAILBREAK."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Surveille l’inscription ESCAPE.",
+     "Dès qu’elle clignote, tire dessus : le multiball démarre.",
+     "Quand Last Chance est allumé, il libère une bille bloquée."
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Special du haut",
+      "Épelle J-A-I-L-B-R-E-A-K en entier pour l’allumer."
+     ],
+     [
+      "Special du bas",
+      "Quand la rangée de cibles tombantes clignote, abats-les toutes."
+     ],
+     [
+      "Extra ball",
+      "Réussis les cibles Cell Block 1 à 4. Le passage du haut s’allume alors pour l’extra ball."
+     ],
+     [
+      "Multiplicateur",
+      "Chaque point marqué abat un peu le mur. Fais-le tomber pour monter le multiplicateur."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

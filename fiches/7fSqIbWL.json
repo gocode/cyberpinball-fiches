@@ -1,0 +1,82 @@
+{
+ "guide": {
+  "id": "fathom",
+  "vps": [
+   "7fSqIbWL"
+  ],
+  "title": "Fathom",
+  "sub": "Bally · 1981",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Piège des billes dans *Lagoon* et *Cave*, puis libère-les pour jouer à plusieurs billes. Les points du plateau sont alors *doublés ou triplés*.",
+    "note": "Commence par envoyer une bille dans la cuvette Lagoon ou Cave."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Envoie la bille dans la cuvette Lagoon ou Cave : elle y reste prisonnière.",
+     "Abats les 3 cibles placées devant cette cuvette pour la libérer.",
+     "Les 3 cibles de gauche, bleues ou vertes, font aussi tomber une des cibles de la bille captive de même couleur.",
+     "En multiball, une bille entrée dans une cuvette est de nouveau retenue.",
+     "Pour la ressortir, abats les 3 cibles de gauche de la couleur voulue, une fois les cibles devant la cuvette baissées.",
+     "Profites-en : à 2 billes le plateau compte double, à 3 billes il compte triple."
+    ]
+   },
+   {
+    "title": "Autres objectifs",
+    "tips": [
+     [
+      "Multiplicateur de bonus",
+      "Abats les cibles de la bille captive, ou les 3 cibles de gauche bleues ou vertes, pour monter vers 3X, 4X et 5X."
+     ],
+     [
+      "Cibles 1-2-3",
+      "Abats les cibles centrales dans l’ordre 1, 2, 3. Frappe ensuite la cible jaune tant qu’elle clignote : Extra Ball ou 25 000."
+     ],
+     [
+      "Bonus Special",
+      "Il s’allume quand les bonus vert et bleu atteignent 55 000."
+     ],
+     [
+      "Bonus à 110 000",
+      "Pousse le bonus vert ou bleu jusqu’à 110 000 : Extra Ball ou 50 000."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Couloirs A-B-C",
+      "Le bouton de flipper droit déplace les lampes allumées. Sers-t’en pour compléter les trois lettres."
+     ],
+     [
+      "A-B-C : 1re et 2e fois",
+      "La 1re série allume le couloir de retour gauche à 50 000. La 2e allume l’autre couloir de retour à 50 000."
+     ],
+     [
+      "A-B-C : 3e et 4e fois",
+      "La 3e série allume le Special des couloirs de sortie. La 4e allume le Special des couloirs A-B-C."
+     ],
+     [
+      "Special",
+      "Complète A-B-C ou passe par un couloir de sortie quand son Special est allumé : Extra Ball ou 50 000."
+     ],
+     [
+      "Limite",
+      "Tu gagnes au plus une Extra Ball par bille jouée."
+     ],
+     [
+      "Tilt",
+      "Secoue avec retenue : un tilt te coûte la bille en cours."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

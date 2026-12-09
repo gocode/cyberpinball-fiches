@@ -1,0 +1,97 @@
+{
+ "guide": {
+  "id": "austin-powers",
+  "vps": [
+   "lg07-fz5"
+  ],
+  "title": "Austin Powers",
+  "sub": "Stern · 2001",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Lance les *six Evil Modes*. Tous lancés, ils allument Virtucon Multiball. *Tous terminés*, ils allument Moonbase Multiball.",
+    "note": "Commence par viser les tirs qui clignotent et lève les yeux vers l’afficheur pour les consignes."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "MOJO Multiball : touche toutes les cibles MOJO à gauche, puis vise le trou allumé.",
+     "Pendant MOJO Multiball, cogne Dr. Evil pour récupérer ton MOJO.",
+     "Fat Bastard Multiball : tire dans les toilettes. Enchaîne ensuite les six tirs majeurs, tour après tour, pour les jackpots.",
+     "Time Machine Multiball : tire dans la rampe centrale. Vise ensuite les six tirs principaux pour les jackpots.",
+     "Virtucon Multiball : lance les six modes pour l’allumer."
+    ]
+   },
+   {
+    "title": "Mode final",
+    "steps": [
+     "Termine les six Evil Modes, pas seulement leur lancement.",
+     "Tu allumes alors Moonbase Multiball.",
+     "Il est aussi lié à l’allumage du Special."
+    ]
+   },
+   {
+    "title": "Les Evil Modes",
+    "tips": [
+     [
+      "Mini Me Hurryup",
+      "Démarre par l’orbite gauche. Pendant le temps imparti, vise le spinner."
+     ],
+     [
+      "Fat Bastard Multiball",
+      "Démarre par les toilettes."
+     ],
+     [
+      "Frickin’ Laser Beam Destruction",
+      "Démarre par la rampe gauche. Charge le laser, vise, puis tire vers le trou."
+     ],
+     [
+      "Time Machine Multiball",
+      "Démarre par la rampe centrale."
+     ],
+     [
+      "Subterranean Drill",
+      "Démarre par la rampe droite."
+     ],
+     [
+      "Evil Henchmen Round-Up",
+      "Démarre par l’orbite droite."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Skill Shot",
+      "Lance la bille dans le couloir du haut qui clignote."
+     ],
+     [
+      "Bonus",
+      "Tout ce que tu touches nourrit le bonus de fin de bille. Les couloirs du haut montent son multiplicateur."
+     ],
+     [
+      "SHAG",
+      "Épelle S-H-A-G dans les couloirs du bas pour gagner les prix SHAG."
+     ],
+     [
+      "Mystery",
+      "Vise les cibles Austin Powers à droite pour l’allumer."
+     ],
+     [
+      "Extra Ball",
+      "Allume-la en lançant des modes, avec S-H-A-G, en terminant Fat Bastard Multiball ou via Mystery."
+     ],
+     [
+      "Special",
+      "Cherche-le du côté de Mystery et de Moonbase Multiball."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

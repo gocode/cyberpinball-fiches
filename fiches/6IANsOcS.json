@@ -1,0 +1,64 @@
+{
+ "guide": {
+  "id": "tom-jerry",
+  "vps": [
+   "6IANsOcS"
+  ],
+  "title": "Tom & Jerry",
+  "sub": "Original · 2018",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Marque un maximum en 5 billes. *Épelle CARTOON* pour le Special, vise l’Extra Ball avec les cibles tombantes et fais monter ton multiplicateur de bonus.",
+    "note": "Commence par les trois couloirs du haut : les compléter fait avancer le multiplicateur Laugh-O-Meter."
+   },
+   {
+    "title": "Multiball Madness",
+    "steps": [
+     "Pendant Multiball Madness, touche tout ce que tu peux : chaque contact ajoute des points.",
+     "Chaque contact vaut 800 fois ton multiplicateur de bonus, en plus de son score normal.",
+     "Monte donc le Laugh-O-Meter : il grossit ces points.",
+     "La rampe Tom peut libérer Multiball Madness. Dans ce cas, elle ne fait pas avancer CARTOON."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Backyard Bash",
+      "Pendant ce mode, complète la séquence des couloirs du haut pour avancer dans CARTOON."
+     ],
+     [
+      "Special",
+      "La rampe Tom avance aussi CARTOON, sauf quand elle libère le multiball. Mot complet : le Special s’allume. Passe sous le portillon allumé pour le prendre."
+     ],
+     [
+      "T&J Pin\"Brawl\" Bonus",
+      "Frappe le Tom en figurine sans interruption : le score monte de 100 à chaque coup. Il repart au départ quand la bille captive s’immobilise."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Extra Ball",
+      "Complète les deux bancs de cibles Fish Bone-Us et Tom Hits pour progresser vers son allumage. Puis abats le banc qui clignote."
+     ],
+     [
+      "Laugh-O-Meter",
+      "Ramasse les 7 morceaux de fromage ou complète les trois couloirs du haut pour monter le multiplicateur."
+     ],
+     [
+      "Voir ton bonus",
+      "Il s’affiche pendant Multiball Madness. Sinon, appuie sur le bouton de flipper droit quand la bille arrive au lanceur."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

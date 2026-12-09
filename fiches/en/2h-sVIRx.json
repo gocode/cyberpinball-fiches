@@ -1,0 +1,55 @@
+{
+ "guide": {
+  "id": "touchdown",
+  "vps": [
+   "2h-sVIRx"
+  ],
+  "title": "Touchdown",
+  "sub": "Gottlieb · 1984",
+  "source": "Written for Cyber Pinball based on an instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Score *touchdowns*: earn yards by hitting the spinner targets. A game is played with 3 balls.",
+    "note": "First, aim for the P-A-S-S targets to set up bigger yard gains."
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "PASS: prepare",
+      "Complete one of the two P-A-S-S target sets."
+     ],
+     [
+      "PASS: activate",
+      "Then send the ball into the flashing hole, near the flippers."
+     ],
+     [
+      "PASS: take advantage",
+      "Hit the lit spinner target for PASS: it gives better yards."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "SPECIAL",
+      "Complete the F-O-O-T-B-A-L-L pass series to light a SPECIAL lane."
+     ],
+     [
+      "Moving the Lights",
+      "Press the right flipper button to rotate the lit letters of F-O-O-T-B-A-L-L."
+     ],
+     [
+      "EXTRA BALL",
+      "Every three touchdowns, the EXTRA BALL target activates. Go hit it."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

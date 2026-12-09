@@ -1,0 +1,99 @@
+{
+ "guide": {
+  "id": "megadeth",
+  "vps": [
+   "RTjNzNHOeW"
+  ],
+  "title": "Megadeth",
+  "sub": "Original · 2023",
+  "source": "Written for Cyber Pinball from an instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "shots": {},
+    "intro": "Win the *12 battles* to unlock the final mode, *Architecture of Aggression*. Along the way, launch the *Multiball* and build up your multipliers.",
+    "note": "Start with the two pairs of Lock targets, left and right, to light ball lock."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Complete both Lock targets in a pair: the gate opens and the Lock lights up.",
+     "Lock 3 balls in the center. Multiball starts, up to 5 balls, with 20 seconds of ball save.",
+     "Aim for the lit Jackpots: ramps, orbits, Lock, and sphinx targets. They start at 100,000.",
+     "Lock already lit? The Lock targets light Increase Jackpot. Then hit the Captive Ball to increase the value.",
+     "Collect all the Jackpots, then hit the Captive Ball: the *Super Jackpot* is worth 4 times the Jackpot."
+    ]
+   },
+   {
+    "title": "Final Mode",
+    "steps": [
+     "One battle is drawn at random for each ball. Launch it with the Captive Ball or the Lock.",
+     "Each successful battle awards bonus points.",
+     "Every 3 battles won, you get a 2-ball Multiball with 20 seconds of ball save.",
+     "Win all 12 to unlock *Architecture of Aggression*: 4-ball Multiball, all Jackpots lit."
+    ]
+   },
+   {
+    "title": "The 12 Battles",
+    "tips": [
+     [
+      "Super Spinners / Super Bumpers",
+      "Hit the spinners 100 times. For the bumpers, 25 hits."
+     ],
+     [
+      "Ramp Frenzy / Orbit Assault",
+      "Complete 6 ramps. For Orbit Assault, 6 orbits."
+     ],
+     [
+      "Shoot the Lights / Light Sequence",
+      "Turn off the 9 lit lights. For Light Sequence, hit them in order."
+     ],
+     [
+      "Target Frenzy / Side Targets",
+      "Hit 20 targets. For Side Targets, 6 side targets."
+     ],
+     [
+      "Follow the Light / Random Light",
+      "Make 8 lit shots: they rotate in the first, change at random in the second."
+     ],
+     [
+      "Super Loops / Ramps & Orbits",
+      "Loop 6 loops. For Ramps & Orbits, 6 ramp and orbit combos."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Skillshot",
+      "At launch, hit the flashing light in time: 500,000, then 250,000 more for each success. It also opens a Mini Game, once per game."
+     ],
+     [
+      "Bonus X",
+      "Light the 2 upper lanes and the 2 inlanes to raise the bonus, up to 5X."
+     ],
+     [
+      "Playfield X",
+      "Every 30 bumper hits, the Captive Ball lights up: hit it to multiply all points, up to 5X."
+     ],
+     [
+      "Combo",
+      "Chain two ramps in a row, left or right: you score the Jackpot value."
+     ],
+     [
+      "Power-Up",
+      "Every 10 ramps, it lights up on the right ramp. Shoot quickly to take the Jackpot value."
+     ],
+     [
+      "Mystery",
+      "When lit, aim for the Jackal Hole: random prize (points, extra ball lit, multiball, ball save, battle completed…)."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

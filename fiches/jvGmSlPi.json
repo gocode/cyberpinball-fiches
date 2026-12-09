@@ -1,0 +1,70 @@
+{
+ "guide": {
+  "id": "lethal-weapon-3",
+  "vps": [
+   "jvGmSlPi"
+  ],
+  "title": "Lethal Weapon 3",
+  "sub": "Data East · 1992",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Lance le *multiball* pour viser les jackpots. Réunis aussi les *5 cascades* pour la Super Stunt Spectacular.",
+    "note": "Commence par les bancs de cibles tombantes : ils préparent le multiball."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Termine les bancs de cibles tombantes pour allumer l’immeuble ICS (trou 2).",
+     "Envoie la bille dans l’immeuble ICS pour lancer le multiball, aussi appelé Tri-Ball.",
+     "Tire la rampe pour le Jackpot.",
+     "Réussis LW 1, 2 et 3 pour allumer le Double Jackpot.",
+     "Reprends la rampe pour encaisser le Double Jackpot.",
+     "Enchaîne encore la rampe pour le Quadruple Jackpot."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Stunts",
+      "Complète Lethal Weapon 1, 2 et 3 pour gagner la valeur de cascade. La scène se joue sur l’afficheur."
+     ],
+     [
+      "Super Stunt Spectacular",
+      "Collecte les 5 cascades pour la déclencher et marquer 50 millions."
+     ],
+     [
+      "UZI Values",
+      "Remplis le chargeur avec les tirs en orbite. Une fois plein, vise le chargeur à l’avant de la borne pour la valeur qui clignote."
+     ],
+     [
+      "Gunman",
+      "Tire sur le tireur après le clignotement de ses yeux, mais avant son tir : tu obtiens le bonus maximal."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Skill Shot",
+      "Avec le pistolet à l’avant de la borne, touche la cible allumée : 2 millions et la bille part en jeu."
+     ],
+     [
+      "Extra Ball",
+      "Monte plusieurs fois par la Freeway pour allumer l’Extra Ball."
+     ],
+     [
+      "Millions",
+      "Ces tirs répétés dans la Freeway rapportent aussi des millions."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

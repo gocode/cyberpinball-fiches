@@ -1,0 +1,79 @@
+{
+ "guide": {
+  "id": "elvis",
+  "vps": [
+   "-VnzDCQs"
+  ],
+  "title": "Elvis",
+  "sub": "Stern · 2004",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Ton objectif : *atteindre Graceland*. Pour cela, complète les chansons, les cadeaux d'Elvis et le compte à rebours Top 10.",
+    "note": "Commence par lancer les chansons, par exemple en touchant la cible Hound Dog."
+   },
+   {
+    "title": "Mode final : Graceland",
+    "steps": [
+     "Featured Hits : démarre les 5 modes chanson.",
+     "Gifts From Elvis : abats les cibles tombantes E-L-V-I-S, puis vise le trou d'éjection du haut. Complète cette série de cadeaux.",
+     "Top 10 Countdown : tire sur les notes de musique allumées pour avancer, jusqu'au bout du compte à rebours."
+    ]
+   },
+   {
+    "title": "Les chansons",
+    "tips": [
+     [
+      "Hound Dog",
+      "Touche la cible Hound Dog."
+     ],
+     [
+      "Blue Suede Shoes",
+      "Avec le flipper supérieur droit, tire dans la boucle centrale."
+     ],
+     [
+      "Heartbreak Hotel",
+      "Sur le plateau supérieur, envoie la bille dans Heartbreak Hotel."
+     ],
+     [
+      "Jailhouse Rock",
+      "Vise le trou d'éjection Jailhouse."
+     ],
+     [
+      "All Shook Up",
+      "Réussis les tirs All Shook Up."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Skill Shot",
+      "Au lancement, vise les couloirs du haut WLVS ou les cibles tombantes E-L-V-I-S."
+     ],
+     [
+      "Extra Ball",
+      "Tire dans la rampe droite pour allumer l'Extra Ball."
+     ],
+     [
+      "TCB",
+      "Complète T-C-B : tous les points sont doublés."
+     ],
+     [
+      "Mystery",
+      "La bille dans les bumpers fait changer les chaînes, jusqu'à ce que les 3 télés affichent la même."
+     ],
+     [
+      "Encore",
+      "Épelle E-N-C-O-R-E au fond de la table : tu gagnes un Extra Multiball après la partie."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

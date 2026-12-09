@@ -1,0 +1,59 @@
+{
+ "guide": {
+  "id": "knock-out",
+  "vps": [
+   "3TQh1xNT"
+  ],
+  "title": "Knock Out",
+  "sub": "Gottlieb · 1950",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Tu as 5 billes. Marque des *Knock Down* avec les bumpers et fais monter ton score pour gagner des *Replay*.",
+    "note": "Commence par viser les bumpers numérotés de 1 à 5."
+   },
+   {
+    "title": "Knock Down",
+    "tips": [
+     [
+      "Knock Down",
+      "Touche les bumpers 1 à 5 pour en marquer un."
+     ],
+     [
+      "15 Knock Down",
+      "Atteins ce total pour gagner 1 Replay."
+     ],
+     [
+      "De 16 à 19",
+      "Continue : chaque Knock Down de plus, jusqu’au 19e, donne encore 1 Replay."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Bonus",
+      "Passe dans les rollovers latéraux pour l’augmenter."
+     ],
+     [
+      "Special",
+      "Quand le Special est allumé, passe sur les rollovers concernés : tu gagnes 1 Replay."
+     ],
+     [
+      "Paliers de score",
+      "Replay à 3 500 000, 3 800 000 et 4 000 000 points."
+     ],
+     [
+      "Paliers suivants",
+      "Replay aussi à 4 500 000, 4 800 000 et 5 000 000 points."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

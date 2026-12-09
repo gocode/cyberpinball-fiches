@@ -1,0 +1,46 @@
+{
+ "guide": {
+  "id": "alice-in-wonderland",
+  "vps": [
+   "9kjJEqftU6"
+  ],
+  "title": "Alice in Wonderland",
+  "sub": "Gottlieb · 1948",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "You have 5 balls. *Complete the word ALICE* to light up Special, and build your score to win free games."
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "ALICE",
+      "Complete the word. The top hole lights up, along with Special on the bumpers."
+     ],
+     [
+      "Special",
+      "When Special is lit, aim for the lit hole, lanes or bumpers. It awards 1 free game."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "First Milestone",
+      "Reach 100,000 points to win 1 free game."
+     ],
+     [
+      "Next Milestones",
+      "After that, every 50,000 points earns another free game, up to 1,500,000."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

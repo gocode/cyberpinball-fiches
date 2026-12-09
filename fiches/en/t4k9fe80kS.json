@@ -1,0 +1,93 @@
+{
+ "guide": {
+  "id": "pirates-life-the-revenge-of-cecil-hoggleston",
+  "vps": [
+   "t4k9fe80kS"
+  ],
+  "title": "Pirates Life - The Revenge of Cecil Hogg",
+  "sub": "Original · 2024",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "*Sink the 8 pirate ships* to collect the bonuses. You then open the final battle against Scurvy Dick.",
+    "note": "Start with the 3 ATC (Arm The Cannon) targets: they load the cannon."
+   },
+   {
+    "title": "Multiball and Treasures",
+    "steps": [
+     "Dirty Creature Multiball: shoot into the kicker to release the creature.",
+     "Then hit the creature to start the multiball.",
+     "Davey Jones Locker: send balls into the top lock. You stack Jackpots and open Pickles Treasure.",
+     "Treasure Bonus: clear the left targets, smash the Hidden Treasure wall, then lock balls."
+    ]
+   },
+   {
+    "title": "Final Battle",
+    "steps": [
+     "Drop the 3 ATC targets to load the cannon.",
+     "Shoot the Vari-Target to sink the ship.",
+     "Without the cannon loaded, several hits on the Vari-Target in normal play also sink a ship.",
+     "Sink all 8 ships to face Scurvy Dick and aim for the Super Bonus."
+    ]
+   },
+   {
+    "title": "Golden Reef Modes",
+    "tips": [
+     [
+      "Choose",
+      "Shoot into the lit Golden Reef Kicker. Change mode with the flippers, confirm with the Magna Save."
+     ],
+     [
+      "Shark Attack",
+      "Hit the shark target that pops up: several millions to grab fast."
+     ],
+     [
+      "Wild Seas",
+      "Complete the lit treasure chest targets for Super Jackpots."
+     ],
+     [
+      "The Tavern",
+      "Hit the drunk skeletons to empty the tavern."
+     ],
+     [
+      "Hello Polly",
+      "Shoot the left loop to knock Polly off her perch."
+     ],
+     [
+      "Raise The Sails",
+      "3 shots, any order: Patch, Hook, Leg. Easy: 2 000 000 each, then 3 000 000. Hard: 1 000 000 each, then 2 500 000."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Skill shot",
+      "Launch the ball, then hit the center ramp: cannon armed and bonus multiplier goes up."
+     ],
+     [
+      "Bonus",
+      "Each series of the 3 ATC targets raises the multiplier, up to 20x."
+     ],
+     [
+      "Kickbacks",
+      "Complete the inlanes to light the left and right kickbacks."
+     ],
+     [
+      "Walk The Plank",
+      "Complete the siren, then climb the center ramp. Three values: 500 000, 750 000, 1 000 000."
+     ],
+     [
+      "After the Plank",
+      "The ball returns to the left inlane, spinner Ball Saver activated. You earn a lamp on the outer wheel."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

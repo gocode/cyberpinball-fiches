@@ -1,0 +1,59 @@
+{
+ "guide": {
+  "id": "route-66",
+  "vps": [
+   "vu8wNP_6VX"
+  ],
+  "title": "Route 66",
+  "sub": "Original · 2024",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Drive along Route 66, from Chicago to Los Angeles. *Keep the ball alive*: the black counter runs as long as the ball is in play.",
+    "note": "Start by aiming for the targets whose arrow is flashing."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Keep your ball alive to swallow the miles.",
+     "Every 100 miles, one extra ball launches on its own. MULTI-BALL appears on the backbox.",
+     "Each ball in multiball is protected for 10 seconds."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Arrows",
+      "Hit a target when its arrow is flashing: you earn bonus points."
+     ],
+     [
+      "BONUS",
+      "Knock down all the left targets, or all the right targets, to light a letter of BONUS."
+     ],
+     [
+      "Collect the bonus",
+      "Send the ball into the eject hole. The bonus is also counted at the end of the ball."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Ball saver",
+      "Each new ball is protected for 10 seconds. SHOOT AGAIN flashes during that time."
+     ],
+     [
+      "Music",
+      "Push the joystick right to change the track."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

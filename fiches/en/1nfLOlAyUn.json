@@ -1,0 +1,55 @@
+{
+ "guide": {
+  "id": "senna-prototype-edition",
+  "vps": [
+   "1nfLOlAyUn"
+  ],
+  "title": "Senna - Prototype Edition",
+  "sub": "Culik Pinball · 2020",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "shots": {},
+    "intro": "Loop through *seven circuits* to light the *Special*. For each one, complete S-E-N-N-A, then shoot for the lit hole.",
+    "note": "Start by collecting the letters S-E-N-N-A."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Complete T-O-N several times, until all the matching lamps on the playfield are lit.",
+     "Then send the ball into the lit hole to start the multiball.",
+     "The multiball also starts when the Special lights up.",
+     "No multiball during your first four balls? It starts automatically on the last one.",
+     "If you already earned it, don't wait for this bonus on the last ball."
+    ]
+   },
+   {
+    "title": "Final Mode",
+    "steps": [
+     "Complete S-E-N-N-A, then shoot for the lit hole: the circuit is finished.",
+     "Listen to the national anthem shown on the backglass.",
+     "Repeat until the seventh circuit, Suzuka.",
+     "After her, the Special activates and the Victory Theme plays.",
+     "Go get the Special in the lower lanes, which flash alternately."
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Extra ball via the targets",
+      "Knock down the A-Y-R-T-O-N targets three times, then shoot for the lit hole."
+     ],
+     [
+      "Extra ball via the multiplier",
+      "Pass through all the multiplier lanes three times. On the fourth pass, the extra ball is awarded on the upper playfield."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

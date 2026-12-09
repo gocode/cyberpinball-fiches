@@ -1,0 +1,62 @@
+{
+ "guide": {
+  "id": "black-belt",
+  "vps": [
+   "atmZ8zPG"
+  ],
+  "title": "Black Belt",
+  "sub": "Bally · 1986",
+  "source": "Written for Cyber Pinball from the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The goal",
+    "intro": "Rank up by completing *all Body targets*. Also raise the *ramp* rewards and the multiplier with *K-A-R-A-T-E*.",
+    "note": "Start with the Body targets to advance your belt."
+   },
+   {
+    "title": "Other modes",
+    "tips": [
+     [
+      "Belt level",
+      "Hit all the Body targets to move up to the next belt level."
+     ],
+     [
+      "Timed extra ball",
+      "Save the Body shot for the end of the series. This starts the extra ball timer."
+     ],
+     [
+      "The ramp",
+      "Take the ramp to score the right and left sides."
+     ],
+     [
+      "Left-right swaps",
+      "Chain shots from one side to the other without a break. This lights Collect Bonus and raises the ramp rewards."
+     ],
+     [
+      "Ramp rewards",
+      "As you progress, aim for Hold Bonus and the extra ball, then light Special."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "K-A-R-A-T-E",
+      "Hit the drop targets that spell this word to raise the multiplier."
+     ],
+     [
+      "Dragon lanes",
+      "Shoot through the Dragon lanes to open the gates."
+     ],
+     [
+      "Shot of Tranquility",
+      "At the plunger, pull back gently: this shot can pay off big."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

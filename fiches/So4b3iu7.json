@@ -1,0 +1,59 @@
+{
+ "guide": {
+  "id": "king-pin",
+  "vps": [
+   "So4b3iu7"
+  ],
+  "title": "King Pin",
+  "sub": "Williams · 1962",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Éteins *toutes les lumières des quilles* pour réussir un Strike. Enchaîne les Strikes pour gagner des replays.",
+    "note": "Commence par viser les quilles encore allumées."
+   },
+   {
+    "title": "Strikes et Spares",
+    "tips": [
+     [
+      "2 Strikes",
+      "Les trous latéraux s’allument en alternance pour 1 replay. Vise celui qui est actif."
+     ],
+     [
+      "3 Strikes",
+      "Tu gagnes 1 replay. Le rollover central du haut s’allume : passe dessus pour 1 replay."
+     ],
+     [
+      "Strikes suivants",
+      "Après le troisième, chaque nouveau Strike donne 1 replay."
+     ],
+     [
+      "10 Spares",
+      "Les rollovers du bas s’allument en alternance pour 1 replay."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Score : 1100",
+      "Atteins ce palier pour 1 replay."
+     ],
+     [
+      "Score : 1500 à 1700",
+      "La carte indique 2 replays à 1500, 3 à 1600 et 4 à 1700."
+     ],
+     [
+      "Match",
+      "En fin de partie, un numéro s’allume au fronton. S’il correspond au dernier chiffre de ton score, tu gagnes 1 replay."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

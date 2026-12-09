@@ -1,0 +1,65 @@
+{
+ "guide": {
+  "id": "five-nights-at-freddy-s",
+  "vps": [
+   "W-D6Qw5B"
+  ],
+  "title": "Five Nights at Freddy's",
+  "sub": "Original · 2021",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The goal",
+    "all": true,
+    "shots": {},
+    "intro": "You start in daytime, at 6:00. The time advances until 00:00, then night falls. *Your challenge: survive the night.*",
+    "note": "During the day, aim for the KITCHEN and STAGE kickers."
+   },
+   {
+    "title": "Final mode: night",
+    "steps": [
+     "At 00:00, an intro starts the night.",
+     "Hit the targets and complete N-I-G-H-T to escape.",
+     "Be quick: after a random delay, Freddy and his friends jump you and you lose the ball.",
+     "Keep the ball in play. If you lose it at night, you go back to the start of the day."
+    ]
+   },
+   {
+    "title": "Other modes",
+    "tips": [
+     [
+      "KITCHEN",
+      "During the day, go through its kicker. Collect in groups of 3: pizza slices, milkshakes, gifts, pizza boxes and cans."
+     ],
+     [
+      "STAGE",
+      "During the day, go through its kicker. Collect in groups of 3: guitars, monitors, flashlights, dictaphones and microphones."
+     ],
+     [
+      "Daytime clock",
+      "KITCHEN and STAGE have no time limit. The clock stops, then resumes once the items are collected."
+     ],
+     [
+      "F-U-N-N-Y",
+      "Hit the F-U-N-N-Y targets."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Take your time",
+      "During KITCHEN or STAGE, the night does not approach. Play your shots calmly."
+     ],
+     [
+      "End-of-ball bonus",
+      "Targets and bumpers you hit earn you an extra bonus when the ball ends."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

@@ -1,0 +1,47 @@
+{
+ "guide": {
+  "id": "pirates-of-the-caribbean",
+  "vps": [
+   "fhehIu6i"
+  ],
+  "title": "Pirates of the Caribbean",
+  "sub": "Stern · 2006",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {},
+    "intro": "*Coule le navire* pour défier le Kraken, puis *détruis-le*. Ramasse aussi les trésors : ils mènent à l’extra ball.",
+    "note": "Commence par viser le navire."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Touche le navire à répétition jusqu’à le faire sombrer.",
+     "Son naufrage lance la bataille contre le Kraken.",
+     "Pour anéantir le Kraken, enchaîne plusieurs tirs sur lui."
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Extra ball par trésor",
+      "Ramasse du trésor pour allumer l’extra ball."
+     ],
+     [
+      "Extra ball par le Kraken",
+      "Détruis le Kraken et prends le prix Jack The Monkey. Choisis ensuite Light Extra Ball au compas."
+     ],
+     [
+      "Special",
+      "Bats Davy Jones et décroche le Super Jackpot du Heart Multiball. Prends ensuite Light Special au compas."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

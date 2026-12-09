@@ -1,0 +1,63 @@
+{
+ "guide": {
+  "id": "the-pabst-can-crusher",
+  "vps": [
+   "3wWmd7Gt"
+  ],
+  "title": "The Pabst Can Crusher",
+  "sub": "Stern · 2016",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Score as many points as you can and *light all 4 bumpers* to start *Crushin Time*.",
+    "note": "Start with the top lanes: they light the bumpers."
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Crushin Time",
+      "Shoot the top lanes to light the bumpers of the matching color. When all 4 are lit, Crushin Time can start."
+     ],
+     [
+      "Hole",
+      "It is worth 50 points, or 200 when lit. It also collects the value of the lit bumpers."
+     ],
+     [
+      "Top Lanes",
+      "They also light the star rollovers of the same color."
+     ],
+     [
+      "Bumpers and Stars",
+      "Once lit, bumpers and rollovers are worth 10 points each."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Skill shot",
+      "It is worth 50 points. Aim for it when it flashes: it goes up to 200."
+     ],
+     [
+      "Bulls-Eye Targets",
+      "Hit the center: 50 points, versus 5 on the sides."
+     ],
+     [
+      "200 Target",
+      "When a target is lit, hit its center to take 200 points."
+     ],
+     [
+      "Moving the 200",
+      "Each score of 5 or 50 points moves the lit shot to 200. Check where it is before you aim."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

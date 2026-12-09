@@ -1,0 +1,69 @@
+{
+ "guide": {
+  "id": "red-ted-s-road-show",
+  "vps": [
+   "LMK5EL-k"
+  ],
+  "title": "Red & Ted's Road Show",
+  "sub": "Williams · 1994",
+  "source": "Written for Cyber Pinball from an instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Demolish the roads of the U.S.A. from east to west with Red & Ted. *Visit as many cities as you can* and reach the west coast.",
+    "note": "Start by hitting the front of Ted's bulldozer to prepare the multiball."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Hit the front of Ted's bulldozer: each hit moves you forward one day of the week.",
+     "On Friday, collect the paycheck (Paycheck) and lock a ball.",
+     "Once 2 balls are locked, shoot the third into Ted's open mouth: multiball starts.",
+     "Jackpot: when Ted is sleeping, shoot into his open mouth.",
+     "To relight the Jackpot, hit Red in the jaw."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "City Event",
+      "Your shots earn miles. Once you've driven far enough to the next city, shoot the lit Start City hole."
+     ],
+     [
+      "Bridge Out",
+      "The 2 flipper lanes light the Bridge Out signs on the ramps. Make these shots to raise the Bonus X."
+     ],
+     [
+      "Blast Wheel",
+      "When the danger signs flash, a Bridge Out shot lights the wheel."
+     ],
+     [
+      "Wheel Value",
+      "Shooting the spinner changes the current value. Shooting the Blast Hole lets you collect it."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Extra Ball",
+      "Look for it on the Blast Wheel or on the Flying Rock ramp."
+     ],
+     [
+      "Blast Zone",
+      "Hit it again and again: it also gives an extra ball."
+     ],
+     [
+      "Super Payday",
+      "Push your trip all the way to the west coast to unlock it."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

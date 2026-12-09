@@ -1,0 +1,67 @@
+{
+ "guide": {
+  "id": "jp-s-foo-fighters",
+  "vps": [
+   "xi76Mqlg9Y"
+  ],
+  "title": "JP's Foo Fighters",
+  "sub": "Original · 2025",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Start the *Van Modes* and lock in the multiballs: *FooBot*, *Overlord* and *Area 51*.",
+    "note": "To begin, aim for the white targets to spell V-A-N."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Area 51 Multiball: shoot the right ramp to advance to its start.",
+     "FooBot Multiball: collect all 6 pieces of the robot.",
+     "Overlord Multiball: hit the Overlord to advance to its start."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Van Modes",
+      "Spell V-A-N with the white targets, then shoot the left ramp."
+     ],
+     [
+      "Upgrade the Van",
+      "Clear the drop targets and hit the Mod-ulator target. Yellow: minimum level. Red: maximum level."
+     ],
+     [
+      "Engines, Speakers, Bomb",
+      "Engines gives you more time. Speakers increases points. Bomb makes progress easier."
+     ],
+     [
+      "Bot Frenzy",
+      "Complete the BOT targets to light the Bot Award. Then hit it to start the frenzy."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Combotron",
+      "Chain combos to move it forward."
+     ],
+     [
+      "Sonic Radio",
+      "Aim for its targets to light Radio Mystery and Overdrive Ball Save."
+     ],
+     [
+      "Overdrive Ball Save",
+      "If Overdrive is lit at the left outlane, keep the left flipper raised to save the ball."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

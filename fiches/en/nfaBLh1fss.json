@@ -1,0 +1,60 @@
+{
+ "guide": {
+  "id": "topaz",
+  "vps": [
+   "nfaBLh1fss"
+  ],
+  "title": "Topaz",
+  "sub": "Inder · 1979",
+  "source": "Written for Cyber Pinball from the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "shots": {},
+    "intro": "Knock down the *drop targets* and complete the word *TOPAZ*. This lights the SPECIAL and EXTRA BALL.",
+    "note": "Start by knocking the drop targets down once."
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "First Knockdown",
+      "Knock the drop targets down. A SPECIAL is offered at the center lane and turns off once collected."
+     ],
+     [
+      "Lane EXTRA BALL",
+      "This first knockdown also opens EXTRA BALL at the upper and lower lanes. It alternates between right and left."
+     ],
+     [
+      "Second Knockdown",
+      "Knock the drop targets down a second time. The center lane SPECIAL then stays earned once lit."
+     ],
+     [
+      "TOPAZ Word",
+      "Complete the word. Aim for the center lane for the fixed SPECIAL, or the side targets for EXTRA BALL."
+     ],
+     [
+      "TOPAZ and Targets",
+      "Combine the TOPAZ word and the drop targets. Then go for the SPECIAL on the lower targets."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "BONUS x10",
+      "Work on both the drop targets and the TOPAZ letters: together, they lead to BONUS x10."
+     ],
+     [
+      "SPECIAL POINTS",
+      "Watch your score: the card sets two milestones, at 650 000 and 900 000 points."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

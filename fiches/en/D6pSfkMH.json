@@ -1,0 +1,65 @@
+{
+ "guide": {
+  "id": "viper-night-drivin",
+  "vps": [
+   "D6pSfkMH"
+  ],
+  "title": "Viper Night Drivin'",
+  "sub": "Sega · 1998",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Start *Multiball* through the center holes, then go for the *Jackpots* on the ramps. Aim for the flashing shots.",
+    "note": "Start with the center holes until “LOCK” lights up."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Shoot into the center holes until “LOCK” lights up.",
+     "Lock two balls: Multiball starts.",
+     "Go up the center ramp for the Jackpot.",
+     "Lock two more balls to aim for the Double Jackpot.",
+     "Once you make the Double Jackpot, aim for the left and right ramps: the Super Jackpot is lit there."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Notepad",
+      "The left ramp starts the flashing event. Complete the requested miles, then return to this ramp for “Notepad”."
+     ],
+     [
+      "Mystery Call",
+      "Complete Cell Phone, then shoot the lit left ramp: you get a mystery bonus."
+     ],
+     [
+      "Rabid Raccoons Round",
+      "Hit the jumping raccoons. Complete the series to start the round."
+     ],
+     [
+      "Double Scoring",
+      "Complete Snake Rumble Roll to light Combo. Make the combo at the right ramp, then go through the lit left return lane."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Post-Save",
+      "Hit the lit bottom targets. When the center post lights up, press the launch button to activate it."
+     ],
+     [
+      "Display",
+      "Whenever you can, look up at the display: it tells you what to do."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

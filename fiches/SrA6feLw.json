@@ -1,0 +1,55 @@
+{
+ "guide": {
+  "id": "freefall",
+  "vps": [
+   "SrA6feLw"
+  ],
+  "title": "Freefall",
+  "sub": "Stern · 1981",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Marque un maximum de points. Vise *la séquence des couloirs numérotés* : une fois complète, elle allume WOW, qui vaut une bille supplémentaire.",
+    "note": "Commence par les couloirs numérotés."
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Couloirs numérotés",
+      "Passe dessus : 500 points, et les cibles tombantes correspondantes s’allument."
+     ],
+     [
+      "WOW",
+      "Complète la séquence numérotée pour l’allumer jusqu’à la fin de la bille. Sa valeur : une bille en plus."
+     ],
+     [
+      "Cibles tombantes",
+      "Abats-les toutes : 5 000 points, puis elles se relèvent."
+     ],
+     [
+      "Cibles jaunes",
+      "Les passages sur les contacts les allument. Elles rapportent alors davantage."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Bumpers étoile",
+      "Quand ils sont allumés, ils marquent 1 000 points."
+     ],
+     [
+      "Tilt",
+      "Secoue avec retenue : un tilt te coûte la bille en jeu et une bille de plus."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

@@ -1,0 +1,50 @@
+{
+ "guide": {
+  "id": "mars-trek",
+  "vps": [
+   "wisBSsn3Tc"
+  ],
+  "title": "Mars Trek",
+  "sub": "Sonic · 1977",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Complète *MARS TREK* pour décrocher le *Special*. En chemin, vise le double bonus et l’extra ball.",
+    "note": "Commence par les cibles MARS et TREK."
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "MARS",
+      "Réussis les cibles MARS : 10 000 points."
+     ],
+     [
+      "TREK",
+      "Réussis TREK à la cible centrale : 10 000 points."
+     ],
+     [
+      "Double Bonus",
+      "Valide le E et le K pour l’allumer."
+     ],
+     [
+      "Extra Ball",
+      "Monte le bonus jusqu’à la position 50 000 pour allumer l’extra ball. Passe par le couloir « Run-Way » quand il est allumé pour la gagner."
+     ],
+     [
+      "Loterie",
+      "En fin de partie, si les 3 derniers chiffres de ton score correspondent aux numéros allumés au fronton, tu gagnes 1 partie gratuite."
+     ],
+     [
+      "Tilt",
+      "Ne secoue pas trop : le tilt te pénalise sur la bille en jeu, sans t’éliminer de la partie."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

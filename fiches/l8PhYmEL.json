@@ -1,0 +1,79 @@
+{
+ "guide": {
+  "id": "the-bally-game-show",
+  "vps": [
+   "l8PhYmEL"
+  ],
+  "title": "The Bally Game Show",
+  "sub": "Bally · 1990",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Allume les lettres des prix *TV, TRIP, TRUCK et CAR* pour ouvrir le lock. Pendant le multiball, vise le *Grand Prize*.",
+    "note": "Commence par réussir Spot Letter quand il est allumé : tu gagnes des lettres."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Réussis Spot Letter quand il est allumé pour allumer les lettres.",
+     "Complète CAR, TRUCK, TRIP et TV : le lock s’allume.",
+     "Pendant le multiball, va chercher le Grand Prize : il peut valoir jusqu’à 3 millions."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Spin Wheel",
+      "La roue donne le score allumé. Elle peut aussi offrir Hold Bonus, 250 000 points, ou allumer l’extra ball ou 4 millions."
+     ],
+     [
+      "Nudge",
+      "Quand Nudge clignote, monte la rampe : la roue avance d’un cran dans le sens horaire."
+     ],
+     [
+      "Wheel Challenge",
+      "Obtiens 3 lettres en 18 secondes pour allumer 4 millions sur la roue."
+     ],
+     [
+      "Prizes",
+      "Décroche un prix : l’extra ball et les $250,000 s’allument sur la roue."
+     ],
+     [
+      "Big Bucks",
+      "Il rapporte de 100 000 à 1 million."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Skill shot",
+      "Au lancement, vise le couloir central du haut quand il clignote : il donne le multiplicateur de bonus."
+     ],
+     [
+      "Couloirs du haut",
+      "Allume les 3 pour faire monter le multiplicateur de bonus."
+     ],
+     [
+      "Retour droit",
+      "Il allume 5X et le spinner à 3K."
+     ],
+     [
+      "Retour gauche",
+      "Il allume le spinner à 3K."
+     ],
+     [
+      "Outlanes",
+      "Quand un couloir extérieur est allumé, il donne une extra ball."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

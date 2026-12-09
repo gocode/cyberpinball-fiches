@@ -1,0 +1,64 @@
+{
+ "guide": {
+  "id": "beat-the-clock",
+  "vps": [
+   "KfDv1cCO"
+  ],
+  "title": "Beat the Clock",
+  "sub": "Bally · 1985",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "shots": {},
+    "intro": "Here, you don't count balls but *Time Units*. Score as many points as you can before running out of time.",
+    "note": "Think about the S-T-O-P targets for the clock and the top lanes A-B-C-D for points."
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "S-T-O-P",
+      "Hit the S-T-O-P targets to stop the clock."
+     ],
+     [
+      "A-B-C-D",
+      "Complete the top lanes to light Playfield Scores Double, Playfield Scores Triple and the Special in the outer lanes."
+     ],
+     [
+      "Time Units",
+      "Complete both star-return lanes to gain time."
+     ],
+     [
+      "End of Game",
+      "When time runs out, your game ends when the ball drains into the outlet hole. Players who still have time keep playing."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Special in the Center of the Playfield",
+      "When the Special is lit, aim for the top saucer or knock down the drop targets."
+     ],
+     [
+      "Special in the Lanes",
+      "When lit, it can also be taken through the right button lane or the outer lanes."
+     ],
+     [
+      "Tilt",
+      "Don't shake too hard: a tilt costs 15 Time Units, on top of the time the ball spends on the playfield."
+     ],
+     [
+      "Multiplayer",
+      "Up to 4 players take turns. You can join a game already in progress."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

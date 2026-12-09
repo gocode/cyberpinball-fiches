@@ -1,0 +1,41 @@
+{
+ "guide": {
+  "id": "fallout-season-one",
+  "vps": [
+   "7lRqLeldtK"
+  ],
+  "title": "Fallout - Season One",
+  "sub": "Original · 2024",
+  "source": "Written for Cyber Pinball from the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Knock down the targets, then enter the Vault: *it's your Jackpot*.",
+    "note": "Start with the drop targets."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "In multiball, points are multiplied by 2 or 3.",
+     "Look at the playfield: it shows you the multiplier."
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Nuka-Cola",
+      "Look under your cap: you have a chance to win 1 million points."
+     ],
+     [
+      "Mr Handy",
+      "Light up Mr Handy to win a bonus trip to Los Angeles."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

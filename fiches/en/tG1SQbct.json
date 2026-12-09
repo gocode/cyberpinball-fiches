@@ -1,0 +1,71 @@
+{
+ "guide": {
+  "id": "the-dark-crystal-pinball",
+  "vps": [
+   "tG1SQbct"
+  ],
+  "title": "The Dark Crystal Pinball",
+  "sub": "Original · 2020",
+  "source": "Written for Cyber Pinball from the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Complete the *12 quests*, then defeat the Skeksis in the Crystal Chamber during the great conjunction of the 3 suns.",
+    "note": "Start with the central ramp: it launches the selected quest."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Complete 4 quests to play Observatory Attack, a 3-ball multiball.",
+     "Complete 8 quests to play Attack on the Podlings, also a 3-ball multiball.",
+     "Keep your balls in play: these two battles end with the multiball."
+    ]
+   },
+   {
+    "title": "Final Mode",
+    "steps": [
+     "Complete all 12 quests to start The Great Conjunction.",
+     "Face the Skeksis and reunite the 3 suns in a *5-ball* multiball.",
+     "Make the most of it: all shots score double and all jackpots are active."
+    ]
+   },
+   {
+    "title": "The Quests",
+    "tips": [
+     [
+      "Start",
+      "A quest is chosen at random at the start of the game and \"Begin Quest\" flashes. Shoot the central ramp to launch it."
+     ],
+     [
+      "Choice",
+      "Outside a quest, hit the captive ball to change quests."
+     ],
+     [
+      "Completed quests",
+      "A completed quest can no longer be chosen, unless all quests are finished or in a new game."
+     ],
+     [
+      "Success",
+      "Complete all the tasks of the quest to validate it. A random reward may also grant it to you."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Bumper skill shot",
+      "Aim for the lit 'Skill Shot' light above the bumpers."
+     ],
+     [
+      "Captive skill shot",
+      "Launch the ball harder, then hit the captive ball within 6 seconds."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

@@ -1,0 +1,84 @@
+{
+ "guide": {
+  "id": "flash-gordon",
+  "vps": [
+   "18iwweY9"
+  ],
+  "title": "Flash Gordon",
+  "sub": "Bally · 1981",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Light the *saucer multipliers*, then get the ball into the saucer to raise table points. Also complete the targets to grow your bonuses.",
+    "note": "Start with the flashing arrows 1-2-3."
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Mini Bonus",
+      "Light arrows 1-2-3: Mini Bonus at 50,000, saucer at 2X, and top bumper lit."
+     ],
+     [
+      "Super Bonus",
+      "Light the amber, yellow, blue and white lights (4 drop targets, 2 right targets, return lanes): Super Bonus at 100,000 and saucer at 3X."
+     ],
+     [
+      "Saucer 2X / 3X",
+      "When 2X or 3X is lit, get the ball into the saucer: table points are multiplied for 15 seconds."
+     ],
+     [
+      "Saucer 5X",
+      "Light 2X and 3X together before entering the saucer: the table goes to 5X."
+     ]
+    ]
+   },
+   {
+    "title": "Targets and Prizes",
+    "tips": [
+     [
+      "4 Drop Targets",
+      "Clear the bank up to 4 times: the saucer value goes up and the spinners light up."
+     ],
+     [
+      "Special",
+      "On the 5th bank of 4 drop targets, the outer lanes light up for the Special."
+     ],
+     [
+      "Targets 1-2-3",
+      "Clear them a 2nd, then a 3rd time to light and increase the value of the top target."
+     ],
+     [
+      "Super Ring Bonus",
+      "When the isolated target is cleared, the launch lane contact gives this bonus."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "2X and 3X Bonus",
+      "Clear the targets in a row (inline) to light these bonus multipliers."
+     ],
+     [
+      "4X and 5X Bonus",
+      "After 3X, clear the top targets 1-2-3 for 4X. Then clear the 4 bottom targets for 5X."
+     ],
+     [
+      "End of Ball",
+      "Mini and Super Bonus are only paid when the ball falls into the exit hole."
+     ],
+     [
+      "Limits",
+      "Only one extra ball maximum per ball in play. A tilt costs you the current ball."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

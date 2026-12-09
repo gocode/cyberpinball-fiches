@@ -1,0 +1,73 @@
+{
+ "guide": {
+  "id": "iron-man-pro-vault-edition",
+  "vps": [
+   "zgubR4I-j3"
+  ],
+  "title": "Iron Man (Pro Vault Edition)",
+  "sub": "Stern · 2014",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {},
+    "intro": "Affronte les personnages et lance leurs multiballs. *Réunis-les tous* pour atteindre Do or Die Time.",
+    "note": "Pour commencer, vise les spinners : ils servent à Iron Monger et font aussi monter la valeur des bumpers."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Iron Monger : épelle MONGER avec les spinners pour ouvrir le combat. Cogne ensuite Iron Monger pour obtenir Iron Monger Multiball.",
+     "Whiplash : attaque les cibles fixes Whiplash pour décrocher Whiplash Multiball.",
+     "War Machine : touche les cibles Drone (Ground, Air, Tactical, Sea) pour l’allumer.",
+     "Vise alors War Machine : War Machine Multiball démarre."
+    ]
+   },
+   {
+    "title": "Mode final",
+    "steps": [
+     "Rassemble Iron Man, War Machine, Iron Monger, Whiplash et les Drones : tu ouvres Do or Die Time.",
+     "Autre objectif : collecte les armures Mark I à VI pour jouer Jericho Missle Mayhem."
+    ],
+    "final": "Do or Die Time"
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "We Got a Bogey",
+      "Passe par les rampes gauche et droite pour lancer cette manche de points chronométrée."
+     ],
+     [
+      "Iron Man",
+      "Épelle IRON MAN sur les cibles fixes de gauche et de droite. Des bonus à durée limitée s’activent."
+     ],
+     [
+      "Super Pops",
+      "Fais les 3 spinners pour les déclencher."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "S.H.I.E.L.D.",
+      "Complète les 2 couloirs du haut et les 4 du bas : ton multiplicateur de bonus grimpe."
+     ],
+     [
+      "Mystery Award",
+      "Une fois S.H.I.E.L.D. allumé, tire à War Machine pour empocher la surprise."
+     ],
+     [
+      "Bumpers",
+      "Chaque spinner gonfle un prix progressif lié aux bumpers. Fais-les tourner souvent."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

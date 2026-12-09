@@ -1,0 +1,80 @@
+{
+ "guide": {
+  "id": "robots-invasion",
+  "vps": [
+   "CWSCZIb1cq"
+  ],
+  "title": "Robots Invasion",
+  "sub": "Original · 2024",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {},
+    "intro": "Repousse l’invasion en menant à bien les missions. *Garde tes rangs au plus haut* : ils peuvent payer gros au moment du Killshot."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Fais d’abord baisser le niveau de menace pour débloquer les bonus spéciaux.",
+     "Touche ensuite la Mystery Feature : elle lance Wac-a-Bots Multiball ou City Evacuation.",
+     "Dans Wac-a-Bots, frappe les robots.",
+     "Dans City Evacuation, passe par les inlanes."
+    ]
+   },
+   {
+    "title": "Les missions",
+    "tips": [
+     [
+      "Power Plant Crisis",
+      "Frappe Brutus 10 fois. Pour le Killshot, abats les cibles N*U*K*E."
+     ],
+     [
+      "Downtown Destruction",
+      "Active l’interrupteur Sol Missile avant chaque tir. Il faut 4 tirs pour nettoyer le niveau."
+     ],
+     [
+      "Scrap Yard Shuffle",
+      "Le Killshot n’est possible que lorsque l’Intruder est à découvert."
+     ],
+     [
+      "Metal to Metal",
+      "Tu diriges le robot bleu. Cogne le robot jaune 10 fois."
+     ],
+     [
+      "Hostile Takeover",
+      "Allume l’interrupteur Air Missile pour que tes coups comptent. Touche le Mothership 10 fois."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Rangs",
+      "Avec 4 rangs pendant un Killshot, tu gagnes un million de plus."
+     ],
+     [
+      "Rank Switch",
+      "Il active les aimants des couloirs avant."
+     ],
+     [
+      "Multiplicateur",
+      "Visite le Crash Site pour le faire monter."
+     ],
+     [
+      "Transponder",
+      "Touche-le 10 fois pour faire aussi monter le multiplicateur."
+     ],
+     [
+      "Extra Ball",
+      "Ramasse 30 Energy Cubes."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

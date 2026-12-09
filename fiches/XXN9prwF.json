@@ -1,0 +1,82 @@
+{
+ "guide": {
+  "id": "the-legend-of-zelda",
+  "vps": [
+   "XXN9prwF"
+  ],
+  "title": "The Legend of Zelda",
+  "sub": "Original · 2015",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {},
+    "intro": "Frappe les gardes pour faire monter Ganondorf, puis touche-le pour *ouvrir la porte du château*. Vise ensuite les tours et lance les *multiballs*.",
+    "note": "Au lancement, vise l’entrée arrière du château pour le skill shot."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Porte ouverte : tire 4 fois la tour droite pour allumer les lumières Triforce.",
+     "Lumières Triforce allumées : tire la tour gauche pour un multiball à 4 billes.",
+     "En multiball, retourne à la tour gauche pour le Jackpot.",
+     "Rampe Ocarina : allume ses 4 lumières avec le capteur du couloir gauche, puis monte la rampe pour un multiball.",
+     "Touche les 11 rollovers : Score Madness Multiball, 2 billes, scores x2 et sauve-bille de 20 secondes."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Bouclier",
+      "Les 7 cibles et le trou droit allument ses 8 lumières. Bouclier complet : vise le trou pour le Jackpot ou le score Extra Life."
+     ],
+     [
+      "Triforce",
+      "Porte ouverte et 4 lumières Triforce allumées : un nouveau tir sur la tour droite donne 5 000 points."
+     ],
+     [
+      "Entrée arrière",
+      "Elle vaut 5 000 points. Au 5e tir, les monstres (cibles tombantes gauches) montent et le Jackpot s’allume."
+     ],
+     [
+      "Couloir gauche du château",
+      "Ses 3 lumières rapportent de plus en plus. Le 4e passage allume le Jackpot au trou en bas à droite."
+     ],
+     [
+      "Bille captive",
+      "Touche 4 fois la cible 4 : les monstres montent et le Jackpot s’active sur la cible tombante gauche."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Super skill shot",
+      "Vise l’entrée arrière du château avec le flipper en haut à droite."
+     ],
+     [
+      "Extra ball",
+      "10 tirs dans la rampe Ocarina allument l’extra ball à gauche. Va la chercher sur les cibles tombantes gauches."
+     ],
+     [
+      "Shoot Again",
+      "5 tirs dans la rampe Ocarina allument Shoot Again pendant 20 secondes."
+     ],
+     [
+      "Mystery",
+      "Les cibles du château alternent kickback et Mystery. Mystery allumé : tente le trou droit ou, porte ouverte, la tour gauche."
+     ],
+     [
+      "Bonus",
+      "Les couloirs à épée augmentent le bonus. Allume-les tous pour le multiplicateur."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

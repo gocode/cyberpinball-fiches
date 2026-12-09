@@ -1,0 +1,60 @@
+{
+ "guide": {
+  "id": "the-who-s-tommy-pinball-wizard",
+  "vps": [
+   "p3HP_P2H"
+  ],
+  "title": "The Who's Tommy Pinball Wizard",
+  "sub": "Data East · 1994",
+  "source": "Written for Cyber Pinball from the instruction card (shop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Spell *T-O-M-M-Y* by shooting into the Mirror, then enter it to play *4 balls*. During multiball, go for the Jackpots on the ramps.",
+    "note": "Start by aiming for the Mirror."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Shoot the Mirror to spell T-O-M-M-Y.",
+     "Then enter the Mirror: 4-ball multiball starts.",
+     "Shoot the ramps to collect the Jackpots.",
+     "Spell T-O-M-M-Y again at the Mirror to light the Super Jackpots."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Union Jack",
+      "Make one orbit to light Union Jack Collect. Then shoot it to start the flashing feature."
+     ],
+     [
+      "Genius Hole",
+      "Shoot the Eject to receive various Skill Level Awards."
+     ],
+     [
+      "Mystery",
+      "Go up the right ramp to light Mystery, then collect it at the Eject."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Skill Shot",
+      "At launch, send the ball into the hidden hole behind the Parachute."
+     ],
+     [
+      "Become Tommy",
+      "Hold the Extra Ball button down when you start your game."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

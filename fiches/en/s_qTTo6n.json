@@ -1,0 +1,47 @@
+{
+ "guide": {
+  "id": "truck-stop",
+  "vps": [
+   "s_qTTo6n"
+  ],
+  "title": "Truck Stop",
+  "sub": "Bally · 1988",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Roll up to the destination city. To do that, *spell C-I-T-Y five times* and aim for Multi-Ball at the Gas Station.",
+    "note": "Start with the ramp: it gives you the letters of CITY."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Complete the flashing CITY lights to prepare the ball lock.",
+     "When the lock is lit, send the ball to the Gas Station: it holds the ball.",
+     "Spell C-I-T-Y five times to reach the destination and prepare the release.",
+     "When \"Multi-Ball\" is lit, the Gas Station starts the multiball."
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Ramp",
+      "Shoot the ramp to score CITY letters."
+     ],
+     [
+      "Mushrooms",
+      "When they are lit, hit them: they also give CITY letters."
+     ],
+     [
+      "Bonus",
+      "Hit the center drop targets first. They prepare the center target, which raises the bonus multiplier."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

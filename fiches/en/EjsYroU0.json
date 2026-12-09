@@ -1,0 +1,50 @@
+{
+ "guide": {
+  "id": "big-house",
+  "vps": [
+   "EjsYroU0"
+  ],
+  "title": "Big House",
+  "sub": "Gottlieb · 1989",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Escape from prison. Shoot *ESCAPE* when it flashes to start multiball, and complete *JAILBREAK* to go for the Special.",
+    "note": "Start with the Cell Block targets and the letters of JAILBREAK."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Watch the ESCAPE lettering.",
+     "As soon as it flashes, shoot it: multiball starts.",
+     "When Last Chance is lit, it frees a trapped ball."
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Upper Special",
+      "Spell J-A-I-L-B-R-E-A-K in full to light it."
+     ],
+     [
+      "Lower Special",
+      "When the drop target bank flashes, knock down all of them."
+     ],
+     [
+      "Extra Ball",
+      "Complete Cell Block targets 1 to 4. The upper lane then lights for the extra ball."
+     ],
+     [
+      "Multiplier",
+      "Each point scored knocks the wall down a little. Knock it down to raise the multiplier."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

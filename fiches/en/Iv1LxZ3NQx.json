@@ -1,0 +1,55 @@
+{
+ "guide": {
+  "id": "tropic-isle",
+  "vps": [
+   "Iv1LxZ3NQx"
+  ],
+  "title": "Tropic Isle",
+  "sub": "Gottlieb · 1962",
+  "source": "Written for Cyber Pinball from the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "*Get the monkeys to climb to the top of the palm tree* to earn replays. Hit targets A-B-C-D to move them up.",
+    "note": "Start by aiming for targets A, B, C and D."
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Monkeys",
+      "Complete the A-B-C-D target series: one monkey advances and you score 200 points."
+     ],
+     [
+      "Palm Tree",
+      "Bring 1, 2 or 3 monkeys to the top: this is worth 1, 2 or 3 replays."
+     ],
+     [
+      "Special",
+      "Pass lanes 1 to 5 to light the exit hole and the Special lanes."
+     ],
+     [
+      "Special Lit",
+      "Shoot through a Special lane when it is lit: you win 1 replay."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Score Levels",
+      "Earn 1 replay at 1100, 1300, 1500 and 1600 points."
+     ],
+     [
+      "Match",
+      "At the end of the game, if the last digit of your score matches the number lit on the backbox, you win 1 replay."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

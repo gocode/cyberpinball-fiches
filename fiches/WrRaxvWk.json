@@ -1,0 +1,47 @@
+{
+ "guide": {
+  "id": "volley",
+  "vps": [
+   "WrRaxvWk"
+  ],
+  "title": "Volley",
+  "sub": "Gottlieb · 1976",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Marque un maximum de points en 3 billes. *Complète les drop targets bleues, jaunes et vertes* pour allumer le Special aux rollovers du haut.",
+    "note": "Commence par les drop targets."
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Special",
+      "Abats les drop targets des trois couleurs : bleu, jaune et vert. Passe ensuite par les rollovers du haut allumés. Le Special donne une partie gratuite."
+     ],
+     [
+      "Bumpers",
+      "Les bumpers bleus et verts valent 100 points. Allumés, ils en valent 1 000."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Contacts du bas",
+      "Chaque contact du bas du plateau rapporte 1 000 points."
+     ],
+     [
+      "Match",
+      "En fin de partie, un numéro apparaît au fronton. S’il est égal aux deux derniers chiffres de ton score, tu gagnes une partie gratuite."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

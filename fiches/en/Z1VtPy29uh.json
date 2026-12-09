@@ -1,0 +1,76 @@
+{
+ "guide": {
+  "id": "halloween-1978-1981",
+  "vps": [
+   "Z1VtPy29uh"
+  ],
+  "title": "Halloween 1978-1981",
+  "sub": "Original · 2022",
+  "source": "Written for Cyber Pinball from the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Goal",
+    "all": true,
+    "shots": {},
+    "intro": "Build up the bonus, then *cash it in*. Light A and B for the *multiball*.",
+    "note": "Start with the drop targets “SHAPE”, at the top."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Hit the orange fixed targets at the top to light triangles A and B.",
+     "With A and B lit, the multiball is ready. The value added to the “SHAPE” bonus is also doubled.",
+     "Send the ball into the top-right saucer to start the multiball."
+    ]
+   },
+   {
+    "title": "Bonus and Extra Ball",
+    "tips": [
+     [
+      "SHAPE Bonus",
+      "Clear the “SHAPE” targets to raise the bonus. Then go cash it in at the lit saucer at the top left."
+     ],
+     [
+      "Targets 1-2-3",
+      "On the left, hit them in order: bonus advanced and collected, 10 units of Extended Play, left number stopped."
+     ],
+     [
+      "4 right targets",
+      "Clear all four: bonus advanced and collected, 5 units of Extended Play, right number stopped."
+     ],
+     [
+      "Extra Ball",
+      "Stop both numbers on the same value. Only one Extra Ball per ball in play."
+     ],
+     [
+      "Extended Play",
+      "Stack up units: this feature gives you extra balls after your last ball."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Gun Bullets",
+      "You start with 5. Go up a side lane to the “SHAPE” zone to earn more."
+     ],
+     [
+      "Balls left",
+      "When the bonus is cashed in at the end of the game, each remaining gun bullet is worth 10,000 points."
+     ],
+     [
+      "Ball save",
+      "At the start of each ball, the left outlane is protected for 60 seconds."
+     ],
+     [
+      "Tilt",
+      "Don't nudge too hard: a tilt costs you the current ball."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

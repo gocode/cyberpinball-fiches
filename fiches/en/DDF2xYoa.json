@@ -1,0 +1,59 @@
+{
+ "guide": {
+  "id": "astro",
+  "vps": [
+   "DDF2xYoa"
+  ],
+  "title": "Astro",
+  "sub": "Gottlieb · 1971",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Score points and complete *STAR TREK*, using the purple and green stars, to earn the *WOW*.",
+    "note": "Start by collecting the letters S-T-A-R and T-R-E-K."
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "S-T-A-R",
+      "Complete all four letters to light the yellow bumper."
+     ],
+     [
+      "T-R-E-K",
+      "Collect these four letters to light the green bumper."
+     ],
+     [
+      "WOW",
+      "Finish STAR TREK and the purple and green stars. You get the WOW, and two WOW targets light up."
+     ],
+     [
+      "WOW Value",
+      "On extra-ball settings, the WOW is worth 1 extra ball. The game then continues."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "After the Sequence",
+      "If the ball drains after the sequence is finished, the sequence resets to zero."
+     ],
+     [
+      "What You Keep",
+      "When it resets, the bumpers stay lit. The letters S, R, T and K are given to you."
+     ],
+     [
+      "Tilt",
+      "Don't nudge too hard. Depending on the setting, a tilt costs the ball in play and one more ball."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

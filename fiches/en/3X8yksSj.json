@@ -1,0 +1,64 @@
+{
+ "guide": {
+  "id": "evel-knievel",
+  "vps": [
+   "3X8yksSj"
+  ],
+  "title": "Evel Knievel",
+  "sub": "Bally · 1977",
+  "source": "Written for Cyber Pinball from the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "shots": {},
+    "intro": "Score as many points as you can and win free games. Complete *C-Y-C-L-E*, *S-U-P-E-R*, and hit *all the targets*.",
+    "note": "Start with the C, L, E targets on the right side: they light the center bumper."
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "C-L-E",
+      "Hit all three targets on the right. The center bumper lights up and is worth 1,000 points."
+     ],
+     [
+      "C-Y-C-L-E",
+      "Complete the word to light the Special at the outlanes."
+     ],
+     [
+      "Spinners",
+      "Hit all the targets. The spinners then light up alternately for 1,000 points."
+     ],
+     [
+      "S-U-P-E-R",
+      "Complete the word to win a free game."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Outlane Special",
+      "Outlane lit: if your ball goes through it, you win a free game."
+     ],
+     [
+      "Target Special",
+      "When the Target Special is lit, hit all the targets for a free game."
+     ],
+     [
+      "Extra Ball",
+      "You can win at most one per ball played."
+     ],
+     [
+      "Tilt",
+      "Don't shake the machine too hard: a tilt costs you the current ball."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

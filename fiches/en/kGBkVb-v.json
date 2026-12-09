@@ -1,0 +1,82 @@
+{
+ "guide": {
+  "id": "ac-dc-luci-premium",
+  "vps": [
+   "kGBkVb-v"
+  ],
+  "title": "AC/DC (LUCI Premium)",
+  "sub": "Stern · 2013",
+  "source": "Written for Cyber Pinball from the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Choose your song, launch *multiballs* and play all the tracks to reach *Encore*. To start, aim for both ramps: they prepare Jam Multiball."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Light *Jam Multiball* with the left and right ramps.",
+     "Light *Album Multiball* by aiming for AC/DC, T.N.T. or ROCK.",
+     "Light *Tour Multiball* via the left loop (spinner) or the right loop (jukebox).",
+     "Once a multiball is lit, shoot the right ramp. The ball loads the cannon and launches the game."
+    ]
+   },
+   {
+    "title": "Final Mode",
+    "steps": [
+     "Play all the songs to start *Encore*.",
+     "Reach the end of Encore to win the Encore Progressive Jackpot."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Jukebox",
+      "Change the song with the flipper buttons. Confirm with the FIRE button."
+     ],
+     [
+      "Super Features",
+      "During a song, aim for the flashing music notes. You trigger one of four bonuses: Targets, Lanes, Loops or Combos."
+     ],
+     [
+      "Cannon",
+      "Spell FIRE to prepare Cannon Fodder, Cannon Volley or Cannon Chaos. Load and fire via the right ramp."
+     ],
+     [
+      "Lower Playfield",
+      "Complete the flashing devil horns. Then go to the jukebox to access the lower playfield."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Extra Ball",
+      "Complete AC/DC, T.N.T. and ROCK to light it at the right loop."
+     ],
+     [
+      "Special",
+      "These same three sets light it. Complete them once more to collect it."
+     ],
+     [
+      "Songs: Ramps and Loops",
+      "Highway to Hell: right ramp. Rock n Roll Train: left ramp. War Machine: left loop and spinner. Hell Ain’t a Bad Place to Be: right loop."
+     ],
+     [
+      "Songs: Letters",
+      "Each song boosts one zone. Back in Black: AC/DC. T.N.T.: T.N.T. Let There Be Rock: ROCK. Whole Lotta Rosie: AXE."
+     ],
+     [
+      "Songs: The Rest",
+      "You Shook Me All Night Long: bumpers. For Those About to Rock: FIRE and cannon. Hells Bells: bell. Thunderstruck: lightning bolts."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

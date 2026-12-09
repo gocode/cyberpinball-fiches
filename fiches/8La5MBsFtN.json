@@ -1,0 +1,110 @@
+{
+ "guide": {
+  "id": "dragonball-super-saiyan-edition",
+  "vps": [
+   "8La5MBsFtN"
+  ],
+  "title": "Dragonball - Super Saiyan Edition",
+  "sub": "Original · 2025",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "*Lance les batailles* et enchaîne ennemis et entraînements. Vise aussi les multiballs.",
+    "note": "Commence par 4 tirs en rampes ou orbites, au choix mélangés. Les 4 cibles Goku du haut marchent aussi."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Capsule Corp : allume ses deux cibles, puis vise l’écope. Le lot est au hasard et peut être un 3 billes à score doublé.",
+     "Dragon Radar : verrouille 3 billes pour un 3 billes. Jackpots au Tournoi mondial, au départ de bataille et au radar.",
+     "Bats Golden Frieza : 5 billes. 5 orbites allument l’extra ball, à prendre sur la rampe gauche.",
+     "Finis 3 fois les cibles Goku : 4 billes. Refais-les toutes, puis prends l’extra ball sur la rampe gauche.",
+     "Pendant un multiball, 20 coups de bumper ajoutent une bille."
+    ]
+   },
+   {
+    "title": "Les ennemis",
+    "tips": [
+     [
+      "Cell",
+      "Orbite gauche, puis droite, puis centre. Finis à l’écope."
+     ],
+     [
+      "Zamasu",
+      "Alterne les rampes : gauche, droite, gauche, droite. Puis l’écope."
+     ],
+     [
+      "Goku Black",
+      "Réussis 2 fois chaque rampe, dans l’ordre que tu veux, puis vise l’écope."
+     ],
+     [
+      "Golden Frieza",
+      "Fais 3 orbites au choix, puis recommence la série. L’écope conclut et donne le multiball."
+     ],
+     [
+      "Kaio",
+      "Le mode sorcier du Kaio Suprême ou du Roi Kaio part tout seul quand la bille se perd."
+     ]
+    ]
+   },
+   {
+    "title": "Les entraînements",
+    "tips": [
+     [
+      "Trunks",
+      "100 tours de spinner, puis écope : jackpots sur les rampes."
+     ],
+     [
+      "Vegeta",
+      "Touche chaque cible allumée, puis écope : extra ball allumée."
+     ],
+     [
+      "Piccolo",
+      "Passe 5 fois la porte du Tournoi mondial : tu pourras rejouer une bataille."
+     ],
+     [
+      "Goku",
+      "Complète 3 fois ses cibles, puis écope : special allumé."
+     ],
+     [
+      "Bonus",
+      "Si les 2 ennemis qui entourent le héros sont allumés au départ, son prix tombe tout de suite."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Extra ball et special",
+      "Une fois allumés, va les chercher sur la rampe gauche ou droite. Un combo Flying Nimbus à 4 voies allume l’extra ball, à 5 voies le special."
+     ],
+     [
+      "Senzu",
+      "Abats toutes les cibles haricots, au milieu : 20 secondes de sauvegarde. Il en faut une de plus à chaque fois."
+     ],
+     [
+      "Kickback",
+      "Allume ses deux cibles. Après chaque usage, il en demande une de plus."
+     ],
+     [
+      "Couloirs",
+      "6 passages en couloirs intérieurs allumés : +3 s de sauvegarde (30 s au plus). Couloir extérieur allumé : -2 s."
+     ],
+     [
+      "Tournoi mondial",
+      "10 coups sur la bille captive ouvrent l’entrée, avec un jackpot dedans. À 25 coups, il est doublé."
+     ],
+     [
+      "Gros score",
+      "10 rampes gauches ouvrent la Chambre du temps : gros points jusqu’à la perte de bille."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

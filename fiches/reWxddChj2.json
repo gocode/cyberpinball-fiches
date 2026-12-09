@@ -1,0 +1,68 @@
+{
+ "guide": {
+  "id": "big-town",
+  "vps": [
+   "reWxddChj2"
+  ],
+  "title": "Big Town",
+  "sub": "Playmatic · 1978",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {},
+    "intro": "Marque un maximum de points. *Abats les bancs de cibles* pour multiplier ton bonus et viser les parties gratuites.",
+    "note": "Commence par vider un banc de cibles."
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Double Bonus",
+      "Abats un banc de cibles. Le couloir central du haut est alors lié à 30 000 points."
+     ],
+     [
+      "Triple Bonus",
+      "Abats les deux bancs de cibles."
+     ],
+     [
+      "Bumpers allumés",
+      "Passe au couloir central du haut pour ajouter du bonus. Passe au couloir latéral gauche pour 300 000 points."
+     ],
+     [
+      "Extra Ball",
+      "Lumière Extra Ball allumée, envoie la bille dans le trou éjecteur. Vise ensuite le couloir en bas à gauche pour la bille supplémentaire."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Replay des bancs",
+      "Abats deux fois les deux bancs de cibles pour gagner une partie gratuite."
+     ],
+     [
+      "Replay du couloir",
+      "Abats les cibles AA-BB et CC-DD, puis passe par le couloir en bas à droite."
+     ],
+     [
+      "High Score To Date",
+      "Dépasse le record affiché : il vaut 3 parties gratuites."
+     ],
+     [
+      "Autres replays",
+      "Le score et la loterie de fin de partie (Match) peuvent aussi en donner."
+     ],
+     [
+      "Tilt",
+      "Ne secoue pas trop : un tilt pénalise seulement la bille en cours."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

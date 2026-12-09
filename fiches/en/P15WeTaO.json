@@ -1,0 +1,62 @@
+{
+ "guide": {
+  "id": "24",
+  "vps": [
+   "P15WeTaO"
+  ],
+  "title": "24",
+  "sub": "Stern · 2009",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Start the *three multiballs*: Suitcase, Sniper and Safe House. Meanwhile, advance the *24 Scenes*.",
+    "note": "To begin, aim for the left ramp: it qualifies the Suitcase."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Suitcase Multiball: qualify the Suitcase by shooting the left ramp.",
+     "Then go through the right ramp to lock balls in the Suitcase and start the multiball.",
+     "Sniper: hit the bumpers or the Sniper to start Sniper Hurry-Up.",
+     "Then aim for the Sniper: you collect the Hurry-Up and start Sniper Multiball.",
+     "Safe House: hit the drop targets or the Safe House to start Terrorist Hurry-Up.",
+     "Then aim for the Safe House: you collect the Hurry-Up and start Safe House Multiball."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Mole Hurry-Up",
+      "Hit the Mole targets to start it. Collect it through the left ramp: the Mole X multipliers light up."
+     ],
+     [
+      "24 Scenes",
+      "Shoot the lit 24 arrows to advance through the scenes. Completing the CHLOE targets also advances them."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "CTU Lanes",
+      "Complete the top lanes, C-T-U, to raise the bonus multiplier."
+     ],
+     [
+      "CELL Lanes",
+      "Complete the bottom lanes, C-E-L-L, to light the Cell Phone target."
+     ],
+     [
+      "Mystery Award",
+      "Hit the lit Cell Phone target to receive it."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

@@ -1,0 +1,68 @@
+{
+ "guide": {
+  "id": "spirit-of-76",
+  "vps": [
+   "0OkbyC0p"
+  ],
+  "title": "Spirit of 76",
+  "sub": "Gottlieb · 1975",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {},
+    "intro": "Marque un maximum de points en 3 billes. Complète *la séquence A-B-C-D-E* et *toutes les cibles tombantes* pour allumer les récompenses du trou.",
+    "note": "Commence par les lettres et les cibles tombantes."
+   },
+   {
+    "title": "Les récompenses du trou",
+    "tips": [
+     [
+      "Extra Ball",
+      "Complète A-B-C-D-E. Le trou s’allume alors par moments pour une bille en plus."
+     ],
+     [
+      "Double Bonus",
+      "Abats toutes les cibles tombantes. Le trou s’allume alors par moments pour le double bonus."
+     ],
+     [
+      "Special",
+      "Réussis la séquence A-B-C-D-E et toutes les cibles tombantes. Le trou s’allume alors par moments pour le Special."
+     ],
+     [
+      "B et D",
+      "Passe dans le couloir B ou D : tu valides les deux lettres d’un coup."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Bonus",
+      "Il est compté à la fin de la bille. Le trou le paie aussi quand il est allumé pour le double bonus."
+     ],
+     [
+      "Bonus x4",
+      "Si les lampes de double bonus sont allumées, le trou paie 4 fois la valeur de bonus affichée."
+     ],
+     [
+      "Boutons de passage",
+      "Ils donnent 100 points. Allumés, ils en donnent 500 et font monter le bonus."
+     ],
+     [
+      "Bumpers bleus",
+      "Chaque bumper bleu rapporte 1 000 points."
+     ],
+     [
+      "Loterie et tilt",
+      "En fin de partie, si les deux derniers chiffres de ton score sortent au fronton, tu gagnes une partie. Un tilt ne t’élimine pas."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

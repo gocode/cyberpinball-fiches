@@ -1,0 +1,62 @@
+{
+ "guide": {
+  "id": "backstreet-boys",
+  "vps": [
+   "dHA4TMcVGm"
+  ],
+  "title": "Backstreet Boys",
+  "sub": "Original · 2025",
+  "source": "Written for Cyber Pinball from the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Make the concert come alive: advance the *World Tour*, start the *Fan Club Multiball* and aim for the *Encore*.",
+    "note": "After inserting a coin, hit the Start target to open the show."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Complete the Fan Club to start the *Fan Club Multiball*.",
+     "Keep your balls in play: score big and raise the Jackpot.",
+     "During multiball, hit the *Chart Topper* target to collect a Jackpot."
+    ]
+   },
+   {
+    "title": "Final Mode",
+    "steps": [
+     "Finish the main modes to light the *Encore*.",
+     "Start the *Encore*: enjoy the final frenzy, with increased values."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "World Tour",
+      "Make the city shots to visit the stops. Complete the tour to start a major, high-paying mode."
+     ],
+     [
+      "Harmony Shots",
+      "Hit the 5 Harmony targets, one for each band member. Fill the gauge and light bigger prizes."
+     ],
+     [
+      "Love Song Bonus",
+      "Make the Love Song shots to fill the Bonus gauge. Collect it for a big score and special prizes."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Extra Ball",
+      "Complete the objectives shown to light it, then go get it."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

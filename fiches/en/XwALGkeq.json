@@ -1,0 +1,55 @@
+{
+ "guide": {
+  "id": "logan-s-run",
+  "vps": [
+   "XwALGkeq"
+  ],
+  "title": "Logan's Run",
+  "sub": "Original · 2021",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Score as much as you can in 3 balls. Aim for the *Box Multiball* and build up your *multiplier*: it boosts all points during the multiball.",
+    "note": "Start with the BOX sequence and with the letters NEW and YOU."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Complete the BOX rollover sequence to have a ball captured.",
+     "When two balls are captured, complete the sequence again: all balls are launched.",
+     "During the multiball, every score is multiplied by the multiplier value.",
+     "Complete NEW or YOU to increase this multiplier."
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Million",
+      "Make the yellow skill shot on the carousel to win one million points."
+     ],
+     [
+      "Renewal Extra Ball",
+      "Knock down the ANKH drop targets and hit all three Escape targets. The extra ball then lights up on the upper playfield."
+     ],
+     [
+      "Special",
+      "Make sure \"Light Special\" is lit on the lower playfield. Then complete NEW YOU to light the Special at the top."
+     ],
+     [
+      "Bonus: at the top and on the return",
+      "Feed it with the top rollovers, the return rollovers and the R.U.N. rollovers."
+     ],
+     [
+      "Bonus: the targets",
+      "The ANKH targets, the Escape targets and the lit side targets, on both the left and right, also increase it."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

@@ -1,0 +1,62 @@
+{
+ "guide": {
+  "id": "godzilla",
+  "vps": [
+   "fGz4ZrUb"
+  ],
+  "title": "Godzilla",
+  "sub": "Sega · 1998",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Start the *five multiballs* to unlock *Save New York*. Aim for the flashing shots and watch the display."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Taxi: spell T-A-X-I, then shoot the multiball start. Jackpots: spell TAXI again.",
+     "Helicopter: complete all the combos (return lane, then green target), then shoot the start. Jackpots: the 3 yellow targets, left or right.",
+     "Baby Zilla: qualify the start with a spinner shot. Jackpots: left orbit.",
+     "Sonar: light the 6 Sonar lamps at the captive balls, then shoot the start. Jackpots: the lit captive ball.",
+     "Godzilla: finish the right ramp objective, then shoot the start. Jackpots: the ramp."
+    ]
+   },
+   {
+    "title": "Save New York",
+    "steps": [
+     "Play all five multiballs: Taxi, Helicopter, Baby Zilla, Sonar and Godzilla.",
+     "Then shoot the multiball start to launch *Save New York*."
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Multi-Multiball",
+      "You can stack up to 5 multiballs. The number running at the time changes the jackpot value."
+     ],
+     [
+      "Big Jackpots",
+      "Start several multiballs at once. Adding one during play also raises the jackpot, but by less."
+     ],
+     [
+      "Five at Once",
+      "Starting all 5 multiballs at the same time gives \"Enter Initials\", for up to 5 players."
+     ],
+     [
+      "Bonus X",
+      "Each combo, from the return lane to the green target, raises the bonus multiplier."
+     ],
+     [
+      "Info",
+      "Hold the flippers for game info. The display shows the replay score."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

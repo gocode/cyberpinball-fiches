@@ -1,0 +1,97 @@
+{
+ "guide": {
+  "id": "escape-from-monkey-island",
+  "vps": [
+   "E4p9_HWZ"
+  ],
+  "title": "Escape from Monkey Island",
+  "sub": "Original · 2021",
+  "source": "Written for Cyber Pinball from the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The goal",
+    "all": true,
+    "intro": "Complete the island modes, then *escape* by hitting the 5 exit signs.",
+    "note": "Start with the 3 targets above IN SU LT: insult bonus and access to the voodoo lady. Also hit the left ramp 3 times to open the Scumm Bar."
+   },
+   {
+    "title": "Final mode",
+    "steps": [
+     "Complete modes until the escape light flashes.",
+     "Then hit the 5 exit signs.",
+     "You escape and the table resets to zero."
+    ],
+    "final": "Escape from Monkey Island"
+   },
+   {
+    "title": "Voodoo, bar and LeChuck",
+    "tips": [
+     [
+      "5 voodoo modes",
+      "Collect 5 eyes (VoodooMagic), chickens (VoodooChicken), mushrooms (VoodooMushroom), dolls (VoodooDolls) and ears (VoodooEars). You have 90 s."
+     ],
+     [
+      "Spitting and BarFight",
+      "Spitting: adjust spit power with the flippers. BarFight: hit 5 punches."
+     ],
+     [
+      "Treasure",
+      "Hit the chest stuck in the wall, on the lower playfield, to get the treasure and a new chest."
+     ],
+     [
+      "CoinFrenzy and Duels",
+      "CoinFrenzy: collect 5 coins. Duels: shoot 3 times down the lane indicated by the flashing light."
+     ],
+     [
+      "LeChuck's items",
+      "Collect them in 60 s: bone, pirate book, skull, sword, mug, compass, keys…"
+     ],
+     [
+      "Watch out for the drain",
+      "Bar modes: 90 s. If the ball drains, you lose the items, at the bar as well as at the voodoo lady or LeChuck."
+     ]
+    ]
+   },
+   {
+    "title": "Other modes",
+    "tips": [
+     [
+      "High Dive",
+      "Play 3 times in the volcano to start it. The ball dives then comes back up: one chance in two to succeed."
+     ],
+     [
+      "Swords Master",
+      "Raise your sword to level 10. Go through the volcano and the grog machine to progress."
+     ],
+     [
+      "Grave Digger",
+      "Shoot 3 times down the lane behind the Scumm Bar to dig in the graveyard."
+     ],
+     [
+      "Dainty Lady",
+      "Hit the poopdeck: each hit brings a crew member. Gather 5 of them."
+     ],
+     [
+      "Monkey battle",
+      "Hit the three monkeys to anger them and win a round."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Monkey multiplier",
+      "5 Monkey battle rounds give a multiplier for the whole game. At 10 rounds, it goes up to 12x."
+     ],
+     [
+      "End of ball",
+      "Bonuses are added: Target bonus, Ramp bonus and Barrel bonus."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

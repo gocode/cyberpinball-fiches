@@ -1,0 +1,64 @@
+{
+ "guide": {
+  "id": "who-dunnit",
+  "vps": [
+   "n7aheBtw"
+  ],
+  "title": "WHO dunnit",
+  "sub": "Bally · 1995",
+  "source": "Written for Cyber Pinball from the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Unmask, then *catch the culprit* of the current case. Four suspects, one killer.",
+    "note": "Start by completing T-A-X-I."
+   },
+   {
+    "title": "Final mode: THE ROOF",
+    "steps": [
+     "Complete T-A-X-I: collect clues and the Phone lights up.",
+     "Answer the Phone to question a suspect. WHO DUNNIT lights up.",
+     "Shoot WHO DUNNIT and name the killer.",
+     "If you're right, the chase starts on THE ROOF. Catch the culprit to close the case."
+    ]
+   },
+   {
+    "title": "The Elevator",
+    "tips": [
+     [
+      "UP",
+      "Shoot it to go up one floor."
+     ],
+     [
+      "DOWN",
+      "Shoot it to go down one floor."
+     ],
+     [
+      "EXIT",
+      "Shoot it to collect the prize for the floor you're on."
+     ],
+     [
+      "THE ROOF",
+      "Finish all the other floors to be able to exit to the roof."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Interrogations",
+      "A suspect always talks about the killer, unless it's them. Listen closely to who stays silent on the subject."
+     ],
+     [
+      "Extra Ball",
+      "Collect all the clues to light it."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

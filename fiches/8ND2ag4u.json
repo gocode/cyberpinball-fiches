@@ -1,0 +1,65 @@
+{
+ "guide": {
+  "id": "black-knight-2000",
+  "vps": [
+   "8ND2ag4u"
+  ],
+  "title": "Black Knight 2000",
+  "sub": "Williams · 1989",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {},
+    "intro": "Réunis la rançon du roi : *épelle RANSOM* pour allumer EXTRA BALL, JACKPOT et HURRY UP.",
+    "note": "Commence par la rampe DRAWBRIDGE : elle fait avancer RANSOM."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Enchaîne les tirs U-TURN : leur valeur monte.",
+     "Cette série allume aussi MULTI-BALL. Fais vite, c’est pour un temps limité.",
+     "Vise la rampe DRAWBRIDGE pour les LOCKS.",
+     "La rampe DRAWBRIDGE donne aussi le JACKPOT. Épeler RANSOM sert à l’allumer."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "HURRY UP",
+      "Complète W-A-R : un compte à rebours démarre. Il porte sur la valeur affichée."
+     ],
+     [
+      "LIGHTING WHEEL",
+      "Réussis le tir SPIN : la roue tourne et donne un prix au hasard."
+     ],
+     [
+      "SKYWAY",
+      "Quand c’est allumé, la rampe SKYWAY donne EXTRA BALL, HURRY UP ou le SKYWAY Bonus."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "W-I-N",
+      "Complète-le pour monter le multiplicateur de bonus et allumer la flèche RANSOM."
+     ],
+     [
+      "K-N-I-G-H-T",
+      "Complète-le pour avancer dans B-L-A-C-K."
+     ],
+     [
+      "Sauvetages",
+      "K-N-I-G-H-T allume aussi MAGNA SAVE et KICKBACK."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

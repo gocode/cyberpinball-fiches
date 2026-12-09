@@ -1,0 +1,71 @@
+{
+ "guide": {
+  "id": "dirty-harry",
+  "vps": [
+   "my2RZ_v_"
+  ],
+  "title": "Dirty Harry",
+  "sub": "Williams · 1995",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Collect *5 badges* to light Multiball, then go for the jackpots on the ramps. Along the way, start modes at *HQ*.",
+    "note": "To start: go through an outer loop to light HQ, then shoot into HQ."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Collect 5 badges to light Multiball.",
+     "Shoot the left ramp or the Warehouse to start it.",
+     "During Multiball, aim for the ramps for jackpots."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "HQ Modes",
+      "Light HQ with the outer loops. Shoot into HQ to start the mode whose cartridge is flashing."
+     ],
+     [
+      "Feel Lucky",
+      "Light it with the right ramp. On screen, left flipper: instant points. Right flipper: try to win the prize by shooting the flashing target with the gun."
+     ],
+     [
+      "Magazine",
+      "Complete the 8 Bullet Targets to advance the prizes. Shoot into the Warehouse to take the lowest flashing one."
+     ],
+     [
+      "Ransom",
+      "Bumpers raise the ransom. Go through the right return lane to light HQ, then shoot into it to collect."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Skill shot",
+      "Watch the screen and press the trigger to choose: ramp shot, gun loading, or random prize."
+     ],
+     [
+      "Bumpers",
+      "The upper lanes increase the bumper value."
+     ],
+     [
+      "Rank",
+      "The left ramp raises your rank. Raising your rank lights the Safehouse prize."
+     ],
+     [
+      "Ricochet",
+      "Chain the right ramps to light it."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

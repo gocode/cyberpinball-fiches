@@ -1,0 +1,59 @@
+{
+ "guide": {
+  "id": "beavis-and-butt-head-pinball-stupidity",
+  "vps": [
+   "BmYfVeuW0n"
+  ],
+  "title": "Beavis and Butt-Head Pinball Stupidity",
+  "sub": "Original · 2023",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Complete *all 6 missions* to reach \"pure stupidity\".",
+    "note": "To start, send the ball into the center hole: it launches the missions."
+   },
+   {
+    "title": "Missions",
+    "tips": [
+     [
+      "Launch",
+      "Enter the center hole to start a mission."
+     ],
+     [
+      "Replay",
+      "Replay a mission as many times as you want. It gets harder each time."
+     ],
+     [
+      "Goal",
+      "Complete all 6 missions."
+     ]
+    ]
+   },
+   {
+    "title": "TP and Shop",
+    "tips": [
+     [
+      "Earning TP",
+      "Hit the small blue targets."
+     ],
+     [
+      "Opening the Shop",
+      "Offer 5 TP to Cornholio, 3 times, to open his shop."
+     ],
+     [
+      "Entering",
+      "Keep at least 10 TP to enter the shop."
+     ],
+     [
+      "Buying",
+      "Spend your TP to get bonuses."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

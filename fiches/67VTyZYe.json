@@ -1,0 +1,71 @@
+{
+ "guide": {
+  "id": "diamond-lady",
+  "vps": [
+   "67VTyZYe"
+  ],
+  "title": "Diamond Lady",
+  "sub": "Gottlieb · 1988",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Complète *tous les Diamonds* : tu marques leur valeur et tu allumes « Capture » pour le multiball. Complète aussi les Spades pour faire monter le *Jackpot* à la rampe.",
+    "note": "Commence par les Diamonds."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Complète tous les Diamonds.",
+     "« Capture » s’allume : c’est la voie vers le multiball.",
+     "Vise ensuite le plateau : ses points sont multipliés par le multiplicateur « X »."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Diamonds",
+      "Les compléter encaisse aussi le Diamond Bonus, s’il y en a un."
+     ],
+     [
+      "Score doublé",
+      "Termine les Diamonds quand tous les Spades sont « Up » : tout ton score double."
+     ],
+     [
+      "Jackpot",
+      "Complète les Spades pour allumer la rampe. Quand elle clignote, chaque passage ajoute une lettre. La dernière lettre encaisse le Jackpot."
+     ],
+     [
+      "« Save » Target",
+      "Touche les Diamonds en bas à gauche et en bas à droite pour relever cette cible."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Extra Ball",
+      "Complète la Royal Flush quand « Extra-Ball » est allumé."
+     ],
+     [
+      "Joker Special",
+      "Complète la Royal Flush pour l’allumer."
+     ],
+     [
+      "Diamond Special",
+      "Complète tous les Diamonds pour allumer le Special des Diamonds et du couloir de sortie droit."
+     ],
+     [
+      "Top Rollover Special",
+      "Il s’allume quand le multiplicateur atteint 10X."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

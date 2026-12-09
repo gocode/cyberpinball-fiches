@@ -1,0 +1,71 @@
+{
+ "guide": {
+  "id": "the-flash",
+  "vps": [
+   "G6X-iHGD"
+  ],
+  "title": "The Flash",
+  "sub": "Original · 2018",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Abats les deux séries de cibles tombantes. La série de 5 mène à *l’extra ball et aux specials*. La série de 3 mène au *Super Flash* à 50 000 points.",
+    "note": "Ton lancer envoie la bille vers les couloirs du haut, qui montent le multiplicateur de bonus."
+   },
+   {
+    "title": "Cibles et progression",
+    "tips": [
+     [
+      "Série de 5 (gauche)",
+      "Vise la cible allumée dans l’ordre : 5 000 points au lieu de 1 000, et ton bonus avance."
+     ],
+     [
+      "Trou éjecteur (droite)",
+      "Chaque série de 5 complète fait monter sa valeur : 5 000, puis 10 000, puis extra ball."
+     ],
+     [
+      "À 10 000",
+      "Quand le trou affiche 10 000, profite du spinner et des passages de la boucle haute : ils valent plus."
+     ],
+     [
+      "Specials",
+      "Extra ball allumée au trou ? Complète encore la série : les deux specials s’allument aux couloirs extérieurs. Les 5 cibles valent 5 000 jusqu’à la fin de la bille."
+     ],
+     [
+      "Série de 3 (centre)",
+      "La cible allumée dans l’ordre vaut 3 000 au lieu de 1 000. Chaque série complète avance : Thunder, Lighting, Tempest, Super Flash."
+     ],
+     [
+      "Super Flash",
+      "Les 3 cibles valent alors 3 000. Complète la série pour 50 000 points, puis le cycle repart."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Multiplicateur de bonus",
+      "Fais les couloirs 1-2-3 pour le 2x, puis 1-2-3-4 pour le 3x. Les couloirs allumés sans multiplicateur complété restent pour la bille suivante."
+     ],
+     [
+      "Troisième flipper",
+      "À mi-hauteur à droite, sers-t’en pour la série de 3. Il peut aussi viser la série de 5 ou boucler par le haut."
+     ],
+     [
+      "Bumpers",
+      "Touche la cible ronde en bas à gauche pour les allumer : ils rapportent alors 1 000 points."
+     ],
+     [
+      "Couloirs de retour",
+      "Touche la cible ronde en bas à droite : ils s’allument pour plus de points et de bonus."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

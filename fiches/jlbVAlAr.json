@@ -1,0 +1,75 @@
+{
+ "guide": {
+  "id": "bugs-bunny-s-birthday-ball",
+  "vps": [
+   "jlbVAlAr"
+  ],
+  "title": "Bugs Bunny's Birthday Ball",
+  "sub": "Bally · 1990",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Fais la fête avec Bugs Bunny. *Aide-le à souffler ses bougies* et empoche les gros scores de ses invités.",
+    "note": "Commence par le skill shot, qui peut valoir jusqu’à un demi-million."
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Happy Birthday",
+      "Aide Bugs à souffler ses bougies. Tu peux ainsi allumer Honey Bunny. Vise alors le trou d’éjection pour 50 millions."
+     ],
+     [
+      "Big Score",
+      "Réveille le chien de garde pour l’allumer. Encaisse-le ensuite avec Daffy Duck : jusqu’à un demi-million."
+     ],
+     [
+      "Tweety Cake Slide",
+      "Casse des œufs pour faire monter sa valeur, puis va chercher ce gros score."
+     ],
+     [
+      "Looney Tunes",
+      "Complète les 3 cibles de Yosemite Sam à temps pour gagner une lettre. Les cibles Looney Tunes complétées allument une cible à un million."
+     ],
+     [
+      "Shopping Spree",
+      "Emmène Taz faire les boutiques pour des cadeaux. Une Extra Ball peut s’allumer."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Ballons",
+      "Après le skill shot, fais « P-O-P » sur les ballons pour monter le multiplicateur de bonus."
+     ],
+     [
+      "Speedy’s Kickout",
+      "Speedy Gonzales peut te sauver la bille. Daffy Duck recharge ce kickout."
+     ],
+     [
+      "Extra Ball Tweety",
+      "Sur le Tweety Cake Slide, déplace à temps la lampe Extra Ball pour la décrocher."
+     ],
+     [
+      "Pepe Le Pew",
+      "Quand son visage s’allume, va chercher l’Extra Ball."
+     ],
+     [
+      "Porky Pig",
+      "Il peut aussi te donner une Extra Ball."
+     ],
+     [
+      "Cadeau surprise",
+      "Après la perte de ta dernière bille, choisis « Pass » ou « Keep » pour ton cadeau."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

@@ -1,0 +1,59 @@
+{
+ "guide": {
+  "id": "the-incredible-hulk",
+  "vps": [
+   "VrMnwhl6"
+  ],
+  "title": "The Incredible Hulk",
+  "sub": "Gottlieb · 1979",
+  "source": "Written for Cyber Pinball from an instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Score points and complete the *1-2-3* and *A-B-C* sequences. The first lights the *Extra Ball*, the second the *Special*.",
+    "note": "Start with the drop targets: clearing the full set gives you the C."
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Drop Targets",
+      "Knock them all down: you get the C and 5000 points, then they reset."
+     ],
+     [
+      "1-2-3 Sequence",
+      "Complete it to light the \"Extra Ball\" lane and the spinning target."
+     ],
+     [
+      "A-B-C Sequence",
+      "Complete it to light the \"Special\" lanes."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Points",
+      "Each drop target is worth 3000 points. Bumpers and ground buttons are worth 1000."
+     ],
+     [
+      "Tilt",
+      "A tilt does not eliminate you from the game."
+     ],
+     [
+      "Lottery",
+      "At the end of the game, if the last two digits of your score match the number shown on the backbox, you win a free game."
+     ],
+     [
+      "Balls",
+      "The instruction card lists 3 balls per player."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

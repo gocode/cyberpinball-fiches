@@ -1,0 +1,53 @@
+{
+ "guide": {
+  "id": "wwf-royal-rumble",
+  "vps": [
+   "oswLU1El"
+  ],
+  "title": "WWF Royal Rumble",
+  "sub": "Data East · 1994",
+  "source": "Written for Cyber Pinball based on an instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Play the *9 modes* to start the *Rumble*. Also collect the *9 wrestlers* to prepare the multiball.",
+    "note": "Choose your Special Power with the TAG button. Then aim for the middle ramp to light the \"Start Mode\" holes."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Collect the 9 wrestlers by shooting the ramps and orbits.",
+     "Then start the multiball: aim for the upper playfield ejector, the right up-kicker, or the upper playfield loop.",
+     "During the multiball, collect the lit Royal Rumble Jackpots in front of the ramps and orbits.",
+     "Collect the 9 wrestlers again during the multiball to light the Super Jackpot.",
+     "Go get the Super Jackpot on the upper playfield."
+    ]
+   },
+   {
+    "title": "Final Mode",
+    "steps": [
+     "Shoot the middle ramp to light the \"Start Mode\" holes.",
+     "Change the flashing mode using the ramps or the orbit.",
+     "Enter a lit hole to start the mode.",
+     "Chain the 9 modes this way: the *Rumble* begins."
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "TAG Button",
+      "At the start, use it to choose your Special Power."
+     ],
+     [
+      "T-A-G Targets",
+      "Knock them all down, then press the TAG button for an extra bonus."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

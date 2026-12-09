@@ -1,0 +1,52 @@
+{
+ "guide": {
+  "id": "4-aces",
+  "vps": [
+   "pt56BoJ9UJ"
+  ],
+  "title": "4 Aces",
+  "sub": "Williams · 1970",
+  "source": "Written for Cyber Pinball based on an instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "shots": {},
+    "intro": "Advance the row of hearts at the top of the playfield. *Hit the Ace of Hearts* to earn a Special.",
+    "note": "Launch the ball with the top center button. Then aim for targets A and B."
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Heart Row",
+      "Hit targets A and B. Both bottom lanes then light up for the next heart card."
+     ],
+     [
+      "Left Bonus",
+      "Light both black aces. Then hit the left white target to collect the bonus."
+     ],
+     [
+      "Right Bonus",
+      "Light both red aces. Then hit the right white target to collect the bonus."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Left Special",
+      "When target A and the 2000 of the left bonus are lit together, the bottom left lane offers the Special."
+     ],
+     [
+      "Right Special",
+      "When target B and the 2000 of the right bonus are lit together, the bottom right lane offers the Special."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

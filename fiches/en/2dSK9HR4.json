@@ -1,0 +1,63 @@
+{
+ "guide": {
+  "id": "q-bert-s-quest",
+  "vps": [
+   "2dSK9HR4"
+  ],
+  "title": "Q-Bert's Quest",
+  "sub": "Gottlieb · 1983",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "*Light up all the cubes on the pyramid* and knock back the villains who come to take them back.",
+    "note": "Start with the \"cube\" targets and the lit lanes."
+   },
+   {
+    "title": "The Villains",
+    "tips": [
+     [
+      "Pyramid",
+      "Hit the \"cube\" targets and shoot through the lit lanes. A complete pyramid is worth 20,000 points, counted at the end of the ball."
+     ],
+     [
+      "Villains",
+      "They attack to steal your cubes. Hit their targets to stop them."
+     ],
+     [
+      "React fast",
+      "The further a villain advances, the less it's worth."
+     ],
+     [
+      "Yellow target",
+      "Hitting a round yellow target pushes a villain back one step."
+     ],
+     [
+      "Loop shot",
+      "Loop the yellow lane: you stop an attack and light a villain in the center of the playfield."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Extra Ball",
+      "Light the three villain images in the center of the playfield to earn an extra ball."
+     ],
+     [
+      "Lighting a villain",
+      "Hit its target at the very first stage of its attack, or make the loop shot."
+     ],
+     [
+      "Special",
+      "Complete 7 pyramids to light the Special. Complete one more to collect it."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

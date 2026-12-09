@@ -1,0 +1,55 @@
+{
+ "guide": {
+  "id": "operation-thunder",
+  "vps": [
+   "GXB22TEu"
+  ],
+  "title": "Operation Thunder",
+  "sub": "Gottlieb · 1992",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Enchaîne les missions *dans l’ordre*, jusqu’à la douzième : Final Assault. Réussis-la et te voilà directement Five Star General.",
+    "note": "Tu as 3 billes. Seule une mission réussie te fait monter en grade."
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Dogfight (mission 3)",
+      "Gagne ce duel aérien : tu empoches une extra ball et une lettre de S-P-E-C-I-A-L."
+     ],
+     [
+      "Mission 10",
+      "Vise la rampe Radar pour encaisser la valeur de jackpot qui clignote."
+     ],
+     [
+      "Final Assault (mission 12)",
+      "C’est la dernière mission. La réussir te donne le grade le plus élevé."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Ammo Special",
+      "Monte le multiplicateur à 5X, 10X ou 15X pour l’allumer."
+     ],
+     [
+      "Extra ball aux cibles",
+      "Complète la cible « 1, 2, Extra Ball ». Quand elle clignote, elle donne une bille en plus."
+     ],
+     [
+      "Five Star General",
+      "Atteins ce grade pour inscrire tes initiales."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

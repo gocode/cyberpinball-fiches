@@ -1,0 +1,49 @@
+{
+ "guide": {
+  "id": "hawkman",
+  "vps": [
+   "XrQKC4kV"
+  ],
+  "title": "Hawkman",
+  "sub": "Taito do Brasil · 1983",
+  "source": "Written for Cyber Pinball based on an instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Score as many points as you can. *Lock balls in the saucer* to start multiball, and complete the targets.",
+    "note": "Start by aiming for the saucer and the center targets."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Send balls into the saucer to lock them.",
+     "Release the locked balls: multiball starts."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Center Targets",
+      "Complete them all to light them up. Hit them again to raise their value."
+     ],
+     [
+      "Left Targets",
+      "Complete the series to activate special features."
+     ],
+     [
+      "Upper Lanes",
+      "Move the lights with the flippers. Pass through the lanes to light the letters."
+     ],
+     [
+      "Bonus",
+      "Hit the drop targets to increase the bonus multiplier."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

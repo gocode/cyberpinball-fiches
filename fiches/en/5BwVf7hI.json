@@ -1,0 +1,71 @@
+{
+ "guide": {
+  "id": "duke-nukem-3d",
+  "vps": [
+   "5BwVf7hI"
+  ],
+  "title": "Duke Nukem 3D",
+  "sub": "Original · 2020",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "shots": {},
+    "intro": "Build up your bonus and complete *R-P-G*, *N-U-K-E-M* and *A-B*. This opens the rewards: Special and Extra Ball."
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "R-P-G",
+      "Complete these lanes to raise the bonus multiplier and light the R-P-G Special."
+     ],
+     [
+      "Lane control",
+      "Press the right flipper button to move the R-P-G lights."
+     ],
+     [
+      "Arrows",
+      "Hit the top target whose arrow is flashing: the arrow lights up."
+     ],
+     [
+      "Arrow saucer",
+      "With all 3 arrows, the saucer gives Collect Bonus, Spot X and the next multiplier, in that order."
+     ],
+     [
+      "N-U-K-E-M",
+      "Complete the word to raise the saucer values and light the pass buttons."
+     ],
+     [
+      "A-B",
+      "Complete A-B to light the spinner."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Extra Ball",
+      "Complete N-U-K-E-M and A-B, then aim for the lit saucer. You can earn one at most per ball in play."
+     ],
+     [
+      "Exit lanes Special",
+      "Complete N-U-K-E-M a 4th time: the outer lanes light for the Special."
+     ],
+     [
+      "Bonus Special",
+      "Raise your bonus to 70,000 to win this prize."
+     ],
+     [
+      "Tilt",
+      "Nudge with care: tilt gives a penalty on the ball in play."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

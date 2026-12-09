@@ -1,0 +1,68 @@
+{
+ "guide": {
+  "id": "wallace-and-gromit",
+  "vps": [
+   "3fhWcn16Wz"
+  ],
+  "title": "Wallace And Gromit",
+  "sub": "Original · 2006",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Lance les rounds, termine-les tous, puis va chercher *The Curse Of The Wererabbit*. En chemin, vise le *multiball à trois billes*.",
+    "note": "Pour commencer : complète un groupe de 3 cibles, à gauche, au centre ou à droite."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Complète NI-CK-PA-RK pour faire avancer le tableau lumineux.",
+     "Va au bout de ses quatre lumières.",
+     "Monte ensuite au niveau supérieur et vise le lit de Wallace : le multiball à trois billes démarre."
+    ]
+   },
+   {
+    "title": "Mode final",
+    "steps": [
+     "Complète un 3-bank (gauche, centre ou droite) pour allumer les scoops.",
+     "Va dans un scoop pour lancer un round : The Wrong Trousers, A Grand Day Out ou A Close Shave.",
+     "Termine tous les rounds : le niveau supérieur s’allume.",
+     "Monte-y pour jouer The Curse Of The Wererabbit, le round ultime."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Cheese",
+      "Touche la cible Wendolene, puis va dans le scoop droit pour prendre un fromage."
+     ],
+     [
+      "Cracking Toast",
+      "Après trois fromages, vise le grille-pain avant la fin du compte à rebours."
+     ],
+     [
+      "Contraptions",
+      "Réussis les tirs d’outils 1-2-3, puis va dans le scoop gauche. Toutes allumées : Extra Ball, puis Special."
+     ],
+     [
+      "Train Rides",
+      "Enchaîne la rampe centrale pour avancer vers l’Extra Ball et le Special aux couloirs extérieurs."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Skill Shot",
+      "Quand la bille lancée arrive au flipper droit, envoie-la dans la rampe centrale."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

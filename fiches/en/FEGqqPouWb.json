@@ -1,0 +1,88 @@
+{
+ "guide": {
+  "id": "k-pop-demon-hunters",
+  "vps": [
+   "FEGqqPouWb"
+  ],
+  "title": "K-POP Demon Hunters",
+  "sub": "Original · 2026",
+  "source": "Written for Cyber Pinball based on an instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Fill the K-P-O-P grid to *grow your end-of-ball bonus*. Each completed card lights a stronger bonus.",
+    "note": "Start with the targets and ramps that light the letters on the grid."
+   },
+   {
+    "title": "The Grid",
+    "tips": [
+     [
+      "Fill",
+      "Hit the matching targets and ramps. Aim for K-P-O-P rows and columns."
+     ],
+     [
+      "Light-A-Line",
+      "Clear all the drop targets, or shoot Light-A-Line when it is lit: a line is awarded to you."
+     ],
+     [
+      "Values",
+      "Lit letter: 1,000. Lit orange arrow: 3,000."
+     ],
+     [
+      "Completed Cards",
+      "1st: Super Bonus, 40,000. 2nd: Colossal Bonus, 80,000. 3rd: Max Bonus, 120,000."
+     ],
+     [
+      "Ball Bonus",
+      "The grid score drops when the ball is lost. 2X Bonus, when lit, doubles it, for that ball only."
+     ]
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "A-B-C-D, start",
+      "Complete the four targets on the right. 1st series: 2X Playfield Multiplier. 2nd: Extra Ball."
+     ],
+     [
+      "A-B-C-D, continued",
+      "From the 3rd series on, each one gives a Special."
+     ],
+     [
+      "K-P-O-P Special",
+      "When the KPOP Special light is active, complete K-P-O-P to earn a Special."
+     ],
+     [
+      "Activation",
+      "KPOP Special only activates once: with Colossal Bonus or on the 3rd completed card."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Top Door",
+      "Shoot the top center lane when it is lit: the door opens."
+     ],
+     [
+      "Already Shoot Again?",
+      "If Same Player Shoot Again is lit, the Extra Ball from Outlane Special or K-P-O-P becomes 50,000 points."
+     ],
+     [
+      "Same Case in A-B-C-D",
+      "The A-B-C-D targets' Extra Ball then becomes 25,000 points."
+     ],
+     [
+      "Kid Mode",
+      "Press the right MagnaSave to turn the protection between the flippers on or off."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

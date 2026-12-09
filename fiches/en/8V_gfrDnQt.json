@@ -1,0 +1,90 @@
+{
+ "guide": {
+  "id": "swamp-thing",
+  "vps": [
+   "8V_gfrDnQt"
+  ],
+  "title": "Swamp Thing",
+  "sub": "Original · 2024",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Win battles against the monsters. *After 12 wins*, you face Anton Arcane. You have 3 balls. Start with the glowing swamp entrance: it launches a battle."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Light the big wooden targets, then shoot the swamp entrance to lock one ball.",
+     "Lock 3 balls to start multiball.",
+     "Win battles: every 3rd win starts a Battle Multiball.",
+     "Aim for both ramps for jackpots. The captive ball re-lights them and increases their value.",
+     "During a multiball, you can launch and play battles."
+    ]
+   },
+   {
+    "title": "Final Mode: Anton Arcane",
+    "steps": [
+     "Win 12 battles: the final multiball starts on its own.",
+     "Make the most of it: all shots count double.",
+     "Collect the 7 jackpots.",
+     "Then hit the captive ball for the Super Jackpot.",
+     "After this multiball, all battles restart from zero."
+    ]
+   },
+   {
+    "title": "The Battles",
+    "tips": [
+     [
+      "Landmarks",
+      "Follow the skull and flower lights. The display shows the remaining shots."
+     ],
+     [
+      "Battles 1 to 4",
+      "Floronic Man: 25 spinner turns. General Sunderland: 8 bumpers. Lady Weeds: 4 ramp loops. Mantango: 2 orbits."
+     ],
+     [
+      "Battles 5 to 8",
+      "Sethe: 7 green skulls. Karen Clancy: follow the lights. Black Lantern: 6 small targets. Toxic Monster: 4 big targets."
+     ],
+     [
+      "Battles 9 to 12",
+      "Anubis and Avatar of Rot: 3 moving lights, which change every 10 s. Seeder: 2 orbit loops. Conclave: 4 ramps or orbits."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Skill shot",
+      "Hit the lit lane light above the bumper, or the center of the captive ball within 6 s. 500k, then +250k each time."
+     ],
+     [
+      "Power Up",
+      "After 10 ramps, it lights up for 30 s. Go for the jackpot on the right ramp."
+     ],
+     [
+      "Ball Save",
+      "Complete the small targets to light it."
+     ],
+     [
+      "Mystery",
+      "Enter the Flying Gator Cave: 2-ball multiball, points, instant win, 5x Scoring, X bonus, extra ball or Ball Save."
+     ],
+     [
+      "Bonus X",
+      "Go through the upper lanes or the inlanes to climb up to 5x."
+     ],
+     [
+      "Combos",
+      "Chain the ramps in a combo for a jackpot."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

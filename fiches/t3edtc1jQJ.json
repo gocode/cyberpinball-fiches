@@ -1,0 +1,75 @@
+{
+ "guide": {
+  "id": "hellboy-pinball",
+  "vps": [
+   "t3edtc1jQJ"
+  ],
+  "title": "Hellboy Pinball",
+  "sub": "Original · 2024",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {},
+    "intro": "*Capture les Villains* en réussissant les tirs principaux et lance les multiballs. Cinq captures déclenchent la frénésie *Restore Daylight*.",
+    "note": "Commence par les tirs principaux : deux captures allument l’Extra Ball."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "*Hellboy* : détruis les pierres tombales et verrouille des billes.",
+     "Pendant ce multiball, allume les Jackpots avec les Pancakes.",
+     "Prends 5 Jackpots, puis vise sous Hellboy pour le Super Jackpot.",
+     "*Abe Sapien* : ramasse les Eggs pour le lancer. Bats la Golden Army qui bloque les rampes.",
+     "*Apocalypse* (3 billes) : touche Kroenen 3 fois et réunis 25 reliques.",
+     "Pendant Apocalypse, fais tourner les spinners pour gonfler les Jackpots."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Villains",
+      "Réussis les tirs principaux pour les capturer. 2 captures : Extra Ball allumée."
+     ],
+     [
+      "Restore Daylight",
+      "Capture 5 fois pour lancer cette frénésie."
+     ],
+     [
+      "Hurry-up Rasputin",
+      "Frappe les billes captives."
+     ],
+     [
+      "Krauss Hurry-Up",
+      "Touche Johan Krauss."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Couloirs LIZ",
+      "Les couloirs du haut donnent le score en 2X."
+     ],
+     [
+      "Crânes du bas",
+      "Ils servent au multiplicateur de bonus."
+     ],
+     [
+      "Valeur Roger",
+      "Fais-la monter aux bumpers, puis encaisse-la sur la cible placée derrière eux."
+     ],
+     [
+      "Suivi",
+      "Surveille l’écran de l’apron : reliques, Eggs et Extra Balls y sont suivis."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

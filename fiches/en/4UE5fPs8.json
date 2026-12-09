@@ -1,0 +1,71 @@
+{
+ "guide": {
+  "id": "playboy",
+  "vps": [
+   "4UE5fPs8"
+  ],
+  "title": "Playboy",
+  "sub": "Stern · 2002",
+  "source": "Written for Cyber Pinball based on an instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Collect *all the Playmates* to start *Mansion Mania*.",
+    "note": "Start by looking for Playmates: aim for the main shots first, then the left ramp."
+   },
+   {
+    "title": "Centerfold Multiball",
+    "steps": [
+     "Hit the center target to open the ramp.",
+     "Lock 3 balls to start the multiball.",
+     "During the multiball, aim for the center ramp and the left ramp: they give the jackpots."
+    ]
+   },
+   {
+    "title": "Super Mansion Mania",
+    "steps": [
+     "Light all 4 Mansion Mania to start the mode.",
+     "Collect 5 million points.",
+     "The mode also lights the extra ball and the special."
+    ]
+   },
+   {
+    "title": "Playmates and Pajama Party",
+    "tips": [
+     [
+      "Bunnies",
+      "Pick up 25 of them: you earn a Playmate."
+     ],
+     [
+      "Main shots",
+      "Each one also earns you a Playmate."
+     ],
+     [
+      "Left ramp",
+      "Go through it to cash in your Playmates."
+     ],
+     [
+      "Pajama Party",
+      "Every 4 Playmates cashed in, it lights up at the right ramp."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Skill shot",
+      "Use a light launch to send the ball into the magazine."
+     ],
+     [
+      "Extra ball and special",
+      "Collect Playmates to light them."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

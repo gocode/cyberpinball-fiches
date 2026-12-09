@@ -1,0 +1,63 @@
+{
+ "guide": {
+  "id": "comet",
+  "vps": [
+   "sfiWmEeN"
+  ],
+  "title": "Comet",
+  "sub": "Williams · 1985",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Termine les deux séries, Duck et Rabbit, pour *activer COMET* : plus de points, des extra balls et des specials. Le gros lot : *ONE MILLION* au Cycle Jump.",
+    "note": "Commence par les 4 cibles Duck et les 4 cibles Rabbit."
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Duck",
+      "Complète la série de 4 Duck. Le Corkscrew s’allume : vas-y pour encaisser le bonus."
+     ],
+     [
+      "Rabbit",
+      "Complète la série de 4 Rabbit. La Funhouse s’allume : vas-y pour encaisser le bonus."
+     ],
+     [
+      "COMET",
+      "Termine les deux séries pour l’activer et viser plus gros."
+     ],
+     [
+      "Multiplicateur",
+      "Réussis 1-9-8-6 pour allumer le multiplicateur de plateau, pour un temps limité."
+     ],
+     [
+      "Selon la bille",
+      "Ce multiplicateur vaut 2x à la 1re bille, 3x à la 2e et 5x à la 3e."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Extra ball et Special",
+      "Termine les deux séries une 2e puis une 3e fois pour allumer Extra Ball et Special."
+     ],
+     [
+      "Bonus X",
+      "Réussis Dunk the Dummy pour faire monter le multiplicateur de bonus."
+     ],
+     [
+      "ONE MILLION",
+      "Allume le Cycle Jump et le 5x rouge. Puis atteins l’anneau du fond du Cycle Jump."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

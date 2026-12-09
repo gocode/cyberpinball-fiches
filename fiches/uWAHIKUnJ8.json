@@ -1,0 +1,74 @@
+{
+ "guide": {
+  "id": "doctor-strange",
+  "vps": [
+   "uWAHIKUnJ8"
+  ],
+  "title": "Doctor Strange",
+  "sub": "Original · 2023",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Marque gros avec le *multiball* et ses jackpots, et fais monter le *multiplicateur de plateau*. Au début de chaque bille, choisis avec les flippers une zone de Docteur (1 à 7), puis lance : elle pourra rapporter davantage.",
+    "note": "Commence par la cible centrale du Time Expander pour préparer tes locks."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Touche la cible centrale du Time Expander pour obtenir les locks.",
+     "Bloque 2 billes.",
+     "Allume les 15 lampes du panneau de contrôle pour ramener le temps terrestre au facteur 0.",
+     "Envoie ensuite la bille dans n’importe quelle porte.",
+     "Jackpots : passe par chaque porte pour expédier les Daleks dans le temps.",
+     "Davros Super Jackpot : coupe le champ de force avec 5 cibles, puis expédie Davros à son tour."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Transmat",
+      "Charge le Transmat Power aux bumpers. Frappe ensuite la cible « Active Transmat » qui clignote pour allumer d’autres Docteurs."
+     ],
+     [
+      "Sonic Boom",
+      "Réussis 10 boucles sur la rampe cliffhanger, en haut. Épelle ensuite W-H-O : 10 millions à chaque fois."
+     ],
+     [
+      "Repair Millions",
+      "Termine R-E-P-A-I-R dans le temps imparti. Les cibles REPAIR valent alors aussi 10 millions chacune."
+     ],
+     [
+      "Video Mode",
+      "ESCAPE le rallume. Saute les petits obstacles avec un flipper, les grands avec les deux."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Playfield Multiplier",
+      "Enchaîne les boucles sur la rampe cliffhanger. Le multiplicateur s’applique à tous tes points."
+     ],
+     [
+      "Unlimited Millions",
+      "Dépasse le stade du multiplicateur x4 pour y accéder."
+     ],
+     [
+      "Extra Ball",
+      "Termine la séquence W-H-O plusieurs fois, selon le nombre demandé, pour l’allumer."
+     ],
+     [
+      "Special",
+      "Complète E-S-C-A-P-E jusqu’à ce que la lampe « 5 » soit allumée."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

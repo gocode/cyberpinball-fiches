@@ -1,0 +1,59 @@
+{
+ "guide": {
+  "id": "tornado-rally",
+  "vps": [
+   "vyWVqHn5QF"
+  ],
+  "title": "Tornado Rally",
+  "sub": "Original · 2024",
+  "source": "Written for Cyber Pinball from the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The goal",
+    "all": true,
+    "shots": {},
+    "intro": "Feed the whale and complete *O-K-I-E-S* using the ramps and targets to start the *multiball*.",
+    "note": "Start with the Feed the Whale ramp and the O-K-I-E-S letters."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Climb the Feed the Whale ramp to lock one ball in the whale.",
+     "Complete O-K-I-E-S by using the ramps and hitting the targets.",
+     "Once the word is complete, the whale releases its ball: that's the multiball."
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Specials",
+      "Hit the leftmost target to light them up. They stay lit until you earn one."
+     ],
+     [
+      "Extra Ball",
+      "After lighting the Specials, watch for the Extra Ball target that appears."
+     ],
+     [
+      "Bumpers",
+      "Each hit is worth 10 times the lit multiplier."
+     ],
+     [
+      "Ball Over Bonus",
+      "Pass through the inner lanes to raise it."
+     ],
+     [
+      "Score",
+      "The score counter resets to zero after 9999. A star lights up under the score each lap, up to 4."
+     ],
+     [
+      "Tilt",
+      "Nudge with care: a tilt disqualifies the ball in play."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

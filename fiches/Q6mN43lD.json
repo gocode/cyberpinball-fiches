@@ -1,0 +1,68 @@
+{
+ "guide": {
+  "id": "the-flintstones",
+  "vps": [
+   "Q6mN43lD"
+  ],
+  "title": "The Flintstones",
+  "sub": "Williams · 1994",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {},
+    "intro": "Vise les *multiballs*, enchaîne les *modes* avec le combo 1-2-3 et joue au *bowling* frame après frame."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Abats les cibles tombantes BED ou ROCK pour ajouter des lettres à CONCRETE.",
+     "Termine la séquence CONCRETE : « Start Multi-ball » s’allume.",
+     "Bowl-O-Rama : réussis trois strikes d’affilée (Turkey).",
+     "Dino Frenzy : quand il est allumé, réussis le combo 1-2-3."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Lancer un mode",
+      "Réussis le combo 1-2-3 pour démarrer le mode allumé."
+     ],
+     [
+      "Les quatre modes",
+      "Fred’s Choice, Eat At Joe’s, Bedrock Water Buffalos et Dino Frenzy."
+     ],
+     [
+      "Mystery Mode",
+      "Termine les quatre modes pour l’allumer."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Bowling",
+      "Vise la rampe allumée et le groupe de cibles bowling pour marquer strike ou spare."
+     ],
+     [
+      "Bowling Champ",
+      "Joue les 10 frames pour accéder au tableau de scores Bowling Champ."
+     ],
+     [
+      "Extra Ball",
+      "Mène à son terme le décompte du couloir central pour allumer l’Extra Ball."
+     ],
+     [
+      "Drain Save",
+      "Complète l’un des deux groupes de trois cibles du bas pour allumer le Drain Save."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

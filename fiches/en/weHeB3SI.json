@@ -1,0 +1,64 @@
+{
+ "guide": {
+  "id": "bow-and-arrow-em",
+  "vps": [
+   "weHeB3SI"
+  ],
+  "title": "Bow and Arrow (EM)",
+  "sub": "Bally · 1975",
+  "source": "Written for Cyber Pinball from the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The goal",
+    "all": true,
+    "shots": {},
+    "intro": "Score as many points as you can. *Complete A-B-C-D* to double the bonus, and *raise this bonus to 10,000* to light the rewards.",
+    "note": "Start with the letters A, B, C and D."
+   },
+   {
+    "title": "Other modes",
+    "tips": [
+     [
+      "A-B-C-D",
+      "Complete all four letters: the bonus counted when the ball is lost is doubled."
+     ],
+     [
+      "Bumpers",
+      "Hit the target of a letter to light the matching bumper. When lit, it is worth 100 points."
+     ],
+     [
+      "Extra ball",
+      "At 10,000 bonus, the center target lights up alternately. Hit it while it is lit to win an extra ball."
+     ],
+     [
+      "Special",
+      "At 10,000 bonus, the exit lanes light up alternately for the special."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Special prize",
+      "Go through the lit exit lane. Depending on the table setting, you win a free game or an extra ball."
+     ],
+     [
+      "Limit",
+      "You can win at most one extra ball per ball in play."
+     ],
+     [
+      "Tilt",
+      "Nudge with care: a tilt costs you the current ball."
+     ],
+     [
+      "Lottery",
+      "On some settings, you win a free game if the last two digits of your score match the number lit on the backbox at the end of the game."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

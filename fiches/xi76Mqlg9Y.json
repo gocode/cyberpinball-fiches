@@ -1,0 +1,67 @@
+{
+ "guide": {
+  "id": "jp-s-foo-fighters",
+  "vps": [
+   "xi76Mqlg9Y"
+  ],
+  "title": "JP's Foo Fighters",
+  "sub": "Original · 2025",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Lance les *Van Modes* et décroche les multiballs : *FooBot*, *Overlord* et *Area 51*.",
+    "note": "Pour commencer, vise les tirs blancs pour épeler V-A-N."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Area 51 Multiball : tire dans la rampe droite pour avancer jusqu’à son départ.",
+     "FooBot Multiball : réunis les 6 pièces du robot.",
+     "Overlord Multiball : frappe l’Overlord pour avancer jusqu’à son départ."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Van Modes",
+      "Épelle V-A-N avec les tirs blancs, puis tire dans la rampe gauche."
+     ],
+     [
+      "Améliorer le van",
+      "Termine les cibles tombantes et touche la cible Mod-ulator. Jaune : niveau minimal. Rouge : niveau maximal."
+     ],
+     [
+      "Engines, Speakers, Bomb",
+      "Engines donne plus de temps. Speakers augmente les points. Bomb facilite la progression."
+     ],
+     [
+      "Bot Frenzy",
+      "Complète les cibles BOT pour allumer Bot Award. Touche-le alors pour lancer la frénésie."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Combotron",
+      "Enchaîne des combos pour le faire avancer."
+     ],
+     [
+      "Sonic Radio",
+      "Vise ses cibles pour allumer Radio Mystery et Overdrive Ball Save."
+     ],
+     [
+      "Overdrive Ball Save",
+      "Si Overdrive est allumé au couloir de sortie gauche, garde le flipper gauche levé pour sauver la bille."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

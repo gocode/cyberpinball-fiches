@@ -1,0 +1,48 @@
+{
+ "guide": {
+  "id": "red-hot-pinball",
+  "vps": [
+   "jQ3Ck1gu"
+  ],
+  "title": "Red Hot Pinball",
+  "sub": "Original · 2021",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Light up *albums* by hitting sets of 4 targets. You can also start the *two multiballs*: through the kicker or through the bottom lanes.",
+    "note": "Start with the 4-target sets: the 8th album awards an extra ball."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Kicker multiball: light up the 4 lights.",
+     "Then hold the ball in the kicker to start the multiball.",
+     "Lane multiball: light up the 3 bottom lanes to earn a letter.",
+     "Collect the 4 letters R, H, C, P: 4 drop targets come out of the playfield.",
+     "Hit these 4 targets to start the multiball."
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Albums",
+      "Hit all 4 targets in a set to light up an album."
+     ],
+     [
+      "Extra Ball",
+      "Reach the 8th album to earn it."
+     ],
+     [
+      "Bonus",
+      "Aim for the 3 top lanes to build your bonus multiplier."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

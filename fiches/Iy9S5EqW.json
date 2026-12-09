@@ -1,0 +1,92 @@
+{
+ "guide": {
+  "id": "class-of-1812",
+  "vps": [
+   "Iy9S5EqW"
+  ],
+  "title": "Class of 1812",
+  "sub": "Gottlieb · 1991",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Marque des points en remplissant *C.O.F.F.I.N.*, en lançant le *multiball* et en montant le *BAT-O-METER*. Soigne aussi ton bonus : il est compté à la fin de chaque bille.",
+    "note": "Pour commencer, vise les cibles tombantes de gauche quand elles sont allumées : elles préparent le lock."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Abats toutes les cibles tombantes de gauche quand elles sont allumées.",
+     "La rampe droite s'allume alors pour le lock : tire dedans.",
+     "Un door prize peut aussi lancer le multiball immédiatement."
+    ]
+   },
+   {
+    "title": "C.O.F.F.I.N. et BAT-O-METER",
+    "tips": [
+     [
+      "C.O.F.F.I.N.",
+      "Passe dans les couloirs de retour pour allumer la rampe. Tire-la ensuite pour ajouter une lettre."
+     ],
+     [
+      "Jackpot",
+      "Complète le mot C.O.F.F.I.N. pour empocher 2 000 000."
+     ],
+     [
+      "Valeur de rampe",
+      "Enchaîne les lettres : chaque lettre consécutive augmente la rampe de 100 000."
+     ],
+     [
+      "BAT-O-METER",
+      "Complète les cibles blanches pour le faire monter. Tire dans le spinner pour encaisser la valeur qui clignote."
+     ]
+    ]
+   },
+   {
+    "title": "Bonus et multiplicateur",
+    "tips": [
+     [
+      "Multiplier",
+      "Complète les couloirs du haut pour augmenter le multiplicateur."
+     ],
+     [
+      "Fin de bille",
+      "Le multiplicateur s'applique au bonus et aux personnages allumés."
+     ],
+     [
+      "Personnages",
+      "Pousse le bonus au maximum pour allumer un personnage."
+     ],
+     [
+      "Tous allumés",
+      "Si tous les personnages le sont déjà, le bonus au maximum allume le Special."
+     ]
+    ]
+   },
+   {
+    "title": "Extra Ball et Special",
+    "tips": [
+     [
+      "Couloirs du haut",
+      "L'Extra Ball s'y allume à 6X, le Special à 7X."
+     ],
+     [
+      "Spinner",
+      "Quand le BAT-O-METER fait clignoter Extra Ball ou Special, tire dans le spinner pour le prendre."
+     ],
+     [
+      "Outlane",
+      "Un door prize peut y allumer l'Extra Ball."
+     ],
+     [
+      "Bonus maximum",
+      "Quand son Special clignote, le bonus au maximum te le donne."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

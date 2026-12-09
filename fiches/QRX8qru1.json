@@ -1,0 +1,72 @@
+{
+ "guide": {
+  "id": "mr-mrs-pac-man-pinball",
+  "vps": [
+   "QRX8qru1"
+  ],
+  "title": "Mr. & Mrs. Pac-Man Pinball",
+  "sub": "Bally · 1982",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {},
+    "intro": "Gagne au moins *6 déplacements* pour qualifier le *PAC-MAZE*, puis envoie la bille dans la soucoupe. Terminer des labyrinthes et garder des Pac-Men allumés rapporte gros en fin de partie.",
+    "note": "Commence par accumuler tes déplacements."
+   },
+   {
+    "title": "PAC-MAZE",
+    "tips": [
+     [
+      "Lancement",
+      "Réunis 6 déplacements ou plus. Une fois qualifié, vise la soucoupe."
+     ],
+     [
+      "Commandes",
+      "Flipper droit : avance le Pac-Man jaune. Flipper gauche : tourne les flèches de direction, sens horaire."
+     ],
+     [
+      "Chrono",
+      "Finis le labyrinthe avant la limite de temps : 50 000 points."
+     ],
+     [
+      "PAC-MAN AGGRESSIVE",
+      "Voyant allumé : tu croques le monstre rouge, 50 000 points. Éteint : c’est lui qui te mange et tu perds un Pac-Man."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Porte",
+      "Abats deux fois la série des 3 cibles du haut pour l’ouvrir."
+     ],
+     [
+      "SPECIAL",
+      "Avec 5 Pac-Men, SPECIAL s’allume : les cibles P-A-C-M-A-N valent alors 50 000."
+     ],
+     [
+      "EXTRA BALL",
+      "Quand une soucoupe l’annonce, loges-y la bille. La carte y associe 25 000 points."
+     ],
+     [
+      "Bonus",
+      "Chaque lumière PAC-MAZE compte pour 5 000."
+     ],
+     [
+      "Fin de partie",
+      "250 000 par PAC-MAZE terminé et 50 000 par Pac-Man encore allumé."
+     ],
+     [
+      "Tilt",
+      "Ne secoue pas trop : le tilt te pénalise sur la bille en cours."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

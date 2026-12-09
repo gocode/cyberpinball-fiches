@@ -1,0 +1,65 @@
+{
+ "guide": {
+  "id": "title-fight",
+  "vps": [
+   "dlDIfi5G"
+  ],
+  "title": "Title Fight",
+  "sub": "Gottlieb · 1990",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Monte sur le ring et bats tes adversaires. *Quatre victoires* activent le Title Fight Jackpot. La partie se joue en 3 billes.",
+    "note": "Commence par les gants : les compléter mène au multiball."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Complète les gants pour le Multiball.",
+     "Va chercher le Mini-Jackpot qui s'y rattache."
+    ]
+   },
+   {
+    "title": "Title Fight Jackpot",
+    "steps": [
+     "Bats quatre adversaires.",
+     "Le Title Fight Jackpot est alors activé."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Knockout Bout",
+      "Bats le champion pour empocher un prix mystère."
+     ],
+     [
+      "Roundhouse",
+      "Enchaîne les tirs consécutifs pour marquer gros."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Special",
+      "Tire sur la bille captive pour avancer les flèches. Quand Special clignote, va le chercher."
+     ],
+     [
+      "Extra Round",
+      "Surveille l'Upper Cut et la cible Extra Round."
+     ],
+     [
+      "Bonus",
+      "En fin de bille, tes coups portés sont multipliés par ton multiplicateur."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

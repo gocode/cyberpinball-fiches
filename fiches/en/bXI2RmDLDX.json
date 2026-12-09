@@ -1,0 +1,70 @@
+{
+ "guide": {
+  "id": "punch-out",
+  "vps": [
+   "bXI2RmDLDX"
+  ],
+  "title": "Punch-Out",
+  "sub": "Original · 2025",
+  "source": "Written for Cyber Pinball based on an instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Train, then *win your fights* one after the other. After fight 11, the *Wizard Mode* starts. The game is played with 3 balls.",
+    "note": "Start with training: aim for the REPS scoop or the SPAR scoop."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "At training level 0, hit the REPS scoop 4 times or the SPAR scoop 4 times to level up.",
+     "Then collect the Extra Ball, then hit the F-I-G-H-T N-I-G-H-T targets.",
+     "Send the ball into the Top Scoop: the fight starts with a *3-ball multiball*.",
+     "Win by KO: hit the KNOCKOUT (KO) gate 8 times.",
+     "Or win by TKO: place 5 Gut Punches in the 4 Star Gates.",
+     "With each new fight, you need one more Gut Punch before launching the KO or TKO sequence."
+    ]
+   },
+   {
+    "title": "Final Mode",
+    "steps": [
+     "Pass fight 11 to start the *Wizard Mode*.",
+     "Scoops, targets and inner lanes are worth 1,000,000 points.",
+     "Outer lanes are worth 2,000,000 points.",
+     "Spinners are worth 100,000 points and the bumper 10,000."
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Rollover buttons",
+      "Each one gives 100 points and increases the hole's value. Complete 5 of them to light the side rollovers."
+     ],
+     [
+      "Bonus x2",
+      "It doubles on the last ball, or with a lit side rollover."
+     ],
+     [
+      "Bonus x3",
+      "If the x2 is already lit, a side rollover triples it."
+     ],
+     [
+      "Special",
+      "When it is lit, hit it to win an Extra Ball."
+     ],
+     [
+      "End of ball",
+      "The bonus is counted, then the features reset to zero."
+     ],
+     [
+      "Tilt",
+      "A tilt does not eliminate you from the game."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

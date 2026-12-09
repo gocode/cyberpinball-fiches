@@ -1,0 +1,100 @@
+{
+ "guide": {
+  "id": "spider-man-vault-edition",
+  "vps": [
+   "9cAcDFA8"
+  ],
+  "title": "Spider-Man (Vault Edition)",
+  "sub": "Stern · 2016",
+  "source": "Written for Cyber Pinball from the free sheet of Pinball Rule Sheets (CC0).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Face *Sandman, Doc Ock, Green Goblin and Venom*. Beat all four a second time to open *Battle Royale*. Battles can stack.",
+    "note": "Start with Doc Ock: aim for the hole on the right. His battle is a multiball."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Black Suit: hit the white Light Lock target, between the left orbit and the side ramp, to light the lock. Each multiball already played requires one more hit.",
+     "Shoot the green-lit orbit three times to start Black Suit Multiball.",
+     "Collect the 12 jackpots: two on each major shot. The pop bumpers raise their value.",
+     "Then collect the Super Jackpots: two at the left ramp (4x), two at the side ramp (8x). Then the jackpots resume.",
+     "Doc Ock: shoot into his hole until the figure goes down. His multiball stacks with Black Suit.",
+     "Complete the Spider Sense targets, then go through their lane: you can win an Add-A-Ball."
+    ]
+   },
+   {
+    "title": "Battle Royale",
+    "steps": [
+     "Beat each of the four enemies twice, then shoot into an orbit to start the multiball.",
+     "All shots score. Hit the four enemy shots to light the Royale Jackpot.",
+     "For Venom, the left or side ramp counts for the first two rounds. After that, only the side ramp counts.",
+     "Each shot builds the Royale Jackpot. Collect it at the right ramp to move to the next round.",
+     "The first two Royale Jackpots add a ball. Spider Sense can give one more, worth 500,000 points."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "The Enemies",
+      "Sandman: lower the 3 center targets, hit behind, finish at the hole. Goblin: complete the 5 green targets, then hit one of them. Venom: shoot the side ramp."
+     ],
+     [
+      "White Arrows",
+      "Make the six arrow shots. The next shot becomes 2x until the end of the ball, and the orbits start a timed mode."
+     ],
+     [
+      "Timed Modes",
+      "40 seconds. Finish the mode to make the multiplied shot 3x. Spider Sense adds time."
+     ],
+     [
+      "Jack O'Lantern / Electro",
+      "Jack O'Lantern: 6 shots at the left or right ramps, alternate to earn more. Electro: make 100 contacts."
+     ],
+     [
+      "Daily Bugle / Rescue MJ",
+      "Daily Bugle: alternate Spider Sense targets and a major shot, three times. Rescue MJ: make 8 lit shots, which move."
+     ],
+     [
+      "The Amazing Spider-Man",
+      "Make the six major shots."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Skill Shot",
+      "Launch the ball into the flashing WEB lane: 250,000 points, bonus multiplied and bumpers doubled for the ball."
+     ],
+     [
+      "Super Skill Shot",
+      "Launch gently to the upper right flipper, then shoot the side ramp: 500,000 points. Ball save becomes very short."
+     ],
+     [
+      "Third Ball",
+      "The Skill Shot doubles the end-of-ball bonus there. The Super Skill Shot triples it."
+     ],
+     [
+      "Spider Sense",
+      "During a mode, complete the 3 right targets, then go through the lane with the upper right flipper raised."
+     ],
+     [
+      "Enemy Waves",
+      "1st wave: Extra Ball at the left orbit. 3rd wave: Special at the Light Lock target."
+     ],
+     [
+      "Spinner",
+      "In front of the left orbit, it raises the Venom Value, collected at the side ramp."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

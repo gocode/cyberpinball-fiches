@@ -1,0 +1,97 @@
+{
+ "guide": {
+  "id": "darkest-dungeon",
+  "vps": [
+   "9B6KqxBypv"
+  ],
+  "title": "Darkest Dungeon",
+  "sub": "Original · 2023",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Build a team of heroes, equip them, and descend into the dungeons. *Clear all dungeons* to unlock Wizard Mode.",
+    "note": "Start with the Inn scoop to form your team."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Hit the captive ball 10 times to light the locks. You also hit a Jackpot.",
+     "When the light flashes, use the left Magna Save to hold the ball.",
+     "The right Magna Save releases it and sends it automatically to the upper playfield.",
+     "Lock 3 balls to start a 5-ball multiball.",
+     "Aim for all the main shots: they award jackpots.",
+     "After 3 jackpots, go for the Super Jackpot."
+    ]
+   },
+   {
+    "title": "Final Mode",
+    "steps": [
+     "Enter the Inn scoop to begin.",
+     "Recruit 4 heroes through the Crew ramp or the orbits. The captive ball changes the next hero.",
+     "Collect 5 items: Equip ramp, Chest scoop, or Quest scoop.",
+     "Team complete? Enter the Quest scoop to start the battle.",
+     "Monsters defeated? Return to the Quest scoop to leave with the loot.",
+     "Clear all dungeons to unlock Wizard Mode."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Ruins",
+      "Hit an orbit or a ramp 8 times."
+     ],
+     [
+      "Cove",
+      "Make 24 hits on the pop bumpers."
+     ],
+     [
+      "Weald",
+      "Chase the flashing light through the corridors, 8 times."
+     ],
+     [
+      "Warrens",
+      "Hit each upper playfield standup target 2 times."
+     ],
+     [
+      "Bosses",
+      "Beat the boss to win a Gold Sack."
+     ],
+     [
+      "Side Missions",
+      "Complete the SPECIAL letters and the Initiation target to start the mode."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Extra Ball",
+      "Use Medicine: the Crew ramp lights for the Extra Ball."
+     ],
+     [
+      "Items",
+      "Aim for the Pandora scoop to use an item: Bandage, Shovel, Key, Medicine, or Vial."
+     ],
+     [
+      "Torches",
+      "Hit them to keep the light on. In the dark, the multiplier rises, but you can see less well."
+     ],
+     [
+      "Heartbeat",
+      "Kill monsters to reset the timer. If it runs out, a hero dies."
+     ],
+     [
+      "Gold Sacks",
+      "Trade them for points, or to carry your progress over to the next game."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

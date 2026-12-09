@@ -1,0 +1,65 @@
+{
+ "guide": {
+  "id": "high-speed",
+  "vps": [
+   "QaXyjXzr"
+  ],
+  "title": "High Speed",
+  "sub": "Williams · 1986",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Fais passer le feu au rouge, puis grille-le par la rampe. Sème la police pour lancer le *multiball* et vise le *Hideout Jackpot*.",
+    "note": "Commence par les cibles Stoplight."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Touche les cibles Stoplight : le feu de la rampe passe du vert au jaune, puis au rouge.",
+     "Pour t'aider, le trou éjecteur et la rampe donnent aussi une lampe du feu.",
+     "Au rouge, monte la rampe : la *Police Chase* démarre.",
+     "Pendant la poursuite, remonte la rampe : tu échappes à la police et le *multiball* commence.",
+     "En multiball, monte encore la rampe pour gagner le *Hideout Jackpot*."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Freeway Arrow",
+      "Passe par un couloir de retour aux flippers : la flèche Freeway s'allume pour un temps limité."
+     ],
+     [
+      "Extra Ball",
+      "Monte le Freeway quand il est allumé. Tu marques des points et sa valeur progresse vers l'*Extra Ball*."
+     ],
+     [
+      "Cibles 1 à 6",
+      "Vise celles qui clignotent : la valeur de la rampe monte et le *Kickback* s'allume."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "1er tir Freeway",
+      "Sur chaque bille, il allume les couloirs des flippers."
+     ],
+     [
+      "2e tir Freeway",
+      "Sur la même bille, il allume les spinners."
+     ],
+     [
+      "3e tir Freeway",
+      "Toujours sur la même bille, il allume *Hold Bonus*."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

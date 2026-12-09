@@ -1,0 +1,71 @@
+{
+ "guide": {
+  "id": "jp-s-transformers",
+  "vps": [
+   "tQwyafuX"
+  ],
+  "title": "JP's Transformers",
+  "sub": "Original · 2018",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Choisis ton camp, Autobots ou Decepticons. Termine *les modes et les deux multiballs* pour accéder à la bataille de Cybertron.",
+    "note": "Choisis avec les boutons de flippers, puis lance la bille pour valider."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Optimus Prime Multiball : tire plusieurs fois dans la rampe TF pour lever la rampe d’attaque.",
+     "Frappe ensuite la cible Optimus Prime.",
+     "Megatron Multiball : bloque des billes dans le canon de Megatron."
+    ]
+   },
+   {
+    "title": "Mode final",
+    "steps": [
+     "Termine tous les Transformer Modes.",
+     "Joue Optimus Prime Multiball et Megatron Multiball.",
+     "Tu te qualifies alors pour la Battle of Cybertron."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Transformer Modes",
+      "Vise les cibles triangulaires allumées Autobot ou Decepticon. Elles font avancer et lancent les modes de ce camp."
+     ],
+     [
+      "Bumblebee Laptime",
+      "Frappe la Camaro captive pour épeler BUMBLEBEE et lancer le score 2X."
+     ],
+     [
+      "Allspark",
+      "Complète les cibles bleues Energon, puis tire dans l’éjecteur gauche pour l’Allspark Mystery Award."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Skill shot",
+      "Dose ton lancer pour envoyer la bille dans les couloirs du haut allumés."
+     ],
+     [
+      "Cyber Multiplier",
+      "Réunis 4 icônes Autobot/Decepticon dans les couloirs du haut et des côtés."
+     ],
+     [
+      "Placer le multiplicateur",
+      "Tire ensuite un triangle « X » allumé : le multiplicateur reste acquis à ce tir."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

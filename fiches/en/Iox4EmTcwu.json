@@ -1,0 +1,55 @@
+{
+ "guide": {
+  "id": "blood-machines",
+  "vps": [
+   "Iox4EmTcwu"
+  ],
+  "title": "Blood Machines",
+  "sub": "Original · 2022",
+  "source": "Written for Cyber Pinball from the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The goal",
+    "all": true,
+    "intro": "Complete *all seven missions and the three multiballs* to unlock the FINAL CHAPTER. You get 3 balls per game.",
+    "note": "Start by shooting the flashing arrow to light MISSION."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "MIMA: hit the captive ball under the ship. The gravity hole opens.",
+     "MIMA: then lock 3 balls to prepare it.",
+     "COREY: loop the skyloops with the upper flipper. The pentagons light up.",
+     "COREY: shoot the lit pentagons to prepare it.",
+     "TRACY: hit the pop bumpers to light the crosses, then shoot those crosses.",
+     "TRACY ready: shoot into the central lane to launch it."
+    ]
+   },
+   {
+    "title": "Final mode",
+    "steps": [
+     "Shoot the flashing arrow to light MISSION.",
+     "Finish the mission before the timer runs out to collect its reward.",
+     "Complete all seven missions.",
+     "Also play the three multiballs: MIMA, COREY and TRACY.",
+     "All done? The FINAL CHAPTER unlocks."
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "SCAVENGE",
+      "Knock down the three drop targets to light it. Then shoot into the scoop: the rewards are powerful."
+     ],
+     [
+      "Multiplier",
+      "Drop the loop wall early, then hit the SHIELD. The table multiplier goes up."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

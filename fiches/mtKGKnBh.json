@@ -1,0 +1,71 @@
+{
+ "guide": {
+  "id": "no-fear-dangerous-sports",
+  "vps": [
+   "mtKGKnBh"
+  ],
+  "title": "No Fear - Dangerous Sports",
+  "sub": "Williams · 1995",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Affronte les sports dangereux : *lance les Challenges et réussis-les tous*. Le crâne te dit quoi faire.",
+    "note": "Commence par le tir Start Challenge, puis écoute bien le crâne."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Abats les cartes pour allumer les locks.",
+     "En multiball, vise le Jackpot au crâne pour allumer le Super Jackpot.",
+     "Le Tube Shot retient ta bille pendant le multiball."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Challenges",
+      "Tire sur Start Challenge pour en lancer un. Suis les consignes du crâne."
+     ],
+     [
+      "Payback Time",
+      "Alterne les rampes Supercross pour le démarrer. Réussis tous les tirs pour marquer gros."
+     ],
+     [
+      "Jump This",
+      "Enchaîne la Jump Ramp autant de fois que tu peux."
+     ],
+     [
+      "The Summit",
+      "Chaque tir au Summit te donne l'avantage suivant de la série."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Skill Shot",
+      "Envoie la bille dans la Jump Ramp pour empocher la récompense sélectionnée."
+     ],
+     [
+      "Extra Ball",
+      "Enchaîne les tirs dans les Raceways pour l'allumer. Elle se prend au crâne."
+     ],
+     [
+      "Kickback",
+      "Progresse sur les cibles Cliff pour l'allumer."
+     ],
+     [
+      "Tube Shot",
+      "Tire dedans pour recevoir un bonus au hasard."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

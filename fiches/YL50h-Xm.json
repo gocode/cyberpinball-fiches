@@ -1,0 +1,79 @@
+{
+ "guide": {
+  "id": "friday-the-13th-part-ii",
+  "vps": [
+   "YL50h-Xm"
+  ],
+  "title": "Friday the 13th Part II",
+  "sub": "Original · 2019",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Avance les lettres *C-R-Y-S-T-A-L*, encaisse leur bonus et lance le *Multi-Ball* pour marquer double.",
+    "note": "Commence par les deux séries de 3 cibles du haut : fais les cibles qui se correspondent."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Repère le trou éjecteur dont la flèche est allumée.",
+     "Mets-y la bille : elle se bloque et le Multi-Ball s’engage.",
+     "Profites-en : les points comptent *2X*."
+    ]
+   },
+   {
+    "title": "CRYSTAL et Stop & Score",
+    "tips": [
+     [
+      "CRYSTAL Bonus",
+      "Touche la Captive Ball pour l’encaisser. Il se calcule à 5 000 par élément allumé dans CRYSTAL."
+     ],
+     [
+      "CRYSTAL complet",
+      "Il allume en alternance Hidden House et Camp Crystal Lake, avec une Extra Ball possible."
+     ],
+     [
+      "Stop & Score",
+      "Va à Hidden House : un compte à rebours part de 3X ou 5X le CRYSTAL Bonus."
+     ],
+     [
+      "Encaisser",
+      "Mets vite la bille dans l’un des trous éjecteurs pour prendre la valeur affichée."
+     ],
+     [
+      "Captive Ball",
+      "Quand les éléments de CRYSTAL clignotent, elle donne 3X ou 5X la valeur allumée."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Jason Kills",
+      "Les cibles des séries de 3 du bas allument les lampes de Jason."
+     ],
+     [
+      "Boutons rouges",
+      "Appuie sur les boutons rouges, sur les côtés de la borne, pour activer Jason Kills."
+     ],
+     [
+      "Bonus du bas",
+      "Complète les deux séries du bas : Hidden House s’allume pour encaisser un bonus."
+     ],
+     [
+      "Special",
+      "Il donne une Extra Ball ou une Bonus Ball."
+     ],
+     [
+      "Crédits",
+      "Bats le meilleur score : 3 crédits. Réussis la loterie de fin de partie : 1 crédit."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

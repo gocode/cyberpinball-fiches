@@ -1,0 +1,59 @@
+{
+ "guide": {
+  "id": "knock-out",
+  "vps": [
+   "3TQh1xNT"
+  ],
+  "title": "Knock Out",
+  "sub": "Gottlieb · 1950",
+  "source": "Written for Cyber Pinball based on an instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "You have 5 balls. Score *Knock Down* with the bumpers and build up your score to earn *Replay*.",
+    "note": "Start by aiming for the numbered bumpers 1 to 5."
+   },
+   {
+    "title": "Knock Down",
+    "tips": [
+     [
+      "Knock Down",
+      "Hit bumpers 1 to 5 to score one."
+     ],
+     [
+      "15 Knock Down",
+      "Reach this total to earn 1 Replay."
+     ],
+     [
+      "16 to 19",
+      "Keep going: each extra Knock Down, up to the 19th, earns 1 more Replay."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Bonus",
+      "Pass through the side rollovers to increase it."
+     ],
+     [
+      "Special",
+      "When Special is lit, pass over the matching rollovers: you earn 1 Replay."
+     ],
+     [
+      "Score Thresholds",
+      "Replay at 3,500,000, 3,800,000 and 4,000,000 points."
+     ],
+     [
+      "Next Thresholds",
+      "Replay also at 4,500,000, 4,800,000 and 5,000,000 points."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

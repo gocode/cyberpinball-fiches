@@ -1,0 +1,93 @@
+{
+ "guide": {
+  "id": "dune",
+  "vps": [
+   "6t0bWHR24a"
+  ],
+  "title": "Dune",
+  "sub": "Original · 2024",
+  "source": "Written for Cyber Pinball from the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Goal",
+    "all": true,
+    "shots": {},
+    "intro": "Win *battles* to reach the wizard modes, up to the final battle against *The Emperor*.",
+    "note": "Start with the low ramp: it launches the battle whose start light is flashing."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Hit the targets that light the lock.",
+     "Then send the ball up the low ramp to lock it. You need 3.",
+     "All 3 balls are then released and a new one is launched.",
+     "Aim for the left and right ramps for the jackpots.",
+     "Hit the captive ball to reactivate the jackpots."
+    ]
+   },
+   {
+    "title": "Final Mode",
+    "steps": [
+     "After 4 or 8 battles, shoot the low ramp: 3-ball wizard mode.",
+     "Baron Vladimir: aim for the lit shot, which changes every 4 seconds (100,000). Feyd Rautha: same principle, at 150,000.",
+     "The Emperor, final battle: up to 5 balls, doubled shots and all jackpots active.",
+     "Collect all the jackpots to light the Super Jackpot.",
+     "Hit the captive ball: you collect the Super Jackpot and the jackpots come back.",
+     "The mode ends when your last ball drains. Battles then reset to zero, so you can score more."
+    ]
+   },
+   {
+    "title": "The Battles",
+    "tips": [
+     [
+      "Choose",
+      "Outside a battle, hit the captive ball to change it. A finished battle only comes back once all the others are complete."
+     ],
+     [
+      "Sand Worms / Jopati Kolona",
+      "Sand Worms: make 200 spinner turns. Jopati Kolona: hit the bumpers 100 times."
+     ],
+     [
+      "Sand Worm Ride / The Sardaukar",
+      "Ride: 10 ramps. Sardaukar: 700,000 points from orbits, i.e. 10 orbits."
+     ],
+     [
+      "Gaius Mohiam / Sand Storm",
+      "Complete the 7 shots. In Mohiam, they are all lit together. In Sand Storm, only one at a time."
+     ],
+     [
+      "Targets and captive ball",
+      "Harkonnens: 50 targets. Glossu Rabban: 20 left and right targets. Bene Gesserit: 20 blue targets. Jamis Fremen: 10 captive balls."
+     ],
+     [
+      "Hunter Seeker / Shield Training",
+      "Seeker: 10 shots alternating ramps and orbits. Shield: 5 loops, upper doors open."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Skill shots",
+      "Pick one of two: hit the light above the bumpers, or hit the captive ball in under 6 seconds."
+     ],
+     [
+      "Mystery",
+      "Hit the 5 blue targets, then shoot under the sand worm to collect."
+     ],
+     [
+      "Mystery Prize",
+      "2-ball Multiball, points, battle won automatically, 5X Playfield, Bonus X, Extra Ball or 20-second ball save."
+     ],
+     [
+      "Armor Hurry Up",
+      "Make 10 ramps to light Armor. You then have 30 seconds, with a jackpot on the left ramp."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

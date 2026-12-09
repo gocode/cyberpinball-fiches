@@ -1,0 +1,81 @@
+{
+ "guide": {
+  "id": "beavis-and-butt-head-pinballed",
+  "vps": [
+   "MQtJWcsvt6"
+  ],
+  "title": "Beavis and Butt-Head Pinballed",
+  "sub": "Original · 2024",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Score big with *multiball*, the *N-A-C-H-O-S* letters and the drop target bonuses. Also raise your *multiplier* for end of ball.",
+    "note": "To start, aim for the left drop targets and watch the LOCK and BONUS lamps."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "When LOCK is lit, knock down all the left drop targets.",
+     "Then shoot the left ramp, lit for the Lock.",
+     "Another route: win the Boobie Prize for an INSTANT MULTIBALL.",
+     "During multiball, aim for the right ramp: *1,000,000*.",
+     "Or enter the BOOB TUBE scoop: *500,000* each time."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "N-A-C-H-O-S",
+      "Pass through the inner lanes to light the ramps, which add letters. Each letter in a row raises the ramp by 100,000. Full word: Jackpot of 2,000,000."
+     ],
+     [
+      "Headbanger Bonus",
+      "With BONUS lit, knock down the left drop targets: a countdown starts. Hit the lit SKULL target to collect its value."
+     ],
+     [
+      "Cornholio T.P. Bonus",
+      "With BONUS lit, knock down the right drop targets. Hit the lit T.P. ROLL target in time: 2,000,000, and the timer restarts."
+     ],
+     [
+      "Drive-Thru Menu",
+      "Complete the fast-food targets to advance through the menu. Shoot the FROG PINBALL spinner to take the flashing prize."
+     ],
+     [
+      "Stewart Spinner",
+      "In the left ramp, spin the STEWART spinner: x2 lights the KICKBACK."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Couch-Fishing Skillshot",
+      "When lit, enter the top-left scoop: bonus of 1,000,000."
+     ],
+     [
+      "Multiplier",
+      "Complete the top B&B rollovers. At end of ball, it multiplies the bonus and the lit characters."
+     ],
+     [
+      "Bonus Remote",
+      "It shows your bonus level. At maximum, it lights a character, or SPECIAL if they are all already lit."
+     ],
+     [
+      "Extra Ball",
+      "B&B rollovers at 5x, Drive-Thru Menu prize from the FROG PINBALL spinner, or outer lane lit by the Boobie Prize."
+     ],
+     [
+      "Special",
+      "B&B rollovers at 7x, Drive-Thru Menu prize from the FROG PINBALL spinner, or bonus at maximum when SPECIAL is flashing."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

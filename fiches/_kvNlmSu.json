@@ -1,0 +1,75 @@
+{
+ "guide": {
+  "id": "genie",
+  "vps": [
+   "_kvNlmSu"
+  ],
+  "title": "Genie",
+  "sub": "Gottlieb · 1979",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Fais tomber les cibles et complète A-B-C-D pour *marquer gros* et allumer les cibles SPECIAL et EXTRA BALL.",
+    "note": "Commence par une série de cibles tombantes, rouge ou blanche : chacune vaut 10 000 points une fois complétée."
+   },
+   {
+    "title": "Cibles et séquences",
+    "tips": [
+     [
+      "Cibles rouges",
+      "Abats-les toutes : 10 000 points et la cible SPECIAL s’allume."
+     ],
+     [
+      "Cibles blanches",
+      "Abats-les toutes : 10 000 points et la cible EXTRA BALL de droite s’allume."
+     ],
+     [
+      "Après rouges ou blanches",
+      "Les deux séries se relèvent ensemble. Les blanches s’allument alors et rapportent davantage."
+     ],
+     [
+      "A-B-C-D",
+      "Complète la séquence pour allumer la cible EXTRA BALL de gauche. Touche-la allumée : les passages A-B-C-D repartent à zéro."
+     ],
+     [
+      "Cibles jaunes",
+      "Abats-les toutes : 5 000 points, puis elles se relèvent."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Trou",
+      "Mets la bille dedans pour 10 000 points."
+     ],
+     [
+      "Passages A-B-C-D",
+      "Chacun vaut 2 000 points, ou 5 000 quand il est allumé."
+     ],
+     [
+      "Bumpers et boutons",
+      "Les pop bumpers et les boutons de passage donnent 2 000 points."
+     ],
+     [
+      "Limites",
+      "Par bille jouée, tu peux gagner au plus une EXTRA BALL et un SPECIAL."
+     ],
+     [
+      "Tilt",
+      "Un tilt ne t’élimine pas de la partie."
+     ],
+     [
+      "Match",
+      "En fin de partie, si les deux derniers chiffres de ton score sortent au fronton, tu gagnes une partie gratuite."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

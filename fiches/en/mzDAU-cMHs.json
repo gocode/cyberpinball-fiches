@@ -1,0 +1,70 @@
+{
+ "guide": {
+  "id": "punk-park",
+  "vps": [
+   "mzDAU-cMHs"
+  ],
+  "title": "Punk Park",
+  "sub": "Original · 2025",
+  "source": "Written for Cyber Pinball from the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The goal",
+    "all": true,
+    "intro": "Chain the ramps, light the letters and start the modes. *Spell PUNKPARK* to light the extra ball. Start with the ramps: they also feed your bonus."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Complete the *SKATE* letters.",
+     "The LockBall gate then opens: shoot it to reach multiball.",
+     "Make each ramp repeatedly throughout the game to earn Jackpot, Add 1 Ball and Super Jackpot."
+    ]
+   },
+   {
+    "title": "Other modes",
+    "tips": [
+     [
+      "Special Mode",
+      "Complete the SPECIAL letters, then hit the mode's launch target."
+     ],
+     [
+      "Night Mode",
+      "Hit the balls to start it, then challenge the police."
+     ],
+     [
+      "Crane Mode",
+      "Pass under the right flipper 2 times, make 20 spinners and 20 bumpers. The crane moves and gives you a ball."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Skill shot",
+      "Use a light, measured shot at launch."
+     ],
+     [
+      "Ball save",
+      "Hit the dedicated target on the left several times: you get 15 seconds of protection."
+     ],
+     [
+      "Extra Ball",
+      "Earn the PUNKPARK letters by making 10 passes through a ramp or finishing modes. You also unlock a new track of music."
+     ],
+     [
+      "Ball bonus",
+      "Ramps unlock figures, paid out at the end of the ball. A complete series multiplies them."
+     ],
+     [
+      "Tracking",
+      "Press the right MagnaSave to see how your figures are progressing."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

@@ -1,0 +1,66 @@
+{
+ "guide": {
+  "id": "independence-day",
+  "vps": [
+   "G4BlaSXN"
+  ],
+  "title": "Independence Day",
+  "sub": "Sega · 1996",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Marque un maximum en visant *les tirs qui clignotent*. Lance le *Multiball* à la tête d’alien et va chercher les jackpots.",
+    "note": "Commence par la tête d’alien. Dès que tu peux, jette un œil à l’afficheur : il te guide."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Bloque des billes dans la tête d’alien (Alien Head).",
+     "Le Multiball démarre : vise les lumières clignotantes pour le Jackpot."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Red Alert",
+      "Passe par les rampes gauche et droite pour le lancer."
+     ],
+     [
+      "Computer Virus",
+      "Envoie la bille dans le trou pour l’enclencher."
+     ],
+     [
+      "Hurry-Up",
+      "Abats la série de cibles F-18, puis file dans l’orbite gauche."
+     ],
+     [
+      "Alien Scan",
+      "Complète les cibles Area 51 pour l’allumer. Retouche ce même groupe pour empocher le prix."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Extra Ball",
+      "Vise la rampe centrale."
+     ],
+     [
+      "Combos",
+      "Enchaîne les boucles quand elles sont allumées."
+     ],
+     [
+      "Combo Jackpot",
+      "Quand la cible s’allume, touche-la pour l’encaisser."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

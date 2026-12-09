@@ -1,0 +1,60 @@
+{
+ "guide": {
+  "id": "north-star",
+  "vps": [
+   "A0113ktq"
+  ],
+  "title": "North Star",
+  "sub": "Gottlieb · 1964",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {},
+    "intro": "Passe sur les rollovers et *complète les couleurs* pour allumer les Special. Marque aussi assez de points pour gagner des replays.",
+    "note": "Commence par réunir tous les rollovers d’une même couleur."
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Bouton rouge",
+      "Complète une couleur : le bouton rollover rouge s’allume de temps en temps pour le Special."
+     ],
+     [
+      "Séries répétées",
+      "Enchaîne les séries : chaque série terminée rend cet allumage plus fréquent."
+     ],
+     [
+      "Jaune",
+      "Touche tous les rollovers jaunes pour allumer le Special au trou de gauche."
+     ],
+     [
+      "Vert",
+      "Touche tous les rollovers verts pour allumer le Special au trou de droite."
+     ],
+     [
+      "Rollovers Special",
+      "Touche tous les rollovers pour viser le « Rollovers Special »."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Replays au score",
+      "Gagne 1 replay à 900, 1100, 1300 et 1500 points."
+     ],
+     [
+      "Match",
+      "En fin de partie, si le dernier chiffre de ton score égale le numéro allumé au fronton, tu gagnes 1 replay."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

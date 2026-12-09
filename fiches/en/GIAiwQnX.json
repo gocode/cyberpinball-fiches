@@ -1,0 +1,64 @@
+{
+ "guide": {
+  "id": "the-avengers-pro",
+  "vps": [
+   "GIAiwQnX"
+  ],
+  "title": "The Avengers (Pro)",
+  "sub": "Stern · 2012",
+  "source": "Written for Cyber Pinball based on an instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Gather the Avengers by hitting their lit shots. *Assemble the whole team* to qualify for the final mode.",
+    "note": "Start by aiming for the lit Avenger shots: they advance or start the Avengers modes."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "*Hulk Multiball*: hit the Hulk drop targets to prepare it.",
+     "Then start it by aiming at Hulk and/or the Hulk Multiball arrows.",
+     "*Loki Multiball*: spell L-O-K-I with the bottom lanes to light the locks.",
+     "Send 3 balls into the right ramp lock to start it."
+    ]
+   },
+   {
+    "title": "Final Mode",
+    "steps": [
+     "Gather Thor, Hawkeye, Hulk, Captain America, Black Widow and Iron Man.",
+     "This qualifies you for the final mode *Assault on the Helicarrier*.",
+     "*Battle for Earth*: complete everything the Avengers final mode asks for."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Avengers Assemble",
+      "Aim for the lit Avenger shots to advance or start a mode."
+     ],
+     [
+      "Tesseract",
+      "Hit the spinning cube to spell C-O-S-M-I-C. You then start a Tesseract Scoring round."
+     ],
+     [
+      "Secrets of S.H.I.E.L.D.",
+      "Complete the S.H.I.E.L.D. targets to light Nick Fury. Then hit his target to collect the prize."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Skill Shot",
+      "At launch, send the ball into the lit upper lane."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

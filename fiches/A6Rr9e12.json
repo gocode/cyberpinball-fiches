@@ -1,0 +1,51 @@
+{
+ "guide": {
+  "id": "rack-em-up",
+  "vps": [
+   "A6Rr9e12"
+  ],
+  "title": "Rack 'Em Up!",
+  "sub": "Gottlieb · 1983",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "*Remplis le triangle* avec les billes de billard. Un rack complet allume le *Special*.",
+    "note": "Commence par viser les cibles et les couloirs qui clignotent."
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Rack",
+      "Touche la cible ou passe le couloir qui clignote pour placer la bille correspondante dans le triangle."
+     ],
+     [
+      "Special",
+      "Termine le rack pour l’allumer. Le couloir de sortie en bas à gauche le donne quand il est allumé."
+     ],
+     [
+      "Extra Ball",
+      "La spot target s’allume au hasard pour l’Extra Ball. Touche-la pendant qu’elle est allumée."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Lane change",
+      "Le bouton du flipper droit fait tourner les lumières des billes pleines et rayées."
+     ],
+     [
+      "Quand l’utiliser",
+      "Sers-t’en au lancement d’une nouvelle bille, ou après chaque tir dans une poche de coin (corner pocket)."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

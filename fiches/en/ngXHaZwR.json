@@ -1,0 +1,67 @@
+{
+ "guide": {
+  "id": "air-aces",
+  "vps": [
+   "ngXHaZwR"
+  ],
+  "title": "Air Aces",
+  "sub": "Bally · 1975",
+  "source": "Written for Cyber Pinball from an instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Score as many points as you can and *raise your bonus*. Hit *all the drop targets* to light the special.",
+    "note": "Start with the drop targets. For 1 to 4 players."
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Drop Targets",
+      "Hit them all: 5000 points, 5000 more bonus, and the special lights turn on."
+     ],
+     [
+      "Special",
+      "Pass through a lit special lane. Depending on the table setting, you win a Replay or an Extra Ball."
+     ],
+     [
+      "Extra Ball",
+      "Raise the bonus to light the Extra Ball lamp. Then get the ball into the lit cup."
+     ],
+     [
+      "Double Bonus",
+      "Raise the bonus to light the Double Bonus lamp. Get the ball into the lit cup to double it."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Bonus",
+      "It is collected when the ball leaves the playfield."
+     ],
+     [
+      "Tilt",
+      "Nudge gently: after a tilt, the ball in play no longer scores."
+     ],
+     [
+      "Score Levels",
+      "Depending on the card: Extra Ball at 44 000 and 61 000 points, with one Extra Ball maximum per ball in play."
+     ],
+     [
+      "Your Rating",
+      "On another card: 61 000 points, Good. 76 000, Excellent. 96 000, Super."
+     ],
+     [
+      "Lottery",
+      "Depending on the card: if the last digit of your score matches the number lit on the backglass at end of game, you win a Replay."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

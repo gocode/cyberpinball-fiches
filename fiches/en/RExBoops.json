@@ -1,0 +1,67 @@
+{
+ "guide": {
+  "id": "stranger-things-stranger-edition",
+  "vps": [
+   "RExBoops"
+  ],
+  "title": "Stranger Things - Stranger Edition",
+  "sub": "Original · 2018",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Gather *the whole group* for multiball. Meanwhile, advance the quests: Hopp, Max, the Bad Men and the HellFire Club.",
+    "note": "Start by aiming for the shots of the group members you're missing."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Find the group members in the center of the playfield: each one is linked to a shot.",
+     "Make the shots to gather them all.",
+     "Then shoot into Castle Byers: multiball starts."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Find Hopp",
+      "Hit the H O P P lane targets to light Hopp Lock."
+     ],
+     [
+      "Save Max",
+      "Knock down the \"keep out\" barricade, then hit the targets 15 times. Enter the Upside and come out with Max."
+     ],
+     [
+      "Escape the Bad Men",
+      "Aim for the Bad Men targets, on the left, and lock balls to escape them."
+     ],
+     [
+      "HellFire Club",
+      "Charge the battery through the ramps. Enter the club to start a mode."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Extra Ball",
+      "Finish 2 HellFire Club modes to light it."
+     ],
+     [
+      "Mystery",
+      "Collect Eggo waffles to light the mystery award at Castle Byers. It's worth a lot."
+     ],
+     [
+      "Kickback",
+      "Is it empty? Fill the lane's light meter to reset it."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

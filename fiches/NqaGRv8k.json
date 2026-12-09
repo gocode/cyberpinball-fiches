@@ -1,0 +1,64 @@
+{
+ "guide": {
+  "id": "indiana-jones",
+  "vps": [
+   "NqaGRv8k"
+  ],
+  "title": "Indiana Jones",
+  "sub": "Stern · 2008",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Lance les *multiballs* de l’Ark et du Temple of Doom, et pars à la chasse aux récompenses des films.",
+    "note": "Pour commencer, vise l’Ark : elle lance Raiders Multiball."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Raiders Multiball : tire dans l’Ark pour le démarrer.",
+     "Pendant ce multiball, ramasse les Jackpots, puis reviens à l’Ark pour terminer les scènes du film.",
+     "Temple of Doom Multiball : réunis les Sankara Stones pour le lancer.",
+     "Frappe les billes captives du bas (Stone) jusqu’à l’ouverture, puis envoie ta bille dans le trou."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Last Crusade",
+      "Tire dans le trou du Holy Grail (la coupe) pour le lancer. Vise ensuite les tirs qui clignotent."
+     ],
+     [
+      "Cairo Swordsman",
+      "Touche les billes captives du haut, dans la Map Room, pour lancer ce Hurry-Up. Touche-les encore pour encaisser."
+     ],
+     [
+      "Crystal Skull Movie Awards",
+      "Monte la rampe Crystal Skull pour gagner ces prix. L’Extra Ball en fait partie."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Skill Shot",
+      "Au lancement de la bille, vise la récompense allumée."
+     ],
+     [
+      "Mystery",
+      "Quand il est allumé, tire dans le trou du Holy Grail."
+     ],
+     [
+      "Indy Jones",
+      "Complète I-N-D-Y ou J-O-N-E-S pour rallumer les cibles du score Indy Jones."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

@@ -1,0 +1,71 @@
+{
+ "guide": {
+  "id": "secret-agent",
+  "vps": [
+   "t9PIF9Dbby"
+  ],
+  "title": "Secret Agent",
+  "sub": "Original · 2024",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {},
+    "intro": "Mène tes missions et lance les multiballs. *Vise les super jackpots*, puis ouvre les showdowns.",
+    "note": "Choisis ta mission au début de la bille."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Cyber Multiball : frappe le spinner pour l’allumer puis le lancer.",
+     "Water Multiball : touche la cible bleue, puis réussis les hurry-ups aux flèches bleues. Le lock s’allume à la coupelle haute.",
+     "Fire Multiball : complète F-I-R-E, puis va au lock de la rampe gauche.",
+     "Earth Multiball : frappe le banc de cibles orange pour allumer le lock et bloquer des billes.",
+     "Air Multiball : complète A-E-R-O-B-A-S-E. Il s’allume à la rampe droite.",
+     "Ice Multiball : abats les cibles I-C-E, puis va au lock de la boucle droite."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Missions",
+      "Après une mission, tire dans la coupelle haute pour la suite."
+     ],
+     [
+      "Super Jackpot",
+      "En multiball, prends assez de jackpots, puis tire la rampe latérale."
+     ],
+     [
+      "Super Jackpots cumulés",
+      "Encaisse ceux de plusieurs multiballs à la fois : tu marques plus."
+     ],
+     [
+      "Showdown",
+      "Pour une couleur, joue ses deux modes et prends son super jackpot. Son showdown devient disponible."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "2X et 3X",
+      "Complète les cibles jaunes pour allumer X. Tire ensuite sous le flipper haut : score multiplié pendant 30 secondes."
+     ],
+     [
+      "Combos",
+      "Quand la lampe COMBO clignote, le tir concerné vaut double."
+     ],
+     [
+      "Bag of Tricks",
+      "Complète les cibles turquoise pour le faire avancer. Récupère-le sous le flipper haut : récompense au hasard."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

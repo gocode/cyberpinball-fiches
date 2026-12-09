@@ -1,0 +1,51 @@
+{
+ "guide": {
+  "id": "big-chief",
+  "vps": [
+   "uEsxsD6D"
+  ],
+  "title": "Big Chief",
+  "sub": "Williams · 1965",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {},
+    "intro": "Marque des points et décroche des *replays*. Surveille ce qui s’allume : les cibles A et B et les couloirs du centre.",
+    "note": "Commence par les cibles A et B."
+   },
+   {
+    "title": "Portes et replays",
+    "tips": [
+     [
+      "Porte du haut",
+      "Allume les cibles A et B pour l’ouvrir."
+     ],
+     [
+      "Porte du bas",
+      "Passe dans le couloir central gauche quand il est allumé."
+     ],
+     [
+      "Replay au couloir",
+      "Passe dans le couloir central droit quand il est allumé : 1 replay."
+     ],
+     [
+      "Replay de fin",
+      "En fin de partie, compare le dernier chiffre de ton score au numéro allumé au fronton. S’ils concordent, tu gagnes 1 replay."
+     ],
+     [
+      "Tilt",
+      "Un tilt ne t’élimine pas de la partie."
+     ],
+     [
+      "À plusieurs",
+      "Jouez une bille chacun à tour de rôle. Suis l’indication du fronton."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

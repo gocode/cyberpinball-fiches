@@ -1,0 +1,73 @@
+{
+ "guide": {
+  "id": "big-buck-hunter-pro",
+  "vps": [
+   "VSq_t7jP"
+  ],
+  "title": "Big Buck Hunter Pro",
+  "sub": "Stern · 2010",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {},
+    "intro": "Chasse les animaux de la table. Réunis les récompenses *Buck, Elk, Moose, Ram, Bird et Bonus Round* pour préparer *Open Season*.",
+    "note": "Commence par viser la voie du haut allumée au lancement, puis attaque le Buck."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "*Big Buck Multiball* : tire sur le Buck pour allumer une cartouche. Allume les 5.",
+     "*Elk Multiball* : complète les voies du bas pour écrire E-L-K. Elk Hurry-Up s’allume à l’orbite gauche.",
+     "Tire alors dans l’orbite gauche : empoche le Hurry-Up et lance le multiball.",
+     "*Bird Multiball* : frappe la cible Bird pour avancer vers l’un des 4 multiballs : Pheasant, Dove, Duck ou Turkey."
+    ]
+   },
+   {
+    "title": "Open Season",
+    "steps": [
+     "Décroche les récompenses Buck, Elk et Moose.",
+     "Décroche aussi Ram, Bird et Bonus Round.",
+     "Va ensuite à la cible Bird, où *Open Season* se prépare."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Moose on the Loose",
+      "Tire dans la rampe gauche pour écrire M-O-O-S-E et lancer cette manche de points."
+     ],
+     [
+      "Ram Double Scoring",
+      "Tire sur R-A-M pour lancer les points doublés."
+     ],
+     [
+      "Bonus Round",
+      "Touche les bumpers pour l’allumer à l’orbite droite. Tire ensuite dans cette orbite."
+     ],
+     [
+      "Pappy’s Porch",
+      "Complète les cibles fixes de gauche pour une récompense mystère."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Skill Shot",
+      "Au lancement, envoie la bille dans la voie du haut allumée."
+     ],
+     [
+      "Voies C-O-W",
+      "Complète les trois voies du haut pour augmenter ton multiplicateur de bonus."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

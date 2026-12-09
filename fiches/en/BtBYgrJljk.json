@@ -1,0 +1,56 @@
+{
+ "guide": {
+  "id": "bad-girls-from-space",
+  "vps": [
+   "BtBYgrJljk"
+  ],
+  "title": "Bad Girls from Space",
+  "sub": "Original · 2026",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "intro": "Score points, raise your bonus and prepare *3-ball multiball*.",
+    "steps": [
+     "Raise the bonus with the 4 upper contact lanes, the 2 upper fixed targets and the exit lanes.",
+     "The bonus caps at 10,000 and its multiplier at 15X.",
+     "Each pop bumper scores 100 points."
+    ]
+   },
+   {
+    "title": "Multiball",
+    "intro": "Meet all the conditions to play *3-ball*.",
+    "steps": [
+     "Light Apollo 1 and Apollo 2.",
+     "Get 2 balls into the Apollo lane.",
+     "Light BAD GIRLS.",
+     "Complete the countdown in order: 3, 2, 1.",
+     "The third ball then releases the others: all 3 are in play."
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Spot Girls",
+      "Complete BAD GIRLS once. Then, aim for the center lane fixed target when its BAD GIRLS lamp is lit."
+     ],
+     [
+      "Special at the exit",
+      "Complete BAD GIRLS a second time to light the Special at the exit lane."
+     ],
+     [
+      "Special at center",
+      "Get the 40,000 / Special lamp, then watch the center lane fixed target."
+     ],
+     [
+      "Tilt",
+      "Tilt only costs you the current ball."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

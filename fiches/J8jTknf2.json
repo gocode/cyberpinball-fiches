@@ -1,0 +1,55 @@
+{
+ "guide": {
+  "id": "big-casino",
+  "vps": [
+   "J8jTknf2"
+  ],
+  "title": "Big Casino",
+  "sub": "Gottlieb · 1961",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Passe sur les couloirs à contact pour *allumer toutes les cartes*. Chaque série complète fait avancer la flèche lumineuse sous le nom BIG CASINO.",
+    "note": "Commence par les couloirs des cartes encore éteintes."
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Les cartes",
+      "Chaque couloir de carte allume la carte qu’il indique. Allume-les toutes pour avancer la flèche d’un cran."
+     ],
+     [
+      "La flèche",
+      "Amène-la jusqu’au « O » de BIG CASINO. Sur les réglages à parties gratuites, tu en gagnes plusieurs, en nombre variable selon la carte."
+     ],
+     [
+      "1-2-3",
+      "Touche les couloirs 1, 2 et 3 pour marquer 200 points."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Toutes les cartes",
+      "Selon le réglage, la série complète donne 1 partie gratuite. Ensuite, chaque couloir de carte en donne encore 1."
+     ],
+     [
+      "Loterie",
+      "Sur certaines cartes : en fin de partie, si le dernier chiffre de ton score égale le numéro allumé au fronton, tu gagnes 1 partie gratuite."
+     ],
+     [
+      "Barème",
+      "Sur une autre carte : 1200 points FAIR, 1300 GOOD, 1400 EXCELLENT, 1500 SUPER, 1600 GENIUS."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

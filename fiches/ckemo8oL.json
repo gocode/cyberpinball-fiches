@@ -1,0 +1,62 @@
+{
+ "guide": {
+  "id": "f-14-tomcat",
+  "vps": [
+   "ckemo8oL"
+  ],
+  "title": "F-14 Tomcat",
+  "sub": "Williams · 1987",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {},
+    "intro": "Complète *T-O-M-C-A-T*, prépare tes locks et lance le *Multi-Ball*. Pendant celui-ci, réussis 3 landings pour le *FIGHTER JACKPOT*.",
+    "note": "Commence par les cibles TOMCAT."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Complète T-O-M-C-A-T pour allumer LOCKS, Multi-Ball, RELEASE et RIPOFF.",
+     "Surveille la Launch Ramp : lampes rouges pour les LOCKS, bleues pour les LANDINGS.",
+     "Avec 3 LOCKS, vise RELEASE ou RIPOFF allumé : le Multi-Ball démarre.",
+     "En Multi-Ball, monte la Launch Ramp pour marquer un LANDING.",
+     "Réussis 3 LANDINGS pour gagner le FIGHTER JACKPOT."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "KILLS",
+      "Touche les cibles KILL allumées ou abats le général ennemi. Tes KILLS te rapprochent de l’EXTRA BALL."
+     ],
+     [
+      "HOT STREAK",
+      "Tire le FLY BY pour le lancer. Insiste ensuite sur les cibles TOMCAT pour faire monter son bonus."
+     ],
+     [
+      "BONUS X",
+      "Touche les cibles 1 à 6 allumées pour activer le FLY BY BONUS X et le spinner. Le FLY BY sert à allumer et marquer le BONUS X."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Flight Insurance",
+      "Quand elle est allumée, ta dernière bille t’est rendue : tu repars avec FLY AGAIN."
+     ],
+     [
+      "Special",
+      "Un secret : le Multi-Ball peut aussi mener à un Special."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

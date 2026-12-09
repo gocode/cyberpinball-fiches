@@ -1,0 +1,59 @@
+{
+ "guide": {
+  "id": "wild-card",
+  "vps": [
+   "AI75SYUz"
+  ],
+  "title": "Wild Card",
+  "sub": "Williams · 1977",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Réunis *les 4 as et les 4 deux* pour allumer les Jokers. Ils t’ouvrent les Special, qui donnent des *extra balls*.",
+    "note": "Commence par compléter les as et les deux."
+   },
+   {
+    "title": "Les deux Jokers",
+    "tips": [
+     [
+      "Joker 1",
+      "Complète les 4 as et les 4 deux. Le Joker 1 s’allume, avec le Special du haut."
+     ],
+     [
+      "Special du haut",
+      "Touche-le tant qu’il est allumé : tu gagnes une extra ball."
+     ],
+     [
+      "Joker 2",
+      "Complète encore une fois les as et les deux. Le Special passe alors en alternance entre les deux couloirs du bas."
+     ],
+     [
+      "Special du bas",
+      "Passe dans le couloir du bas quand il est allumé. Tu gagnes une extra ball et les deux Jokers repartent à zéro."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Parties gratuites",
+      "Atteins 410 000, 620 000 puis 740 000 points : chaque palier donne un crédit."
+     ],
+     [
+      "Tilt",
+      "Secoue avec mesure. Un tilt te coûte la bille en cours, mais tu restes dans la partie."
+     ],
+     [
+      "Durée",
+      "Une partie se joue en 5 billes."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

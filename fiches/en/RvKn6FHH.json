@@ -1,0 +1,75 @@
+{
+ "guide": {
+  "id": "national-lampoon-s-christmas-vacation",
+  "vps": [
+   "RvKn6FHH"
+  ],
+  "title": "National Lampoon's Christmas Vacation",
+  "sub": "Original · 2019",
+  "source": "Written for Cyber Pinball from the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Spell *GRISWOLD*, complete *X-M-A-S* and *G-I-F-T-S*, collect *Bonus Keys* and win Extra Ball and Special.",
+    "note": "Start by aiming for the top lane or the flashing saucer at launch."
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Twinkle Lights",
+      "Hit the top lanes and the standup targets to spell GRISWOLD and advance the string lights."
+     ],
+     [
+      "X-M-A-S",
+      "Clear the word on the 4 targets. You raise the value of the Bonus Keys and light the Special in the outlane."
+     ],
+     [
+      "G-I-F-T-S",
+      "Complete these targets to raise the points and unlock the holiday bonus."
+     ],
+     [
+      "Bonus Keys",
+      "Collect up to 5. Shoot the lit Key saucer to cash in a big bonus."
+     ],
+     [
+      "Top saucer",
+      "Aim for it to collect the current bonus. It also feeds Extra Ball and launches movie quotes."
+     ],
+     [
+      "Movie Scenes",
+      "Complete target sets to trigger scenes and animations on the backglass."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Skill shot",
+      "Shoot into the top lane or the flashing saucer: instant points and a rising bonus multiplier."
+     ],
+     [
+      "Multiplier",
+      "Complete the top lanes to reach 2X, 3X, then 5X. The bonus is counted when the ball is lost."
+     ],
+     [
+      "Bumpers and spinner",
+      "Hit the lit bumpers and spin the lit spinner: quick points and a climbing bonus."
+     ],
+     [
+      "Extra Ball",
+      "Complete target sets or reach the required score. Then go collect it at the saucer or in the outlane."
+     ],
+     [
+      "Outlane Special",
+      "Complete X-M-A-S and G-I-F-T-S to light it in the outlane."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

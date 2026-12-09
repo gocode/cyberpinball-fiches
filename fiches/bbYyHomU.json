@@ -1,0 +1,85 @@
+{
+ "guide": {
+  "id": "high-roller-casino",
+  "vps": [
+   "bbYyHomU"
+  ],
+  "title": "High Roller Casino",
+  "sub": "Stern · 2001",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Gagne *les 6 jeux du casino* au moins une fois pour allumer *Casino Frenzy*. En chemin, vise le *Slot Machine Multiball*.",
+    "note": "Au lancement, dose ton tir pour viser la couleur voulue de la roulette. L’afficheur indique le prix."
+   },
+   {
+    "title": "Slot Machine Multiball",
+    "steps": [
+     "Fais tourner la Slot Machine pour allumer le lock.",
+     "Tire dans la Slot Machine ouverte pour bloquer tes billes. La troisième lance le multiball.",
+     "Chaque tir paie un jackpot : simple, double, puis triple.",
+     "Réussis le Triple Jackpot à la Slot Machine pour allumer le Super Jackpot.",
+     "Cumule d’abord les Triple Jackpots : le Super Jackpot grossit avec eux."
+    ]
+   },
+   {
+    "title": "Les 6 jeux du casino",
+    "tips": [
+     [
+      "Slot Machine",
+      "Touche la machine pour lever la mini-rampe. Tire ensuite dedans pour lancer les rouleaux."
+     ],
+     [
+      "Poker",
+      "Forme ta main aux cibles Poker, puis tire l’orbite droite. Bats le croupier."
+     ],
+     [
+      "Hi-Lo",
+      "Complète les couloirs du bas pour l’allumer, puis tire l’orbite droite."
+     ],
+     [
+      "Roulette",
+      "Les bumpers allument la roulette. Envoie la bille dedans et tombe sur le bumper qui clignote."
+     ],
+     [
+      "Craps",
+      "Tire la cible Craps, à gauche, pour lancer les dés."
+     ],
+     [
+      "Blackjack",
+      "Tire tes cartes aux cibles 21 Hit, puis passe par l’orbite gauche pour jouer."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Roll’N’Win",
+      "Allume-le à la cible en haut à droite, joue à la rampe centrale, puis choisis ton avance. Chaque tour bouclé vise les Super Awards."
+     ],
+     [
+      "Break the Bank",
+      "Tu gagnes et perds des jetons en jouant. Réunis-en 100 pour l’allumer."
+     ],
+     [
+      "ATM Bonus",
+      "Les bumpers font monter sa valeur. Encaisse-la aux orbites allumées."
+     ],
+     [
+      "Bonus X",
+      "Tire le spinner pour faire avancer le multiplicateur."
+     ],
+     [
+      "Rouleaux",
+      "Le S remplace n’importe quel symbole dans une combinaison gagnante. Trois S donnent le Special et 25 jetons."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

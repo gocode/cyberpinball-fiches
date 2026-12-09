@@ -1,0 +1,59 @@
+{
+ "guide": {
+  "id": "american-country",
+  "vps": [
+   "6pVoJ3tQEa"
+  ],
+  "title": "American Country",
+  "sub": "Original · 2024",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Choisis ta chanson, puis *lance les multiballs* pour marquer gros. Chaque chanson active des fonctions, des multiballs et un meilleur score.",
+    "note": "Commence par les cibles SONG : elles font défiler les chansons et en choisissent une."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "TOUR MULTIBALL : allume les lettres T-O-U-R. Vise ensuite les jackpots de tournée.",
+     "COUNTRY POP MULTIBALL : complète les cibles COUNTRY POP. Un multiball rapide, avec des jackpots.",
+     "COUNTRY AMERICANA MULTIBALL : complète les cibles COUNTRY AMERICANA. Les jackpots y sont augmentés."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "PICKUP JACKPOT",
+      "Monte la rampe PICKUP pour encaisser ce jackpot. Sa valeur grimpe pendant un multiball."
+     ],
+     [
+      "LIBERTY BELL",
+      "Frappe la cloche : gros points, fonctions allumées et progression vers les multiballs."
+     ],
+     [
+      "B-A-N-D",
+      "Complète ces couloirs pour allumer des multiballs, faire avancer les fonctions et marquer plus."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Extra ball : l’allumer",
+      "Remplis l’objectif allumé : chansons, B-A-N-D ou une autre progression."
+     ],
+     [
+      "Extra ball : la prendre",
+      "Tire ensuite dans le coup EXTRA BALL allumé."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

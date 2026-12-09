@@ -1,0 +1,67 @@
+{
+ "guide": {
+  "id": "big-brave",
+  "vps": [
+   "q_KJTTqJ"
+  ],
+  "title": "Big Brave",
+  "sub": "Gottlieb · 1974",
+  "source": "Written for Cyber Pinball from the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Score as many points as you can. *Complete the B-I-G sequence* and *the drop target bank*: these are your two main objectives.",
+    "note": "Start with the letters B, I and G: they light up more ways to score."
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "B-I-G",
+      "Make B, I and G to light up items that award extra points."
+     ],
+     [
+      "Drop targets",
+      "Complete the bank: you score 5000 points and the targets reset."
+     ],
+     [
+      "Special",
+      "Finish B-I-G to light the \"Last Target Scores Special\" light. The last target can then award the Special."
+     ],
+     [
+      "Reset",
+      "On each new ball, B-I-G and the drop targets start over from zero. Try to finish them on the same ball."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Bonus",
+      "Your bonus is counted when the ball leaves the playfield."
+     ],
+     [
+      "Last ball",
+      "The bonus counts double. Make it count."
+     ],
+     [
+      "B and G linked",
+      "On the 3-ball card, hitting B or G gives you both letters."
+     ],
+     [
+      "Tilt",
+      "A tilt does not eliminate you from the game."
+     ],
+     [
+      "Lottery",
+      "At the end of the game, if the last two digits of your score match the number shown on the backbox, you win 1 free game."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

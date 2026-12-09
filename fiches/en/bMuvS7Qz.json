@@ -1,0 +1,76 @@
+{
+ "guide": {
+  "id": "cyclone",
+  "vps": [
+   "bMuvS7Qz"
+  ],
+  "title": "Cyclone",
+  "sub": "Williams · 1988",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Tour the fairground and *build up your points* at each attraction. Aim for the *Gate Bonus Jackpot* by going through the CYCLONE.",
+    "note": "Start with lanes 1-2-3 to raise the jackpot."
+   },
+   {
+    "title": "The Roller Coaster",
+    "tips": [
+     [
+      "COMET",
+      "Hit the BALL TOSS to light it, then climb into it. The value rises: 20K, 40K, 60K, 80K, 100K, then 1 Million."
+     ],
+     [
+      "SHOOTING GALLERY",
+      "Score points and light the CYCLONE. Its value rises: 25K, 50K, then extra ball lit."
+     ],
+     [
+      "CYCLONE",
+      "Once lit, take it: 50K, then 100K, then the Gate Bonus Jackpot."
+     ]
+    ]
+   },
+   {
+    "title": "Other Attractions",
+    "tips": [
+     [
+      "1-2-3 Lanes",
+      "They raise the Gate Bonus Jackpot. Complete all three to light Double Scores."
+     ],
+     [
+      "Ferris Wheel Bonus",
+      "The bumpers raise it. Pass through the right return lane, then go to the Ferris wheel to collect it."
+     ],
+     [
+      "SPOOKHOUSE",
+      "Enter it to spin the Mystery Wheel and win a surprise reward."
+     ],
+     [
+      "BOOMERANG",
+      "When lit, it advances the « X » value. If the « X » flashes, it awards the Special."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Skill shot",
+      "Time your launch to land in a hole: you score its value."
+     ],
+     [
+      "Skill shot in a row",
+      "Make it several times in a row: its value is multiplied."
+     ],
+     [
+      "Extra ball",
+      "Keep hitting the SHOOTING GALLERY until you light it."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

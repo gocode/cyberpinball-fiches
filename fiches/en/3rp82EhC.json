@@ -1,0 +1,55 @@
+{
+ "guide": {
+  "id": "bumper-pool",
+  "vps": [
+   "3rp82EhC"
+  ],
+  "title": "Bumper Pool",
+  "sub": "Gottlieb · 1969",
+  "source": "Written for Cyber Pinball from the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Score points and *complete the sequence from 1 to 10*. It lights the big score and gives you an extra ball.",
+    "note": "Start with the numbered lanes and targets."
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Sequence 1 to 10",
+      "Hit the numbers with the lanes and targets. Each one scores 100 points."
+     ],
+     [
+      "Full Sequence",
+      "You win an extra ball. The bumper lights up at 1000 points and both \"WOW\" lights turn on."
+     ],
+     [
+      "WOW",
+      "Hit a \"WOW\" to win an extra ball."
+     ],
+     [
+      "Reset",
+      "When the ball drains, the sequence, the bumper and both \"WOW\" reset to zero. Use them before then."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Points",
+      "Other shots score the value shown on the table."
+     ],
+     [
+      "Tilt",
+      "Nudge with care: a tilt costs you the ball in play and one more ball."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

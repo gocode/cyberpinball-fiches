@@ -1,0 +1,101 @@
+{
+ "guide": {
+  "id": "nba-fastbreak",
+  "vps": [
+   "nKd3MiUo"
+  ],
+  "title": "NBA Fastbreak",
+  "sub": "Bally · 1997",
+  "source": "Written for Cyber Pinball from the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Score baskets with the ramps and In the Paint. Complete *six objectives* to start Trophy Multiball and win a Championship Ring. At the start, choose your team with the flippers.",
+    "note": "A basket is usually worth 2 points, 1 on a Free Throw, and 3 when 3 Point is lit. Watch the 24-second clock above the basket."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Spell S-H-O-O-T to start Shoot Around Multiball, with 2 balls.",
+     "During this multiball, each letter is worth 2 points. Complete the word again to light the Extra Ball.",
+     "Make a shot from all four In the Paint positions: Around the World Multiball starts with 3 balls.",
+     "In Around the World, aim for the lit letter of S-H-O-O-T: you score one point per ball in play.",
+     "In the Paint: facing the defender, pass with a flipper. When you are open, shoot with the Shoot button.",
+     "To start In the Paint, shoot left or right when the shot is lit."
+    ]
+   },
+   {
+    "title": "Trophy Multiball",
+    "steps": [
+     "Field Goals: make baskets worth 1, 2 and 3 points. 20 Points: score 20 points in the game.",
+     "Multiballs: play two multiballs. Power Hoops: finish all four of its modes.",
+     "Complete the Combination Shots and all the Stadium Goodies.",
+     "Once all six objectives are done, you get one minute of multiball with unlimited balls against the computer.",
+     "Score more than the opposing team to win the Championship Ring. In the ranking, rings come before points.",
+     "Reaching this multiball is enough to become the MVP of the table."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Power Hoops",
+      "Hit the bumpers to light them. Half Court: center ramp. Hook Shot: left ramp. Run & Shoot: left and center ramps. Make 3-point baskets before the clock runs out."
+     ],
+     [
+      "Hoops Multiball",
+      "The fourth Power Hoops, with 2 balls. Aim for the lit ramp, alternating left and right, for 3 points."
+     ],
+     [
+      "Stadium Goodies",
+      "Go to the Concession Stand when it is lit. Pizza Power Shots: shoot at the backboard basket with the flippers or Shoot."
+     ],
+     [
+      "Hot Dog Mania",
+      "Lit shots can be worth 3 points via the backboard flipper. Each success resets the clock to 24 seconds."
+     ],
+     [
+      "Trivia Quiz",
+      "Choose your answer with the flipper, then confirm with Shoot before the clock runs out. Correct: 10 points. Wrong: 1 point."
+     ],
+     [
+      "Egyptian Soda",
+      "Shoot into the ramps before the clock runs out to try for 3-point baskets at the backboard."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Combos",
+      "Tip-Off: right loop, then center ramp. Alley Oop: left loop, then center ramp. Slam Dunk: right ramp, then left ramp. Fast Break: left or right ramp, then center."
+     ],
+     [
+      "Extra Ball",
+      "Light it with Free Throws, the four combos, the Hoops Loops (left shot in Power Hoops), or S-H-O-O-T in multiball. Collect it at the Concession Stand."
+     ],
+     [
+      "3-P-T",
+      "Hit all three targets to light 3 Points on the left and center ramps."
+     ],
+     [
+      "Inbound Pass",
+      "Hit the two right-side targets. Once lit, it relaunches your ball if it drains through the far-left lane."
+     ],
+     [
+      "Million Dollar Shot",
+      "Last ball, after ball save: if you drain on the right, you have a chance. Light the center basket before the clock runs out and keep your ball."
+     ],
+     [
+      "Power Points",
+      "Send the ball into the bumpers, for example with the unlit right shot. Certain shot counts give 2-point baskets."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

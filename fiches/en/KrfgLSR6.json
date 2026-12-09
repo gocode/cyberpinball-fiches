@@ -1,0 +1,60 @@
+{
+ "guide": {
+  "id": "cheetah",
+  "vps": [
+   "KrfgLSR6"
+  ],
+  "title": "Cheetah",
+  "sub": "Stern · 1980",
+  "source": "Written for Cyber Pinball from the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "shots": {},
+    "intro": "Knock down targets *1 to 5 in order*, then start again. Each successful series unlocks new rewards. Also raise your *bonus* and its multiplier.",
+    "note": "Start with the drop target series 1 to 5."
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Series 1 to 5",
+      "1st time: the Collect Bonus lane lights up. 2nd time: the bonus goes up to the maximum, 100,000."
+     ],
+     [
+      "Extra Ball and Special",
+      "3rd series: the return lane lights up for the Extra Ball. 4th series: the outer lane lights up for the Special."
+     ],
+     [
+      "Bonus Multiplier",
+      "Knock down the 3 targets on the top bank. The middle 3-bank also raises it, if its lamp is lit."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Spinners",
+      "3 blue lamps raise the value of the left spinner. 3 yellow lamps do the same for the right one."
+     ],
+     [
+      "Red and Amber Lamps",
+      "3 reds light the Special at the side kicker lane. 3 ambers light the Extra Ball at the U-turn spinner."
+     ],
+     [
+      "Advancing the Bonus",
+      "Outer lane: 30,000. Middle return lane: 10,000. Each middle-right drop target: 10,000."
+     ],
+     [
+      "Bumpers and Tilt",
+      "Each bumper scores 1,000. A tilt only costs you the current ball."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

@@ -1,0 +1,66 @@
+{
+ "guide": {
+  "id": "apollo-13",
+  "vps": [
+   "dhgyex0l"
+  ],
+  "title": "Apollo 13",
+  "sub": "Sega · 1995",
+  "source": "Written for Cyber Pinball from the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Make the countdown reach zero to start the *multiball*, complete the *missions*, and aim for the *13 Ball Multiball*.",
+    "note": "Start by shooting the rocket, and follow what is flashing."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Shoot the rocket, again and again.",
+     "Bring its countdown to 0: the multiball starts."
+    ]
+   },
+   {
+    "title": "13 Ball Multiball",
+    "steps": [
+     "Shoot the ramp to earn the letters of BLASTOFF.",
+     "Complete the word BLASTOFF.",
+     "Then bring the 13-ball countdown down to 0. Check the display to see what to aim for."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Apollo 13 Missions",
+      "Shoot the right hole to start one. Then follow the display's instructions to complete it."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "What's Flashing",
+      "Aim for it to score more."
+     ],
+     [
+      "Multiball",
+      "Start it as often as you can."
+     ],
+     [
+      "Display",
+      "Keep an eye on it during play."
+     ],
+     [
+      "Rookie",
+      "Choose the rookie rules to guarantee playing time."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

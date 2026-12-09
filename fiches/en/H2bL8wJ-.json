@@ -1,0 +1,64 @@
+{
+ "guide": {
+  "id": "300",
+  "vps": [
+   "H2bL8wJ-"
+  ],
+  "title": "'300'",
+  "sub": "Gottlieb · 1975",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Goal",
+    "all": true,
+    "shots": {},
+    "intro": "Score as many points as you can in 3 balls. *Build up your bonus*, then collect it: it is worth more and more from one ball to the next.",
+    "note": "Start by aiming for the spinning target and the yellow hole: both can feed the bonus."
+   },
+   {
+    "title": "Bonus",
+    "tips": [
+     [
+      "Spinning target",
+      "It scores 100 points and advances the yellow lights. After 5 advances, you earn a bonus and 500 points."
+     ],
+     [
+      "Yellow hole",
+      "Aim for it for a mystery reward: 1, 2 or 3 bonuses, and 500, 1000 or 1500 points."
+     ],
+     [
+      "Collect",
+      "The displayed bonus is counted when the ball enters the red hole, or when it leaves the playfield."
+     ],
+     [
+      "Value",
+      "Ball 1: 1000 points. Ball 2: 2000 points. Ball 3: 3000 points."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Easy points",
+      "Rollovers and star targets score 500 points."
+     ],
+     [
+      "Last ball",
+      "Take care of your bonus on the third ball: that is when it is worth the most."
+     ],
+     [
+      "Tilt",
+      "A tilt does not eliminate you from the game."
+     ],
+     [
+      "Replay",
+      "At the end of the game, if the last two digits of your score match the number shown on the backbox, you win 1 replay."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

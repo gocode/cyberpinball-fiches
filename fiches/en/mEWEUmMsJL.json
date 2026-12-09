@@ -1,0 +1,56 @@
+{
+ "guide": {
+  "id": "space-riders",
+  "vps": [
+   "mEWEUmMsJL"
+  ],
+  "title": "Space Riders",
+  "sub": "Atari · 1978",
+  "source": "Written for Cyber Pinball from the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The goal",
+    "all": true,
+    "shots": {},
+    "intro": "Raise your score and your bonus. *Knock down the drop targets* and *complete the BIKE and CITY words*.",
+    "note": "Start with the drop targets: they also raise the value of the bumpers and spinners."
+   },
+   {
+    "title": "Other modes",
+    "tips": [
+     [
+      "Double bonus",
+      "Complete BIKE or CITY to double your bonus."
+     ],
+     [
+      "Triple bonus",
+      "Complete both words, BIKE and CITY, to triple it."
+     ],
+     [
+      "Extra ball",
+      "Clear the drop targets to light the extra ball."
+     ],
+     [
+      "Special",
+      "Clear the captive targets to light the special."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Stars",
+      "Pass over the star rollovers: drop targets are then worth more."
+     ],
+     [
+      "Bumpers and spinners",
+      "Knock down drop targets before using them. Their value goes up."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

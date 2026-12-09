@@ -1,0 +1,83 @@
+{
+ "guide": {
+  "id": "grease",
+  "vps": [
+   "23qg1A7x"
+  ],
+  "title": "Grease",
+  "sub": "Original · 2020",
+  "source": "Written for Cyber Pinball from the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The goal",
+    "all": true,
+    "shots": {},
+    "intro": "Aim for *GRADUATION*. To do that, light up three objectives: the song modes, Danny's gifts and the TOP 10 COUNTDOWN.",
+    "note": "At launch, aim for the KZAZ lanes or the D-A-N-N-Y targets."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Spell G-R-E-A-S-E: follow the lit letters on the back panel.",
+     "Once the word is complete, you earn a multiball, awarded after the game."
+    ]
+   },
+   {
+    "title": "Final mode: GRADUATION",
+    "steps": [
+     "Start all 5 song modes.",
+     "Hit the D-A-N-N-Y targets, then go for GIFT FROM DANNY at the top eject hole. Finish the gift series.",
+     "Hit the lit music notes to advance the TOP 10 COUNTDOWN all the way."
+    ]
+   },
+   {
+    "title": "Song modes",
+    "tips": [
+     [
+      "Rock n' Roll",
+      "Hit the JUKEBOX target several times."
+     ],
+     [
+      "One That I Want",
+      "Using the upper-right flipper, shoot into the INNER LOOP."
+     ],
+     [
+      "Greased Lightnin'",
+      "On the upper playfield, send the balls into the GARAGE."
+     ],
+     [
+      "Hand Jive!",
+      "Send the balls into the RYDELL eject hole."
+     ],
+     [
+      "We Go Together",
+      "Make the WE-GO-TOGETHER shots."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Skill shot",
+      "Launch the ball toward the upper KZAZ lanes or the D-A-N-N-Y targets."
+     ],
+     [
+      "Extra ball",
+      "Chain shots into the right ramp to light it."
+     ],
+     [
+      "N-B-S",
+      "Complete the three letters: all points are doubled."
+     ],
+     [
+      "Mystery",
+      "In the pop bumpers, the ball makes the channels change until all 3 TVs show the same one."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

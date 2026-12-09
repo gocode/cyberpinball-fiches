@@ -1,0 +1,57 @@
+{
+ "guide": {
+  "id": "dark-princess",
+  "vps": [
+   "Ezm1deQ6"
+  ],
+  "title": "Dark Princess",
+  "sub": "Original · 2020",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Brise la malédiction : *rallie les 5 Corrupted Princesses* pour rétablir les contes de fées.",
+    "note": "Suis l’avancée de ta mission en direct sur le FullDMD."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Vise les cibles allumées pour allumer les Locks.",
+     "Poursuis avec les Locks pour lancer le Multiball."
+    ]
+   },
+   {
+    "title": "Mode final",
+    "steps": [
+     "Débloque le Final Ritual, le wizard mode.",
+     "Une fois dedans, tiens bon : il faut y survivre."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Side Quests",
+      "Termine les 4 quêtes annexes pour gagner en puissance et en bonus."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Ball Save",
+      "Après un Lock, une sauvegarde de bille te protège si tu la perds. Elle s’active ou se coupe dans les options (F12)."
+     ],
+     [
+      "Langue et son",
+      "Avec F12, choisis l’anglais ou le français pour la voix et le FullDMD. Tu peux aussi régler le volume de la voix et de la musique."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

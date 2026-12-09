@@ -1,0 +1,61 @@
+{
+ "guide": {
+  "id": "al-s-garage-band-goes-on-a-world-tour",
+  "vps": [
+   "RGY73iP3"
+  ],
+  "title": "Al's Garage Band Goes on a World Tour",
+  "sub": "Alvin G. · 1992",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {},
+    "intro": "Fais progresser ton groupe jusqu’à *décrocher un contrat de disque*. Enchaîne les villes avec les boucles et lance le *multiball*.",
+    "note": "Commence par les cibles Dr. Skins, Delmore et Stitchy pour préparer les locks."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Complète les cibles Dr. Skins, Delmore et Stitchy : le Gig Lock s’allume.",
+     "Bloque 2 billes.",
+     "Monte ensuite la rampe C.D. ou la rampe vidéo pour lancer le multiball.",
+     "Pendant le multiball, vise la rampe C.D. pour le Jackpot."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "World Tour",
+      "Réussis les boucles pour gagner des villes. Obtiens-les toutes pour décrocher le World Tour."
+     ],
+     [
+      "Rock & Roll",
+      "Chaque rampe C.D. ou vidéo donne une lettre. Complète le nom : les points du plateau passent en 2X ou 3X pendant un temps limité."
+     ],
+     [
+      "Metal Monster",
+      "Joue de la guitare pour obtenir le prix qui clignote. Le Metal Monster rapporte la valeur de guitare qui clignote."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "M-I-X",
+      "Complète les couloirs M-I-X : le multiplicateur monte et le Video Mode s’allume. Suis les indications de l’écran."
+     ],
+     [
+      "Kickback",
+      "Complète T-O-U-R pour l’allumer."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

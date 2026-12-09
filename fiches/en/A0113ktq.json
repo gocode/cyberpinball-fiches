@@ -1,0 +1,60 @@
+{
+ "guide": {
+  "id": "north-star",
+  "vps": [
+   "A0113ktq"
+  ],
+  "title": "North Star",
+  "sub": "Gottlieb · 1964",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "shots": {},
+    "intro": "Pass over the rollovers and *complete the colors* to light the Specials. Also score enough points to earn replays.",
+    "note": "Start by collecting all the rollovers of the same color."
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Red Button",
+      "Complete a color: the red rollover button lights up now and then for the Special."
+     ],
+     [
+      "Repeated Series",
+      "Chain the series: each completed series makes this lighting more frequent."
+     ],
+     [
+      "Yellow",
+      "Hit all the yellow rollovers to light the Special at the left hole."
+     ],
+     [
+      "Green",
+      "Hit all the green rollovers to light the Special at the right hole."
+     ],
+     [
+      "Special Rollovers",
+      "Hit all the rollovers to aim for the \"Special Rollovers\"."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Score Replays",
+      "Earn 1 replay at 900, 1100, 1300, and 1500 points."
+     ],
+     [
+      "Match",
+      "At the end of the game, if the last digit of your score matches the number lit on the backglass, you earn 1 replay."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

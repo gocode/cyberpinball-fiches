@@ -1,0 +1,60 @@
+{
+ "guide": {
+  "id": "tee-d-off",
+  "vps": [
+   "C_hjfS6C"
+  ],
+  "title": "Tee'd Off",
+  "sub": "Gottlieb · 1993",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "*Termine tous les trous du golf* pour lancer le multiball. La partie se joue en 3 billes.",
+    "note": "Pour avancer d’un trou, tu peux aussi réussir un hole in one ou entrer dans un round."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Termine tous les trous pour le démarrer.",
+     "Vise les tirs qui clignotent en stroboscope : chacun donne un Jackpot.",
+     "Frappe les billes captives pour faire monter la valeur du Jackpot.",
+     "Réussis tous les tirs en stroboscope pour le Super Jackpot : 300 millions."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Rounds",
+      "Quand le volcan clignote, tire dedans pour entrer dans le round indiqué."
+     ],
+     [
+      "Avance au parcours",
+      "Chaque entrée dans un round te fait aussi passer au trou suivant."
+     ],
+     [
+      "Scores des rounds",
+      "Regarde le panneau « billboard » pour connaître ce que valent les rounds."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Hole in one",
+      "Il te fait avancer au trou suivant."
+     ],
+     [
+      "Écrans d’aide",
+      "En fin de partie, garde le bouton de flipper droit enfoncé. Tourne les pages avec le bouton gauche."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

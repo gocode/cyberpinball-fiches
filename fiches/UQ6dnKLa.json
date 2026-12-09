@@ -1,0 +1,67 @@
+{
+ "guide": {
+  "id": "swords-of-fury",
+  "vps": [
+   "UQ6dnKLa"
+  ],
+  "title": "Swords of Fury",
+  "sub": "Williams · 1988",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Fais monter le *Lionman Bonus*, complète les cibles magiques et *AVENGER*, puis va chercher le *Jackpot* en multiball.",
+    "note": "Commence par les cinq cibles magiques : elles font avancer le bonus et le multiplicateur."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "En multiball, marque en x2 ou x3, selon ce qu’indique le plateau.",
+     "Le multiball allume aussi le Lionman Bonus.",
+     "Pour le Jackpot, vise la lampe qui se promène dans la zone des cibles magiques."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Cibles magiques",
+      "Abats les cinq : 50K à 250K selon la valeur allumée. Le Lionman Bonus et le multiplicateur avancent."
+     ],
+     [
+      "AVENGER",
+      "Rapporte la valeur allumée, de 50K jusqu’à l’Extra Ball, et allume le Lionman Bonus."
+     ],
+     [
+      "Rampe centrale",
+      "Elle fait avancer le Lionman Bonus. Allumée, elle vaut de 100K à 1 million."
+     ],
+     [
+      "Ogres Alley",
+      "Fais monter ou encaisse sa valeur, de 20K à 500K."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Couloirs étoile",
+      "Les deux couloirs de retour du bas allument la lettre suivante d’AVENGER et font clignoter les Magic Tunnels."
+     ],
+     [
+      "Couloirs extérieurs",
+      "Les deux couloirs extérieurs du bas rapportent la valeur Ogres Alley allumée."
+     ],
+     [
+      "Special",
+      "Monte les multiplicateurs : cela peut allumer le Special dans la zone des cibles magiques."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

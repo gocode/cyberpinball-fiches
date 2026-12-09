@@ -1,0 +1,64 @@
+{
+ "guide": {
+  "id": "bristol-hills",
+  "vps": [
+   "VMXOaXeb"
+  ],
+  "title": "Bristol Hills",
+  "sub": "Gottlieb · 1971",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {},
+    "intro": "Marque le plus de points possible. *Chaque tranche de 10 points te fait avancer*, et ces avances rapportent des tours payés en bonus.",
+    "note": "Commence par viser la cible sous laquelle la bille passe : chaque rotation vaut 10 points."
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Avances",
+      "Marque des points : tu gagnes une avance tous les 10 points."
+     ],
+     [
+      "Laps",
+      "Réunis 10 avances pour décrocher un lap."
+     ],
+     [
+      "Valeur d’un lap",
+      "Compte 50 points par lap, sauf indication contraire sur la table."
+     ],
+     [
+      "Paiement",
+      "Termine ta bille en cours : la valeur des laps est alors ajoutée à ton score."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Cible tournante",
+      "Fais passer la bille sous la cible. Plus elle tourne, plus tu marques : 10 points par rotation."
+     ],
+     [
+      "Partie",
+      "Joue seul contre l’autre à tour de rôle, à deux au maximum. Suis le fronton pour savoir à qui de lancer."
+     ],
+     [
+      "Billes",
+      "Selon le réglage, tu disposes de 3 ou 5 billes."
+     ],
+     [
+      "Tilt",
+      "Un tilt ne t’élimine pas de la partie."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

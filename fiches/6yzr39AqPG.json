@@ -1,0 +1,65 @@
+{
+ "guide": {
+  "id": "horrorburg",
+  "vps": [
+   "6yzr39AqPG"
+  ],
+  "title": "Horrorburg",
+  "sub": "Original · 2023",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Traque les tueurs du village. *Capture les cinq principaux* : Jason, Ghostface, Freddy, Pinhead et Michael. *Sauve aussi les otages* de Jigsaw.",
+    "note": "Commence par tirer trois fois dans la cachette d’un tueur pour le débusquer. Touche-le ensuite six fois pour le capturer."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "DRACULA MULTI-BALL, à 4 billes : prends 5 jackpots à 50 000 points.",
+     "Vise ensuite le Dracula’s Tomb pour le superjackpot à 250 000 points. Puis recommence.",
+     "PENNYWISE MULTIBALL, à 2 billes : vole ses ballons pour l’affronter. Les rampes donnent les jackpots.",
+     "Pendant ce mode, sauve les otages déjà libérés. Tu ne peux ni en libérer d’autres, ni capturer de tueurs, ni améliorer tes armes."
+    ]
+   },
+   {
+    "title": "Modes finaux",
+    "steps": [
+     "RESTORE POWER : capture les 5 tueurs. Leatherface coupe alors le courant.",
+     "Rétablis le courant pour poursuivre ta partie. Profite de ces 2 minutes pour marquer gros. Les 5 tueurs s’échappent.",
+     "ESCAPE HORRORBURG : sauve 25 otages pour lancer ce multiball à 3 billes.",
+     "Les 5 tirs principaux peuvent donner le jackpot. Plus tu as d’armes, plus il y en a.",
+     "Le jackpot part de 50 000 points. Les spinners l’augmentent de 1 000."
+    ]
+   },
+   {
+    "title": "Otages et armes",
+    "tips": [
+     [
+      "Jigsaw",
+      "Touche-le trois fois pour libérer des otages. Vise ensuite les lumières allumées pour les sauver."
+     ],
+     [
+      "Armes",
+      "Complète C-H-A-O-S ou fais assez tourner les spinners pour les améliorer."
+     ],
+     [
+      "Intérêt des armes",
+      "Elles ajoutent des jackpots simultanés dans DRACULA MULTI-BALL et ESCAPE HORRORBURG."
+     ],
+     [
+      "Bonus",
+      "Surveille aussi les hurry-ups, les combos et les bonus supplémentaires."
+     ],
+     [
+      "Combos",
+      "PENNYWISE MULTIBALL est un bon moment pour les enchaîner."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

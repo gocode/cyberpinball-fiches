@@ -1,0 +1,51 @@
+{
+ "guide": {
+  "id": "rack-em-up",
+  "vps": [
+   "A6Rr9e12"
+  ],
+  "title": "Rack 'Em Up!",
+  "sub": "Gottlieb · 1983",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "*Fill the triangle* with the pool balls. A full rack lights the *Special*.",
+    "note": "Start by aiming for the targets and lanes that are flashing."
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Rack",
+      "Hit the flashing target or pass through the flashing lane to place the matching ball in the triangle."
+     ],
+     [
+      "Special",
+      "Finish the rack to light it. The bottom-left exit lane awards it when it is lit."
+     ],
+     [
+      "Extra Ball",
+      "The spot target lights up at random for the Extra Ball. Hit it while it is lit."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Lane change",
+      "The right flipper button rotates the ball lights between solid and striped balls."
+     ],
+     [
+      "When to use it",
+      "Use it when launching a new ball, or after each shot into a corner pocket."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

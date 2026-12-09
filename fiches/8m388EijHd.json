@@ -1,0 +1,58 @@
+{
+ "guide": {
+  "id": "charlie-brown-baseball",
+  "vps": [
+   "8m388EijHd"
+  ],
+  "title": "Charlie Brown Baseball",
+  "sub": "Original · 2026",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {},
+    "intro": "Décroche des *Grand Slam* pour ajouter des billes. Il faut *9 manches Add-A-Ball* pour gagner la partie.",
+    "note": "Commence par le skill shot : vise les rampes du haut."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Réussis un *Grand Slam* : il te donne un Add-A-Ball, donc une bille en plus.",
+     "Enchaîne les manches Add-A-Ball. À la neuvième, la partie est gagnée."
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Pitch Skill-Shot",
+      "Au lancer, vise les rampes du haut pour 500 points."
+     ],
+     [
+      "Triple-Play",
+      "Touche les 3 bases pour allumer les couloirs Triple-Play."
+     ],
+     [
+      "Sequence Bonus",
+      "Il met en jeu la 1re, la 2e et la 3e base. Il vaut 1000 points."
+     ],
+     [
+      "Pop-Bumpers",
+      "Chacun de leurs coups est annoncé à 100 points."
+     ],
+     [
+      "Spinner",
+      "Fais-le tourner : chaque tour rapporte 50 points."
+     ],
+     [
+      "Foul Ball",
+      "Tu marques 100 points et la bille est relancée."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

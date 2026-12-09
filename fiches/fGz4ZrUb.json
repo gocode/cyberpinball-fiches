@@ -1,0 +1,62 @@
+{
+ "guide": {
+  "id": "godzilla",
+  "vps": [
+   "fGz4ZrUb"
+  ],
+  "title": "Godzilla",
+  "sub": "Sega · 1998",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Lance les *cinq multiballs* pour ouvrir *Save New York*. Vise les tirs qui clignotent et surveille l’afficheur."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Taxi : complète T-A-X-I, puis tire le départ multiball. Jackpots : épelle de nouveau TAXI.",
+     "Helicopter : réussis tous les combos (couloir de retour puis cible verte), puis le départ. Jackpots : les 3 cibles jaunes, à gauche ou à droite.",
+     "Baby Zilla : qualifie le départ avec le tir du spinner. Jackpots : orbite gauche.",
+     "Sonar : allume les 6 lampes Sonar aux billes captives, puis le départ. Jackpots : la bille captive allumée.",
+     "Godzilla : termine l’objectif de la rampe droite, puis le départ. Jackpots : la rampe."
+    ]
+   },
+   {
+    "title": "Save New York",
+    "steps": [
+     "Joue les cinq multiballs : Taxi, Helicopter, Baby Zilla, Sonar et Godzilla.",
+     "Tire ensuite le départ multiball pour lancer *Save New York*."
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Multi-Multiball",
+      "Tu peux cumuler jusqu’à 5 multiballs. Leur nombre en cours fait varier la valeur du jackpot."
+     ],
+     [
+      "Gros jackpots",
+      "Démarre plusieurs multiballs d’un coup. En ajouter un en cours de route augmente aussi le jackpot, mais moins."
+     ],
+     [
+      "Cinq d’un coup",
+      "Lancer les 5 multiballs en même temps donne « Enter Initials », pour 5 joueurs au plus."
+     ],
+     [
+      "Bonus X",
+      "Chaque combo, du couloir de retour à la cible verte, fait monter le multiplicateur de bonus."
+     ],
+     [
+      "Infos",
+      "Maintiens les flippers pour les infos de partie. L’afficheur donne le score de replay."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

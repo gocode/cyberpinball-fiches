@@ -1,0 +1,83 @@
+{
+ "guide": {
+  "id": "ac-dc-remastered",
+  "vps": [
+   "T0UiT7CEd2"
+  ],
+  "title": "AC/DC Remastered",
+  "sub": "Stern · 2026",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Choisis ta chanson et marque là où elle paie. Lance les multiballs avec le canon. *Joue toutes les chansons pour atteindre Encore.*",
+    "note": "Au Jukebox, change de chanson avec les boutons de flippers. Valide avec le bouton FIRE."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Jam Multiball : tire les rampes gauche et droite pour l’allumer.",
+     "Tour Multiball : tire la boucle gauche (spinner) ou la boucle droite (Jukebox) pour l’allumer.",
+     "Album Multiball : tire « AC/DC », « T.N.T. » ou « ROCK » pour l’allumer.",
+     "Un multiball est allumé ? Tire la rampe droite pour charger le canon et le démarrer."
+    ]
+   },
+   {
+    "title": "Mode final",
+    "steps": [
+     "Joue toutes les chansons pour démarrer Encore.",
+     "Termine Encore pour empocher son Progressive Jackpot."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Super Features",
+      "Pendant une chanson, tire les notes de musique clignotantes. Tu lances Super Targets, Super Lanes, Super Loops ou Super Combos."
+     ],
+     [
+      "Cannon Features",
+      "Épelle FIRE pour qualifier Cannon Fodder, Cannon Volley ou Cannon Chaos. Tire la rampe droite pour charger le canon, puis fais feu."
+     ],
+     [
+      "Lower Playfield",
+      "Complète les cornes du diable clignotantes. Le plateau inférieur se qualifie alors au Jukebox."
+     ],
+     [
+      "Extra Ball",
+      "Complète « AC/DC », « T.N.T. » et « ROCK » pour l’allumer à la boucle droite."
+     ],
+     [
+      "Special",
+      "Complète ces trois mots pour l’allumer. Complète-les encore pour le prendre."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Choisir sa chanson",
+      "Chaque chanson augmente les points d’une zone du plateau. Vise cette zone tant qu’elle joue."
+     ],
+     [
+      "Rampes et boucles",
+      "Highway to Hell : rampe droite. Rock n Roll Train : rampe gauche. War Machine : boucle gauche. Hell Ain’t a Bad Place to Be : boucle droite."
+     ],
+     [
+      "Mots",
+      "Back in Black : « AC/DC ». T.N.T. : « T.N.T. ». Let There Be Rock : « ROCK ». Whole Lotta Rosie : « AXE »."
+     ],
+     [
+      "Autres cibles",
+      "You Shook Me All Night Long : bumpers. Hells Bells : cloche. Thunderstruck : éclairs. For Those About to Rock : « FIRE » et canon."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

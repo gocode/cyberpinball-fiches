@@ -1,0 +1,62 @@
+{
+ "guide": {
+  "id": "backstreet-boys",
+  "vps": [
+   "dHA4TMcVGm"
+  ],
+  "title": "Backstreet Boys",
+  "sub": "Original · 2025",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Fais vivre le concert : avance le *World Tour*, lance le *Fan Club Multiball* et vise l’*Encore*.",
+    "note": "Après avoir mis une pièce, touche la cible Start pour ouvrir le spectacle."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Complète le Fan Club pour lancer le *Fan Club Multiball*.",
+     "Garde tes billes en jeu : marque gros et fais grimper le Jackpot.",
+     "Pendant le multiball, touche la cible *Chart Topper* pour encaisser un Jackpot."
+    ]
+   },
+   {
+    "title": "Mode final",
+    "steps": [
+     "Termine les modes principaux pour allumer *Encore*.",
+     "Démarre *Encore* : profite de la frénésie finale, avec des valeurs augmentées."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "World Tour",
+      "Réussis les tirs de villes pour visiter les étapes. Boucle la tournée pour lancer un mode majeur très payant."
+     ],
+     [
+      "Harmony Shots",
+      "Touche les 5 cibles Harmony, une par membre du groupe. Tu remplis la jauge et allumes de plus gros prix."
+     ],
+     [
+      "Love Song Bonus",
+      "Réussis les tirs Love Song pour remplir la jauge Bonus. Encaisse-la pour un gros score et des prix spéciaux."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Extra Ball",
+      "Remplis les objectifs indiqués pour l’allumer, puis va la chercher."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

@@ -1,0 +1,59 @@
+{
+ "guide": {
+  "id": "ace-high",
+  "vps": [
+   "FDc21ZJEP9"
+  ],
+  "title": "Ace High",
+  "sub": "Gottlieb · 1957",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Allume les dames, les rois et les as pour *activer le trou Special* et gagner des parties gratuites.",
+    "note": "Commence par viser le centre des cibles."
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Queen, King, Ace",
+      "Touche le centre d'une cible pour allumer sa dame. Les coups suivants au centre allument son roi, puis son as."
+     ],
+     [
+      "Special Hole",
+      "Allume 3 dames, 3 rois ou un seul as. Le trou Special s'active alors."
+     ],
+     [
+      "Valeur du trou",
+      "3 dames : 1 partie gratuite. 3 rois : 3. Chaque as : 1. 3 as : 8."
+     ],
+     [
+      "Outhole Special",
+      "Passe sur les couloirs pique, cœur, carreau et trèfle. La sortie de bille s'allume et peut donner 1 partie gratuite."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Vise juste",
+      "Pour faire avancer les cartes, c'est le centre de la cible qu'il faut toucher."
+     ],
+     [
+      "Les quatre couleurs",
+      "Complète pique, cœur, carreau et trèfle pour que la perte d'une bille puisse te rapporter."
+     ],
+     [
+      "Paliers de score",
+      "La carte annonce 1 partie gratuite à 4,2, 4,5, 5, 5,5, 6, 6,5 et 7 millions."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

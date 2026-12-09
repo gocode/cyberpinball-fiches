@@ -1,0 +1,75 @@
+{
+ "guide": {
+  "id": "x-men-magneto-le",
+  "vps": [
+   "FTxECos3"
+  ],
+  "title": "X-Men Magneto LE",
+  "sub": "Stern · 2012",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Take on the villains and make the X-Men shine. *Defeat all the villains* to challenge Dark Phoenix, and *complete all X-Men modes* to reach Danger Room."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Magneto: aim for him, or for the flashing green rectangles, to capture balls.",
+     "Capture 4 balls, or hit the held ball several times, to start the multiball battle.",
+     "Weapon X: hit the Wolverine target several times, then make the lit X-Men shots. Hit Wolverine again to start the multiball.",
+     "Hellfire Club and Brotherhood: complete the target banks to prepare their multiball.",
+     "Then go to the left eject hole, choose your villain, and start."
+    ]
+   },
+   {
+    "title": "Final Mode",
+    "steps": [
+     "Dark Phoenix: defeat each villain to unlock this battle.",
+     "Danger Room: complete all the X-Men modes to enter."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "X-Men",
+      "Aim for the lit X-Men icons to discover each hero's powers."
+     ],
+     [
+      "Iceman",
+      "Chain shots through the Iceman ramp to start a timed mode. Keep hitting this ramp to score big."
+     ],
+     [
+      "Gambit",
+      "Pass through the Gambit bumpers to the left orbit. Then, with the top flipper, hit the rightmost bumper."
+     ],
+     [
+      "Blackbird",
+      "Complete the Blackbird lanes to light Mystery. Then aim for the left eject hole to send the X-Men into battle."
+     ],
+     [
+      "Nightcrawler",
+      "Shoot into the left eject hole to try to find him and start his mode, which is assigned at random."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Combos",
+      "Look for secret shot chains: they increase your bonus multiplier."
+     ],
+     [
+      "Left hole",
+      "Keep it in mind: it is used for the villains, Mystery, and Nightcrawler."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

@@ -1,0 +1,62 @@
+{
+ "guide": {
+  "id": "gilligan-s-island",
+  "vps": [
+   "wzw7CUUw"
+  ],
+  "title": "Gilligan's Island",
+  "sub": "Bally · 1991",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Calm Kona, the island god. *Gather the seven ingredients* of the Lava Seltzer, then bring him the drink to win his treasure.",
+    "note": "Complete the L-A-G-O-O-N targets to prepare the lagoon and its random rewards."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Complete the L-A-G-O-O-N targets.",
+     "Then go collect the reward at the lagoon.",
+     "The draw is random: Multi-Ball is one of the possible prizes."
+    ]
+   },
+   {
+    "title": "Final Mode",
+    "steps": [
+     "Collect the seven ingredients of the Lava Seltzer secret formula.",
+     "Carry the drink through the Jungle Run Trails.",
+     "Deliver it to Kona: Kona's Treasure is worth *50 million*."
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Lagoon",
+      "Random: 150,000, 300,000, 500,000, 750,000, 1, 2 or 3 million, Multi-Ball, Bonus Ball or Special."
+     ],
+     [
+      "Kickback",
+      "It pays out the lit value when it is fired. Pass through the lit return lane to increase it."
+     ],
+     [
+      "Relighting the Kickback",
+      "Aim for the top saucer when it is lit to do so. Use the lane change as well."
+     ],
+     [
+      "Bonus Ball",
+      "Bonus balls are played at the end of the game."
+     ],
+     [
+      "Gift of Gods",
+      "Warning: it gives 1 million to each of the other players."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

@@ -1,0 +1,70 @@
+{
+ "guide": {
+  "id": "scared-stiff",
+  "vps": [
+   "EC_7xF96"
+  ],
+  "title": "Scared Stiff",
+  "sub": "Bally · 1996",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Finish the *6 Tales of Terror* to try to reach *Scared Stiff*.",
+    "note": "Choose a tale and aim for what moves it forward: the crate, bumpers, left ramp, coffin, frogs, or skull lanes."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "The Stiff in the Coffin: lock 3 balls to start multiball.",
+     "Terror from the Crate: hit the crate to start a 2-ball multiball."
+    ]
+   },
+   {
+    "title": "Final Mode",
+    "steps": [
+     "Collect all 6 Tales of Terror.",
+     "You then activate the Stiff-O-Meter.",
+     "Shoot the lit jackpots and raise your stiffness as high as you can."
+    ]
+   },
+   {
+    "title": "Other Tales",
+    "tips": [
+     [
+      "The Monster's Lab",
+      "Go play in the bumpers."
+     ],
+     [
+      "Eyes of the Bony Beast",
+      "Shoot the left ramp to complete Hypnotic Stare."
+     ],
+     [
+      "Night of the Leapers",
+      "Complete the 3 frog targets. Then, watch where you step."
+     ],
+     [
+      "Return of the Deadheads",
+      "Aim for the skull lanes to wake up the Deadheads."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "The Spider",
+      "Explore its corner to upgrade table features and start special modes."
+     ],
+     [
+      "Extra ball",
+      "You can also light it from the spider's side."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

@@ -1,0 +1,71 @@
+{
+ "guide": {
+  "id": "diamond-lady",
+  "vps": [
+   "67VTyZYe"
+  ],
+  "title": "Diamond Lady",
+  "sub": "Gottlieb · 1988",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Complete *all the Diamonds*: score their value and light “Capture” for multiball. Also complete the Spades to raise the *Jackpot* at the ramp.",
+    "note": "Start with the Diamonds."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Complete all the Diamonds.",
+     "“Capture” lights up: this is the path to multiball.",
+     "Then aim for the playfield: its points are multiplied by the “X” multiplier."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Diamonds",
+      "Completing them also collects the Diamond Bonus, if there is one."
+     ],
+     [
+      "Double Score",
+      "Finish the Diamonds when all the Spades are “Up”: your whole score doubles."
+     ],
+     [
+      "Jackpot",
+      "Complete the Spades to light the ramp. When it flashes, each pass adds a letter. The last letter collects the Jackpot."
+     ],
+     [
+      "“Save” Target",
+      "Hit the Diamonds at the bottom left and bottom right to raise this target."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Extra Ball",
+      "Complete the Royal Flush when “Extra-Ball” is lit."
+     ],
+     [
+      "Joker Special",
+      "Complete the Royal Flush to light it."
+     ],
+     [
+      "Diamond Special",
+      "Complete all the Diamonds to light the Special on the Diamonds and the right exit lane."
+     ],
+     [
+      "Top Rollover Special",
+      "It lights up when the multiplier reaches 10X."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

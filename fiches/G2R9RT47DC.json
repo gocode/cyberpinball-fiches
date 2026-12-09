@@ -1,0 +1,67 @@
+{
+ "guide": {
+  "id": "king-of-the-hill",
+  "vps": [
+   "G2R9RT47DC"
+  ],
+  "title": "King Of The Hill",
+  "sub": "Original · 2025",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Marque un maximum de points. Vise les rampes pour *lancer les modes*, préparer le *lock des billes* et monter ton multiplicateur.",
+    "note": "Pour commencer : la rampe gauche (Beer Ramp), 5 fois, lance un mode."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Lawn Mower : réussis 5 fois la rampe inversée.",
+     "Le tracteur se déplace et tu peux commencer à locker des billes.",
+     "En multiball, allume tous les inlanes et outlanes (Connie) : tu gagnes une bille en plus, une seule fois par mode."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Beer Ramp",
+      "Réussis 5 fois la rampe gauche pour lancer l’un des 3 modes."
+     ],
+     [
+      "BBQ Feast",
+      "Réussis 5 fois la BBQ ramp, à droite, pour le lancer. Enchaîne ensuite 15 rampes en 3 minutes pour un gros bonus."
+     ],
+     [
+      "Lady Bird",
+      "Passe 8 fois dans l’orbite intérieure gauche pour allumer le Super Spinner."
+     ],
+     [
+      "Connie",
+      "Allume tous les inlanes et outlanes pour encaisser un bonus."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Multiplicateur",
+      "Remplis la cuve avec 7 tirs dans la rampe propane. Touche ensuite la cible YEP, puis tire dans la BBQ ramp."
+     ],
+     [
+      "Extra ball",
+      "Complète KING ou HILL : l’extra ball s’allume sur la BBQ ramp."
+     ],
+     [
+      "Drink Alamo",
+      "Touche 10 fois la cible de bière Alamo, puis tire dans la rampe gauche pour obtenir un Ball Save."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

@@ -1,0 +1,109 @@
+{
+ "guide": {
+  "id": "the-a-team",
+  "vps": [
+   "jYKVMff2QW"
+  ],
+  "title": "The A-Team",
+  "sub": "Original · 2023",
+  "source": "Written for Cyber Pinball from the workshop copy of the instruction card.",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "shots": {},
+    "intro": "Chain the missions together. *The van starts the main ones*, *the Jeep starts the secondary ones*. Each completed mission is worth 10 million, and Mr. Lee is worth 25.",
+    "note": "Start with the van: one hit to open it, a second to launch the mission."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Hit the TNT crate 10 times to start multiball.",
+     "Other way: complete the 10 secondary missions to unlock a multiball.",
+     "In the LITTLE MULTIBALL secondary mission, aim for the barrel hole."
+    ]
+   },
+   {
+    "title": "Main Missions",
+    "tips": [
+     [
+      "Launch",
+      "Open the van, then hit it again. The mission stays active until you complete it."
+     ],
+     [
+      "BARRACUS",
+      "Hit the bumpers 50 times."
+     ],
+     [
+      "MURDOCK",
+      "Spin the spinners: you need 150."
+     ],
+     [
+      "FACEMAN",
+      "Complete 6 ramps."
+     ],
+     [
+      "HANNIBAL",
+      "Aim for the TEAM targets on the left."
+     ],
+     [
+      "MR. LEE",
+      "During a mission, shoot into the van to contact him. Make 10 shots: 25 million."
+     ]
+    ]
+   },
+   {
+    "title": "Secondary Missions",
+    "tips": [
+     [
+      "Choice",
+      "Start from the Jeep. Right ramp: mission number goes up. Left ramp: goes down. The mission ends if you lose the ball."
+     ],
+     [
+      "PUNCH OUT / FIND & SHOOT",
+      "30 seconds each time: score on the B.A. targets, or hit 20 enemies."
+     ],
+     [
+      "TRUCK CONVOY / SLOTS",
+      "Find the food crate among 4 random locations. In SLOTS, stop the reel with the flipper to collect 4 tools."
+     ],
+     [
+      "RUN AWAY / MURDOCK ESCAPE",
+      "Lose 15 police cars. For the escape, follow the lights 3 times."
+     ],
+     [
+      "B.A. WON'T FLY",
+      "Hit 6 upper targets."
+     ],
+     [
+      "EXTRA BALL",
+      "Enter the right tunnel."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Skill shot",
+      "At the start of the ball, flip the 4 center cards: 1 million per card."
+     ],
+     [
+      "Back lane",
+      "Spell THE A TEAM for 10 million."
+     ],
+     [
+      "Barrel hole",
+      "The right barrel gives a mystery prize."
+     ],
+     [
+      "Supertargets",
+      "After 50 bumper hits, special green targets light up."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

@@ -1,0 +1,79 @@
+{
+ "guide": {
+  "id": "batman-66-premium",
+  "vps": [
+   "JyxgU6op0S"
+  ],
+  "title": "Batman (66 Premium)",
+  "sub": "Stern · 2016",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Affronte les grands méchants de Gotham City. *Bats-les tous* pour allumer le BAT SIGNAL WIZARD MODE.",
+    "note": "Chaque combat a sa cible : CATWOMAN aux rampes, THE PENGUIN à la grue, THE JOKER aux cibles Villain Vision, THE RIDDLER aux orbites gauche et droite."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Complète les cibles Batcomputer / Crime Analyzer pour allumer les locks et l’ATOMIC PILE.",
+     "Réponds au BAT PHONE pour ouvrir l’accès à la Batcave.",
+     "Bloque trois billes dans la Batcave : le multiball démarre."
+    ]
+   },
+   {
+    "title": "Modes finaux",
+    "steps": [
+     "Bats tous les grands méchants pour allumer le BAT SIGNAL WIZARD MODE.",
+     "Complète les cibles TV, puis joue les Minor Villain Scenes à l’éjecteur du haut.",
+     "Termine les étapes 1, 2 et 3 pour allumer le BATMAN WIZARD MODE."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "ATOMIC PILE",
+      "Quand elle est allumée, touche-la : le plateau est multiplié pendant un temps limité."
+     ],
+     [
+      "Shot Multipliers",
+      "Touche la cible X pour les allumer. Ils commencent à 2X, puis 3X, jusqu’à 6X."
+     ],
+     [
+      "GADGETS",
+      "Complète les cibles GADGET pour en gagner. Active-les avec le bouton Fire. Leur effet dépend de la situation en jeu."
+     ],
+     [
+      "Commissioner Gordon",
+      "Vise sa cible pour ajouter du temps et des points."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "SKILL SHOT",
+      "Lance la bille en rythme avec les flèches allumées."
+     ],
+     [
+      "SUPER SKILL SHOT",
+      "Il passe par le bouton du flipper gauche."
+     ],
+     [
+      "EXTRA BALL",
+      "Bats deux grands méchants pour l’allumer."
+     ],
+     [
+      "Combos",
+      "Enchaîne les tirs : tu marques des points et tu avances vers une EXTRA BALL."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

@@ -1,0 +1,89 @@
+{
+ "guide": {
+  "id": "masters-of-the-universe",
+  "vps": [
+   "Ua8rVDhy"
+  ],
+  "title": "Masters of the Universe",
+  "sub": "Original · 2018",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Réunis les *46 objets de collection* : figurines, véhicules et playsets. La collection complète donne *GAME COMPLETED* et un bonus d’un milliard.",
+    "note": "Commence par la rampe Ripper, la rampe du château ou le trou He-Man. Ils sont verrouillés au départ : 2 coups les ouvrent par défaut."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Ripper, Castle et He-Man Multiball : vise la rampe Ripper, la rampe du château ou le trou He-Man. Après 2 coups c’est prêt, le 3e lance.",
+     "Skeletor Multiball (9 billes) : abats les 3 cibles Skeletor, puis bloque des billes dans le trou derrière elles. Rabats ensuite les cibles pour lancer.",
+     "Touche les 4 cibles Jackpot (les rampes, le trou He-Man et les bumpers) pour allumer le *Super Jackpot*.",
+     "Pendant le Super Jackpot, envoie les billes restantes dans le trou Skeletor. La dernière donne un objet et termine le mode.",
+     "En multiball, les bumpers rapportent plus quand il y a plus de billes en jeu."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Modes principaux",
+      "Il y en a 16, à 3 tirs chacun pour démarrer. Chaque mode réussi donne un objet et ne se rejoue pas dans la partie."
+     ],
+     [
+      "Progression",
+      "L’avance vers un mode reste après une bille perdue. Si tu rates un mode lancé, elle repart de zéro."
+     ],
+     [
+      "Toggle Modes",
+      "Les boucles du haut ou la cible Ripper changent le mode d’un tir. Voyant allumé : appuie brièvement sur Action pour changer tous les tirs ouverts."
+     ],
+     [
+      "Man-E Modes",
+      "8 modes. Active Man-E sur le trou He-Man, tire-le 3 fois, choisis aux flippers et valide avec Action."
+     ],
+     [
+      "Mekaneck Mystery",
+      "Passe 5 fois par l’orbite gauche ou la boucle haute droite. Vise le trou He-Man quand Mystery clignote : playset, véhicule ou figurine au hasard."
+     ],
+     [
+      "Objets en plus",
+      "Voyant allumé, 3 coups : rampe du château pour un playset, rampe Ripper pour un véhicule, trou He-Man pour une figurine."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Skill shot",
+      "Après le lancement, vise la boucle haute droite (Skeletor Skill Shot) ou la cible Ripper (Beastman Botched Skill Shot)."
+     ],
+     [
+      "Orko Shot",
+      "Quand il est allumé, maintiens Action une demi-seconde. Orko attrape la bille, puis vise une cible allumée proche ou la sauve."
+     ],
+     [
+      "Bonus X",
+      "Allume tous les couloirs intérieurs et extérieurs. Les flippers déplacent les voyants. Le bonus est multiplié quand la bille tombe."
+     ],
+     [
+      "Extra ball",
+      "Lancée par le Castle Multiball : touche les 2 cibles à l’entrée de la rampe du château, puis la cible Extra Ball."
+     ],
+     [
+      "Power Perks",
+      "Start fige la bille pour choisir un avantage. Tes objets s’échangent contre des Power Perks ou des Power Points."
+     ],
+     [
+      "Petits plus",
+      "Bumpers : figurine BattleCat. Sauvegarde RAM-IT! activée : figurine Ram Man."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

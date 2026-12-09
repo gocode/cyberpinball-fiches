@@ -1,0 +1,77 @@
+{
+ "guide": {
+  "id": "iron-man",
+  "vps": [
+   "Rg-pW0Ks"
+  ],
+  "title": "Iron Man",
+  "sub": "Stern · 2010",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Battle the characters of the game. *Gather them all* (Iron Man, War Machine, Iron Monger, Whiplash and the Drones) to open the final mode, Do or Die Time.",
+    "note": "To start, aim for the spinners: they spell MONGER and also raise a bumper bonus."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Iron Monger: spell MONGER with the spinners to start the battle.",
+     "During the battle, hit Iron Monger to start Iron Monger Multiball.",
+     "Whiplash: hit the Whiplash fixed targets to earn Whiplash Multiball.",
+     "War Machine: hit the Drone targets (Ground, Air, Tactical, Sea) to light it.",
+     "Then shoot War Machine to start War Machine Multiball."
+    ]
+   },
+   {
+    "title": "Final Mode",
+    "steps": [
+     "Get Iron Man and War Machine.",
+     "Also get Iron Monger, Whiplash and the Drones.",
+     "Collect all five to open *Do or Die Time*."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "We Got a Bogey",
+      "Shoot the left and right ramps to start this timed points round."
+     ],
+     [
+      "Iron Man",
+      "Spell IRON MAN with the left and right fixed targets to start timed bonuses."
+     ],
+     [
+      "Super Pops",
+      "Go through the 3 spinners to start them."
+     ],
+     [
+      "Jericho Missle Mayhem",
+      "Collect the Mark I to VI armors to access it."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Bonus Multiplier",
+      "Complete the S.H.I.E.L.D. lanes (2 at the top, 4 at the bottom) to light it and raise it."
+     ],
+     [
+      "Mystery Award",
+      "When S.H.I.E.L.D. is lit, shoot War Machine to collect it."
+     ],
+     [
+      "Bumpers",
+      "Each spinner raises the value of a progressive bumper award."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

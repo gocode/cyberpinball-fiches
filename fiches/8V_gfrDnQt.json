@@ -1,0 +1,90 @@
+{
+ "guide": {
+  "id": "swamp-thing",
+  "vps": [
+   "8V_gfrDnQt"
+  ],
+  "title": "Swamp Thing",
+  "sub": "Original · 2024",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Gagne des combats contre les monstres. *Après 12 victoires*, tu affrontes Anton Arcane. Tu as 3 billes. Commence par l’entrée lumineuse du marais : elle lance un combat."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Allume les grandes cibles en bois, puis tire dans l’entrée du marais pour verrouiller une bille.",
+     "Verrouille 3 billes pour lancer le multiball.",
+     "Gagne des combats : chaque 3e victoire lance un Battle Multiball.",
+     "Vise les deux rampes pour les jackpots. La bille captive les réactive et augmente leur valeur.",
+     "Pendant un multiball, tu peux lancer et jouer des combats."
+    ]
+   },
+   {
+    "title": "Mode final : Anton Arcane",
+    "steps": [
+     "Remporte 12 combats : le multiball final démarre tout seul.",
+     "Profite-en : tous les tirs comptent double.",
+     "Ramasse les 7 jackpots.",
+     "Frappe ensuite la bille captive pour le Super Jackpot.",
+     "Après ce multiball, tous les combats repartent à zéro."
+    ]
+   },
+   {
+    "title": "Les combats",
+    "tips": [
+     [
+      "Repères",
+      "Suis les lumières crâne et fleur. L’écran affiche les coups restants."
+     ],
+     [
+      "Combats 1 à 4",
+      "Floronic Man : 25 tours de spinner. General Sunderland : 8 bumpers. Lady Weeds : 4 boucles de rampe. Mantango : 2 orbites."
+     ],
+     [
+      "Combats 5 à 8",
+      "Sethe : 7 crânes verts. Karen Clancy : suis les lumières. Black Lantern : 6 petites cibles. Toxic Monster : 4 grandes cibles."
+     ],
+     [
+      "Combats 9 à 12",
+      "Anubis et Avatar of Rot : 3 lumières mobiles, qui changent toutes les 10 s. Seeder : 2 boucles d’orbite. Conclave : 4 rampes ou orbites."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Skill shot",
+      "Touche la lumière de couloir allumée au-dessus du bumper, ou le centre de la bille captive en moins de 6 s. 500k, puis +250k à chaque fois."
+     ],
+     [
+      "Power Up",
+      "Après 10 rampes, il s’allume pour 30 s. Va chercher le jackpot sur la rampe droite."
+     ],
+     [
+      "Ball Save",
+      "Complète les petites cibles pour l’allumer."
+     ],
+     [
+      "Mystery",
+      "Entre dans la Flying Gator Cave : multiball à 2 billes, points, victoire immédiate, 5x Scoring, bonus X, extra ball ou Ball Save."
+     ],
+     [
+      "Bonus X",
+      "Passe par les couloirs du haut ou les inlanes pour monter jusqu’à 5x."
+     ],
+     [
+      "Combos",
+      "Enchaîne les rampes en combo pour un jackpot."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

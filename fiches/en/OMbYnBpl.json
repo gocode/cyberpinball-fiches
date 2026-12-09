@@ -1,0 +1,91 @@
+{
+ "guide": {
+  "id": "monopoly",
+  "vps": [
+   "OMbYnBpl"
+  ],
+  "title": "Monopoly",
+  "sub": "Stern · 2001",
+  "source": "Written for Cyber Pinball from the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The goal",
+    "all": true,
+    "intro": "Go around the table and collect *all eight property groups* to start LAND GRAB. Start by aiming for ROLL & COLLECT when it is lit.",
+    "steps": [
+     "Shoot ROLL & COLLECT: the dice move you forward.",
+     "Light ROLL & COLLECT with the right ramp.",
+     "Land on a group you don't own yet: you win all of it and its mode starts.",
+     "Read the display to learn how to play that mode."
+    ]
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Advance on the table to GO to light the LOCK.",
+     "Lock 2 balls through the center ramp.",
+     "Climb the right ramp to start MULTIBALL.",
+     "For the Jackpot, aim for the left ramp or ELECTRIC COMPANY.",
+     "Relight the Jackpot with the train ramp.",
+     "Landing exactly on JUST VISITING, FREE PARKING or GO TO JAIL also starts a multiball."
+    ]
+   },
+   {
+    "title": "Final mode",
+    "steps": [
+     "Collect all eight property groups.",
+     "LAND GRAB starts: a 4-ball multiball, time-limited.",
+     "Build houses and hotels to score points."
+    ]
+   },
+   {
+    "title": "Other modes",
+    "tips": [
+     [
+      "CASH GRAB",
+      "The left ramp closes the bank door. Hit the closed door to spell B-A-N-K. Then, all ramps pay out big."
+     ],
+     [
+      "CHANCE",
+      "When lit, shoot the CHANCE hole on the left: random reward."
+     ],
+     [
+      "Properties",
+      "Each stop on a property pays 1000 times its purchase price. A 200 $ lot is worth 200,000 points."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Skill shot",
+      "At launch, put the ball in the WATER WORKS hole."
+     ],
+     [
+      "Extra ball",
+      "The top bumpers charge ELECTRIC COMPANY. Raise its percentage very high."
+     ],
+     [
+      "Bonus X",
+      "Complete the A-B-C lanes or make the lit outer loops."
+     ],
+     [
+      "End bonus",
+      "It counts your laps, your stations and your groups. It is worth at least 5000 points."
+     ],
+     [
+      "Special",
+      "It is taken from the left exit lane when lit."
+     ],
+     [
+      "Reflex",
+      "Aim for the flashing shots and check the display whenever you can."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

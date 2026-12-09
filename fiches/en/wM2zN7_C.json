@@ -1,0 +1,62 @@
+{
+ "guide": {
+  "id": "checkpoint",
+  "vps": [
+   "wM2zN7_C"
+  ],
+  "title": "Checkpoint",
+  "sub": "Data East · 1991",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "shots": {},
+    "intro": "Raise the *Tachometer* to start multiball. Then go for the *Jackpot* at the ramp.",
+    "note": "Start by aiming for the ramp at launch, then build up the tachometer."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Raise the Tachometer: reach or exceed the requested speed.",
+     "Also use the pop bumpers, the Pit Stop mystery, and the completed Carrera targets.",
+     "With the tachometer at 7,000 RPM, shoot into the Pit Stop hole for a 2-ball multiball.",
+     "The Jackpot only opens after you reach 3-ball play, during 2- or 3-ball multiball.",
+     "Then knock down the Checkered Flag target, and shoot into the ramp to collect the Jackpot."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Pit Stop",
+      "Shoot into the Pit Stop hole for a mystery value."
+     ],
+     [
+      "Blue Light Special",
+      "When it is lit, knock down the remaining Carrera targets to win the displayed value."
+     ],
+     [
+      "Spin & Win",
+      "Shoot into the spinner to take the lit value. The pop bumpers change it."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Skill shot",
+      "At launch, send the ball into the ramp on the first try: 250K multiplied by the ball number."
+     ],
+     [
+      "Requested speed",
+      "Check the table's info moment to find it."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

@@ -1,0 +1,83 @@
+{
+ "guide": {
+  "id": "america-s-most-haunted",
+  "vps": [
+   "lVlGWK9A"
+  ],
+  "title": "America's Most Haunted",
+  "sub": "Spooky Pinball · 2014",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Pars à la chasse aux *six fantômes*. Enquête, capture et collectionne-les à travers les lieux hantés."
+   },
+   {
+    "title": "Les lieux hantés",
+    "tips": [
+     [
+      "Abandoned Hospital",
+      "Enchaîne 3 coups sur la Phantom Door pour libérer la Captive Ball."
+     ],
+     [
+      "Historic Theater",
+      "Réussis les strobe shots pour terminer la Phantom Stage."
+     ],
+     [
+      "War Fort",
+      "Vise les cibles allumées contre les Phantom Soldiers. Passe par la boucle pour faire tourner la Phantom Army."
+     ],
+     [
+      "Haunted Bar",
+      "Touche les cibles Phantom pour libérer la bille piégée. Combats ensuite le Phantom par la boucle."
+     ],
+     [
+      "Landmark Hotel",
+      "Trouve le boîtier de commande grâce aux cibles allumées. Active l'Elevator, allume le Jackpot, puis frappe le Phantom pour l'encaisser."
+     ],
+     [
+      "Old Prison",
+      "Bloque 3 billes sur la boucle gauche. Vide les cibles Phantom pour récupérer chacune. Les boucles donnent le Jackpot."
+     ]
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Road Trip",
+      "Pendant un mode, réussis les 4 tirs allumés pour valider le Road Trip (Tour Location). Gros points à la clé."
+     ],
+     [
+      "Sub-Modes",
+      "Pendant les modes, les strobe shots lancent des bonus spéciaux. Cherche-les tous."
+     ],
+     [
+      "Spirit Guide",
+      "Épelle TEAM MEMBERS pour allumer le Spirit Guide."
+     ],
+     [
+      "Video Mode",
+      "Épelle TEAM MEMBERS 3 fois, puis va le lancer à la boucle."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Combos",
+      "Suis les Cameras allumées : elles montrent le prochain combo."
+     ],
+     [
+      "Captured Ghosts",
+      "Termine les tirs du combo pour faire revenir les Captured Ghosts."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

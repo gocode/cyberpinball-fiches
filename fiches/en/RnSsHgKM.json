@@ -1,0 +1,71 @@
+{
+ "guide": {
+  "id": "barb-wire",
+  "vps": [
+   "RnSsHgKM"
+  ],
+  "title": "Barb Wire",
+  "sub": "Gottlieb · 1996",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Aim for the flashing arrows to light up the triangles. *Light them all to start Firefight.*",
+    "note": "Start by following the flashing arrows."
+   },
+   {
+    "title": "Final Mode",
+    "steps": [
+     "Shoot where an arrow is flashing: the matching triangle lights up.",
+     "Complete all the triangles to play the Firefight round.",
+     "Go for 100 million points with the Firefight triangle."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Hideout",
+      "This round gives you a chance to win an extra ball."
+     ],
+     [
+      "Hammerhead Bar",
+      "Here too, an extra ball is up for grabs."
+     ],
+     [
+      "Retinal Scan",
+      "This is the mystery prize. It can light the extra ball in the lower lanes."
+     ],
+     [
+      "Mind Read",
+      "It can light the extra ball at the bottom, or set up a special on Retinal Scan."
+     ],
+     [
+      "Consolation",
+      "It can light an extra ball lane, or set up a special on Retinal Scan."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "High ball",
+      "Beating the record on a single ball can earn a special."
+     ],
+     [
+      "Match",
+      "If your match number is revealed, watch for it, then let the ball go."
+     ],
+     [
+      "In-game help",
+      "When the game is over, hold the right flipper button. Scroll through the tips with the left one."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

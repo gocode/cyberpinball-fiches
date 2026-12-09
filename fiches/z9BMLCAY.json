@@ -1,0 +1,68 @@
+{
+ "guide": {
+  "id": "ali",
+  "vps": [
+   "z9BMLCAY"
+  ],
+  "title": "Ali",
+  "sub": "Stern · 1980",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {},
+    "intro": "Complète *A-L-I* et *G-R-E-A-T-E-S-T* pour allumer l’extra ball, puis le special. Fais grimper le *multiplicateur* pour grossir ton bonus.",
+    "note": "Commence par les cibles tombantes du haut : elles préparent le multiplicateur."
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "A-L-I",
+      "Complète ces lettres pour augmenter la valeur du trou éjecteur en haut au centre."
+     ],
+     [
+      "EXTRA BALL",
+      "Réunis A-L-I et GREATEST. Passe ensuite dans la boucle du haut, allumée, pour obtenir SHOOT AGAIN."
+     ],
+     [
+      "SPECIAL",
+      "Réunis ALI et GREATEST deux fois pour l’allumer. Il vaut une partie gratuite."
+     ],
+     [
+      "Multiplicateur",
+      "Abats la série de cibles du haut. La 2e fois allume 2X, puis 3X, 4X et enfin 5X à la 5e fois."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Encaisser le bonus",
+      "Vise le trou éjecteur latéral : il paie le bonus avec le multiplicateur allumé."
+     ],
+     [
+      "Fin de bille",
+      "La perte de la bille paie aussi tout le bonus, multiplicateur compris."
+     ],
+     [
+      "Cibles latérales",
+      "Abats-les pour faire avancer les étoiles sur les côtés et marquer la valeur indiquée."
+     ],
+     [
+      "Limite",
+      "Une seule extra ball par bille en jeu."
+     ],
+     [
+      "Tilt",
+      "Un tilt ne te coûte que la bille en cours."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

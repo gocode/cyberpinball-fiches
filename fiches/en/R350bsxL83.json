@@ -1,0 +1,59 @@
+{
+ "guide": {
+  "id": "burner",
+  "vps": [
+   "R350bsxL83"
+  ],
+  "title": "Burner",
+  "sub": "Original · 2026",
+  "source": "Written for Cyber Pinball from the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "shots": {},
+    "intro": "Choose your driver, complete their objective, then qualify for multiballs. *Finish all modes* to start the Final Race.",
+    "note": "Start by pressing Start, then choose your driver."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Race Multiball: shoot the helmet to lock a ball.",
+     "Turbo Multiball: shoot the turbo.",
+     "Ramp Multiball: shoot the right ramp.",
+     "When \"Multiball Ready\" lights up, the multiball is ready."
+    ]
+   },
+   {
+    "title": "Final Mode",
+    "steps": [
+     "Finish all modes to unlock the Final Race."
+    ],
+    "final": "Final Race"
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Danica",
+      "Hit the drop target, then chain the orbits."
+     ],
+     [
+      "Juan",
+      "Shoot both ramps."
+     ],
+     [
+      "Enzo",
+      "Aim for combos: chain shots back to back."
+     ],
+     [
+      "Fed",
+      "Hit all targets."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

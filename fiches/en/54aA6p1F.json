@@ -1,0 +1,52 @@
+{
+ "guide": {
+  "id": "buckaroo",
+  "vps": [
+   "54aA6p1F"
+  ],
+  "title": "Buckaroo",
+  "sub": "Gottlieb · 1965",
+  "source": "Written for Cyber Pinball from the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "shots": {},
+    "intro": "Win *free games*. Two paths during play: the A-B-C-D rollovers and the numbered Roto targets.",
+    "note": "Start by watching the A-B-C-D letters and the numbers you light."
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Special",
+      "Pass over the A, B, C and D rollovers. The top center rollover then lights for Special."
+     ],
+     [
+      "Collect Special",
+      "When a rollover is lit for Special, hit it: you win 1 free game."
+     ],
+     [
+      "Roto Targets",
+      "Hit a numbered Roto target to light the slot with the same number."
+     ],
+     [
+      "Adjacent Slots",
+      "Light 4 consecutive slots for 1 free game. Each additional adjacent slot earns one more."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "End-of-Game Lottery",
+      "Depending on the card in place: at the end of the game, a number lights on the backboard. If it matches the last digit of your score, you win 1 free game."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

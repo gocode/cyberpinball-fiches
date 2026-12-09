@@ -1,0 +1,61 @@
+{
+ "guide": {
+  "id": "dr-dude-and-his-excellent-ray",
+  "vps": [
+   "klXtdvkv"
+  ],
+  "title": "Dr. Dude and His Excellent Ray",
+  "sub": "Bally · 1990",
+  "source": "Written for Cyber Pinball from the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Collect the Dude’s three assets, activate the Excellent Ray and start the *multiball*. Also raise the Dude-O-Meter to *Super Dude*.",
+    "note": "Start with Magnetic Personality, Heart of Rock ’n’ Roll and Gift of Gab."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Finish Magnetic Personality, Heart of Rock ’n’ Roll and Gift of Gab: the Molecular Mixmaster activates.",
+     "Climb the ramp toward the Mixmaster to activate the Excellent Ray.",
+     "Shoot the Excellent Ray: the multiball starts and the Dude-O-Meter advances.",
+     "During the multiball, knock down all the drop targets to double the jackpot.",
+     "Collect the jackpot via the ramp, in the Mixmaster."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Gazillion",
+      "Bring the Dude-O-Meter to Super Dude to light it. Then take it via the ramp, in the Mixmaster."
+     ],
+     [
+      "Reflex",
+      "Hit the letters R-E-F-L-E-X to start the sequence. Then hit Reflex 1, 2 and 3 in order for the Reflex Bonus."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Drop targets",
+      "Watch them: they can raise the Bonus X or give the Hot Score."
+     ],
+     [
+      "Extra Ball and Million",
+      "The drop targets can light them too."
+     ],
+     [
+      "Jackpot",
+      "The drop targets can double it."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

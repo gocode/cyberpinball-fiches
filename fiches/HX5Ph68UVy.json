@@ -1,0 +1,83 @@
+{
+ "guide": {
+  "id": "marilyn-manson-and-the-spooky-kids",
+  "vps": [
+   "HX5Ph68UVy"
+  ],
+  "title": "Marilyn Manson and the Spooky Kids",
+  "sub": "Original · 2026",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "intro": "Remplis les quatre conditions du *Spooky Show*, puis lance le *Finale* de 60 secondes depuis le Center Scoop. Commence par les rampes et le spinner. Les verrous mènent au multiball.",
+    "all": true,
+    "shots": {}
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Touche deux cibles différentes du même groupe, puis tire dans le scoop pour poser un verrou.",
+     "Recommence jusqu'à trois verrous. Fais une rampe avant le dernier verrou.",
+     "Le troisième verrou lance *Spooky Riot* à 3 billes.",
+     "Tire dans la rampe ou le scoop pour marquer des jackpots.",
+     "Ton troisième jackpot passe *Spooky Riot* à 6 billes. La tête sculptée sort et crache les billes sur le plateau."
+    ]
+   },
+   {
+    "title": "Mode final",
+    "steps": [
+     "Valide d'abord 3 rampes, 30 tours de spinner, un multiball et le multiplicateur de bonus ×5.",
+     "Garde une seule bille en jeu.",
+     "Tire dans le Center Scoop pour lancer le *Finale* de 60 secondes.",
+     "Pendant le finale, le scoop vaut 100 000 points de base et la rampe 75 000."
+    ],
+    "final": "Finale de 60 secondes : scoop 100 000, rampe 75 000."
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Multiplicateur",
+      "Complète les 3 lanes du haut. Les flippers décalent les lumières. Le multiplicateur monte de ×2 à ×8 et retombe à ×1 à la bille suivante."
+     ],
+     [
+      "Extra ball",
+      "Complète 5 fois la paire de cibles SPOOKY KIDS de gauche, puis tire dans le scoop. La lampe jaune clignote quand tu l'as gagnée."
+     ],
+     [
+      "Kickbacks",
+      "Complète 3 cibles d'un côté deux fois pour armer ce côté. 3 rampes ou 2 séries de lanes du haut rechargent les deux côtés."
+     ],
+     [
+      "Scoop",
+      "Sa valeur monte de 5 000 à 50 000 points de base. Il active aussi un aimant en spirale pendant 10 secondes."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Skill shot",
+      "Avant de tirer, choisis une lane allumée avec les flippers, puis lance la bille dans cette lane."
+     ],
+     [
+      "Jukebox",
+      "Appuie sur Magna-Save pour changer de piste parmi les 11 démos. Gauche : précédente, droite : suivante."
+     ],
+     [
+      "Départ",
+      "Appuie sur Start pour ajouter jusqu'à 4 joueurs avant le premier tir. Une partie compte 3 billes."
+     ],
+     [
+      "Bonus",
+      "Appuie sur un flipper ou sur Start pour passer le décompte du bonus."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

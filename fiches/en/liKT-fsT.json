@@ -1,0 +1,77 @@
+{
+ "guide": {
+  "id": "transformers-pro",
+  "vps": [
+   "liKT-fsT"
+  ],
+  "title": "Transformers (Pro)",
+  "sub": "Stern · 2011",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Choose your side, Autobot or Decepticon. Play the Transformer Modes and both multiballs to reach *the Battle of Cybertron*.",
+    "note": "At the start, switch sides with the flipper buttons, then launch the ball to confirm."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Optimus Prime Multiball: keep hitting the TF ramp until it lifts.",
+     "Then hit the Optimus Prime target.",
+     "Megatron Multiball: lock balls in Megatron's cannon.",
+     "Add-A-Ball: hit the Mudflap and Skids targets to qualify it and launch it."
+    ]
+   },
+   {
+    "title": "Final Mode",
+    "steps": [
+     "Go through the Transformer Modes.",
+     "Play Megatron Multiball.",
+     "Play Optimus Prime Multiball.",
+     "Got everything? Now it's time for the Battle of Cybertron."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Autobot Modes",
+      "Shoot the lit Autobot triangles to advance toward these modes and start them."
+     ],
+     [
+      "Decepticon Modes",
+      "Same idea with the lit Decepticon triangles."
+     ],
+     [
+      "Bumblebee",
+      "Hit the captive Camaro to spell BUMBLEBEE. The full word starts a sequence of doubled points."
+     ],
+     [
+      "Allspark",
+      "Complete the blue Energon targets, then shoot the left eject: mystery prize."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Skill shot",
+      "Time your launch to pass through a lit upper lane. It can start a mode."
+     ],
+     [
+      "Icons",
+      "Collect 4 Autobot or Decepticon icons using the upper and side lanes."
+     ],
+     [
+      "X Multiplier",
+      "The 4 icons prime the X. Hit the lit X target to apply the multiplier to one shot."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

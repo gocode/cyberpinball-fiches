@@ -1,0 +1,55 @@
+{
+ "guide": {
+  "id": "deadly-weapon",
+  "vps": [
+   "B5zXPPzO"
+  ],
+  "title": "Deadly Weapon",
+  "sub": "Gottlieb · 1990",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Marque gros et termine les objectifs de la table. Vise surtout *les lettres de WEAPON* et *les badges rouges*, qui ouvrent des manches bonus.",
+    "note": "Commence par les voitures de police : elles se terminent à tour de rôle et mènent à « Add Badge »."
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Squad Cars",
+      "Termine les voitures à tour de rôle. La voiture rouge allume le trou rouge, la jaune allume le trou jaune : va y chercher « Add Badge »."
+     ],
+     [
+      "RIOT",
+      "Complète toutes les lettres de WEAPON pour lancer cette manche bonus. Termine alors toutes les « crime scenes » pour gagner un Special."
+     ],
+     [
+      "SPECIAL",
+      "Réunis cinq badges rouges pour lancer cette manche bonus. Touche la « crime scene » qui clignote pour gagner un Special."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Supercop",
+      "Il te donne d'un coup toutes les lettres de WEAPON."
+     ],
+     [
+      "Extra Ball : arrestations",
+      "Atteins le nombre d'arrestations indiqué sur l'afficheur."
+     ],
+     [
+      "Extra Ball : cibles",
+      "Quand c'est allumé, complète les cibles du côté droit."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

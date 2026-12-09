@@ -1,0 +1,67 @@
+{
+ "guide": {
+  "id": "labyrinth",
+  "vps": [
+   "iNCMlR5mWl"
+  ],
+  "title": "Labyrinth",
+  "sub": "Original · 2023",
+  "source": "Written for Cyber Pinball from the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Build up your bonus, then *collect it during play* in the Collect Bonus zone when it is lit.",
+    "note": "Start with the 3 drop targets at the top."
+   },
+   {
+    "title": "I Move the Stars for No One",
+    "steps": [
+     "Knock down the 3 top drop targets to light the arrows.",
+     "Send the ball into the lit Collect Bonus zone.",
+     "You then hit the total of your current bonus."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "SARAH",
+      "Aim for the 5 middle-left drop targets to work on SARAH."
+     ],
+     [
+      "First SARAH",
+      "Your bonus to collect goes up by 20,000 points."
+     ],
+     [
+      "Second SARAH",
+      "Your bonus to collect goes up by 50,000 points."
+     ],
+     [
+      "Third SARAH",
+      "The Extra Ball lights up. The cycle then restarts from zero after the Extra Ball."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Multipliers",
+      "Pass through the 3 top lanes to get the 2x, 3x and 4x multipliers."
+     ],
+     [
+      "Goblin Bonus",
+      "Pass through each of the bottom return lanes to light the spinner."
+     ],
+     [
+      "Lit Spinner",
+      "It scores 1,000 points. The first time, it also adds 2,000 points of bonus."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

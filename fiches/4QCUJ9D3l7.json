@@ -1,0 +1,87 @@
+{
+ "guide": {
+  "id": "john-rambo",
+  "vps": [
+   "4QCUJ9D3l7"
+  ],
+  "title": "John Rambo",
+  "sub": "Original · 2024",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Enchaîne les missions : *12 à réussir*, avec aussi 3 missions intermédiaires et 1 mission finale.",
+    "note": "Commence par viser la coupelle (Cup) pour lancer une mission. Suis les consignes du DMD."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Touche la cible voisine des bumpers et passe par le couloir gauche pour allumer Light Lock et les locks.",
+     "RAMBO FIRST BLOOD et RAMBO ATTACK lancent aussi un multiball."
+    ]
+   },
+   {
+    "title": "Missions spéciales",
+    "tips": [
+     [
+      "RAMBO FIRST BLOOD",
+      "Touche les 5 cibles RAMBO : un passage s’ouvre sous la rampe. Par le pont, va vers la montagne et le poste de police."
+     ],
+     [
+      "Au poste de police",
+      "Élimine les soldats puis entre : 1 000 000 de bonus et multiball. Très difficile !"
+     ],
+     [
+      "RAMBO ATTACK",
+      "Épelle JOHN pour activer les 3 cibles de guerre. Tire-les pour ouvrir la porte blindée du bunker."
+     ],
+     [
+      "Dans le bunker",
+      "Détruis les 4 cibles : Super Bonus et multiball."
+     ]
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Mystery",
+      "Touche les 5 cibles bleues. Quand Mystery est allumé, tire dans le Mystery Kicker pour prendre le bonus."
+     ],
+     [
+      "Objet RAMBO",
+      "Allumer les 5 cibles bleues donne aussi un objet RAMBO qui vaut 25 000."
+     ],
+     [
+      "Cible RAMBO",
+      "Elle fait avancer le choix de la mission et qualifie multiplicateur de plateau, jackpot et super jackpot."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Skill shot",
+      "Touche la cible RAMBO."
+     ],
+     [
+      "Super skill shot",
+      "Vise la lampe X de droite, en haut du plateau."
+     ],
+     [
+      "Playfield Multiplier",
+      "Allume toutes les lampes bleues, puis touche la cible RAMBO. Tu actives aussi le Ball Save."
+     ],
+     [
+      "Bonus multiplié",
+      "Allume les 4 lampes X : couloir gauche, couloir droit et les deux couloirs au-dessus des bumpers."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

@@ -1,0 +1,109 @@
+{
+ "guide": {
+  "id": "jaws",
+  "vps": [
+   "iGKrUAk0Pi"
+  ],
+  "title": "Jaws",
+  "sub": "Original · 2025",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Lance les *15 missions principales* et remplis les missions secondaires. Elles rapportent bonus et extra balls.",
+    "note": "Commence par la rampe en boucle : monte au plateau supérieur et bloque la bille au flipper dans la roue."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "*Shark Multiball* : attends que la lampe Shark Cage s’allume. La cage sort avec le plongeur.",
+     "Touche la cage 4 fois : tu sauves le plongeur et le multiball démarre.",
+     "*Attack Shark Boat* : frappe la bille captive du bateau pour allumer ses 3 lampes.",
+     "Le requin attaque alors le bateau. Cette mission peut mener à un multiball."
+    ]
+   },
+   {
+    "title": "Missions et modes",
+    "tips": [
+     [
+      "Missions principales",
+      "Bille bloquée dans la roue, choisis avec la cible LIFEGUARD, à droite du bateau. Chaque mission allume d’autres cibles."
+     ],
+     [
+      "Beaches",
+      "Ferme les 5 plages, puis touche la cible aileron de la Chum Line : bonus."
+     ],
+     [
+      "Shark Towers",
+      "Allume les 10 lampes avec les 3 cibles de la tour. Finis sur la cible aileron."
+     ],
+     [
+      "Chum Line",
+      "La bille captive allume les 7 lampes rouges. Finis sur la cible aileron. La mission se relance ensuite."
+     ],
+     [
+      "Barrels",
+      "Tire les 3 barils et vise la lampe harpon. Finis sur la cible aileron."
+     ],
+     [
+      "Bounty",
+      "Allume les 2 lampes Bounty : une est derrière le bumper, la bille captive sert pour l’autre. Bonus et extra ball."
+     ]
+    ]
+   },
+   {
+    "title": "Autres missions",
+    "tips": [
+     [
+      "Night Mission",
+      "Allume Night Swim, Beach Panic, Scar, Pond Attack et Raft Attack. Finis sur la cible aileron."
+     ],
+     [
+      "Shark hunt by night",
+      "Allume les 5 lampes requin, puis touche la cible aileron : bonus et extra ball."
+     ],
+     [
+      "Quick Shot",
+      "Allume les 4 lampes Quick Shot, puis vise le requin : jackpot et extra ball."
+     ],
+     [
+      "Chum Line Blue",
+      "Les 7 lampes bleues allumées, tire les cibles aileron : maxi bonus et 4 extra balls."
+     ],
+     [
+      "Cast n Catch",
+      "Quand la lampe harpon clignote, vise le passage : gros points."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Bonus X",
+      "Allume les 4 lampes pour multiplier ton bonus."
+     ],
+     [
+      "Quint's House",
+      "Elle donne une extra ball, un bonus ou un prix mystère."
+     ],
+     [
+      "Super Life",
+      "Touche la cible Life pour allumer la bouée. Le passage du couloir gauche s’ouvre et permet de récupérer la bille."
+     ],
+     [
+      "Super Buoy",
+      "Il active la récupération de bille pour les couloirs gauche et droit."
+     ],
+     [
+      "Lockposts",
+      "Les plots gauche et droit s’activent pendant certaines missions."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

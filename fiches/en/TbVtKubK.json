@@ -1,0 +1,85 @@
+{
+ "guide": {
+  "id": "star-wars-the-empire-strikes-back",
+  "vps": [
+   "TbVtKubK"
+  ],
+  "title": "Star Wars - The Empire Strikes Back",
+  "sub": "Hankin · 1980",
+  "source": "Written for Cyber Pinball from the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "shots": {},
+    "intro": "Score as many points as you can. *Knock down the six center targets* to prepare the Dagobah and Bespin planets, and *complete the top lanes* to multiply your bonus.",
+    "note": "Start with the six flashing center targets."
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Six center targets",
+      "1,000 points each. 1st set: two bumpers and both spinners light up, the inner return lanes flash. 2nd set: the other bumpers light up, the outer lanes flash."
+     ],
+     [
+      "Light the Planets",
+      "Shoot through a lit return lane: 5,000 points and 3 bonus advances. An inner lane lights Dagobah, an outer lane lights Bespin."
+     ],
+     [
+      "Dagobah",
+      "The hole pays the current value of the three drop targets. When lit, it also counts down your bonus, then gives it back to you."
+     ],
+     [
+      "Bespin",
+      "The hole pays 10,000, 20,000, 30,000, then 50,000 points from the 4th time on. When its light is on, you earn an Extra Ball."
+     ],
+     [
+      "Three Drop Targets",
+      "A complete set is worth 10,000, 15,000, 20,000, then 25,000 points. From the 5th time on: 25,000 and a Special."
+     ]
+    ]
+   },
+   {
+    "title": "Bonus and Top Target",
+    "tips": [
+     [
+      "Top Lanes",
+      "Complete all four to raise the multiplier: x2, x3, x4, then x5."
+     ],
+     [
+      "Shift the Lamps",
+      "Press the right flipper: the lit top-lane lamps shift one step to the right. The 4th wraps back to 1st place."
+     ],
+     [
+      "Top Target",
+      "The first three lane sets light it to 10,000, 20,000, then 30,000 points. With no light on, it is worth 1,000 points and 1 bonus advance."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Single Drop Target",
+      "Knock it down to open the ball exit lane. When its 50,000 light flashes, it pays 50,000 points."
+     ],
+     [
+      "Plunger Lane",
+      "It raises the single target, counts down the bonus, then gives it back. Target down and 50,000 light flashing: 50,000 points."
+     ],
+     [
+      "Outlanes",
+      "Outlanes are worth 5,000 points."
+     ],
+     [
+      "Bumpers and Spinners",
+      "They are worth 100 points, and 1,000 when lit."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

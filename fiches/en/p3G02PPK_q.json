@@ -1,0 +1,56 @@
+{
+ "guide": {
+  "id": "die-hard-trilogy",
+  "vps": [
+   "p3G02PPK_q"
+  ],
+  "title": "Die Hard Trilogy",
+  "sub": "Original · 2023",
+  "source": "Written for Cyber Pinball from the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The goal",
+    "all": true,
+    "intro": "Launch the *multiballs* and face the *Villains*. For the latter, first collect gun balls from the Bullet targets.",
+    "note": "Start with the Bullet targets or the two targets in front of the main ramp."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Nakatomi: hit the two fixed targets at the entrance to the main ramp. The lock lights up.",
+     "Airplane: hit the captive ball under the plane, several times. The lock then lights up at the scoop.",
+     "Central Park: climb up to the park via the main ramp.",
+     "In the park, control the magnet with the flippers. Light all 3 lanes to get the lock."
+    ]
+   },
+   {
+    "title": "Other modes",
+    "tips": [
+     [
+      "Villains",
+      "Hit the Bullet targets to complete them. Then aim for the right Villain insert to choose your mode."
+     ],
+     [
+      "Die Hard",
+      "If you miss a mode, you keep your ball. However, completing it gives no bonus."
+     ],
+     [
+      "Die Harder",
+      "If you miss a mode, the ball is lost. If you complete it, you earn a bonus that lasts until the end of the game."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Skill shot",
+      "Launch the ball with the gun on the front of the cabinet. During the video sequence, shoot the snowmobile."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

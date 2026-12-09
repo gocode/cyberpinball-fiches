@@ -1,0 +1,80 @@
+{
+ "guide": {
+  "id": "goldeneye",
+  "vps": [
+   "lU4NSKWp"
+  ],
+  "title": "Goldeneye",
+  "sub": "Sega · 1996",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Lance les *multiballs*, déclenche les *007 Encounters* et écris GOLDENEYE avec les rampes.",
+    "note": "Commence par la cible centrale : elle ouvre la route du multiball."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Satellite : touche la cible du centre, puis bloque deux billes à la rampe centrale.",
+     "Monte ensuite la rampe satellite grâce à la rampe gauche. Vise la parabole : 5 billes.",
+     "Tank : avec deux blocages faits, frappe la cible centrale. La rampe droite s’allume pour jouer à 3 billes.",
+     "Train/Tank : alterne rampe gauche et rampe droite."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "007 Encounters",
+      "Quand le trou central est allumé, mets-y la bille. La fonction qui clignote démarre."
+     ],
+     [
+      "Nerve Gas Plant",
+      "Touche 6 cibles des gardes, puis monte la rampe de blocage."
+     ],
+     [
+      "Send Spike",
+      "Vise la rampe de blocage et la rampe droite."
+     ],
+     [
+      "Satellite Hurry-up",
+      "La rampe gauche lève la rampe satellite. Tire alors vers la parabole."
+     ],
+     [
+      "Shootout",
+      "Abats toutes les cibles pistolet, puis tire pour tuer (« Shoot to Kill »)."
+     ],
+     [
+      "Q’s Pen",
+      "3 coups sur la cible blanche arment le stylo. 3 coups sur la bleue le désarment."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Xenia Extra Ball",
+      "Frappe la cible centrale pour une extra ball à saisir contre la montre."
+     ],
+     [
+      "Eject or Die",
+      "Shootout terminé et bille perdue par un couloir extérieur ? Vise la cible centrale pour t’éjecter."
+     ],
+     [
+      "GOLDENEYE",
+      "Épelle le mot avec les rampes gauche, de blocage et droite."
+     ],
+     [
+      "Réflexe",
+      "Vise ce qui clignote et surveille l’afficheur."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

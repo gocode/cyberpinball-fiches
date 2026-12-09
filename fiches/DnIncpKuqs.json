@@ -1,0 +1,76 @@
+{
+ "guide": {
+  "id": "the-brady-bunch",
+  "vps": [
+   "DnIncpKuqs"
+  ],
+  "title": "The Brady Bunch",
+  "sub": "Original · 2025",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {},
+    "intro": "Allume des fleurs pour activer *Carol’s Vase* et fais grimper ton *bonus*. Vise les extra balls et les specials.",
+    "note": "Commence par les couloirs d’objets et les cibles de Brady House."
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Fleurs",
+      "Quand une fleur clignote, abats les cibles de Brady House pour l’allumer."
+     ],
+     [
+      "Carol’s Vase",
+      "Allume 3 fleurs pour l’activer. Il donne, dans l’ordre : encaissement du bonus, Home Sweet Home, puis multiplicateur de bonus suivant."
+     ],
+     [
+      "B-R-A-D-Y",
+      "Complète les lettres : la valeur de Carol’s Vase monte et les boutons de passage s’allument."
+     ],
+     [
+      "Valeur du vase",
+      "Carol’s Vase peut rapporter une extra ball ou 25 000 points."
+     ],
+     [
+      "Peter Sing",
+      "Touche les cibles qui clignotent pour aider Peter à chanter."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Couloirs d’objets",
+      "Complète-les pour monter le multiplicateur de bonus et allumer le Special : extra ball ou 50 000 points."
+     ],
+     [
+      "Bouton droit",
+      "Sers-toi du bouton de flipper droit pour déplacer les couloirs d’objets allumés."
+     ],
+     [
+      "Couloirs de sortie",
+      "Au 4e B-R-A-D-Y, le Special s’y allume : extra ball ou 50 000 points."
+     ],
+     [
+      "A-B",
+      "Complète A-B pour allumer le spinner."
+     ],
+     [
+      "Gros bonus",
+      "Monte le bonus à 70 000 : extra ball ou 50 000 points."
+     ],
+     [
+      "Limites",
+      "Une seule extra ball par bille en jeu. Un tilt te coûte la bille en cours."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

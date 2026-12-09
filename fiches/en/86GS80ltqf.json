@@ -1,0 +1,51 @@
+{
+ "guide": {
+  "id": "astronaut",
+  "vps": [
+   "86GS80ltqf"
+  ],
+  "title": "Astronaut",
+  "sub": "Chicago Coin · 1969",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Match the rocket colors to *light up the targets* of the same color. Then hit the lit targets to *open the gates*.",
+    "note": "Start with the rocket colors."
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Rocket colors",
+      "Collect the rocket colors: the targets of the matching color light up."
+     ],
+     [
+      "Left gate",
+      "Aim for a left target when it is lit: the left gate opens."
+     ],
+     [
+      "Right gate",
+      "Aim for a right target when it is lit: the right gate opens."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Tilt",
+      "Nudge with restraint. A tilt costs you the current ball, not the rest of the game."
+     ],
+     [
+      "Two Players",
+      "Insert a coin and wait for the machine to reset. Then add the second player's coin."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

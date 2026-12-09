@@ -1,0 +1,56 @@
+{
+ "guide": {
+  "id": "alien-warrior",
+  "vps": [
+   "CNvrNsLVkq"
+  ],
+  "title": "Alien Warrior",
+  "sub": "LTD do Brasil · 1982",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "shots": {},
+    "intro": "Complete the *orbit lamps 1 to 10* to raise your bonus. Also work the *drop targets* to light \"special\".",
+    "note": "Start with the orbit lamps."
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Orbit",
+      "Each numbered lamp from 1 to 10 is worth 1,000 points. Finish the series: the lamps go out and your bonus advances."
+     ],
+     [
+      "Bonus",
+      "Each bonus lamp is worth 10,000 points."
+     ],
+     [
+      "Special and Double Bonus",
+      "Knock down all four drop targets and hit the target. The first time, you light \"special\" and \"double bonus\"."
+     ],
+     [
+      "Special, Third Time",
+      "Complete this sequence a third time with the same ball to light \"special\"."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Return gate",
+      "Passing through it counts down the accumulated bonus. Accumulation then starts again from zero."
+     ],
+     [
+      "Tilt",
+      "Nudge with restraint. A tilt costs you the ball and the accumulated bonus points."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

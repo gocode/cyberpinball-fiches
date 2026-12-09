@@ -1,0 +1,55 @@
+{
+ "guide": {
+  "id": "senna-prototype-edition",
+  "vps": [
+   "1nfLOlAyUn"
+  ],
+  "title": "Senna - Prototype Edition",
+  "sub": "Culik Pinball · 2020",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {},
+    "intro": "Boucle *sept circuits* pour allumer le *Special*. Pour chacun, complète S-E-N-N-A puis vise le trou allumé.",
+    "note": "Commence par les lettres S-E-N-N-A."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Complète T-O-N plusieurs fois, jusqu’à allumer tous les voyants correspondants du plateau.",
+     "Envoie ensuite la bille dans le trou allumé pour lancer le multiball.",
+     "Le multiball se déclenche aussi quand le Special s’allume.",
+     "Pas de multiball pendant tes quatre premières billes ? Il démarre tout seul sur la dernière.",
+     "Si tu l’as déjà obtenu, n’attends pas ce cadeau sur la dernière bille."
+    ]
+   },
+   {
+    "title": "Mode final",
+    "steps": [
+     "Complète S-E-N-N-A, puis vise le trou allumé : le circuit est terminé.",
+     "Écoute l’hymne du pays affiché sur le fronton.",
+     "Recommence jusqu’au septième circuit, Suzuka.",
+     "Après lui, le Special s’active et le Victory Theme retentit.",
+     "Va chercher le Special dans les couloirs du bas, qui clignotent en alternance."
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Extra ball par les cibles",
+      "Abats trois fois les cibles A-Y-R-T-O-N, puis vise le trou allumé."
+     ],
+     [
+      "Extra ball par le multiplicateur",
+      "Passe trois fois par tous les couloirs du multiplicateur. Au quatrième passage, l’extra ball est donnée sur le plateau supérieur."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

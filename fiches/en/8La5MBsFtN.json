@@ -1,0 +1,110 @@
+{
+ "guide": {
+  "id": "dragonball-super-saiyan-edition",
+  "vps": [
+   "8La5MBsFtN"
+  ],
+  "title": "Dragonball - Super Saiyan Edition",
+  "sub": "Original · 2025",
+  "source": "Written for Cyber Pinball from the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The goal",
+    "all": true,
+    "intro": "*Launch the battles* and chain enemies and training. Aim for the multiballs too.",
+    "note": "Start with 4 shots at ramps or orbits, in any mix. The 4 top Goku targets work too."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Capsule Corp: light its two targets, then aim for the scoop. The award is random and may be a 3-ball with doubled score.",
+     "Dragon Radar: lock 3 balls for a 3-ball multiball. Jackpots at the World Tournament, at battle start and at the radar.",
+     "Bats Golden Frieza: 5 balls. 5 orbit shots light the extra ball, collected on the left ramp.",
+     "Clear the Goku targets 3 times: 4 balls. Redo them all, then take the extra ball on the left ramp.",
+     "During a multiball, 20 bumper hits add a ball."
+    ]
+   },
+   {
+    "title": "The enemies",
+    "tips": [
+     [
+      "Cell",
+      "Left orbit, then right, then center. Finish at the scoop."
+     ],
+     [
+      "Zamasu",
+      "Alternate the ramps: left, right, left, right. Then the scoop."
+     ],
+     [
+      "Goku Black",
+      "Make each ramp 2 times, in any order, then aim for the scoop."
+     ],
+     [
+      "Golden Frieza",
+      "Make 3 orbits of your choice, then restart the sequence. The scoop finishes it and gives the multiball."
+     ],
+     [
+      "Kaio",
+      "The Supreme Kai or King Kai wizard mode starts by itself when the ball drains."
+     ]
+    ]
+   },
+   {
+    "title": "Training",
+    "tips": [
+     [
+      "Trunks",
+      "100 spinner turns, then scoop: jackpots on the ramps."
+     ],
+     [
+      "Vegeta",
+      "Hit each lit target, then the scoop: extra ball lit."
+     ],
+     [
+      "Piccolo",
+      "Pass the World Tournament gate 5 times: you'll be able to replay a battle."
+     ],
+     [
+      "Goku",
+      "Complete his targets 3 times, then scoop: special lit."
+     ],
+     [
+      "Bonus",
+      "If the 2 enemies surrounding the hero are lit at the start, his award drops right away."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Extra ball and special",
+      "Once lit, collect them on the left or right ramp. A 4-way Flying Nimbus combo lights the extra ball, a 5-way one lights the special."
+     ],
+     [
+      "Senzu",
+      "Knock down all the bean targets in the middle: 20 seconds of ball save. Each time, you need one more."
+     ],
+     [
+      "Kickback",
+      "Light its two targets. After each use, it asks for one more."
+     ],
+     [
+      "Lanes",
+      "With 6 inner lane passages lit: +3 s of ball save (30 s max). Outer lane lit: -2 s."
+     ],
+     [
+      "World Tournament",
+      "10 shots on the captive ball open the entrance, with a jackpot inside. At 25 shots, it is doubled."
+     ],
+     [
+      "Big score",
+      "10 left ramp shots open the Time Chamber: big points until the ball is lost."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

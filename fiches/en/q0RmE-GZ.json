@@ -1,0 +1,82 @@
+{
+ "guide": {
+  "id": "haunted-house",
+  "vps": [
+   "q0RmE-GZ"
+  ],
+  "title": "Haunted House",
+  "sub": "Gottlieb · 1982",
+  "source": "Written for Cyber Pinball from the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "The table is played on *three levels*. Move the ball around and complete the targets to light the bonus, EXTRA BALL and SPECIAL.",
+    "note": "Start with targets 1 to 5, in order: they light EXTRA BALL and SPECIAL."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Depending on the table version: lock a first ball at the lower level's SPECIAL.",
+     "Lock a second ball at the middle level's EXTRA BALL.",
+     "Score points with the third ball: multiball starts.",
+     "During multiball, hit targets 1 to 5 on the main playfield, in any order you like, for the Jackpot."
+    ],
+    "tips": [
+     [
+      "Scores",
+      "Everything counts triple with 3 balls, double with 2 balls."
+     ],
+     [
+      "Jackpot",
+      "50,000 points multiplied by the number of balls in play."
+     ]
+    ]
+   },
+   {
+    "title": "Bonus and Doubled Scoring",
+    "tips": [
+     [
+      "Bonus Multiplier",
+      "Change level to raise it. The bottom up-kicker and the top ramp don't count."
+     ],
+     [
+      "Double Bonus",
+      "Aim for the entry holes when they are lit. Left: upper level. Center: lower. Right: middle."
+     ],
+     [
+      "Double Scoring in the middle",
+      "Clear the bottom target bank twice, or the top one three times."
+     ],
+     [
+      "Double Scoring at the bottom",
+      "Make 11 shots at the upper level."
+     ],
+     [
+      "Double Scoring at the top",
+      "Make 11 shots at the lower level."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Extra Ball",
+      "It lights if you hit targets 1 to 5 in order, or if you clear a whole drop target bank."
+     ],
+     [
+      "Special at the bottom",
+      "Targets 1 to 5 in order, or three full banks at the top, light it at the lower level's hole."
+     ],
+     [
+      "Special at the top",
+      "Clear the bottom bank twice: the top targets light for SPECIAL."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

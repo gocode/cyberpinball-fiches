@@ -1,0 +1,75 @@
+{
+ "guide": {
+  "id": "bugs-bunny-s-birthday-ball",
+  "vps": [
+   "jlbVAlAr"
+  ],
+  "title": "Bugs Bunny's Birthday Ball",
+  "sub": "Bally · 1990",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Throw a party with Bugs Bunny. *Help him blow out his candles* and collect big scores from his guests.",
+    "note": "Start with the skill shot, which can be worth up to half a million."
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Happy Birthday",
+      "Help Bugs blow out his candles. This lets you light Honey Bunny. Then aim for the eject hole for 50 million."
+     ],
+     [
+      "Big Score",
+      "Wake up the guard dog to light it. Then take it out with Daffy Duck: up to half a million."
+     ],
+     [
+      "Tweety Cake Slide",
+      "Break eggs to raise its value, then go for that big score."
+     ],
+     [
+      "Looney Tunes",
+      "Complete Yosemite Sam's 3 targets in time to earn a letter. Completed Looney Tunes targets light a one-million target."
+     ],
+     [
+      "Shopping Spree",
+      "Take Taz shopping for gifts. An Extra Ball may light up."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Balloons",
+      "After the skill shot, spell “P-O-P” on the balloons to raise the bonus multiplier."
+     ],
+     [
+      "Speedy’s Kickout",
+      "Speedy Gonzales can save your ball. Daffy Duck recharges this kickout."
+     ],
+     [
+      "Tweety Extra Ball",
+      "On the Tweety Cake Slide, move the Extra Ball lamp in time to grab it."
+     ],
+     [
+      "Pepe Le Pew",
+      "When his face lights up, go for the Extra Ball."
+     ],
+     [
+      "Porky Pig",
+      "He can also give you an Extra Ball."
+     ],
+     [
+      "Surprise Gift",
+      "After losing your last ball, choose “Pass” or “Keep” for your gift."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

@@ -1,0 +1,69 @@
+{
+ "guide": {
+  "id": "big-trouble-in-little-china",
+  "vps": [
+   "fMnJZ27R"
+  ],
+  "title": "Big Trouble in Little China",
+  "sub": "Original · 2022",
+  "source": "Written for Cyber Pinball from the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Goal",
+    "all": true,
+    "shots": {},
+    "intro": "Complete the *Henchman Modes*, the *Villain Modes* and the *Lo Pan* challenge. Each one is timed: watch the clock.",
+    "note": "For the Henchman Modes, start with the ramp and orbit combos."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Enter the *Henchman Modes*.",
+     "Chain the ramp and orbit combos.",
+     "Finish at the scoop. You have 120 seconds.",
+     "With *Wild Man*, you earn a 5-ball multiball."
+    ]
+   },
+   {
+    "title": "Other modes",
+    "tips": [
+     [
+      "Lightning",
+      "Hit the warehouse door 5 times before time runs out."
+     ],
+     [
+      "Rain",
+      "Rack up 100 on the spinner, then shoot the scoop before time runs out."
+     ],
+     [
+      "Thunder",
+      "Hit all lit targets, then finish at the scoop within the time limit."
+     ],
+     [
+      "Lo Pan",
+      "Complete the targets 3 times, then finish at the scoop. You have 180 seconds."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Skill Shot",
+      "Control your launch to land the ball in the bumpers. Get 3 bumper hits."
+     ],
+     [
+      "Super Skill Shot",
+      "Launch hard into the left orbit, then chain into the right ramp."
+     ],
+     [
+      "Freaky Skill",
+      "Send your launch through the upper orbit without touching the bumpers."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

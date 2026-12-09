@@ -1,0 +1,96 @@
+{
+ "guide": {
+  "id": "big-game",
+  "vps": [
+   "NOmu0MoJ"
+  ],
+  "title": "Big Game",
+  "sub": "Stern · 1980",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Épelle *BIG GAME* et remplis les *cartes de bingo* X, Y et Z. Les lettres font monter la valeur de la coupelle du haut, les cartes font grossir ton bonus.",
+    "note": "Commence par les couloirs du haut (B, I, G), puis vise les cibles tombantes."
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "BIG GAME",
+      "B, I, G : couloirs du haut. G, A : côté gauche. M, E : couloirs intérieurs, près des flippers."
+     ],
+     [
+      "Coupelle du haut",
+      "Elle vaut 5 000 par lettre allumée. En épelant le nom deux fois, tu peux atteindre 70 000. Le spinner gauche sert à l’encaisser."
+     ],
+     [
+      "Cartes de bingo",
+      "Abats les cibles 1-2-3, 4-5-6 et 7-8-9 pour marquer ces numéros sur la carte allumée. Chaque numéro allumé ajoute 1 000 au bonus."
+     ],
+     [
+      "Multiplicateur de bonus",
+      "Une ligne de 3 sur chaque carte donne 2X. Deux lignes sur chaque carte donnent 3X."
+     ],
+     [
+      "Lignes en fin de partie",
+      "Chaque ligne terminée (horizontale, verticale, diagonale ou quatre coins) rapporte 5 000 à la fin de la partie."
+     ],
+     [
+      "Super Bonus",
+      "Complète les trois cartes pour allumer le Reserve Super Bonus de 27 000."
+     ]
+    ]
+   },
+   {
+    "title": "Extra ball et Special",
+    "tips": [
+     [
+      "Lettres",
+      "Épelle BIG GAME une fois pour allumer le couloir Extra Ball. Une deuxième fois allume le Special."
+     ],
+     [
+      "Extra Ball au bingo",
+      "Vise les quatre coins, deux lignes droites sur deux cartes, ou la carte Z complète."
+     ],
+     [
+      "Special au bingo",
+      "Réussis deux diagonales sur deux cartes."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Spinner gauche",
+      "Il vaut 200 par tour, puis 2 000 quand il est amélioré avec la carte X."
+     ],
+     [
+      "Spinner droit",
+      "Il s’allume quand tu as épelé BIG."
+     ],
+     [
+      "Deux cartes à la fois",
+      "Attends que deux cartes soient allumées avant d’abattre les cibles : tu marques les deux d’un coup."
+     ],
+     [
+      "Allumer les cartes",
+      "Elles s’allument avec le temps, ou grâce aux slingshots, bumpers, rollovers et couloirs du haut."
+     ],
+     [
+      "Flipper du haut",
+      "Frappe tard, près de la pointe."
+     ],
+     [
+      "Pertes de bille",
+      "Méfie-toi des rebonds en biais vers les côtés et des retours au centre quand la bille a une mauvaise vitesse."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

@@ -1,0 +1,56 @@
+{
+ "guide": {
+  "id": "laser-cue",
+  "vps": [
+   "T-J-s42u"
+  ],
+  "title": "Laser Cue",
+  "sub": "Williams · 1984",
+  "source": "Written for Cyber Pinball from the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "shots": {},
+    "intro": "Hit the flashing balls and *complete the 15-ball rack*. The ball 8 target then lights up for Extra Ball.",
+    "note": "Start by spotting the flashing balls."
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "B-A-L-L",
+      "Complete the four letters. Light the next ball, 1 to 15, and the spinner too."
+     ],
+     [
+      "P-O-O-L",
+      "Complete the word to raise the bonus multiplier. You also get a letter of B-A-L-L."
+     ],
+     [
+      "Extra Ball",
+      "Collect all 15 balls, then hit the lit ball 8 target."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Bonus",
+      "It depends on the number of balls made, multiplied by the highest lit multiplier."
+     ],
+     [
+      "Special",
+      "Raise the bonus multiplier up to x10 to light the Special."
+     ],
+     [
+      "Priority",
+      "Work on P-O-O-L: it raises the multiplier and also moves you forward in B-A-L-L."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

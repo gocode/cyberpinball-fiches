@@ -1,0 +1,61 @@
+{
+ "guide": {
+  "id": "hollywood-heat",
+  "vps": [
+   "8aVmENVL"
+  ],
+  "title": "Hollywood Heat",
+  "sub": "Gottlieb · 1986",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The goal",
+    "all": true,
+    "shots": {},
+    "intro": "Raise your *bonus multiplier*, then use the *multiball* to score big. Also aim for the extra ball and the special.",
+    "note": "Start with the 1-7 target sequence and the three top rollovers."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Before the multiball, raise the multiplier: complete the 1-7 target sequence or the three top rollovers.",
+     "Watch the red ramp: it helps release the multiball.",
+     "During multiball, hit everything you can. Each hit adds a bonus, multiplied by your bonus multiplier.",
+     "This bonus is added to your usual points. It is shown during multiball."
+    ]
+   },
+   {
+    "title": "Extra ball and special",
+    "tips": [
+     [
+      "Extra ball",
+      "Clear both flashing drop target banks to level up, until « EXTRA BALL » is lit. Then clear the flashing bank."
+     ],
+     [
+      "PINBALL",
+      "Advance this word with the top rollovers or the red ramp, when it is not releasing the multiball."
+     ],
+     [
+      "Special",
+      "Complete « PINBALL » to light the special. Then go for the lit path that awards it."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Heat Bumper",
+      "Chain your hits: its value climbs with each hit. It resets to the start when the ball comes to rest."
+     ],
+     [
+      "View the bonus",
+      "When a ball reaches the launcher, press the right flipper button to display the multiball bonus."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

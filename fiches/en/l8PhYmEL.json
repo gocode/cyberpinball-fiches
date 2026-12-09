@@ -1,0 +1,79 @@
+{
+ "guide": {
+  "id": "the-bally-game-show",
+  "vps": [
+   "l8PhYmEL"
+  ],
+  "title": "The Bally Game Show",
+  "sub": "Bally · 1990",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The goal",
+    "all": true,
+    "intro": "Light the letters of the *TV, TRIP, TRUCK and CAR* prizes to open the lock. During multiball, aim for the *Grand Prize*.",
+    "note": "Start by making the Spot Letter shot when it is lit: you earn letters."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Make the Spot Letter shot when it's lit to light the letters.",
+     "Complete CAR, TRUCK, TRIP and TV: the lock lights up.",
+     "During multiball, go for the Grand Prize: it can be worth up to 3 million."
+    ]
+   },
+   {
+    "title": "Other modes",
+    "tips": [
+     [
+      "Spin Wheel",
+      "The wheel awards the lit score. It can also give Hold Bonus, 250,000 points, or light up the extra ball or 4 million."
+     ],
+     [
+      "Nudge",
+      "When Nudge flashes, go up the ramp: the wheel advances one step clockwise."
+     ],
+     [
+      "Wheel Challenge",
+      "Get 3 letters in 18 seconds to light 4 million on the wheel."
+     ],
+     [
+      "Prizes",
+      "Win a prize: the extra ball and $250,000 light up on the wheel."
+     ],
+     [
+      "Big Bucks",
+      "It pays from 100,000 to 1 million."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Skill shot",
+      "At launch, aim for the top center lane when it flashes: it gives the bonus multiplier."
+     ],
+     [
+      "Top lanes",
+      "Light all 3 to raise the bonus multiplier."
+     ],
+     [
+      "Right return",
+      "It lights 5X and the spinner for 3K."
+     ],
+     [
+      "Left return",
+      "It lights the spinner for 3K."
+     ],
+     [
+      "Outlanes",
+      "When an outlane is lit, it gives an extra ball."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

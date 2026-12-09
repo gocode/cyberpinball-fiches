@@ -1,0 +1,49 @@
+{
+ "guide": {
+  "id": "the-leprechaun-king",
+  "vps": [
+   "VAx9weFV"
+  ],
+  "title": "The Leprechaun King",
+  "sub": "Original · 2019",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Amasse ta fortune pour devenir le roi des leprechauns. Chaque tir fait monter *la valeur de la table*. Ouvre le donjon (Keep) pour lancer le multiball et voler l’or.",
+    "note": "Commence par l’orbite centrale pour alimenter la machine arc-en-ciel."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Touche l’orbite centrale pour mettre la machine arc-en-ciel sous tension.",
+     "Bloque une bille dans le kicker à clé, à gauche, pour obtenir une clé.",
+     "Vise le kicker de la taverne, à droite, pour avoir une bille bonus au multiball.",
+     "Frappe le donjon (Keep) pour démarrer le multiball.",
+     "Pendant le multiball, tire dans l’orbite du haut pour voler l’or.",
+     "Rebloque une bille dans l’un des deux kickers : le multiplicateur de table monte pendant 20 secondes."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Valeur de la table",
+      "Remplis la jauge de table, puis tire dans la machine arc-en-ciel. La table s’améliore et tout rapporte plus."
+     ],
+     [
+      "Extra Ball",
+      "Elle s’allume au niveau 4 de la table."
+     ],
+     [
+      "Triple Jackpot",
+      "Un défi à décrocher : essaie de l’obtenir."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

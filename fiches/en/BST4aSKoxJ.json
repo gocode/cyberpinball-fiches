@@ -1,0 +1,74 @@
+{
+ "guide": {
+  "id": "the-avengers-tv-series",
+  "vps": [
+   "BST4aSKoxJ"
+  ],
+  "title": "The Avengers - TV Series",
+  "sub": "Original · 2023",
+  "source": "Written for Cyber Pinball from the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Chain missions to rank up. *Every 3 successful missions*, you get a promotion, up to level 8.",
+    "note": "Start with the mission target series, on the left. Then complete it by the car ramp."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Hit the target near the Murdersville ramp.",
+     "Then lock the ball in the chosen hole. The arrow color must match the hole's color.",
+     "Bottom hole: the easiest.",
+     "Hole to the right of the bumpers: medium difficulty.",
+     "Hole behind the field multiplier: the hardest.",
+     "There are 2 multiball modes."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Start a mission",
+      "Choose it with the left targets, then go up the car ramp. Follow the DMD or the playfield arrows."
+     ],
+     [
+      "Training",
+      "Dial a Deadly Number, The Living Dead, What the Butler Saw, Escape in Time."
+     ],
+     [
+      "Levels 1 and 2",
+      "The Cybernauts, Murdersville, The Winged Avenger, The Thirteenth Hole."
+     ],
+     [
+      "Levels 3 and 4",
+      "Death’s Door, The Danger Makers, The Joker, Silent Dust."
+     ],
+     [
+      "Levels 5 and 6",
+      "The Master Minds, The Girl from Auntie, Castle De’ath, The Fear Merchants."
+     ],
+     [
+      "Levels 7 and 8",
+      "Silent Dust, The Thirteenth Hole, The Fear Merchants, A Surfeit of H2O."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Extra ball",
+      "Go up the Murdersville ramp several times."
+     ],
+     [
+      "Gravity Mission",
+      "It can also be earned by repeating shots into the Murdersville ramp."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

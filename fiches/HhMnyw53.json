@@ -1,0 +1,55 @@
+{
+ "guide": {
+  "id": "1-2-3",
+  "vps": [
+   "HhMnyw53"
+  ],
+  "title": "1-2-3",
+  "sub": "Automaticos · 1973",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Marque des points et décroche *extra ball* et parties gratuites grâce aux couloirs et aux cibles.",
+    "note": "Commence par les couloirs du haut 1-2-3 pour lancer le TIMER MODE."
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "TIMER MODE",
+      "Valide les couloirs du haut 1-2-3 pour l’activer. Les bumpers rapportent alors davantage."
+     ],
+     [
+      "SPECIAL du bas",
+      "Ils s’allument pendant le TIMER MODE. Passe alors par un couloir extérieur pour gagner une partie gratuite."
+     ],
+     [
+      "SPECIAL du haut",
+      "Complète les cibles bonus dans l’ordre des couleurs pour les allumer. Vise ensuite un couloir extérieur du haut : partie gratuite à la clé."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Extra ball",
+      "Touche les cibles centrales dans l’ordre."
+     ],
+     [
+      "Bonus",
+      "Tes points de bonus sont conservés d’une partie à l’autre."
+     ],
+     [
+      "Match",
+      "La loterie de fin de partie peut aussi t’offrir une partie."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

@@ -1,0 +1,59 @@
+{
+ "guide": {
+  "id": "blue-ribbon",
+  "vps": [
+   "nmvKpB4Cb0"
+  ],
+  "title": "Blue Ribbon",
+  "sub": "Bally · 1965",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Allume les numéros *1, 2, 3 et 4* dans les rubans de couleur : Blue, Red, Yellow et White. Un ruban complet peut rapporter *jusqu’à 300 de bonus*.",
+    "note": "Regarde le Sequence Panel : il montre le numéro à prendre."
+   },
+   {
+    "title": "Remplir les rubans",
+    "tips": [
+     [
+      "Numéro de départ",
+      "Avant chaque bille, un numéro de 1 à 4 est donné dans le Sequence Panel."
+     ],
+     [
+      "Rotation",
+      "Chaque cible ou rollover du haut touché fait avancer le numéro : 1, 2, 3, 4, puis retour à 1."
+     ],
+     [
+      "Allumer un numéro",
+      "Attends le numéro voulu. Touche alors la cible ou le rollover du haut de la couleur du ruban."
+     ],
+     [
+      "Bonus",
+      "Réunis les quatre numéros d’une même couleur pour viser le bonus."
+     ]
+    ]
+   },
+   {
+    "title": "Free-Ball Gate et Special",
+    "tips": [
+     [
+      "Free-Ball Gate",
+      "Allume le même numéro, 1, 2 ou 3, dans les rubans Red et Yellow : la porte s’ouvre."
+     ],
+     [
+      "Special",
+      "Allume le 4 dans les rubans Red et Yellow pour allumer le Special."
+     ],
+     [
+      "Replays au score",
+      "Gagne 1 replay à chacun de ces scores : 1600, 1800, 1900 et 2000."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

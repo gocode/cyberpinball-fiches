@@ -1,0 +1,96 @@
+{
+ "guide": {
+  "id": "mighty-morphin-power-rangers",
+  "vps": [
+   "9L3tkzCYrc"
+  ],
+  "title": "Mighty Morphin Power Rangers",
+  "sub": "Original · 2024",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Livre des Battles pour affronter Lord Zedd, puis *termine-les toutes* pour défier Ivan Ooze.",
+    "steps": [
+     "Épelle M-E-G-A sur les cibles Megazord pour allumer la Battle.",
+     "Tire dans le Command Center quand il est allumé."
+    ],
+    "note": "Commence par les cibles Megazord."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Morphin Grid : épelle Z-O-R-D sur les cibles Megazord pour allumer le lock.",
+     "Bloque 3 billes pour lancer Morphin Grid Multiball.",
+     "Les pop bumpers créent de l’Energy. Vise les tirs bleus pour faire monter le Morphin Grid Jackpot.",
+     "Alpha : touche Alpha 5 pour lancer Alpha Multiball."
+    ]
+   },
+   {
+    "title": "Mode final",
+    "steps": [
+     "Allume la Battle avec M-E-G-A, puis lance-la au Command Center.",
+     "Termine 3 Battles pour affronter Lord Zedd.",
+     "Termine toutes les Battles pour atteindre le Wizard Mode contre Ivan Ooze."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Teenagers with Attitude",
+      "Tire dans le spinner noir pour lancer le mode."
+     ],
+     [
+      "Rita Moon Palace",
+      "Tire dans le spinner du Ranger jaune pour l’allumer."
+     ],
+     [
+      "Team-ups",
+      "Vise les tirs jaune, bleu, noir et rose pour les récolter."
+     ],
+     [
+      "Yellow et Blue",
+      "Jaune : 20 secondes de plus sur un chrono ou un hurry up. Bleu : points doublés en Battle."
+     ],
+     [
+      "Black et Pink",
+      "Noir : dégâts doublés en Battle. Rose : 10 000 points de plus dans certaines Battles."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Ball save",
+      "Épelle M-E-G-A-Z-O-R-D en entier pour l’allumer."
+     ],
+     [
+      "Morph",
+      "Complète les couloirs du bas D-I-N-O, puis appuie sur le bouton Morph allumé."
+     ],
+     [
+      "Bonus",
+      "Complète les couloirs du haut M-M-P-R pour monter le multiplicateur de bonus."
+     ],
+     [
+      "Power Crystals",
+      "Prends des cristaux par l’orbite droite pour augmenter le multiplicateur du plateau."
+     ],
+     [
+      "Dinozord Power",
+      "Tire dans les rampes pour ramasser des Power Coins et charger le Dino Power."
+     ],
+     [
+      "Power Blaster",
+      "Réussis ses tirs allumés pour allumer le jackpot."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

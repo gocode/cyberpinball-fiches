@@ -1,0 +1,101 @@
+{
+ "guide": {
+  "id": "nba-fastbreak",
+  "vps": [
+   "nKd3MiUo"
+  ],
+  "title": "NBA Fastbreak",
+  "sub": "Bally · 1997",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Marque des paniers avec les rampes et In the Paint. Remplis *six objectifs* pour lancer Trophy Multiball et gagner un Championship Ring. Au départ, choisis ton équipe avec les flippers.",
+    "note": "Un panier vaut en général 2 points, 1 en Free Throw, 3 quand 3 Point est allumé. Surveille le chrono de 24 secondes au-dessus du panier."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Épelle S-H-O-O-T pour lancer Shoot Around Multiball, à 2 billes.",
+     "Pendant ce multiball, chaque lettre vaut 2 points. Complète à nouveau le mot pour allumer l’Extra Ball.",
+     "Réussis un tir depuis les quatre positions In the Paint : Around the World Multiball démarre à 3 billes.",
+     "Dans Around the World, vise la lettre de S-H-O-O-T allumée : tu marques un point par bille en jeu.",
+     "In the Paint : face au défenseur, passe avec un flipper. Quand tu es démarqué, tire avec le bouton Shoot.",
+     "Pour lancer In the Paint, tire à gauche ou à droite quand le tir est allumé."
+    ]
+   },
+   {
+    "title": "Trophy Multiball",
+    "steps": [
+     "Field Goals : réussis des paniers à 1, 2 et 3 points. 20 Points : marque 20 points dans la partie.",
+     "Multiballs : joue deux multiballs. Power Hoops : termine ses quatre modes.",
+     "Complete les Combination Shots et tous les Stadium Goodies.",
+     "Les six objectifs réunis, tu as une minute de multiball avec billes illimitées contre l’ordinateur.",
+     "Marque plus que l’équipe adverse pour décrocher le Championship Ring. Au classement, les bagues passent avant les points.",
+     "Atteindre ce multiball suffit pour devenir le MVP de la table."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Power Hoops",
+      "Frappe les bumpers pour les lancer. Half Court : rampe centrale. Hook Shot : rampe gauche. Run & Shoot : rampes gauche et centrale. Paniers à 3 points avant la fin du chrono."
+     ],
+     [
+      "Hoops Multiball",
+      "Le quatrième Power Hoops, à 2 billes. Vise la rampe allumée, en alternance gauche et droite, pour 3 points."
+     ],
+     [
+      "Stadium Goodies",
+      "Va au Concession Stand quand il est allumé. Pizza Power Shots : tire au panier du fronton avec les flippers ou Shoot."
+     ],
+     [
+      "Hot Dog Mania",
+      "Les tirs allumés peuvent valoir 3 points via le flipper du fronton. Chaque réussite remet le chrono à 24 secondes."
+     ],
+     [
+      "Trivia Quiz",
+      "Choisis ta réponse au flipper, puis valide avec Shoot avant la fin du chrono. Juste : 10 points. Faux : 1 point."
+     ],
+     [
+      "Egyptian Soda",
+      "Tire dans les rampes avant la fin du chrono pour tenter des paniers à 3 points au fronton."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Combos",
+      "Tip-Off : boucle droite puis rampe centrale. Alley Oop : boucle gauche puis rampe centrale. Slam Dunk : rampe droite puis gauche. Fast Break : rampe gauche ou droite puis centrale."
+     ],
+     [
+      "Extra Ball",
+      "Allume-la avec les Free Throws, les quatre combos, les Hoops Loops (tir à gauche en Power Hoops) ou S-H-O-O-T en multiball. Prends-la au Concession Stand."
+     ],
+     [
+      "3-P-T",
+      "Touche les trois cibles pour allumer 3 Points sur les rampes gauche et centrale."
+     ],
+     [
+      "Inbound Pass",
+      "Touche les deux cibles de droite. Une fois allumé, il relance ta bille si elle sort par le couloir extérieur gauche."
+     ],
+     [
+      "Million Dollar Shot",
+      "Dernière bille, après le ball save : si tu sors à droite, tu as une chance. Mets le panier central avant la fin du chrono et garde ta bille."
+     ],
+     [
+      "Power Points",
+      "Envoie la bille dans les bumpers, par exemple par le tir de droite non allumé. Certains nombres de coups donnent des paniers à 2 points."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

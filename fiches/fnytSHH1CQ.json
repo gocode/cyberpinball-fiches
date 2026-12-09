@@ -1,0 +1,63 @@
+{
+ "guide": {
+  "id": "fanny-petanque-world-tour",
+  "vps": [
+   "fnytSHH1CQ"
+  ],
+  "title": "Fanny - Petanque World Tour",
+  "sub": "Original · 2026",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "intro": "Complète les lettres *F-A-N-N-Y* pour allumer *Le Cercle*. Tire ensuite dans Le Cercle pour lancer le multiball. Vise aussi la rampe pour voyager autour du monde."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Touche les cinq cibles F-A-N-N-Y.",
+     "Le Cercle s'allume.",
+     "Tire dans Le Cercle pour lancer le multiball à 3 billes.",
+     "Pendant le multiball, tire dans la rampe pour gagner des Jackpots.",
+     "Collecte 3 Jackpots pour obtenir le Super Jackpot."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "T-O-U-R Bonus",
+      "Complète les cibles T-O-U-R pour monter le multiplicateur du bonus : 2×, 3×, puis 5×."
+     ],
+     [
+      "Extra Ball",
+      "Atteins le multiplicateur 5× pour allumer Extra Ball dans Le Cercle."
+     ],
+     [
+      "World Tour",
+      "Tire dans la rampe pour visiter les étapes du tour du monde. Termine 7 étapes pour le Grand Chelem, un énorme bonus."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Bouchon",
+      "Touche la petite bille pour des récompenses spéciales."
+     ],
+     [
+      "Carreau",
+      "Vise le cochonnet pour gagner des points bonus."
+     ],
+     [
+      "Biberon",
+      "Touche le Biberon pour de grosses récompenses."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

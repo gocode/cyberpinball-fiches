@@ -1,0 +1,71 @@
+{
+ "guide": {
+  "id": "the-simpsons-treehouse-of-horror",
+  "vps": [
+   "9W6UxaqY"
+  ],
+  "title": "The Simpsons Treehouse of Horror",
+  "sub": "Original · 2020",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Marque gros avec les *multiballs* et les *modes*. Le canapé (Couch), la télé (TV) et Moe’s sont tes repères.",
+    "note": "Pour commencer, vise sous la TV et lance un mode."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Bloque des billes dans le canapé (Couch) pour lancer le Multiball.",
+     "Vise le canapé pour le Super Jackpot.",
+     "Pour l’Itchy and Scratchy Multiball, tire au-delà des cibles tombantes."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Modes",
+      "Tire sous la TV pour les démarrer."
+     ],
+     [
+      "Treehouse of Horror",
+      "Tire sur Moe’s pour l’allumer."
+     ],
+     [
+      "Hurry-Ups",
+      "Touche Comic Book Guy pour les allumer."
+     ],
+     [
+      "Plateau supérieur",
+      "Passe par le Garage ou la Treehouse pour y monter."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Extra Ball",
+      "Tire sur Moe’s pour l’allumer."
+     ],
+     [
+      "Double scoring",
+      "Tire sur Otto pour activer des tirs qui comptent double."
+     ],
+     [
+      "Gros points",
+      "Touche la bille captive (Captive Ball) pour allumer des tirs très payants."
+     ],
+     [
+      "Chrono commun",
+      "Les épreuves chronométrées partagent le même temps. En lancer une le remet à zéro pour toutes."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

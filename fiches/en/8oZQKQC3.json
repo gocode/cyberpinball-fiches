@@ -1,0 +1,77 @@
+{
+ "guide": {
+  "id": "blue-chip",
+  "vps": [
+   "8oZQKQC3"
+  ],
+  "title": "Blue Chip",
+  "sub": "Williams · 1976",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "shots": {},
+    "intro": "Light *targets 1 to 8* to activate the *special*. Each target you hit also opens rewards along the way.",
+    "note": "Start with targets 1, 2 and 3."
+   },
+   {
+    "title": "Lighting Up",
+    "tips": [
+     [
+      "Right eject hole",
+      "Light targets 1, 2 and 3. Then aim for this hole to score 50,000 points."
+     ],
+     [
+      "Left double bonus",
+      "Targets 1 and 4 light the left double bonus lane."
+     ],
+     [
+      "Right double bonus",
+      "Targets 3 and 6 light the right double bonus lane."
+     ],
+     [
+      "Left spinner",
+      "Hit target 2: it goes up to 1,000 points."
+     ],
+     [
+      "Right spinner",
+      "Hit target 5: it goes up to 1,000 points."
+     ]
+    ]
+   },
+   {
+    "title": "Special",
+    "tips": [
+     [
+      "Side lane",
+      "Light targets 1 to 8 to activate the special there. Some settings only require 6."
+     ],
+     [
+      "Right eject hole",
+      "With targets 1 to 8 lit, its special also activates."
+     ],
+     [
+      "Special award",
+      "Depends on the table setting: 100,000 points, an extra ball or a credit."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Tilt",
+      "Don't shake the machine too hard. Depending on the setting, tilt either ends the game or only penalizes the current ball."
+     ],
+     [
+      "Match",
+      "On some settings, if the last two digits of your score match the number lit on the backboard at the end of the game, you win a credit."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

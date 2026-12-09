@@ -1,0 +1,46 @@
+{
+ "guide": {
+  "id": "captain-spaulding-s-museum-of-monsters-and-madmen",
+  "vps": [
+   "I9pnZ2Jcfg"
+  ],
+  "title": "Captain Spaulding's Museum of Monsters a",
+  "sub": "Original · 2025",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Help Captain Spaulding *expand his museum* of monsters and madmen. Then aim for the big attraction: the *Murder Ride*.",
+    "note": "To get started, follow the flashing lights."
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Murder Ride",
+      "Board the ride to win very big jackpots."
+     ],
+     [
+      "Body parts",
+      "Collect body parts to boost your scores."
+     ],
+     [
+      "Ruggsville County",
+      "Eliminate the teens, the county residents, and the defenseless cheerleaders."
+     ],
+     [
+      "Devil's Rejects",
+      "Team up with Otis and Baby."
+     ],
+     [
+      "Sheriff Wydell",
+      "Face the sheriff: escape him or fight him."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

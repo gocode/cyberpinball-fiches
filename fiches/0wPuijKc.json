@@ -1,0 +1,78 @@
+{
+ "guide": {
+  "id": "doctor-who",
+  "vps": [
+   "0wPuijKc"
+  ],
+  "title": "Doctor Who",
+  "sub": "Bally · 1992",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Prépare le *Multiball*, renvoie les Daleks dans le temps, puis vise le *Davros Super Jackpot*.",
+    "note": "Avant de lancer, choisis une zone de Docteur (1 à 7) avec les flippers : elle peut te rapporter plus."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Gagne les locks avec la cible centrale du Time Expander.",
+     "Bloque 2 billes.",
+     "Allume les 15 lampes du tableau de commande pour ramener le temps de la Terre au facteur 0.",
+     "Tire ensuite dans n’importe quelle porte : le *Multiball* démarre.",
+     "Pendant le Multiball, tire dans chaque porte pour expédier les Daleks dans le temps.",
+     "Au *Davros Super Jackpot*, coupe son champ de force avec 5 cibles, puis expédie-le à son tour."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Transmat",
+      "Monte le Transmat Power aux bumpers. Touche ensuite la cible Activate Transmat qui clignote pour allumer d’autres Docteurs."
+     ],
+     [
+      "Playfield Multiplier",
+      "Enchaîne les boucles de la rampe du haut, Cliffhanger : le multiplicateur grimpe et s’applique à tous les scores."
+     ],
+     [
+      "Unlimited Million",
+      "Porte le multiplicateur à 4X pour y accéder."
+     ],
+     [
+      "Sonic Boom",
+      "Après 10 boucles Cliffhanger, épelle W-H-O : 10 millions à chaque fois."
+     ],
+     [
+      "Repair Millions",
+      "Complète R-E-P-A-I-R dans le temps imparti. Les cibles REPAIR valent alors aussi 1 million."
+     ],
+     [
+      "Video Mode",
+      "Saute les petits obstacles avec un flipper, les grands avec les deux. ESCAPE le rallume."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Extra Ball",
+      "Complète la séquence W-H-O plusieurs fois pour l’allumer. Le nombre requis s’affiche dans le status report."
+     ],
+     [
+      "Special",
+      "Complète E-S-C-A-P-E jusqu’à ce que la lampe S soit allumée."
+     ],
+     [
+      "Zone de Docteur",
+      "Change de zone au lancement selon ce que tu comptes viser."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

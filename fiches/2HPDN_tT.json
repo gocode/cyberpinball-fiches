@@ -1,0 +1,55 @@
+{
+ "guide": {
+  "id": "the-champion-pub",
+  "vps": [
+   "2HPDN_tT"
+  ],
+  "title": "The Champion Pub",
+  "sub": "Bally · 1998",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Gagne *cinq combats* pour devenir Pub Champion. Entraîne-toi pour remplir ta *LIFE BAR* : une fois pleine, elle allume START FIGHT.",
+    "note": "Commence par l’entraînement : sac lourd, sac de vitesse et corde à sauter."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Multi Brawl : verrouille trois billes.",
+     "Raid : gagne ton troisième combat.",
+     "Fisticuffs : frappe le sac lourd pour épeler BARFLY.",
+     "Pour les jackpots, passe par les couloirs de retour allumés : ils les allument."
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Skill shot",
+      "Maintiens le bouton de lancement, puis relâche pour empocher le prix mis en évidence."
+     ],
+     [
+      "Corde à sauter",
+      "Sers-toi des boutons de flippers pour faire sauter la bille."
+     ],
+     [
+      "Sac de vitesse",
+      "Les boutons de flippers actionnent les poings."
+     ],
+     [
+      "Extra ball",
+      "Gagne ton deuxième combat pour l’allumer."
+     ],
+     [
+      "En cas de doute",
+      "Suis l’écran et vise la lumière qui clignote."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

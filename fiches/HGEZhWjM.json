@@ -1,0 +1,67 @@
+{
+ "guide": {
+  "id": "fire",
+  "vps": [
+   "HGEZhWjM"
+  ],
+  "title": "Fire!",
+  "sub": "Williams · 1987",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "La ville brûle. *Éteins les incendies le plus vite possible* : c’est ainsi que tu marques le plus.",
+    "note": "Commence par les deux séries de 3 cibles du bas pour ouvrir l’accès aux immeubles."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Quand le tir LITES RESCUE est allumé, réussis-le.",
+     "La rampe échelle se lève : libère les pompiers piégés et lance le multiball.",
+     "Pendant le multiball, éteins tous les incendies pour marquer 1 million."
+    ]
+   },
+   {
+    "title": "Immeubles et rampes",
+    "tips": [
+     [
+      "Immeuble gauche",
+      "Complète les 3 cibles en bas à gauche. La rampe droite s’abaisse et t’ouvre l’immeuble gauche."
+     ],
+     [
+      "Immeuble droit",
+      "Complète les 3 cibles en bas à droite. La rampe gauche s’abaisse et t’ouvre l’immeuble droit."
+     ],
+     [
+      "TURNAROUND",
+      "Ce tir en haut au centre lève la bouche d’incendie. S’il est allumé, il lève aussi la rampe échelle."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Skill shot",
+      "Dose ton lancer pour gagner de 10K à 100K. Le dernier contact touché à la montée fixe les points."
+     ],
+     [
+      "Bonus",
+      "Le TURNAROUND fait monter le multiplicateur : 2X, 3X, 4X, 5X puis 10X."
+     ],
+     [
+      "SPECIAL",
+      "Continue le TURNAROUND après le 10X pour allumer le SPECIAL."
+     ],
+     [
+      "EXTRA BALL",
+      "Sauve la victime de gauche et celle de droite pour l’allumer."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

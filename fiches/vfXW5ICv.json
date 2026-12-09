@@ -1,0 +1,50 @@
+{
+ "guide": {
+  "id": "solar-ride",
+  "vps": [
+   "vfXW5ICv"
+  ],
+  "title": "Solar Ride",
+  "sub": "Gottlieb · 1979",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Marque un maximum de points en 5 billes. *Fais tomber les drop targets* pour augmenter le multiplicateur de bonus.",
+    "note": "Commence par les drop targets : elles font monter le multiplicateur et préparent le Special."
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Special",
+      "Abats d’abord les quatre drop targets autour de celle du centre. La cible centrale s’allume alors pour le Special."
+     ],
+     [
+      "Extra Ball",
+      "Surveille ton bonus. À 5000, 10 000 ou 15 000, le rollover de retour s’allume : passe dessus pour l’Extra Ball."
+     ],
+     [
+      "Extra Bonus",
+      "Il ajoute 3 à la valeur de ton bonus."
+     ],
+     [
+      "Bumpers",
+      "Chaque coup de pop bumper rapporte 100 points."
+     ],
+     [
+      "Tilt",
+      "Un tilt ne t’élimine pas de la partie."
+     ],
+     [
+      "Replay",
+      "En fin de partie, un numéro s’affiche sur le fronton. S’il égale les deux derniers chiffres de ton score, tu gagnes un replay."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

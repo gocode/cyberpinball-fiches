@@ -1,0 +1,76 @@
+{
+ "guide": {
+  "id": "alien-star",
+  "vps": [
+   "0RdFWzVI"
+  ],
+  "title": "Alien Star",
+  "sub": "Gottlieb · 1984",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Complète les cibles *A-L-I-E-N* pour allumer le lock, puis lance le *multiball* avec le plus gros multiplicateur possible.",
+    "note": "Commence par les cibles A-L-I-E-N, à droite."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Touche toutes les cibles A-L-I-E-N pour allumer le lock, dans la cuvette de gauche.",
+     "Fais tourner le spinner pour changer le multiplicateur de plateau : 2X, 3X ou 5X.",
+     "Mets la bille dans le lock allumé, de préférence quand 5X est affiché. Le multiball à 2 billes démarre.",
+     "Le multiplicateur reste alors figé. Vise le spinner, surtout s’il est allumé."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Super Spinner",
+      "Passe par le couloir de retour droit : le spinner vaut 10X pendant un court moment. En multiball, c’est le très gros score."
+     ],
+     [
+      "Top Rollover",
+      "Compléter A-L-I-E-N allume un prix au passage du haut. Recommence pour en allumer d’autres. La lettre S-T-A-R correspondante doit aussi être allumée."
+     ],
+     [
+      "Extra Ball",
+      "Passe au rollover du haut quand « R » et « Extra Ball » sont allumés."
+     ],
+     [
+      "Bonus Multiplier",
+      "Passe au rollover du haut quand « T » et « Advance Multiplier » sont allumés. Le bonus plafonne à 5X."
+     ],
+     [
+      "Special",
+      "Complète A-L-I-E-N et S-T-A-R, puis passe dans l’outlane où le Special est allumé."
+     ],
+     [
+      "Hold Bonus",
+      "Il rétablit le niveau de ton bonus après son encaissement."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Cible N",
+      "C’est la plus difficile. Vise au-delà du slingshot."
+     ],
+     [
+      "Sortie du lock",
+      "Secoue la table à l’éjection pour éviter l’outlane gauche."
+     ],
+     [
+      "Priorité",
+      "Faire monter le bonus est secondaire. Soigne d’abord le multiball et le spinner."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

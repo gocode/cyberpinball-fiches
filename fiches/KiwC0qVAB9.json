@@ -1,0 +1,54 @@
+{
+ "guide": {
+  "id": "cyber-race",
+  "vps": [
+   "KiwC0qVAB9"
+  ],
+  "title": "Cyber Race",
+  "sub": "Original · 2023",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Marque des points avec *Cyber Multiball*, les courses et le *Bet Hurry Up*. Fais aussi monter le multiplicateur du plateau avec les *Hyper Shot*.",
+    "note": "Pour commencer, épelle R-A-C-E dans les couloirs, ou vise la bille captive néon pour préparer le multiball."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Touche la bille captive néon pour allumer le lock de *Cyber Multiball*.",
+     "Bloque ensuite 3 billes sur le pont : le multiball démarre."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Races",
+      "Épelle R-A-C-E dans les couloirs pour allumer la course. Lance-la par l’orbite droite."
+     ],
+     [
+      "Bet Hurry Up",
+      "Épelle B-E-T pour lancer le mode. Fais grimper la valeur au spinner, puis encaisse-la à la rampe droite."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Hyper Shot",
+      "Réussis les Hyper Shot pour augmenter le multiplicateur du plateau."
+     ],
+     [
+      "Mode Panel",
+      "Remplis la grille des modes pour faire progresser tes perks."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

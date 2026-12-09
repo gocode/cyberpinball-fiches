@@ -1,0 +1,63 @@
+{
+ "guide": {
+  "id": "who-framed-roger-rabbit",
+  "vps": [
+   "4Uz99wWC"
+  ],
+  "title": "Who Framed Roger Rabbit",
+  "sub": "Original · 2021",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Complète les mots de la table et vise les rampes. Tu allumes ainsi *le multiball, les jackpots et l’extra ball*.",
+    "note": "Pour commencer : enchaîne les U-TURN et surveille la rampe TOONTOWN."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Réussis des U-TURN d’affilée : leur valeur grimpe.",
+     "Cette série allume aussi le MULTI-BALL. Fais vite, c’est pour un temps limité.",
+     "La rampe TOONTOWN sert aux locks, au jackpot et à la progression."
+    ]
+   },
+   {
+    "title": "Les mots à compléter",
+    "tips": [
+     [
+      "W-I-N",
+      "Donne le BONUS MULTIPLIER et allume la flèche RANSOM."
+     ],
+     [
+      "W-A-R",
+      "Allume un HURRY-UP : la valeur affichée décompte, va la chercher vite."
+     ],
+     [
+      "R-A-B-B-I-T",
+      "Fait avancer R-O-G-E-R. Allume le MAGNA SAVE et le KICKBACK."
+     ],
+     [
+      "FRAMED",
+      "Allume l’EXTRA BALL, le JACKPOT et le HURRY-UP."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "SKYWAY RAMP",
+      "Quand c’est allumé, prends-y l’EXTRA BALL, le HURRY-UP et le bonus SKY WAY."
+     ],
+     [
+      "LIGHTNING WHEEL",
+      "Réussis le tir SPIN : la roue tourne et donne un prix au hasard."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

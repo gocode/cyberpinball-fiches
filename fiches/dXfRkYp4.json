@@ -1,0 +1,67 @@
+{
+ "guide": {
+  "id": "millionaire",
+  "vps": [
+   "dXfRkYp4"
+  ],
+  "title": "Millionaire",
+  "sub": "Williams · 1987",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Verrouille les deux billes pour le *multiball* et fais tourner la *Wheel of Riches*. Complète les mots MONEY, BANK et GOLD pour ouvrir des portes et allumer des prix.",
+    "note": "Commence par les lettres de MONEY et de BANK."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Verrouille les deux billes pour lancer le *multiball*.",
+     "Pendant le multiball, verrouille de nouveau les deux billes.",
+     "Empoche alors les gains Emerald, Ruby et Diamond."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "MONEY",
+      "Complète le mot pour ouvrir la porte gauche."
+     ],
+     [
+      "BANK",
+      "Complète le mot pour ouvrir la porte droite et allumer SILVER & GOLD."
+     ],
+     [
+      "GOLD",
+      "Complète le mot pour allumer CASH HELD."
+     ],
+     [
+      "Wheel of Riches",
+      "Passe par un couloir de retour aux flippers : les flèches SPIN s'allument un court moment. Vise alors le trou d'éjection pour lancer la roue."
+     ],
+     [
+      "Millionaire Status",
+      "Atteins ce statut pour gagner un tour de roue."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Extra Ball",
+      "Complète MONEY et GOLD pour l'allumer."
+     ],
+     [
+      "Bonus X",
+      "Le guide-bille mobile peut mener la bille aux Gold Bars. Choisis bien ton moment pour faire monter le multiplicateur."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

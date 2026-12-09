@@ -1,0 +1,100 @@
+{
+ "guide": {
+  "id": "rattlecan",
+  "vps": [
+   "FWS7y6V6qy"
+  ],
+  "title": "Rattlecan",
+  "sub": "Original · 2025",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Save your four friends, finish the Spectrum modes, take a *Super Jackpot* and beat *Slater*. You then open the final mode *Total Saturation*.",
+    "note": "Start with the captive ball for rescues, or with the Spectrum colour shots."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Spectrum: make four shots of the same colour to complete it. When the left scoop is lit, it starts the multiball.",
+     "Cyan, Magenta and Yellow play with 2 balls. Blue, Red and Green play with 3 balls.",
+     "Rescue: lock 3 balls to start a 4-ball multiball.",
+     "If both types of multiball are ready, you get a hybrid multiball.",
+     "Finish a mode with at least 2 balls in play: the other balls are launched and the jackpots relight.",
+     "Spin the Can (Spin Can) to raise the jackpot value."
+    ]
+   },
+   {
+    "title": "Final Mode",
+    "steps": [
+     "Boss Slater: complete one of the Spectrum sets or save 3 friends. Hit the captive ball to wound him.",
+     "Warning: after 3 defeats against Slater, you lose your progress.",
+     "Take at least one Super Jackpot before finishing the objectives. Otherwise, Spectrum, Rescue and the boss start over from zero.",
+     "Total Saturation: 4-ball multiball, every shot is a jackpot, with 40 s of ball save.",
+     "After Total Saturation, the game restarts with points doubled."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Rescue",
+      "Hit the captive ball 3 times, then knock down the spider's drop targets. One friend needs only one set, the others need more."
+     ],
+     [
+      "Cyan",
+      "Left orbit, left bullseye, right standup target."
+     ],
+     [
+      "Blue / Magenta",
+      "Blue: left orbit, left ramp, both bullseyes. Magenta: left ramp, left bullseye, right standup target."
+     ],
+     [
+      "Red",
+      "Left ramp, left bullseye, right ramp, spinner."
+     ],
+     [
+      "Yellow",
+      "Right ramp, right standup target, spinner."
+     ],
+     [
+      "Green",
+      "Right ramp, spinner, left orbit, left bullseye."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Bottom Lanes",
+      "Complete the inner and outer lanes: bonus multiplier and a movable ball save."
+     ],
+     [
+      "Top Lanes",
+      "Complete them to increase the bonus multiplier."
+     ],
+     [
+      "Extra Ball",
+      "3 at most: for the first 3 rescues, for 3 Spectrum colours of your choice, then for the last 3."
+     ],
+     [
+      "Score",
+      "Shots are worth more as you finish Spectrum modes and rescues."
+     ],
+     [
+      "In Multiball",
+      "Your points are multiplied according to the number of balls in play."
+     ],
+     [
+      "Orbits",
+      "When the locks or the boss are lit, the orbit sends the ball into the gobble hole."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

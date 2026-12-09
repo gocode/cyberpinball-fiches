@@ -1,0 +1,66 @@
+{
+ "guide": {
+  "id": "nascar",
+  "vps": [
+   "7RLpkFAp"
+  ],
+  "title": "NASCAR",
+  "sub": "Stern · 2005",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Gagne les lettres *C-H-A-M-P-#1* pour lancer *CHAMPION CHALLENGE*. En route, joue le multiball et les récompenses du garage.",
+    "note": "Commence par les cibles tombantes : elles ouvrent la route du multiball."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Abats toutes les cibles tombantes pour allumer les tirs R-A-C-E.",
+     "Réussis les tirs allumés jusqu’à avoir les 4 lettres de RACE. LOCK s’allume.",
+     "Bloque 2 billes, puis monte la rampe gauche pour lancer le multiball.",
+     "En multiball, vise les tirs Jackpot allumés.",
+     "Tire le Bonus Jackpot allumé pour remettre des billes sur la piste.",
+     "Dès qu’une bille est sur la piste, frappe la bille captive : tu figes une nouvelle valeur de Jackpot."
+    ]
+   },
+   {
+    "title": "Mode final",
+    "steps": [
+     "Gagne des lettres C-H-A-M-P-#1 avec les Speed Shots, Hard Racing, Road Course et Victory Lap.",
+     "Le Mode Bonus peut aussi t’en donner.",
+     "Complète C-H-A-M-P-#1 pour démarrer *CHAMPION CHALLENGE*."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Garage Awards",
+      "Frappe la Test Car pour ouvrir le garage. Entre, puis suis les consignes de l’afficheur."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Hauler Miles",
+      "Les deux rampes en rapportent. Cumule-les pour allumer le tir d’Extra Ball."
+     ],
+     [
+      "Autres Extra Ball",
+      "Les Garage Awards et les Scanner Awards peuvent aussi en donner une."
+     ],
+     [
+      "Suivi CHAMP #1",
+      "Consulte l’Instant Info pour voir la liste CHAMP #1."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

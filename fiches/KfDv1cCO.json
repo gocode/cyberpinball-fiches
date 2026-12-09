@@ -1,0 +1,64 @@
+{
+ "guide": {
+  "id": "beat-the-clock",
+  "vps": [
+   "KfDv1cCO"
+  ],
+  "title": "Beat the Clock",
+  "sub": "Bally · 1985",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {},
+    "intro": "Ici, tu ne comptes pas les billes mais les *Time Units*. Marque un maximum de points avant d’épuiser ton temps.",
+    "note": "Pense aux cibles S-T-O-P pour l’horloge et aux couloirs du haut A-B-C-D pour les points."
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "S-T-O-P",
+      "Touche les cibles S-T-O-P pour arrêter l’horloge."
+     ],
+     [
+      "A-B-C-D",
+      "Valide les couloirs du haut pour allumer Playfield Scores Double, Playfield Scores Triple et le Special des couloirs extérieurs."
+     ],
+     [
+      "Time Units",
+      "Valide les deux couloirs de retour à étoile pour gagner du temps."
+     ],
+     [
+      "Fin de partie",
+      "Temps épuisé, ta partie s’arrête quand la bille rentre au trou de sortie. Les joueurs qui ont encore du temps continuent."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Special au centre du jeu",
+      "Quand le Special est allumé, vise la cuvette du haut ou abats les cibles tombantes."
+     ],
+     [
+      "Special dans les couloirs",
+      "Allumé, il se prend aussi par le couloir droit à bouton ou par les couloirs extérieurs."
+     ],
+     [
+      "Tilt",
+      "Ne secoue pas trop : le tilt coûte 15 Time Units, en plus du temps passé par la bille sur le plateau."
+     ],
+     [
+      "À plusieurs",
+      "Jusqu’à 4 joueurs jouent à tour de rôle. On peut rejoindre une partie en cours."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

@@ -1,0 +1,77 @@
+{
+ "guide": {
+  "id": "adventures-of-rocky-and-bullwinkle-and-friends",
+  "vps": [
+   "DXehLyun"
+  ],
+  "title": "Adventures of Rocky and Bullwinkle and F",
+  "sub": "Data East · 1993",
+  "source": "Written for Cyber Pinball from the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Launch *TRI-BALL* and its jackpots. Meanwhile, save Nell, travel back in time with *Back In Time*, and complete the puzzle.",
+    "note": "Start with the B.O.M.B. targets: they prepare TRI-BALL."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Complete the B.O.M.B. targets to light all the colors of the camembert. Alternating between the two ramps also completes a target.",
+     "Shoot the right ramp to start *TRI-BALL*.",
+     "During TRI-BALL, shoot the Hat Trick to light Jackpot or Double Jackpot.",
+     "Collect the Jackpot on the right ramp. The left ramp increases its value.",
+     "Complete the camembert during TRI-BALL: *Super Jackpot Treasure*, 100 million, lights on the right ramp."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Save Nell",
+      "Set the Ransom value to 1, then shoot the drop targets to save Nell."
+     ],
+     [
+      "Hat Trick",
+      "Complete the Rhino, Lion and Rocky targets to light it. Then shoot it: Bullwinkle pulls a rabbit out of his hat."
+     ],
+     [
+      "Back In Time",
+      "Shoot the holes to light a Wabac value, then the left ramp to collect it. All eight values start the mode."
+     ],
+     [
+      "Back In Time: Continued",
+      "Each extra ramp shot sends you back a century."
+     ],
+     [
+      "Puzzle",
+      "Shoot the holes to complete it. It then starts Rocket Shots, 2 Mill. Drop Target Shots, Spin & Win and Special."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Skill Shot",
+      "Aim for the flashing top lane. The flippers move it."
+     ],
+     [
+      "Mystery Select",
+      "The left and right orbits advance the daisies. Six of them light Mystery Select."
+     ],
+     [
+      "Super Select",
+      "Twelve daisies light Super Select."
+     ],
+     [
+      "Bonus",
+      "At the end of the ball, the flippers speed up the bonus count."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

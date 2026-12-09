@@ -1,0 +1,62 @@
+{
+ "guide": {
+  "id": "cuphead-pro-perdition-edition",
+  "vps": [
+   "Ig2Y1F9u"
+  ],
+  "title": "Cuphead Pro (Perdition Edition)",
+  "sub": "Original · 2020",
+  "source": "Written for Cyber Pinball from the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Objective",
+    "all": true,
+    "intro": "Collect the bosses' *Soul Contracts* to earn bonus points. A game is played with 5 balls.",
+    "note": "Start by knocking down the M-U-G or C-U-P targets."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Go to Perdition. On the third pass, the ball is captured.",
+     "Then hit the devil bumper to start multiball."
+    ]
+   },
+   {
+    "title": "Other modes",
+    "tips": [
+     [
+      "Soul Contracts",
+      "Knock down the M-U-G or C-U-P targets to earn some."
+     ],
+     [
+      "Right fixed target",
+      "Hit it to light the bonus on the inner lanes and the star rollovers."
+     ],
+     [
+      "Dash Kicker Bonus",
+      "Light the three left fixed targets to activate it."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Extra ball",
+      "The fifth Soul Contract lights it. Then send the ball into the top kicker to take it."
+     ],
+     [
+      "Credit",
+      "Grab a tenth Soul Contract to win one."
+     ],
+     [
+      "Replay",
+      "One of the cards announces a free game at 65,000 points and another at 77,000 points."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

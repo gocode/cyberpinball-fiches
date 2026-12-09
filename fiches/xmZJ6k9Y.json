@@ -1,0 +1,52 @@
+{
+ "guide": {
+  "id": "torpedo-alley",
+  "vps": [
+   "xmZJ6k9Y"
+  ],
+  "title": "Torpedo Alley",
+  "sub": "Data East · 1988",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {},
+    "intro": "Coule les navires de couleur. *Quatre destructions d’une même couleur allument le Jackpot.* Vise aussi les kickers gauche et central pour lancer le multiball.",
+    "note": "Commence par les kickers gauche et central."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Envoie la bille dans le kicker gauche ou central pour la verrouiller.",
+     "À 2 billes : touche deux fois le kicker gauche.",
+     "Autre voie à 2 billes : touche le kicker central, puis le gauche.",
+     "À 3 billes : touche le kicker gauche et le central, puis de nouveau l’un des deux."
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Couloirs S-U-B",
+      "Passe-les pour allumer la valeur X et avancer les torpilles verte, bleue et jaune."
+     ],
+     [
+      "Jackpot",
+      "Détruis quatre fois les navires d’une même couleur pour l’allumer."
+     ],
+     [
+      "Un Special",
+      "Réussis les quatre destructions sur deux couleurs : un Special s’allume en couloir extérieur."
+     ],
+     [
+      "Deux Specials",
+      "Réussis-les sur les trois couleurs : les Specials des deux couloirs extérieurs s’allument."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

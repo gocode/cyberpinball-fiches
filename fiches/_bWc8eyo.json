@@ -1,0 +1,55 @@
+{
+ "guide": {
+  "id": "road-kings",
+  "vps": [
+   "_bWc8eyo"
+  ],
+  "title": "Road Kings",
+  "sub": "Williams · 1986",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Allume les lettres de *ROAD KINGS*. Chacun des deux mots ouvre la voie au *multiball*.",
+    "note": "Commence par finir ROAD ou KINGS : les locks s’allument, ainsi que les lampes pour encaisser le Detour."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Complète ROAD ou KINGS pour allumer les locks.",
+     "Envoie des billes dans 2 locks allumés : le multiball démarre, scores doublés.",
+     "Bloque des billes une seconde fois pour lancer Time Lock.",
+     "Obtiens Time Lock : la rampe se lève. Vise-la pour l’Extra Ball et le Mega Score."
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "ROAD KINGS",
+      "Complète les deux mots pour allumer Power Kick, Extra Ball et Special."
+     ],
+     [
+      "Detour",
+      "Tire au centre : tu gagnes des lettres et la valeur du Detour monte."
+     ],
+     [
+      "Drop target",
+      "Quand elle est allumée, touche-la pour obtenir une lettre."
+     ],
+     [
+      "Couloirs 1-2-3-4",
+      "Complète-les pour monter le multiplicateur de bonus, de 2X jusqu’à 5X."
+     ],
+     [
+      "Bonus Holdover",
+      "Il s’allume aussi quand tu complètes les couloirs 1-2-3-4."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

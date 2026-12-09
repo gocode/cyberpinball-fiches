@@ -1,0 +1,63 @@
+{
+ "guide": {
+  "id": "abra-ca-dabra",
+  "vps": [
+   "OmWHC8EW"
+  ],
+  "title": "Abra Ca Dabra",
+  "sub": "Gottlieb · 1975",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Complète la *suite 1-2-3-4* pour marquer le bonus et le faire grimper. Quand il vaut *5000*, va chercher le *Special*.",
+    "note": "Commence par la suite 1-2-3-4. Les cibles tombantes offrent une autre façon de monter le bonus."
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Suite 1-2-3-4",
+      "Termine-la : tu marques le bonus, sa valeur augmente et la suite repart."
+     ],
+     [
+      "Cible centrale (3 billes)",
+      "Abats l’une des deux séries de cibles tombantes pour l’allumer. Touche-la : le bonus augmente et la série terminée se relève."
+     ],
+     [
+      "Cible centrale (5 billes)",
+      "Abats les deux séries de cibles tombantes pour l’allumer. Touche-la : le bonus augmente et les cibles se relèvent."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "2 et 3 liés (3 billes)",
+      "Touche le 2 ou le 3 : tu obtiens les deux d’un coup."
+     ],
+     [
+      "Special par la suite",
+      "Avec le bonus à 5000, termine la suite 1-2-3-4."
+     ],
+     [
+      "Special au centre (3 billes)",
+      "Bonus à 5000 et une série de cibles abattue : la cible centrale s’allume pour le Special."
+     ],
+     [
+      "Special au centre (5 billes)",
+      "Bonus à 5000 et toutes les cibles tombantes abattues : la cible centrale s’allume pour le Special."
+     ],
+     [
+      "Parties gratuites",
+      "En réglage 5 billes, le Special donne une partie gratuite. En fin de partie, tu en gagnes aussi une si les deux derniers chiffres de ton score sortent au fronton."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

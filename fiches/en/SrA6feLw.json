@@ -1,0 +1,55 @@
+{
+ "guide": {
+  "id": "freefall",
+  "vps": [
+   "SrA6feLw"
+  ],
+  "title": "Freefall",
+  "sub": "Stern · 1981",
+  "source": "Written for Cyber Pinball from the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The goal",
+    "all": true,
+    "intro": "Score as many points as you can. Aim for *the numbered lanes sequence*: once complete, it lights WOW, which is worth one extra ball.",
+    "note": "Start with the numbered lanes."
+   },
+   {
+    "title": "Other modes",
+    "tips": [
+     [
+      "Numbered lanes",
+      "Pass over them: 500 points, and the matching drop targets light up."
+     ],
+     [
+      "WOW",
+      "Complete the numbered sequence to light it until the end of the ball. Its value: one extra ball."
+     ],
+     [
+      "Drop targets",
+      "Knock them all down: 5,000 points, then they pop back up."
+     ],
+     [
+      "Yellow targets",
+      "Passing over the contacts lights them. Once lit, they score more."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Star bumpers",
+      "When lit, they score 1,000 points."
+     ],
+     [
+      "Tilt",
+      "Nudge with care: a tilt costs you the ball in play and one more ball."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

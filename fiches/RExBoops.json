@@ -1,0 +1,67 @@
+{
+ "guide": {
+  "id": "stranger-things-stranger-edition",
+  "vps": [
+   "RExBoops"
+  ],
+  "title": "Stranger Things - Stranger Edition",
+  "sub": "Original · 2018",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Réunis *tout le groupe* pour le multiball. À côté, avance les quêtes : Hopp, Max, les Bad Men et le HellFire Club.",
+    "note": "Commence par viser les tirs des membres du groupe qui te manquent."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Repère les membres du groupe au centre du plateau : chacun est lié à un tir.",
+     "Réussis les tirs pour tous les rassembler.",
+     "Tire ensuite dans Castle Byers : le multiball démarre."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Find Hopp",
+      "Touche les cibles de couloir H O P P pour allumer Hopp Lock."
+     ],
+     [
+      "Save Max",
+      "Abats la barricade « keep out », puis cogne les cibles 15 fois. Entre dans l’Upside et ressors avec Max."
+     ],
+     [
+      "Escape the Bad Men",
+      "Vise les cibles Bad Men, à gauche, et bloque des billes pour leur échapper."
+     ],
+     [
+      "HellFire Club",
+      "Charge la batterie par les rampes. Entre au club pour lancer un mode."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Extra ball",
+      "Termine 2 modes du HellFire Club pour l’allumer."
+     ],
+     [
+      "Mystery",
+      "Ramasse des gaufres Eggo pour allumer le tirage mystère à Castle Byers. Il vaut très cher."
+     ],
+     [
+      "Kickback",
+      "Il est vide ? Remplis la jauge lumineuse du couloir pour le réarmer."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

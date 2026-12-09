@@ -1,0 +1,72 @@
+{
+ "guide": {
+  "id": "star-wars-bounty-hunter",
+  "vps": [
+   "YflY_c7T"
+  ],
+  "title": "Star Wars - Bounty Hunter",
+  "sub": "Original · 2021",
+  "source": "Written for Cyber Pinball based on an instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "shots": {},
+    "intro": "Chain *missions* together and trigger *multiballs*. Complete the words BOUNTY and HUNTER to make your points climb.",
+    "note": "To start: spin the spinner and aim for the ramp."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Shoot the ramp to light the lock.",
+     "Lock 3 balls to start the multiball.",
+     "Another way: spell BOUNTYHUNTER for a *Quick Multiball*."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Missions",
+      "Make 8 spinner passes to light the mission."
+     ],
+     [
+      "Bonus Game",
+      "Complete 3 missions to earn it."
+     ],
+     [
+      "Extra Ball",
+      "5 missions light it. Only one at most per ball in play."
+     ],
+     [
+      "Mystery",
+      "Hit the bumpers 8 times to earn it."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Kickback",
+      "It relights at the start of each mission."
+     ],
+     [
+      "Double Scoring",
+      "Complete BOUNTY or HUNTER: your points count double."
+     ],
+     [
+      "Triple Scoring",
+      "Complete BOUNTY and HUNTER: your points count triple."
+     ],
+     [
+      "Magnasaves",
+      "Use them to change the music and the flippers."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

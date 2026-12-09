@@ -1,0 +1,77 @@
+{
+ "guide": {
+  "id": "woz",
+  "vps": [
+   "aRCPoZ4v"
+  ],
+  "title": "WoZ",
+  "sub": "Original · 2018",
+  "source": "Written for Cyber Pinball from an instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Goal",
+    "all": true,
+    "shots": {},
+    "intro": "Collect *the 8 jewels* to aim for the final mode. Along the way, start the *Emerald City*, *Rescue* and *Munchkin* multiballs.",
+    "note": "To start, spell TIN MAN, LION and SCARECROW, then aim for the ramp."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "*Emerald City*: spell TIN MAN, LION and SCARECROW. Then shoot the ramp to lock 3 balls.",
+     "*Rescue*: hit the Winged Monkey targets to light the right orbit.",
+     "For *Rescue* again: eliminate the Winkie Guards, aim for the castle VUK, spell RESCUE and hit the saucer.",
+     "*Munchkin*: spell RAINBOW to light Twister, then shoot the ramp.",
+     "During *Munchkin*, loop the mini-playfield orbits."
+    ]
+   },
+   {
+    "title": "Final mode",
+    "steps": [
+     "Collect the 8 jewels.",
+     "Then shoot the ramp to start the *Over the Rainbow* final mode."
+    ]
+   },
+   {
+    "title": "Other modes and scoring",
+    "tips": [
+     [
+      "Crystal Ball",
+      "Spell BALL, then aim for the spinner: score x2 or x3, with curses."
+     ],
+     [
+      "Super X",
+      "Activate several playfields at once: the multiplier goes up to x9."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Witch skill shot",
+      "On launch, aim for the upper right flipper shot: you start Witch Hurry Up or Haunted Mode."
+     ],
+     [
+      "BALL skill shot",
+      "Hit the lit BALL target to get all the letters."
+     ],
+     [
+      "OZ skill shot",
+      "Send the ball into the lit OZ lane for the multiplier. The light does not move."
+     ],
+     [
+      "Left ball save",
+      "It goes through the lit targets and Sepia mode, to finish before time runs out."
+     ],
+     [
+      "Right ball save",
+      "It is tied to TOTO. A ramp shot is part of it."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

@@ -1,0 +1,58 @@
+{
+ "guide": {
+  "id": "willy-s-wonderland",
+  "vps": [
+   "MckOyZ9P"
+  ],
+  "title": "Willy's Wonderland",
+  "sub": "Original · 2021",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {},
+    "intro": "Abats les bancs de cibles pour *capturer des billes* et jouer en multiball. Fais-y grimper le bonus.",
+    "note": "Commence par le banc de cibles tombantes du centre : il allume le trou."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Complète le banc de cibles tombantes du centre pour allumer le trou. Mets-y une bille pour la capturer.",
+     "Une fois cette bille capturée et le banc de gauche complété, le kicker s’allume pour une capture.",
+     "Les couloirs de retour extérieurs, allumés, offrent aussi une chance de capture dans le trou, valable un seul tir.",
+     "En multiball, vise les cibles tombantes et les cibles rouges : chacune ajoute 2 000 de bonus à 2 billes, 3 000 à 3 billes.",
+     "Monte ce bonus à 50 000 (2 billes) ou 70 000 (3 billes) pour gagner un tour de multiball en plus.",
+     "Pendant ce tour en plus, le bonus sert de chronomètre. Le tour s’arrête quand il tombe à zéro."
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Extra Ball",
+      "Complète le banc de cibles rouges de droite. Passe ensuite sous le portillon du couloir central tant que c’est allumé."
+     ],
+     [
+      "Special",
+      "Complète deux fois les cibles rouges. Le Special s’obtient alors par le couloir de sortie droit allumé."
+     ],
+     [
+      "Bonus 2X",
+      "Complète le banc de 3 cibles et l’un des bancs de 5."
+     ],
+     [
+      "Bonus 3X",
+      "Complète tous les bancs."
+     ],
+     [
+      "Ball-Save",
+      "Complète n’importe quel banc pour l’allumer. Il se commande par le bouton vert, à gauche de la borne."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

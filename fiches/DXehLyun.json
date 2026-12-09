@@ -1,0 +1,77 @@
+{
+ "guide": {
+  "id": "adventures-of-rocky-and-bullwinkle-and-friends",
+  "vps": [
+   "DXehLyun"
+  ],
+  "title": "Adventures of Rocky and Bullwinkle and F",
+  "sub": "Data East · 1993",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Lance *TRI-BALL* et ses jackpots. À côté, sauve Nell, remonte le temps avec *Back In Time* et complète le puzzle.",
+    "note": "Commence par les cibles B.O.M.B. : elles préparent TRI-BALL."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Complète les cibles B.O.M.B. pour remplir toutes les couleurs du camembert. Alterner les deux rampes valide aussi une cible.",
+     "Tire la rampe droite pour lancer *TRI-BALL*.",
+     "Pendant TRI-BALL, tire le Hat Trick pour allumer Jackpot ou Double Jackpot.",
+     "Encaisse le Jackpot sur la rampe droite. La rampe gauche augmente sa valeur.",
+     "Complète le camembert pendant TRI-BALL : *Super Jackpot Treasure*, 100 millions, s’allume sur la rampe droite."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Save Nell",
+      "Amène la valeur Ransom à 1, puis tire les cibles tombantes pour sauver Nell."
+     ],
+     [
+      "Hat Trick",
+      "Complète les cibles Rhino, Lion et Rocky pour l’allumer. Tire-le ensuite : Bullwinkle sort un lapin de son chapeau."
+     ],
+     [
+      "Back In Time",
+      "Tire les trous pour allumer une valeur Wabac, puis la rampe gauche pour l’encaisser. Les huit valeurs lancent le mode."
+     ],
+     [
+      "Back In Time : la suite",
+      "Chaque tir de rampe en plus te fait reculer d’un siècle."
+     ],
+     [
+      "Puzzle",
+      "Tire les trous pour le compléter. Il lance alors Rocket Shots, 2 Mill. Drop Target Shots, Spin & Win et Special."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Skill Shot",
+      "Vise le couloir du haut qui clignote. Les flippers le déplacent."
+     ],
+     [
+      "Mystery Select",
+      "Les orbites gauche et droite font avancer les marguerites (Daisies). Six allument Mystery Select."
+     ],
+     [
+      "Super Select",
+      "Douze marguerites allument Super Select."
+     ],
+     [
+      "Bonus",
+      "En fin de bille, les flippers accélèrent le décompte du bonus."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

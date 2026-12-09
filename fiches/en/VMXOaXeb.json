@@ -1,0 +1,64 @@
+{
+ "guide": {
+  "id": "bristol-hills",
+  "vps": [
+   "VMXOaXeb"
+  ],
+  "title": "Bristol Hills",
+  "sub": "Gottlieb · 1971",
+  "source": "Written for Cyber Pinball from the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "shots": {},
+    "intro": "Score as many points as you can. *Every 10 points moves you forward*, and these advances earn paid bonus turns.",
+    "note": "Start by aiming for the target the ball passes under: each rotation is worth 10 points."
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Advances",
+      "Score points: you earn one advance every 10 points."
+     ],
+     [
+      "Laps",
+      "Collect 10 advances to earn a lap."
+     ],
+     [
+      "Value of a lap",
+      "Worth 50 points per lap, unless the table says otherwise."
+     ],
+     [
+      "Payout",
+      "End your current ball: the value of your laps is then added to your score."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Spinning Target",
+      "Get the ball past the target. The more it spins, the more you score: 10 points per rotation."
+     ],
+     [
+      "Game",
+      "Take turns with the other player, two players at most. Watch the backboard to see whose turn it is to launch."
+     ],
+     [
+      "Balls",
+      "Depending on the setting, you have 3 or 5 balls."
+     ],
+     [
+      "Tilt",
+      "A tilt does not eliminate you from the game."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

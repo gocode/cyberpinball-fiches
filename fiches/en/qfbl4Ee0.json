@@ -1,0 +1,67 @@
+{
+ "guide": {
+  "id": "the-simpsons-pinball-party",
+  "vps": [
+   "qfbl4Ee0"
+  ],
+  "title": "The Simpsons Pinball Party",
+  "sub": "Stern · 2003",
+  "source": "Written for Cyber Pinball from the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Get Springfield partying! *Start TV modes* and *lock balls in the couch* for multiball.",
+    "note": "To start, aim under the TV and start a mode."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Lock balls in the couch to start Multiball.",
+     "During Multiball, return to the couch for the Super Jackpot.",
+     "Another multiball: pass beyond the drop targets for Itchy & Scratchy Multiball."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "TV",
+      "Shoot under the television to start modes."
+     ],
+     [
+      "Otto's Bus Tours",
+      "Hit Otto: shots can then count double."
+     ],
+     [
+      "Comic Book Guy",
+      "Hit him to light Hurry Ups. Collect them before they disappear."
+     ],
+     [
+      "Daredevil Bart",
+      "Hit the captive ball. Table shots light up and pay big."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Get Duffed",
+      "Aim for Moe's, via the right ramp, to light Extra Ball and Treehouse of Horror."
+     ],
+     [
+      "Living Room",
+      "Go up to the upper playfield via the garage or the left ramp, the treehouse one."
+     ],
+     [
+      "One Timer",
+      "Timed features share the same clock. Starting one resets it for all: chain them."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

@@ -1,0 +1,64 @@
+{
+ "guide": {
+  "id": "300",
+  "vps": [
+   "H2bL8wJ-"
+  ],
+  "title": "'300'",
+  "sub": "Gottlieb · 1975",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {},
+    "intro": "Marque un maximum de points en 3 billes. *Fais monter ton bonus*, puis encaisse-le : il vaut de plus en plus d’une bille à l’autre.",
+    "note": "Commence par viser la cible tournante et le trou jaune : les deux peuvent nourrir le bonus."
+   },
+   {
+    "title": "Bonus",
+    "tips": [
+     [
+      "Cible tournante",
+      "Elle donne 100 points et fait avancer les lumières jaunes. Au bout de 5 avances, tu gagnes un bonus et 500 points."
+     ],
+     [
+      "Trou jaune",
+      "Vise-le pour une récompense mystère : 1, 2 ou 3 bonus, et 500, 1000 ou 1500 points."
+     ],
+     [
+      "Encaisser",
+      "Le bonus affiché est compté quand la bille entre dans le trou rouge, ou quand elle quitte le plateau."
+     ],
+     [
+      "Valeur",
+      "Bille 1 : 1000 points. Bille 2 : 2000 points. Bille 3 : 3000 points."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Points faciles",
+      "Les passages (rollovers) et les cibles étoile rapportent 500 points."
+     ],
+     [
+      "Dernière bille",
+      "Soigne ton bonus sur la troisième bille : c’est là qu’il vaut le plus."
+     ],
+     [
+      "Tilt",
+      "Un tilt ne t’élimine pas de la partie."
+     ],
+     [
+      "Replay",
+      "En fin de partie, si les deux derniers chiffres de ton score égalent le nombre affiché au fronton, tu gagnes 1 replay."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

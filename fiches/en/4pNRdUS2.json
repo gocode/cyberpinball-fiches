@@ -1,0 +1,51 @@
+{
+ "guide": {
+  "id": "cue-ball-wizard",
+  "vps": [
+   "4pNRdUS2"
+  ],
+  "title": "Cue Ball Wizard",
+  "sub": "Gottlieb · 1992",
+  "source": "Written for Cyber Pinball from the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The goal",
+    "all": true,
+    "intro": "Complete the flashing series, *solid or striped balls*. Then shoot the *8-ball* into the centre: the ramp then opens for multiball.",
+    "note": "Start with the flashing balls."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Complete all the flashing solid or striped balls.",
+     "Shoot the centre to get the 8-ball in. The ramp is then qualified for multiball.",
+     "During multiball, hit the three colour jackpots: yellow, blue and red.",
+     "Once all three are in, aim for the ramp for the SUPER JACKPOT."
+    ]
+   },
+   {
+    "title": "Final mode: 9-BALL",
+    "steps": [
+     "When the ramp flashes, shoot into it to start a WAGON WHEEL round.",
+     "Complete the 7 rounds.",
+     "The ramp is then qualified for 9-BALL."
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Balls",
+      "A game is played with 3 balls."
+     ],
+     [
+      "Help pages",
+      "Outside a game, hold the right flipper button. Keeping it held, cycle through the pages with the left button."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

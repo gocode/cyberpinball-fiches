@@ -1,0 +1,71 @@
+{
+ "guide": {
+  "id": "andromeda",
+  "vps": [
+   "uiEUziXx"
+  ],
+  "title": "Andromeda",
+  "sub": "Game Plan · 1985",
+  "source": "Written for Cyber Pinball based on an instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "shots": {},
+    "intro": "Hit *all the targets*, again and again, and raise the *bonus multiplier* with lanes 1-2-3.",
+    "note": "Start with lanes 1-2-3, then go after the targets."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Send the ball into the top saucer to qualify for multiball.",
+     "Then hit the launch switch, bottom left, to release the ball."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Targets: 1st time",
+      "Clear them all to raise the value of the spinner and the side lane."
+     ],
+     [
+      "Targets: 2nd time",
+      "The EXTRA BALL lane lights up."
+     ],
+     [
+      "Targets: 3rd time",
+      "The SPECIAL lane lights up."
+     ],
+     [
+      "Targets: 4th time",
+      "You score the SPECIAL directly."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Lanes 1-2-3",
+      "Complete them to raise the bonus multiplier."
+     ],
+     [
+      "Right flipper",
+      "Use it to shift the lanes and aim for the one you're missing."
+     ],
+     [
+      "Multiplier and SPECIAL",
+      "Raising the bonus multiplier also lights up the SPECIAL lane."
+     ],
+     [
+      "Lottery",
+      "If the last two digits match, you win 1 credit."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

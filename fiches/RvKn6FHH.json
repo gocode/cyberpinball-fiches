@@ -1,0 +1,75 @@
+{
+ "guide": {
+  "id": "national-lampoon-s-christmas-vacation",
+  "vps": [
+   "RvKn6FHH"
+  ],
+  "title": "National Lampoon's Christmas Vacation",
+  "sub": "Original · 2019",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Épelle *GRISWOLD*, complète *X-M-A-S* et *G-I-F-T-S*, ramasse des *Bonus Keys* et décroche Extra Ball et Special.",
+    "note": "Commence par viser le couloir du haut ou la soucoupe qui clignote au lancer."
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Twinkle Lights",
+      "Touche les couloirs du haut et les cibles fixes pour épeler GRISWOLD et faire avancer les guirlandes."
+     ],
+     [
+      "X-M-A-S",
+      "Abats le mot sur les 4 cibles. Tu augmentes la valeur des Bonus Keys et tu allumes le Special en couloir extérieur."
+     ],
+     [
+      "G-I-F-T-S",
+      "Complète ces cibles pour augmenter les points et débloquer le bonus de fêtes."
+     ],
+     [
+      "Bonus Keys",
+      "Ramasses-en jusqu'à 5. Tire dans la soucoupe Key allumée pour encaisser un gros bonus."
+     ],
+     [
+      "Soucoupe du haut",
+      "Vise-la pour encaisser le bonus en cours. Elle sert aussi à l'Extra Ball et lance des répliques du film."
+     ],
+     [
+      "Scènes du film",
+      "Complète des séries de cibles pour déclencher des scènes et des animations au fronton."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Skill shot",
+      "Lance dans le couloir du haut ou la soucoupe qui clignote : points immédiats et multiplicateur de bonus en hausse."
+     ],
+     [
+      "Multiplicateur",
+      "Complète les couloirs du haut pour passer à 2X, 3X puis 5X. Le bonus est compté à la perte de la bille."
+     ],
+     [
+      "Bumpers et spinner",
+      "Frappe les bumpers allumés et fais tourner le spinner allumé : points rapides et bonus qui monte."
+     ],
+     [
+      "Extra Ball",
+      "Complète des séries de cibles ou atteins le score requis. Va ensuite la chercher à la soucoupe ou en couloir extérieur."
+     ],
+     [
+      "Outlane Special",
+      "Complète X-M-A-S et G-I-F-T-S pour l'allumer en couloir extérieur."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

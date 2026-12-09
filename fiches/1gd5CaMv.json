@@ -1,0 +1,58 @@
+{
+ "guide": {
+  "id": "superman",
+  "vps": [
+   "1gd5CaMv"
+  ],
+  "title": "Superman",
+  "sub": "Atari · 1979",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Complète les lettres de *S-U-P-E-R-M-A-N* pour toucher 50 000 points. Fais aussi tomber les cibles pour enrichir le trou éjecteur."
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "S-U-P-E-R",
+      "Complète ces lettres pour allumer le Special dans un couloir."
+     ],
+     [
+      "M-A-N",
+      "Complète ces lettres pour allumer l’Extra Ball dans un couloir."
+     ],
+     [
+      "S-U-P-E-R-M-A-N",
+      "Réunis le mot entier : 50 000 points."
+     ],
+     [
+      "Trou éjecteur",
+      "Abats les cibles tombantes pour le faire monter : 10 000, puis Extra Ball, puis Special."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Double Bonus",
+      "Complète les couloirs 1-2-3."
+     ],
+     [
+      "Triple Bonus",
+      "Complète les couloirs 1-2-3-4."
+     ],
+     [
+      "High score",
+      "Dépasse le meilleur score enregistré : 2 parties gratuites."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

@@ -1,0 +1,82 @@
+{
+ "guide": {
+  "id": "pulp-fiction",
+  "vps": [
+   "A5ui4Fdlml"
+  ],
+  "title": "Pulp Fiction",
+  "sub": "Original · 2023",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "intro": "Termine les *5 objectifs principaux* pour qualifier le mode final, *Divine Intervention*. En route, lance les multiballs et les modes.",
+    "note": "Au lancement, vise la soucoupe Character : c’est le skill shot."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "*Briefcase Boogie* : abats les 3 cibles en enfilade.",
+     "Bloque ensuite 3 billes par le couloir de ces cibles pour lancer le multiball.",
+     "*Pawn Shop Panic* : abats les cibles Front Door.",
+     "Quand Lock est allumé, bloque 3 billes dans le trou Pawn Shop pour lancer le multiball."
+    ]
+   },
+   {
+    "title": "Mode final",
+    "steps": [
+     "Termine les 5 objectifs principaux.",
+     "Tu qualifies alors le mode final *Divine Intervention*."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Roll Scene",
+      "Quand il est allumé, tire dans la soucoupe. Réussis les tirs de la scène pour faire monter les points."
+     ],
+     [
+      "Cast Chaos",
+      "Active les 5 personnages. Réussis leurs 5 tirs de récompense, puis vise la soucoupe Character."
+     ],
+     [
+      "Pulp Fiction Frenzy",
+      "Touche les cibles à flèche rouge pour épeler PULP FICTION, puis tire dans le trou Pawn Shop."
+     ],
+     [
+      "Drive Fast",
+      "Passe dans un couloir de retour 3 ou 4 allumé. Monte en vitesse par les orbites, puis fais le tir central d’encaissement."
+     ],
+     [
+      "Royale W/Cheese",
+      "Pendant le Hurry Up, touche sa cible à temps. Tu allumes Collect Gun Bonus et Super Spinner."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Skill shot",
+      "Dose ton lancer pour loger la bille dans la soucoupe Character."
+     ],
+     [
+      "1234 Lanes",
+      "Complète les couloirs 1 à 4 : tu lances Royale W/Cheese et tu montes le multiplicateur de bonus."
+     ],
+     [
+      "Big Kahuna Bonus",
+      "Touche les deux cibles Big Kahuna, puis le Bullseye. Les points du plateau doublent, avec un cumul jusqu’à 6×."
+     ],
+     [
+      "Gun Bonus",
+      "Quand il est allumé, passe par le déclencheur de l’aimant Bullseye. Touche la cible : tu marques des points multipliés par ton multiplicateur de bonus."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

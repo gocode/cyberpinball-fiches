@@ -1,0 +1,85 @@
+{
+ "guide": {
+  "id": "high-roller-casino",
+  "vps": [
+   "bbYyHomU"
+  ],
+  "title": "High Roller Casino",
+  "sub": "Stern · 2001",
+  "source": "Written for Cyber Pinball from the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Win *the 6 casino games* at least once to light *Casino Frenzy*. Along the way, aim for the *Slot Machine Multiball*.",
+    "note": "At launch, adjust your shot strength to hit the roulette color you want. The display shows the prize."
+   },
+   {
+    "title": "Slot Machine Multiball",
+    "steps": [
+     "Spin the Slot Machine to light the lock.",
+     "Shoot into the open Slot Machine to lock your balls. The third one starts the multiball.",
+     "Each shot pays a jackpot: single, double, then triple.",
+     "Hit the Triple Jackpot at the Slot Machine to light the Super Jackpot.",
+     "Stack the Triple Jackpots first: the Super Jackpot grows with them."
+    ]
+   },
+   {
+    "title": "The 6 Casino Games",
+    "tips": [
+     [
+      "Slot Machine",
+      "Touch the machine to raise the mini-ramp. Then shoot into it to start the reels."
+     ],
+     [
+      "Poker",
+      "Form your hand on the Poker targets, then shoot the right orbit. Beat the dealer."
+     ],
+     [
+      "Hi-Lo",
+      "Complete the bottom lanes to light it, then shoot the right orbit."
+     ],
+     [
+      "Roulette",
+      "The bumpers light the roulette. Send the ball in and land on the flashing bumper."
+     ],
+     [
+      "Craps",
+      "Shoot the Craps target, on the left, to roll the dice."
+     ],
+     [
+      "Blackjack",
+      "Shoot your cards at the 21 Hit targets, then go through the left orbit to play."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Roll'N'Win",
+      "Light it at the top-right target, play the center ramp, then choose your advance. Each completed loop goes for the Super Awards."
+     ],
+     [
+      "Break the Bank",
+      "You win and lose chips as you play. Collect 100 to light it."
+     ],
+     [
+      "ATM Bonus",
+      "Bumpers raise its value. Collect it at the lit orbits."
+     ],
+     [
+      "Bonus X",
+      "Shoot the spinner to advance the multiplier."
+     ],
+     [
+      "Reels",
+      "The S replaces any symbol in a winning combination. Three S's give the Special and 25 chips."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

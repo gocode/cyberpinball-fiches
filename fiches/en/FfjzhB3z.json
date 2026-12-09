@@ -1,0 +1,66 @@
+{
+ "guide": {
+  "id": "creepshow",
+  "vps": [
+   "FfjzhB3z"
+  ],
+  "title": "Creepshow",
+  "sub": "Original · 2022",
+  "source": "Written for Cyber Pinball from the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Start the *multiball* with the tombstone, then chain *jackpots*. Meanwhile, play the *Creature Feature* through the central scoop.",
+    "note": "Start by aiming for the tombstone target to spell CRYPT."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Hit the tombstone target to spell CRYPT and lower the stone.",
+     "Aim for the lowered stone or the central spinner: multiball starts.",
+     "Jackpot: climb the left ramp. The left spinner increases its value.",
+     "Double Jackpot: after a jackpot, take the right ramp. The right spinner increases its value.",
+     "Monster Jackpot: after the double, spell CRYPT again on the tombstone target.",
+     "Then hit the lowered stone to collect it."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Creature Feature",
+      "Aim for the central scoop to launch the one lit on the center wheel."
+     ],
+     [
+      "Relaunch the scoop",
+      "Hit the lit spinner to relight the central scoop."
+     ],
+     [
+      "Wheel Lock",
+      "In one-ball play, the door handle locks or unlocks the lit Creature Feature."
+     ],
+     [
+      "Change Choice",
+      "When the reward is unlocked, the lit spinner changes which one is selected."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Skill Shot",
+      "Launch the ball with the door handle toward the guillotine's falling targets. Hit the lit one."
+     ],
+     [
+      "Door Prize",
+      "Choose a mystery door on screen with the flippers. Open it with the handle to win its prize."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

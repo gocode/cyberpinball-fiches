@@ -1,0 +1,67 @@
+{
+ "guide": {
+  "id": "air-aces",
+  "vps": [
+   "ngXHaZwR"
+  ],
+  "title": "Air Aces",
+  "sub": "Bally · 1975",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Marque un maximum de points et *fais monter ton bonus*. Abats *toutes les cibles tombantes* pour allumer le special.",
+    "note": "Commence par les cibles tombantes. De 1 à 4 joueurs."
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Cibles tombantes",
+      "Abats-les toutes : 5000 points, 5000 de bonus en plus, et les lampes special s’allument."
+     ],
+     [
+      "Special",
+      "Passe dans un couloir special allumé. Selon le réglage de la table, tu gagnes un Replay ou un Extra Ball."
+     ],
+     [
+      "Extra Ball",
+      "Fais monter le bonus pour allumer la lampe extra ball. Loge ensuite la bille dans la coupelle allumée."
+     ],
+     [
+      "Double Bonus",
+      "Fais monter le bonus pour allumer la lampe double bonus. Loge la bille dans la coupelle allumée pour le doubler."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Bonus",
+      "Il est encaissé quand la bille quitte le plateau."
+     ],
+     [
+      "Tilt",
+      "Secoue avec douceur : après un tilt, la bille en jeu ne marque plus rien."
+     ],
+     [
+      "Paliers de score",
+      "Selon la carte : Extra Ball à 44 000 et 61 000 points, avec un seul Extra Ball au plus par bille en jeu."
+     ],
+     [
+      "Ton niveau",
+      "Sur une autre carte : 61 000 points, Good. 76 000, Excellent. 96 000, Super."
+     ],
+     [
+      "Loterie",
+      "Selon la carte : si le dernier chiffre de ton score égale le numéro allumé au fronton en fin de partie, tu gagnes un Replay."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

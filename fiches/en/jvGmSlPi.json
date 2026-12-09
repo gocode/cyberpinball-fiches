@@ -1,0 +1,70 @@
+{
+ "guide": {
+  "id": "lethal-weapon-3",
+  "vps": [
+   "jvGmSlPi"
+  ],
+  "title": "Lethal Weapon 3",
+  "sub": "Data East · 1992",
+  "source": "Written for Cyber Pinball from the instruction card (shop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Start *multiball* to aim for the jackpots. Also collect the *5 stunts* to trigger the Super Stunt Spectacular.",
+    "note": "Start with the drop target banks: they prepare the multiball."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Clear the drop target banks to light the ICS building (hole 2).",
+     "Send the ball into the ICS building to start multiball, also called Tri-Ball.",
+     "Shoot the ramp for the Jackpot.",
+     "Complete LW 1, 2 and 3 to light the Double Jackpot.",
+     "Take the ramp again to collect the Double Jackpot.",
+     "Hit the ramp once more for the Quadruple Jackpot."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Stunts",
+      "Complete Lethal Weapon 1, 2 and 3 to earn the stunt value. The scene plays on the display."
+     ],
+     [
+      "Super Stunt Spectacular",
+      "Collect the 5 stunts to start it and score 50 million."
+     ],
+     [
+      "UZI Values",
+      "Fill the magazine with orbit shots. Once full, aim at the magazine at the front of the cabinet for the flashing value."
+     ],
+     [
+      "Gunman",
+      "Shoot the gunman after his eyes flash, but before he fires: you get the maximum bonus."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Skill Shot",
+      "With the gun at the front of the cabinet, hit the lit target: 2 million and the ball goes into play."
+     ],
+     [
+      "Extra Ball",
+      "Go up the Freeway several times to light the Extra Ball."
+     ],
+     [
+      "Millions",
+      "These repeated shots in the Freeway also earn millions."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

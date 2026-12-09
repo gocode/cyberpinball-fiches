@@ -1,0 +1,57 @@
+{
+ "guide": {
+  "id": "grasstrack-speedway",
+  "vps": [
+   "PMCGtCFnsZ"
+  ],
+  "title": "Grasstrack & Speedway",
+  "sub": "Original · 2026",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {},
+    "intro": "Enchaîne les *Heat Laps* pour monter le multiplicateur de bonus, puis ouvre le *Sidecar Multiball*. Vise ensuite le *Championship Final* et son *Trophy Jackpot*.",
+    "note": "Commence par lancer la bille devant la porte de départ : les couloirs Heat sont allumés."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Fais tomber les cibles S-P-E-E-D-W-A-Y, placées au-dessus du Sidecar.",
+     "Quand la rangée est allumée, verrouille des billes dans les pits.",
+     "Une fois les billes verrouillées, le Sidecar Multiball démarre : une séquence à 3 billes.",
+     "Garde les 3 billes en jeu pendant toute la séquence."
+    ]
+   },
+   {
+    "title": "Mode final",
+    "steps": [
+     "Joue le Championship Final une fois les autres étapes avancées.",
+     "Allume le Trophy Jackpot : c'est l'objectif du mode.",
+     "Touche ensuite le Trophy Jackpot pour l'encaisser."
+    ],
+    "final": "Championship Final : allume le Trophy Jackpot."
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Heat Laps",
+      "Passe par la moto n°5 (Broadside) et par les rampes pour finir 4 tours. Cela fait monter le multiplicateur de bonus."
+     ],
+     [
+      "Départ",
+      "Lance la bille devant la porte de départ pour profiter des couloirs Heat allumés."
+     ],
+     [
+      "Partie",
+      "La partie est en Free Play, avec 3 billes."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

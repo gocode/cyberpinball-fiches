@@ -1,0 +1,84 @@
+{
+ "guide": {
+  "id": "flash-gordon",
+  "vps": [
+   "18iwweY9"
+  ],
+  "title": "Flash Gordon",
+  "sub": "Bally · 1981",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Allume les *multiplicateurs de la soucoupe* (saucer), puis loges-y la bille pour faire grimper les points du plateau. Complète aussi les cibles pour grossir tes bonus.",
+    "note": "Commence par les flèches clignotantes 1-2-3."
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Mini Bonus",
+      "Allume les flèches 1-2-3 : Mini Bonus à 50 000, soucoupe à 2X et bumper du haut allumé."
+     ],
+     [
+      "Super Bonus",
+      "Allume les pastilles ambre, jaune, bleue et blanche (4 cibles tombantes, 2 cibles de droite, couloirs de retour) : Super Bonus à 100 000 et soucoupe à 3X."
+     ],
+     [
+      "Soucoupe 2X / 3X",
+      "Quand 2X ou 3X est allumé, loge la bille dans la soucoupe : les points du plateau sont multipliés pendant 15 secondes."
+     ],
+     [
+      "Soucoupe 5X",
+      "Allume 2X et 3X ensemble avant d’y entrer : le plateau passe à 5X."
+     ]
+    ]
+   },
+   {
+    "title": "Cibles et prix",
+    "tips": [
+     [
+      "4 cibles tombantes",
+      "Abats la série jusqu’à 4 fois : la valeur de la soucoupe monte et les spinners s’allument."
+     ],
+     [
+      "Special",
+      "À la 5e série des 4 cibles tombantes, les couloirs extérieurs s’allument pour le Special."
+     ],
+     [
+      "Cibles 1-2-3",
+      "Abats-les une 2e puis une 3e fois pour allumer et augmenter la valeur de la cible du haut."
+     ],
+     [
+      "Super Ring Bonus",
+      "Quand la cible isolée est abattue, le contact du couloir de lancement donne ce bonus."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Bonus 2X et 3X",
+      "Abats les cibles en enfilade (inline) pour allumer ces multiplicateurs de bonus."
+     ],
+     [
+      "Bonus 4X et 5X",
+      "Après 3X, abats les cibles 1-2-3 du haut pour 4X. Ensuite, abats les 4 cibles du bas pour 5X."
+     ],
+     [
+      "Fin de bille",
+      "Mini et Super Bonus ne sont payés que lorsque la bille tombe dans le trou de sortie."
+     ],
+     [
+      "Limites",
+      "Une seule extra ball au maximum par bille en jeu. Un tilt te coûte la bille en cours."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

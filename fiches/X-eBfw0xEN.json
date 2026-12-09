@@ -1,0 +1,83 @@
+{
+ "guide": {
+  "id": "sin-city",
+  "vps": [
+   "X-eBfw0xEN"
+  ],
+  "title": "Sin City",
+  "sub": "Original · 2022",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {},
+    "intro": "Abats les séries de cibles vertes, rouges et bleues pour *allumer les blocages de bille* et les specials. Gagne aussi des unités Sin City pour activer le mini-plateau.",
+    "note": "Commence par les cibles vertes 1-2-3 et les trois cibles rouges."
+   },
+   {
+    "title": "Blocage des billes",
+    "steps": [
+     "Touche les cibles vertes 1-2-3 pour allumer les boutons de passage à gauche.",
+     "Roule sur les boutons allumés dans le sens du défilement. Ou abats les cibles en ligne 2X-3X-5X, derrière la bille captive.",
+     "Les flèches 4-5-6 du haut se débloquent. Fais ces cibles pour allumer le blocage à la coupelle du haut.",
+     "En bas, allume 5 lampes de cibles bleues : la flèche verte de la coupelle propose le blocage.",
+     "Autre voie en bas : complète 5 fois les trois cibles rouges.",
+     "Capture les deux billes : *25 000 points*."
+    ]
+   },
+   {
+    "title": "Cibles rouges et bleues",
+    "tips": [
+     [
+      "Rouges : 1 et 2",
+      "La 1re série ouvre la porte de retour à droite. La 2e allume la flèche de retour pour encaisser le bonus."
+     ],
+     [
+      "Rouges : 3 et 4",
+      "Chacune de ces séries allume 2 lampes bleues de plus."
+     ],
+     [
+      "Rouges : 5",
+      "Allume les specials des couloirs extérieurs, 10 unités Elektra à gauche et le blocage à la coupelle du bas."
+     ],
+     [
+      "5 lampes bleues",
+      "Le couloir extérieur gauche donne alors 10 unités Sin City."
+     ],
+     [
+      "Cibles du milieu",
+      "Fais les 3 cibles du niveau intermédiaire pour allumer le special en couloir extérieur."
+     ]
+    ]
+   },
+   {
+    "title": "Mini-plateau et bonus",
+    "tips": [
+     [
+      "Mini-plateau",
+      "Réunis au moins 10 unités Sin City. Il s'active ensuite, quand la bille en jeu tombe dans le trou de sortie."
+     ],
+     [
+      "Cible 2X",
+      "Fais 1-2-3 ou 4-5-6 dans l'ordre, ou les six cibles dans n'importe quel ordre : la cible 2X clignote."
+     ],
+     [
+      "Bonus 2X",
+      "La cible doit être allumée pendant qu'elle clignote pour que le bonus compte."
+     ],
+     [
+      "Special du haut",
+      "Après les cibles 4-5-6, vise le bouton en haut à droite quand il s'allume : il clignote par intermittence."
+     ],
+     [
+      "Tilt",
+      "Ne secoue pas trop : le tilt te coûte la bille en jeu."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

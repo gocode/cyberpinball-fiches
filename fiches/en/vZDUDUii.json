@@ -1,0 +1,74 @@
+{
+ "guide": {
+  "id": "cactus-canyon",
+  "vps": [
+   "vZDUDUii"
+  ],
+  "title": "Cactus Canyon",
+  "sub": "Bally · 1998",
+  "source": "Written for Cyber Pinball from the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The goal",
+    "all": true,
+    "intro": "Become sheriff: *complete your badge* to start High Noon.",
+    "note": "Start with the Lasso Skill Shot at launch, then aim for the outlaws' drop targets."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Lock 3 balls to start Gold Mine Multiball.",
+     "Score jackpots: they light up Mother Lode.",
+     "Collect all the jackpots to multiply the value of Mother Lode."
+    ]
+   },
+   {
+    "title": "Final mode",
+    "steps": [
+     "Fill your sheriff's badge.",
+     "Once the badge is complete, High Noon starts."
+    ]
+   },
+   {
+    "title": "Other modes",
+    "tips": [
+     [
+      "Showdown",
+      "Get the 4 outlaw drop targets to start it."
+     ],
+     [
+      "Gunfight",
+      "Hit the drop target to rank up."
+     ],
+     [
+      "Polly Peril",
+      "Save Polly to light the extra ball."
+     ],
+     [
+      "Bionic Bart",
+      "Collect all the Barts to face him."
+     ],
+     [
+      "Stampede",
+      "Make all the shots to trigger it."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Lasso Skill Shot",
+      "Aim for it with the plunger. Spinning the lasso changes the prize."
+     ],
+     [
+      "Extra ball",
+      "Think of Polly Peril: saving Polly lights it. Then collect it."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

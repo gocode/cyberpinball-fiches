@@ -1,0 +1,67 @@
+{
+ "guide": {
+  "id": "the-simpsons-pinball-party",
+  "vps": [
+   "qfbl4Ee0"
+  ],
+  "title": "The Simpsons Pinball Party",
+  "sub": "Stern · 2003",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Fais faire la fête à Springfield ! *Lance des modes à la TV* et *bloque des billes dans le canapé* pour le multiball.",
+    "note": "Pour commencer, vise sous la TV et lance un mode."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Bloque des billes dans le canapé pour lancer le Multiball.",
+     "Pendant le Multiball, retourne au canapé pour le Super Jackpot.",
+     "Autre multiball : passe au-delà des cibles tombantes pour Itchy & Scratchy Multiball."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "TV",
+      "Tire sous la télévision pour démarrer les modes."
+     ],
+     [
+      "Otto's Bus Tours",
+      "Touche Otto : des tirs peuvent alors compter double."
+     ],
+     [
+      "Comic Book Guy",
+      "Frappe-le pour allumer des Hurry Ups. Encaisse-les avant qu’ils disparaissent."
+     ],
+     [
+      "Daredevil Bart",
+      "Frappe la bille captive. Des tirs du plateau s’allument et rapportent gros."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Get Duffed",
+      "Vise Moe’s, par la rampe droite, pour allumer l’Extra Ball et Treehouse of Horror."
+     ],
+     [
+      "Living Room",
+      "Monte au plateau supérieur par le garage ou par la rampe gauche, celle de la cabane."
+     ],
+     [
+      "Un seul chrono",
+      "Les fonctions chronométrées partagent le même temps. En lancer une le remet à zéro pour toutes : enchaîne-les."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

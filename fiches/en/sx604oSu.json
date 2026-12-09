@@ -1,0 +1,65 @@
+{
+ "guide": {
+  "id": "safe-cracker",
+  "vps": [
+   "sx604oSu"
+  ],
+  "title": "Safe Cracker",
+  "sub": "Bally · 1996",
+  "source": "Written for Cyber Pinball from the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Play against the clock: *enter the bank*, advance on the playfield and reach the vault to win *Magic Tokens*.",
+    "note": "Start with the flashing drop targets."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Hit all the flashing drop targets to light the lock on the ramp.",
+     "Lock balls to light the bank entrances and attempt a Break-in.",
+     "After the Break-in, you can start the multiball.",
+     "Watch out: guards, lasers and explosive gifts can take it away from you.",
+     "Facing the cyber-dogs or alarms, quickly return to the bank entrances."
+    ]
+   },
+   {
+    "title": "Time and Bank",
+    "tips": [
+     [
+      "Timer",
+      "The game is timed. Make various shots on the playfield to earn back time."
+     ],
+     [
+      "Sudden Death",
+      "Timer hits zero? Keep your ball: if you lose it, the game is over."
+     ],
+     [
+      "In the bank",
+      "Spin the on-screen wheel to advance. Watch your position on the playfield and avoid the guard chasing you."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Lighting the wheel",
+      "Go through the mini flipper lane at the top right, or shoot into the ramp."
+     ],
+     [
+      "Collecting the wheel",
+      "When the yellow lamp is lit, aim for the Main Bank entrance. You score the value shown by the wheel, at the center of the timer."
+     ],
+     [
+      "Magic Tokens",
+      "Replay your Magic Tokens: they hold surprises."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

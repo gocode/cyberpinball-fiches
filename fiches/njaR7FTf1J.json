@@ -1,0 +1,97 @@
+{
+ "guide": {
+  "id": "big-trouble-in-little-china",
+  "vps": [
+   "njaR7FTf1J"
+  ],
+  "title": "Big Trouble in Little China ",
+  "sub": "Original · 2026",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Lance les *six modes principaux* et termine-les pour aller défier *Lo Pan*.",
+    "note": "Commence par envoyer la bille à fond dans l’orbite de quête : le scoop monte. Vise-le ensuite pour démarrer un mode."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Super Spinner : fais 125 tours au spinner du haut pour lancer un multiball à 2 billes.",
+     "Frappe Wildman encore et encore pour le vaincre et toucher un jackpot. Il demande plus de coups à chaque fois.",
+     "Miao Yin Multiball : s’il ne te reste qu’une bille, la lumière Henry s’allume. Tu as 10 secondes pour réussir l’orbite droite et relancer.",
+     "Cette relance exige d’avoir verrouillé 3 billes. Elle ne sert qu’une fois par multiball."
+    ]
+   },
+   {
+    "title": "Mode final",
+    "steps": [
+     "Après 2, 4 puis 6 modes terminés, un mini wizard se déclenche.",
+     "Rain ajoute du vent, Thunder secoue la table, Lightning peut bloquer un flipper à la fois.",
+     "Pour le grand final, termine les 6 modes principaux, puis tire 5 fois sous la rampe du crâne.",
+     "Marque 5 super jackpots, puis bats Lo Pan pour décrocher le mega jackpot."
+    ]
+   },
+   {
+    "title": "Les six modes",
+    "tips": [
+     [
+      "Mode 1",
+      "Alterne tube du dragon et passage sous la rampe tout à droite, en 4 tirs."
+     ],
+     [
+      "Mode 2",
+      "Réussis 8 tirs. Un tour complet par l’arrière (wraparound) compte double."
+     ],
+     [
+      "Mode 3",
+      "Alterne les deux orbites intérieures, en 4 tirs."
+     ],
+     [
+      "Mode 4",
+      "Alterne la rampe tout à gauche et le passage sous la rampe tout à droite, en 4 tirs."
+     ],
+     [
+      "Mode 5",
+      "Alterne spinner du haut et spinner du bas, en 4 tirs."
+     ],
+     [
+      "Mode 6",
+      "Enchaîne rampe gauche, rampe droite, orbite gauche et spinner en bas à droite."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Skill shots",
+      "Super : orbite gauche puis rampe droite. Freaky : orbite du haut sans toucher les bumpers."
+     ],
+     [
+      "WANG",
+      "Allume les lettres par les couloirs du bas pour obtenir sauve-bille ou kickbacks pendant 20 secondes."
+     ],
+     [
+      "Multiplicateurs",
+      "Les 4 cibles tombantes JACK montent celui du plateau, perdu avec la bille. Mind, Body, Soul montent celui du bonus, qui reste."
+     ],
+     [
+      "Eggschen",
+      "5 passages par l’orbite intérieure droite et le tube du dragon donnent une balle (6 au plus). Encaisse à l’orbite gauche allumée."
+     ],
+     [
+      "Eddie",
+      "Déclenche son aide avec l’un des boutons Magna Save."
+     ],
+     [
+      "Extra ball",
+      "Gagne-la par les retours d’égout, 3 victoires sur Wildman, le mystery ou le record de combos. Prends-la à l’orbite Extra Ball."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

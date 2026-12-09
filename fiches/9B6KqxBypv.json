@@ -1,0 +1,97 @@
+{
+ "guide": {
+  "id": "darkest-dungeon",
+  "vps": [
+   "9B6KqxBypv"
+  ],
+  "title": "Darkest Dungeon",
+  "sub": "Original · 2023",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Monte une équipe de héros, équipe-la et descends dans les donjons. *Gagne tous les donjons* pour ouvrir le Wizard Mode.",
+    "note": "Commence par le scoop Inn pour former ton équipe."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Frappe la bille captive 10 fois pour allumer les locks. Tu touches aussi un Jackpot.",
+     "Quand la lumière clignote, sers-toi du Magna Save gauche pour bloquer la bille.",
+     "Le Magna Save droit la relâche et l’envoie automatiquement vers le plateau supérieur.",
+     "Bloque 3 billes pour lancer un multiball à 5 billes.",
+     "Vise tous les tirs principaux : ils donnent des jackpots.",
+     "Après 3 jackpots, va chercher le Super Jackpot."
+    ]
+   },
+   {
+    "title": "Mode final",
+    "steps": [
+     "Entre dans le scoop Inn pour commencer.",
+     "Recrute 4 héros par la rampe Crew ou les orbites. La bille captive change le prochain héros.",
+     "Réunis 5 objets : rampe Equip, scoop Chest ou scoop Quest.",
+     "Équipe complète ? Entre dans le scoop Quest pour lancer le combat.",
+     "Monstres vaincus, retourne au scoop Quest pour sortir avec le butin.",
+     "Gagne tous les donjons pour débloquer le Wizard Mode."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Ruins",
+      "Touche 8 fois une orbite ou une rampe."
+     ],
+     [
+      "Cove",
+      "Fais 24 touches dans les pop bumpers."
+     ],
+     [
+      "Weald",
+      "Poursuis la lumière clignotante dans les couloirs, 8 fois."
+     ],
+     [
+      "Warrens",
+      "Touche chaque cible fixe du plateau supérieur 2 fois."
+     ],
+     [
+      "Bosses",
+      "Bats le boss pour gagner un Gold Sack."
+     ],
+     [
+      "Side Missions",
+      "Complète les lettres SPECIAL et la cible Initiation pour lancer le mode."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Extra Ball",
+      "Utilise Medicine : la rampe Crew s’allume pour l’Extra Ball."
+     ],
+     [
+      "Objets",
+      "Vise le scoop Pandora pour utiliser un objet : Bandage, Shovel, Key, Medicine ou Vial."
+     ],
+     [
+      "Torches",
+      "Touche-les pour garder la lumière. Dans le noir, le multiplicateur monte, mais tu vois moins bien."
+     ],
+     [
+      "Heartbeat",
+      "Tue des monstres pour relancer le chrono. S’il expire, un héros meurt."
+     ],
+     [
+      "Gold Sacks",
+      "Échange-les contre des points, ou pour reprendre ta progression à la partie suivante."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

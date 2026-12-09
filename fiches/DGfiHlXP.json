@@ -1,0 +1,51 @@
+{
+ "guide": {
+  "id": "ice-fever",
+  "vps": [
+   "DGfiHlXP"
+  ],
+  "title": "Ice Fever",
+  "sub": "Gottlieb · 1985",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Marque des buts avec la *bille captive*, allume *F-E-V-E-R* et complète *I-C-E* en haut du plateau.",
+    "note": "Commence par les couloirs du haut et le passage supérieur."
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "HAT TRICK",
+      "Frappe la bille captive pour marquer des buts. Au troisième, le multiplicateur de bonus progresse."
+     ],
+     [
+      "F-E-V-E-R",
+      "Passe dans le passage supérieur, sous le portillon, pour allumer les lettres."
+     ],
+     [
+      "F-E-V-E-R BONUS",
+      "Chaque lettre allumée vaut 10 000. Allumes-en le plus possible."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "SPECIAL",
+      "Complète F-E-V-E-R : le passage supérieur clignote. Retournes-y pour le Special."
+     ],
+     [
+      "EXTRA BALL",
+      "Complète I-C-E dans les couloirs du haut. Un couloir violet s'allume alors : passes-y pour gagner la bille supplémentaire."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

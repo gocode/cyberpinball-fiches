@@ -1,0 +1,68 @@
+{
+ "guide": {
+  "id": "big-hit",
+  "vps": [
+   "EpbYdnK5zg"
+  ],
+  "title": "Big Hit",
+  "sub": "Gottlieb · 1977",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {},
+    "intro": "Abats les cibles tombantes pour *allumer le Special*. Vise un groupe entier, à gauche ou à droite.",
+    "note": "Commence par choisir un côté et termine son groupe de cibles."
+   },
+   {
+    "title": "Le Special",
+    "tips": [
+     [
+      "Cibles tombantes",
+      "Chaque cible abattue rapporte 500 points."
+     ],
+     [
+      "Allumer",
+      "Termine le groupe gauche ou droit : le rollover correspondant s’allume pour le Special."
+     ],
+     [
+      "Encaisser",
+      "Passe sur le Special allumé. Les cibles se relèvent alors."
+     ],
+     [
+      "Nouvelle bille",
+      "Les cibles se relèvent aussi après chaque bille. Finis ton groupe sans perdre la bille."
+     ],
+     [
+      "Partie en 5 billes",
+      "La carte annonce que le Special s’allume en alternance. Regarde la lampe avant de viser."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Bumpers",
+      "Ils valent 100 ou 1 000 points, selon le réglage de la table."
+     ],
+     [
+      "Boutons rollover",
+      "Eux aussi valent 100 ou 1 000 points, selon le réglage."
+     ],
+     [
+      "Loterie finale",
+      "Après la partie, un numéro s’affiche au fronton. S’il égale les deux derniers chiffres de ton score, tu gagnes 1 partie gratuite."
+     ],
+     [
+      "Tilt",
+      "Secoue avec retenue. Certaines cartes précisent que le tilt ne pénalise que la bille en jeu."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

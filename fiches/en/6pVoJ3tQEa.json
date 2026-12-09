@@ -1,0 +1,59 @@
+{
+ "guide": {
+  "id": "american-country",
+  "vps": [
+   "6pVoJ3tQEa"
+  ],
+  "title": "American Country",
+  "sub": "Original · 2024",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Choose your song, then *start multiballs* to score big. Each song activates features, multiballs and a higher score.",
+    "note": "Start with the SONG targets: they cycle through the songs and let you pick one."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "TOUR MULTIBALL: light the letters T-O-U-R. Then aim for the tour jackpots.",
+     "COUNTRY POP MULTIBALL: complete the COUNTRY POP targets. A fast multiball, with jackpots.",
+     "COUNTRY AMERICANA MULTIBALL: complete the COUNTRY AMERICANA targets. The jackpots are boosted here."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "PICKUP JACKPOT",
+      "Shoot up the PICKUP ramp to collect this jackpot. Its value climbs during a multiball."
+     ],
+     [
+      "LIBERTY BELL",
+      "Hit the bell: big points, lit features and progress toward multiballs."
+     ],
+     [
+      "B-A-N-D",
+      "Complete these lanes to light multiballs, advance features and score more."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Extra ball: lighting it",
+      "Complete the lit objective: songs, B-A-N-D or other progress."
+     ],
+     [
+      "Extra ball: collecting it",
+      "Then shoot into the lit EXTRA BALL shot."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

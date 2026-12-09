@@ -1,0 +1,65 @@
+{
+ "guide": {
+  "id": "transporter-the-rescue",
+  "vps": [
+   "84mCc7bc"
+  ],
+  "title": "Transporter the Rescue",
+  "sub": "Bally · 1989",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Abats les cibles R-E-S-C-U-E, verrouille des billes dans le vaisseau U.N. Orion, puis lance le multiball par le Transporter. *Va chercher le Jackpot.*",
+    "note": "Commence par les cibles tombantes R-E-S-C-U-E : elles ouvrent le verrouillage."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Complète les cibles R-E-S-C-U-E pour allumer le verrouillage dans l’U.N. Orion.",
+     "Verrouille deux billes dans le vaisseau.",
+     "Envoie ensuite une bille dans le Transporter : le multiball démarre.",
+     "Pendant le multiball, complète R-E-S-C-U-E dans l’ordre pour le Jackpot.",
+     "Renvoie des billes dans le vaisseau pour allumer le Special aux couloirs extérieurs."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Transporter",
+      "Plus la bille y fait de tours, plus la cible X-Cellerator vaut cher : de 10 000 à 1 million. Suis la valeur sur le fronton."
+     ],
+     [
+      "X-Cellerator",
+      "Passe par les couloirs de retour pour monter sa valeur, de 50 000 à 250 000. Elle est indiquée sur le plateau."
+     ],
+     [
+      "R-E-S-C-U-E",
+      "Le verrouillage allumé, continue d’abattre la série : chaque nouvelle série complète prend 50 000 de plus."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Skill shot",
+      "Au lancement, dose le lanceur pour envoyer la bille dans le couloir du spinner, sans passer le portillon du haut."
+     ],
+     [
+      "Couloirs S-O-S",
+      "Ils font monter le multiplicateur de 2X à 5X."
+     ],
+     [
+      "Extra Ball",
+      "Atteins 5X pour allumer le couloir d’Extra Ball."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

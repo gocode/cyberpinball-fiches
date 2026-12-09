@@ -1,0 +1,56 @@
+{
+ "guide": {
+  "id": "trailer",
+  "vps": [
+   "Repxea01"
+  ],
+  "title": "Trailer",
+  "sub": "Playmatic · 1985",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {},
+    "intro": "Abats les cibles pour allumer les lettres du bonus central et gagner les *lumières Super Bonus*. Vise aussi les trois trous éjecteurs pour décrocher le *Special*.",
+    "note": "Commence par les cibles à abattre : chacune allume une lumière au bonus central."
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Super Bonus",
+      "Chaque cible abattue allume une lumière du bonus central. Pour gagner une lumière Super Bonus, allume les lettres qu'elle indique et laisse les autres éteintes."
+     ],
+     [
+      "Combinaisons (1)",
+      "La carte montre dix combinaisons. En voici cinq : ACDFG, CFG, DCEFG, ABCDG et ABC."
+     ],
+     [
+      "Combinaisons (2)",
+      "Les cinq autres : ABDEG, ABCDEFG, BC, ABCFG et ABCDEF."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Étoiles",
+      "Envoie la bille dans les 3 trous éjecteurs pour allumer une étoile."
+     ],
+     [
+      "Special",
+      "Réussis cela 3 fois pour obtenir le Special."
+     ],
+     [
+      "Tilt",
+      "Secoue avec mesure : un tilt pénalise la bille en cours."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

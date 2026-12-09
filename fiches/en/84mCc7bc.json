@@ -1,0 +1,65 @@
+{
+ "guide": {
+  "id": "transporter-the-rescue",
+  "vps": [
+   "84mCc7bc"
+  ],
+  "title": "Transporter the Rescue",
+  "sub": "Bally · 1989",
+  "source": "Written for Cyber Pinball from the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Hit the R-E-S-C-U-E targets, lock balls in the U.N. Orion ship, then start multiball through the Transporter. *Go for the Jackpot.*",
+    "note": "Start with the drop targets R-E-S-C-U-E: they open the lock."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Complete the R-E-S-C-U-E targets to light the lock in the U.N. Orion.",
+     "Lock two balls in the ship.",
+     "Then send a ball into the Transporter: multiball starts.",
+     "During multiball, complete R-E-S-C-U-E in order for the Jackpot.",
+     "Send balls back into the ship to light the Special in the outer lanes."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Transporter",
+      "The more laps the ball makes there, the more the X-Cellerator target is worth: from 10,000 to 1 million. Follow the value on the backglass."
+     ],
+     [
+      "X-Cellerator",
+      "Pass through the return lanes to raise its value, from 50,000 to 250,000. It is shown on the playfield."
+     ],
+     [
+      "R-E-S-C-U-E",
+      "With the lock lit, keep hitting the series: each new completed series adds 50,000."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Skill shot",
+      "At launch, dose the plunger to send the ball into the spinner lane, without passing the top gate."
+     ],
+     [
+      "S-O-S Lanes",
+      "They raise the multiplier from 2X to 5X."
+     ],
+     [
+      "Extra Ball",
+      "Reach 5X to light the Extra Ball lane."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

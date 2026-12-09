@@ -1,0 +1,52 @@
+{
+ "guide": {
+  "id": "egg-head",
+  "vps": [
+   "EAufDz35"
+  ],
+  "title": "Egg Head",
+  "sub": "Gottlieb · 1961",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "shots": {},
+    "intro": "Play tic-tac-toe on the table. *Line up three X's or three O's* to win a free game.",
+    "note": "Start by choosing your symbol with a lit element."
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Choose X or O",
+      "Hit a lit ramp, floor button, or target. Your symbol is then selected."
+     ],
+     [
+      "Fill the grid",
+      "Once your symbol is chosen, hit a bumper. The matching square lights up with that symbol."
+     ],
+     [
+      "Make a line",
+      "Complete a line of X's or O's: you earn 1 replay."
+     ],
+     [
+      "More replays",
+      "The completed line also lights some ramps that change. Aim for them to earn more replays."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Score milestones",
+      "Each of these scores is worth 1 replay: 1200, 1400, 1600, and 1800 points."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

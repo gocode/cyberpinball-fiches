@@ -1,0 +1,51 @@
+{
+ "guide": {
+  "id": "teenage-mutant-ninja-turtles-stern-data-east-remix",
+  "vps": [
+   "uA2t19UU2O"
+  ],
+  "title": "Teenage Mutant Ninja Turtles (Stern / Da",
+  "sub": "Original · 2021",
+  "source": "Written for Cyber Pinball from an instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Choose your turtle, then aim for the *multiballs*, the *Training Missions* and the *Episodes*.",
+    "note": "At the start of the game, change the lit turtle with a flipper button. Launch the ball to confirm your choice."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "*Pizza Multiball*: lock 3 balls in the Ninja Pizza Parlor.",
+     "*Turtle Power Multiball*: first advance Turtle Power to light the right ramp.",
+     "Once the right ramp is lit, shoot it to start *Turtle Power Multiball*."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Training Missions",
+      "Send the ball behind the upper flipper to start them."
+     ],
+     [
+      "Episodes",
+      "When the television shot flashes, shoot it to start an episode."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Foot Combo",
+      "When it is lit, complete 1-2-3 to collect the Turtle Combo Awards."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

@@ -1,0 +1,69 @@
+{
+ "guide": {
+  "id": "mario-kart-pinball",
+  "vps": [
+   "JJudLgmP4L"
+  ],
+  "title": "Mario Kart Pinball",
+  "sub": "Original · 2022",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {},
+    "intro": "Fais avancer ta voiture et *termine la course*. Tu qualifies alors le *VICTORY CIRCLE*.",
+    "note": "Ton score de fin de course dépend de ta place : 1re, 2e, 3e ou moins bien."
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "VICTORY CIRCLE",
+      "Termine une course pour le qualifier. Il te propose alors un choix."
+     ],
+     [
+      "TOURNAMENT MODE",
+      "En fin de partie, avec des crédits sur la machine, tiens les deux boutons de flipper cinq secondes."
+     ]
+    ]
+   },
+   {
+    "title": "Extra ball et special",
+    "tips": [
+     [
+      "Course gagnée",
+      "Finis 1er : cela peut lancer une EXTRA BALL en hurry-up."
+     ],
+     [
+      "MYSTERY et FUEL TRADE",
+      "MYSTERY peut donner une EXTRA BALL. Avec plus de 10 de carburant, FUEL TRADE peut aussi en proposer une."
+     ],
+     [
+      "TRACK AWARD",
+      "Atteins la position 17 avec ta voiture : EXTRA BALL, une seule fois par joueur et par partie."
+     ],
+     [
+      "Dernière bille",
+      "Si ton score est sous 100 millions, l’EXTRA BALL en hurry-up est qualifiée."
+     ],
+     [
+      "SPECIAL",
+      "Égale ou bats le LAP TIME RECORD au chrono (STOP WATCH). Le record se consulte dans le statut, aux flippers."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Aide intégrée",
+      "En fin de partie, maintiens le flipper droit et appuie sur le gauche pour faire défiler les conseils de la table."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

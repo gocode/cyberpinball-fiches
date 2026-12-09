@@ -1,0 +1,67 @@
+{
+ "guide": {
+  "id": "elvira-and-the-party-monsters",
+  "vps": [
+   "3LNcE1yH"
+  ],
+  "title": "Elvira and the Party Monsters",
+  "sub": "Bally · 1989",
+  "source": "Written for Cyber Pinball from the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Party with the monsters: *lock 3 balls in the Skull* for multiball and *spell ELVIRA* to aim for 3 million.",
+    "note": "Start with the BAT lanes or the JAM targets: they activate the locks."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Complete the BAT lanes or the JAM drop targets to activate the locks.",
+     "Send 3 balls into the Skull. The eyes show how many are locked.",
+     "In multiball, aim for the Monster Slide and Party Punch ramps for the JACKPOT."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "ELVIRA",
+      "Clear the Dead Head, BAT, or JAM targets, then climb the Monster Slide to earn a letter. The full word lights the Skull: 3 million, on a timer."
+     ],
+     [
+      "Monster Slide",
+      "Its value climbs up to 1 million. After that, each pass scores 250,000 points and an ELVIRA letter."
+     ],
+     [
+      "Dead Heads",
+      "Hit the Dead Head targets: they light the heads on the backboard and feed the one-million shot on the Eject Hole."
+     ],
+     [
+      "Barbeque",
+      "Raise both Flip-Up targets to light it on the Eject Hole."
+     ],
+     [
+      "Boogie Bonus",
+      "Build it up with the JAM targets and the Jumper bumpers. The JAM targets also let you collect it at the Eject Hole."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Party Punch",
+      "Each shot into this ramp collects the current Potion value, then raises it."
+     ],
+     [
+      "Extra ball",
+      "Score 250,000 points on the Party Punch ramp to unlock it."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

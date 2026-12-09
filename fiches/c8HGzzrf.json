@@ -1,0 +1,64 @@
+{
+ "guide": {
+  "id": "aliens",
+  "vps": [
+   "c8HGzzrf"
+  ],
+  "title": "Aliens",
+  "sub": "Original · 2020",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {},
+    "intro": "Verrouille une bille au Hangar et lance le *multiball*. Complète aussi les lettres et les cibles tombantes pour allumer les récompenses.",
+    "note": "Commence par le tir du Hangar et les lettres USC-M-A-R-I-N-E-S."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Réussis le tir du Hangar une première fois : la bille est verrouillée.",
+     "Réussis-le une deuxième fois : le multiball démarre.",
+     "Après le multiball, enchaîne les tirs de rampe : chacun fait monter le multiplicateur du plateau."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "USC-M-A-R-I-N-E-S",
+      "Complète les lettres pour allumer HIVE aux 3 cibles tombantes, les spinners, X BALL et le SPECIAL du plateau."
+     ],
+     [
+      "Sentry guns (Sub-Level 3)",
+      "Abats les 3 cibles tombantes : tu allumes un couloir de retour vers les flippers et tu gagnes la valeur qui clignote."
+     ],
+     [
+      "X BALL",
+      "S'il est allumé, abats les 3 cibles tombantes pour l'obtenir."
+     ],
+     [
+      "BONUS HELD OVER",
+      "Quand HIVE est allumé, abats les 3 cibles tombantes pour avancer vers ce bonus conservé."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "A-B-C-D",
+      "Complète ces lettres pour monter le multiplicateur de bonus : 2X, 4X, 6X puis 8X."
+     ],
+     [
+      "Après 8X",
+      "Les lettres A-B-C-D rapportent ensuite 50 000 points."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

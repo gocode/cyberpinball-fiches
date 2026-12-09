@@ -1,0 +1,63 @@
+{
+ "guide": {
+  "id": "alaska",
+  "vps": [
+   "fJJ_7OYJqy"
+  ],
+  "title": "Alaska",
+  "sub": "Interflip · 1978",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Fais monter ton *bonus* et abats les cibles pour décrocher l’*Extra Ball* et le *Special*.",
+    "note": "Commence par les couloirs du centre : ils multiplient le bonus et renforcent les bumpers."
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Extra Ball",
+      "Abats toutes les cibles tombantes et touche aussi la cible centrale."
+     ],
+     [
+      "Special à gauche",
+      "Touche les 5 cibles de gauche, puis vise le trou éjecteur gauche."
+     ],
+     [
+      "Special à droite",
+      "Touche les 5 cibles de droite, puis vise le trou éjecteur droit."
+     ],
+     [
+      "Double Bonus",
+      "Passe par le couloir central gauche. Les bumpers des côtés rapportent alors davantage."
+     ],
+     [
+      "Triple Bonus",
+      "Passe par le couloir central droit. Le bumper central rapporte alors davantage."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Avancer le bonus",
+      "Passe par les couloirs latéraux du haut."
+     ],
+     [
+      "Cibles utiles",
+      "La cible centrale et les cibles des deux côtés font aussi avancer le bonus."
+     ],
+     [
+      "Special de fin",
+      "En fin de partie, un nombre s’affiche. S’il correspond aux deux derniers chiffres de ton score, tu gagnes un Special."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

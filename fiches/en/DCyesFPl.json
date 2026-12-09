@@ -1,0 +1,71 @@
+{
+ "guide": {
+  "id": "jokerz",
+  "vps": [
+   "DCyesFPl"
+  ],
+  "title": "Jokerz!",
+  "sub": "Williams · 1988",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Score big with *card hands*, *drop targets*, the ramps, and Multiball and its *Jackpot*.",
+    "note": "At launch, aim for the flashing lane: it pays the WILD CARD value."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Hit the center target: it raises the ramp for the LOCK.",
+     "During Multiball, go through the ramp to light the card colors.",
+     "Light all 4 colors to score the Jackpot."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Card Hands",
+      "Complete A, K, Q, J, 10: 100,000 points and the TABLE BONUS. The 5th bell lights the Special."
+     ],
+     [
+      "MILLION",
+      "Clear the 3 rows of drop targets to light it. Then complete another row while it flashes."
+     ],
+     [
+      "Ramp Bonus",
+      "The left ramp raises it. The right ramp collects it."
+     ],
+     [
+      "DOUBLE YOUR SCORE",
+      "On the last ball, make both ramps within the time limit to double your score."
+     ],
+     [
+      "Draw Poker",
+      "The eject hole changes your hand on the pediment. Win: Special, Extra Ball, or points."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "WILD CARD",
+      "Adjust your launch to reach the flashing lane."
+     ],
+     [
+      "B-E-T",
+      "Complete these three letters to advance the X multiplier."
+     ],
+     [
+      "Extra Ball",
+      "Watch the X: when it flashes, the Extra Ball is in play."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

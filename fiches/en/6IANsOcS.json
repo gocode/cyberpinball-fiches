@@ -1,0 +1,64 @@
+{
+ "guide": {
+  "id": "tom-jerry",
+  "vps": [
+   "6IANsOcS"
+  ],
+  "title": "Tom & Jerry",
+  "sub": "Original · 2018",
+  "source": "Written for Cyber Pinball from the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Score as much as you can in 5 balls. *Spell CARTOON* for the Special, aim for the Extra Ball with the drop targets, and raise your bonus multiplier.",
+    "note": "Start with the three top lanes: completing them advances the Laugh-O-Meter multiplier."
+   },
+   {
+    "title": "Multiball Madness",
+    "steps": [
+     "During Multiball Madness, hit everything you can: every hit adds points.",
+     "Each hit is worth 800 times your bonus multiplier, on top of its normal score.",
+     "So raise the Laugh-O-Meter: it increases these points.",
+     "The Tom ramp can start Multiball Madness. In that case, it does not advance CARTOON."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Backyard Bash",
+      "During this mode, complete the top lane sequence to advance through CARTOON."
+     ],
+     [
+      "Special",
+      "The Tom ramp also advances CARTOON, except when it starts the multiball. Full word: the Special lights up. Pass through the lit gate to collect it."
+     ],
+     [
+      "T&J Pin\"Brawl\" Bonus",
+      "Hit the Tom figure nonstop: the score goes up 100 with each hit. It goes back to the start when the captive ball comes to a stop."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Extra Ball",
+      "Complete both target banks, Fish Bone-Us and Tom Hits, to progress toward lighting it. Then knock down the flashing bank."
+     ],
+     [
+      "Laugh-O-Meter",
+      "Collect the 7 cheese pieces or complete the three top lanes to raise the multiplier."
+     ],
+     [
+      "See your bonus",
+      "It is shown during Multiball Madness. Otherwise, press the right flipper button when the ball reaches the plunger."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

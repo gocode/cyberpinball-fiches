@@ -1,0 +1,43 @@
+{
+ "guide": {
+  "id": "the-x-files",
+  "vps": [
+   "ImqfuWt4"
+  ],
+  "title": "The X Files",
+  "sub": "Sega · 1997",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Start the *File Cabinet* and *The Truth* multiballs. Complete *F-B-I* to play episodes.",
+    "note": "At the start of the game, choose Mulder or Scully. Then aim for the cabinet or the right ramp."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "File Cabinet Multiball: hit the cabinet several times.",
+     "Then send the ball inside the cabinet.",
+     "The Truth: make the shots where an \"X\" is lit.",
+     "Complete the big \"X\" to start this multiball."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Episodes",
+      "Climb the right ramp to spell F-B-I. The complete word starts an episode."
+     ],
+     [
+      "Mulder or Scully",
+      "Choose your agent at the start of the game. This choice unlocks secret bonuses."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

@@ -1,0 +1,59 @@
+{
+ "guide": {
+  "id": "route-66",
+  "vps": [
+   "vu8wNP_6VX"
+  ],
+  "title": "Route 66",
+  "sub": "Original · 2024",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Roule sur la Route 66, de Chicago à Los Angeles. *Garde la bille en vie* : le compteur noir tourne tant qu’elle est en jeu.",
+    "note": "Commence par viser les cibles dont la flèche clignote."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Fais durer ta bille pour avaler les miles.",
+     "À chaque tranche de 100 miles, une bille de plus part toute seule. MULTI-BALL s’affiche sur le projecteur.",
+     "Chaque bille du multiball est protégée pendant 10 secondes."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Flèches",
+      "Touche une cible quand sa flèche clignote : tu gagnes des points bonus."
+     ],
+     [
+      "BONUS",
+      "Abats toutes les cibles de gauche, ou toutes celles de droite, pour allumer une lettre de BONUS."
+     ],
+     [
+      "Encaisser le bonus",
+      "Envoie la bille dans le trou éjecteur. Le bonus est aussi compté à la fin de la bille."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Ball saver",
+      "Chaque nouvelle bille est protégée 10 secondes. SHOOT AGAIN clignote pendant ce temps."
+     ],
+     [
+      "Musique",
+      "Pousse le joystick à droite pour changer de morceau."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

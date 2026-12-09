@@ -1,0 +1,82 @@
+{
+ "guide": {
+  "id": "watchmen",
+  "vps": [
+   "RsM-zAio"
+  ],
+  "title": "Watchmen",
+  "sub": "Original · 2019",
+  "source": "Written for Cyber Pinball based on an instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Play the modes of the five characters. *Complete each of them 3 times* to unlock the Wizard Modes. At the same time, aim for Owlship Multiball."
+   },
+   {
+    "title": "Owlship Multiball",
+    "steps": [
+     "Aim for the green-lit loops to prepare the lock.",
+     "Then go up the ramps to lock the balls.",
+     "During multiball, follow the green lights."
+    ]
+   },
+   {
+    "title": "Wizard Modes",
+    "steps": [
+     "Start each character's mode.",
+     "Follow its color to finish it.",
+     "Complete each of the five modes 3 times to access the Wizard Modes."
+    ]
+   },
+   {
+    "title": "Character Modes",
+    "tips": [
+     [
+      "Rorschach",
+      "Light it at the left drop targets. Go to the center hole, then aim for the orange lights."
+     ],
+     [
+      "Nite Owl",
+      "Light it via the left ramp, then aim for the white lights."
+     ],
+     [
+      "Ozymandias",
+      "Light it at the spinner, then aim for the purple lights."
+     ],
+     [
+      "Silk Spectre",
+      "Light it via the right ramp, then aim for the yellow lights."
+     ],
+     [
+      "Dr Manhattan",
+      "Reach the right hole, behind the drop targets. Then aim for the blue lights."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Sugar Cubes",
+      "Collect them to light the extra ball, the Mystery and the \"X\" in the return lanes."
+     ],
+     [
+      "The \"X\"",
+      "Pass over it to multiply the value of your next shot."
+     ],
+     [
+      "Mystery",
+      "Hit the red arrows on the upper playfield. Then go get the prize at the center hole."
+     ],
+     [
+      "Double Scoring",
+      "Hit the turquoise targets on the upper playfield to light double scoring."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

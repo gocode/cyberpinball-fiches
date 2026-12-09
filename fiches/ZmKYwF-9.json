@@ -1,0 +1,55 @@
+{
+ "guide": {
+  "id": "big-shot",
+  "vps": [
+   "ZmKYwF-9"
+  ],
+  "title": "Big Shot",
+  "sub": "Gottlieb · 1974",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {},
+    "intro": "Marque un maximum de points et vise le Special. Pour l’allumer, touche *les numéros 1 à 8* ou *les numéros 8 à 15*."
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Special",
+      "Complète une des deux séries, 1 à 8 ou 8 à 15. Le « Special When Lit » s’allume alors en alternance."
+     ],
+     [
+      "Drop targets",
+      "Abats-les : ces cibles tombantes valent 500 points."
+     ],
+     [
+      "Bumper",
+      "Vise-le quand il est allumé. Il vaut alors 100 points en partie à 5 billes, ou 1000 points en partie à 3 billes."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Replay à la loterie",
+      "En fin de partie, un numéro s’affiche au fronton. S’il correspond aux deux derniers chiffres de ton score, tu gagnes 1 replay."
+     ],
+     [
+      "Tilt",
+      "Un tilt ne t’élimine pas de la partie."
+     ],
+     [
+      "À deux",
+      "Joue seul ou à deux. Suis le fronton pour savoir à qui le tour."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

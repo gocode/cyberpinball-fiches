@@ -1,0 +1,52 @@
+{
+ "guide": {
+  "id": "thundercats-pinball",
+  "vps": [
+   "ZiuRa5QxKD"
+  ],
+  "title": "Thundercats Pinball",
+  "sub": "Original · 2023",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Enter the lair to start *the trials* and *the boss battles*. Defeat the mutants, then the bosses.",
+    "note": "Start by aiming for the lair."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Enter the lair to start a boss battle.",
+     "Hit whatever is lit: targets, ramps and bumpers. This is how you defeat the boss.",
+     "From one boss battle to the next, the number of balls goes up: 2, 3, 4, then 5.",
+     "Light all the letters T-R-I-A-L in the lanes: one extra ball comes into play on the playfield."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "The trials (trials)",
+      "Enter the lair to start them. Then shoot the lit ramps to defeat the mutants and complete the trials."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "S-N-A-R-F",
+      "Complete the word to hit a bonus."
+     ],
+     [
+      "J-A-G-A",
+      "Complete the word to light the extra ball."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

@@ -1,0 +1,67 @@
+{
+ "guide": {
+  "id": "fire",
+  "vps": [
+   "HGEZhWjM"
+  ],
+  "title": "Fire!",
+  "sub": "Williams · 1987",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "The city is on fire. *Put out the fires as fast as you can*: that's how you score the most.",
+    "note": "Start with the two sets of 3 targets at the bottom to open access to the buildings."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "When the LITES RESCUE shot is lit, make it.",
+     "The ladder ramp lifts: free the trapped firefighters to start the multiball.",
+     "During the multiball, put out all the fires to score 1 million."
+    ]
+   },
+   {
+    "title": "Buildings and Ramps",
+    "tips": [
+     [
+      "Left building",
+      "Complete the 3 targets at the bottom left. The right ramp lowers and opens the left building for you."
+     ],
+     [
+      "Right building",
+      "Complete the 3 targets at the bottom right. The left ramp lowers and opens the right building for you."
+     ],
+     [
+      "TURNAROUND",
+      "This shot at the top center raises the hydrant. If it is lit, it also raises the ladder ramp."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Skill shot",
+      "Time your launch to earn 10K to 100K. The last contact hit on the way up sets the points."
+     ],
+     [
+      "Bonus",
+      "TURNAROUND raises the multiplier: 2X, 3X, 4X, 5X, then 10X."
+     ],
+     [
+      "SPECIAL",
+      "Keep doing TURNAROUND after 10X to light SPECIAL."
+     ],
+     [
+      "EXTRA BALL",
+      "Rescue the left victim and the right victim to light it."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

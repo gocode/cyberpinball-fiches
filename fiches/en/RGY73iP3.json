@@ -1,0 +1,61 @@
+{
+ "guide": {
+  "id": "al-s-garage-band-goes-on-a-world-tour",
+  "vps": [
+   "RGY73iP3"
+  ],
+  "title": "Al's Garage Band Goes on a World Tour",
+  "sub": "Alvin G. · 1992",
+  "source": "Written for Cyber Pinball from the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "shots": {},
+    "intro": "Advance your band until you *land a record deal*. Chain the cities with the loops and start the *multiball*.",
+    "note": "Start with the Dr. Skins, Delmore and Stitchy targets to prepare the locks."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Complete the Dr. Skins, Delmore and Stitchy targets: the Gig Lock lights up.",
+     "Lock 2 balls.",
+     "Then shoot up the C.D. ramp or the video ramp to start multiball.",
+     "During multiball, aim for the C.D. ramp for the Jackpot."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "World Tour",
+      "Complete the loops to win cities. Collect them all to land the World Tour."
+     ],
+     [
+      "Rock & Roll",
+      "Each C.D. or video ramp gives you a letter. Spell the name: the playfield points go 2X or 3X for a limited time."
+     ],
+     [
+      "Metal Monster",
+      "Play the guitar to win the flashing prize. Metal Monster pays out the flashing guitar value."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "M-I-X",
+      "Complete the M-I-X lanes: the multiplier goes up and Video Mode lights up. Follow the on-screen prompts."
+     ],
+     [
+      "Kickback",
+      "Complete T-O-U-R to light it."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

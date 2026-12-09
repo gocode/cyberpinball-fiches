@@ -1,0 +1,87 @@
+{
+ "guide": {
+  "id": "shooting-the-rapids-deluxe",
+  "vps": [
+   "RkePnFCWZa"
+  ],
+  "title": "Shooting The Rapids Deluxe",
+  "sub": "Original · 2026",
+  "source": "Written for Cyber Pinball based on an instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Ride the rapids and score big: *start multiball*, start missions and mini-games, then build up your bonus.",
+    "note": "To begin, aim for the letters R-I-V-E-R and work the slingshots."
+   },
+   {
+    "title": "Native Multiball",
+    "steps": [
+     "Hit the slingshots 10 times to open the LOCK.",
+     "When MULTIBALL is lit, aim for the bear hole on the main playfield.",
+     "During multiball, shoot the flashing ramps and lanes: the jackpots are progressive."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Missions",
+      "With R-I-V-E-R, light the MODE START lamps. Then hit both targets once each."
+     ],
+     [
+      "Mini-games",
+      "Take the LOOP ramp twice to start one."
+     ],
+     [
+      "Mini-game Challenges",
+      "Sun: hit the 3 S-U-N targets. Wind: 5 passes through the WIND ramp. Moon: 20 turns on the MOON spinner."
+     ],
+     [
+      "Totem Echo",
+      "Pass through each F-L-O-W lane twice to activate the totems."
+     ],
+     [
+      "Spirit Rapids",
+      "Complete R-O-C-K: each bumper is worth 200k for 60 seconds."
+     ],
+     [
+      "Tomahawk Spin",
+      "30 turns on the left or right spinner light the 100k bonus on the slingshot on the same side. There is also a 40-second time limit."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Master Shot",
+      "At launch, watch the 3 red lights."
+     ],
+     [
+      "Net Bonus",
+      "The NET targets light the Capsize Award: then go into a lit hole for 1M."
+     ],
+     [
+      "Water Combo",
+      "Light NET three times to get it as a bonus: it is worth 3M."
+     ],
+     [
+      "Bonus X",
+      "B-O-W raises the end-of-ball bonus. At 10x, you earn an extra ball."
+     ],
+     [
+      "Ball Return",
+      "R-E-T-U-R-N gives 30 seconds of ball save. Reactivate it while its lamp flashes: 3M."
+     ],
+     [
+      "Kick Back",
+      "Complete C-A-N-O-E to light the kickback."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

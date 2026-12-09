@@ -1,0 +1,65 @@
+{
+ "guide": {
+  "id": "viper-night-drivin",
+  "vps": [
+   "D6pSfkMH"
+  ],
+  "title": "Viper Night Drivin'",
+  "sub": "Sega · 1998",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Lance le *Multiball* par les trous du centre, puis va chercher les *Jackpots* sur les rampes. Vise les tirs qui clignotent.",
+    "note": "Commence par les trous du centre, jusqu’à ce que « LOCK » s’allume."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Tire dans les trous du centre jusqu’à allumer « LOCK ».",
+     "Bloque deux billes : le Multiball démarre.",
+     "Monte la rampe centrale pour le Jackpot.",
+     "Bloque à nouveau deux billes pour viser le Double Jackpot.",
+     "Une fois le Double Jackpot réussi, vise les rampes gauche et droite : le Super Jackpot y est allumé."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Notepad",
+      "La rampe gauche lance l’événement qui clignote. Parcours les miles demandés, puis retourne à cette rampe pour « Notepad »."
+     ],
+     [
+      "Mystery Call",
+      "Complète Cell Phone, puis tire la rampe gauche allumée : tu reçois un bonus mystère."
+     ],
+     [
+      "Rabid Raccoons Round",
+      "Touche les ratons laveurs sauteurs. Complète la série pour lancer la manche."
+     ],
+     [
+      "Double Scoring",
+      "Complète Snake Rumble Roll pour allumer Combo. Réussis le combo à la rampe droite, puis passe par le couloir de retour gauche allumé."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Post-Save",
+      "Touche les cibles du bas allumées. Quand le plot central s’allume, appuie sur le bouton de lancement pour l’activer."
+     ],
+     [
+      "Écran",
+      "Dès que tu peux, lève les yeux vers l’afficheur : il te dit quoi faire."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

@@ -1,0 +1,50 @@
+{
+ "guide": {
+  "id": "solar-ride",
+  "vps": [
+   "vfXW5ICv"
+  ],
+  "title": "Solar Ride",
+  "sub": "Gottlieb · 1979",
+  "source": "Written for Cyber Pinball from the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Score as many points as you can in 5 balls. *Knock down the drop targets* to raise the bonus multiplier.",
+    "note": "Start with the drop targets: they raise the multiplier and set up the Special."
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Special",
+      "Knock down the four drop targets around the center one first. The center target then lights up for the Special."
+     ],
+     [
+      "Extra Ball",
+      "Watch your bonus. At 5000, 10000 or 15000, the return rollover lights up: roll over it for the Extra Ball."
+     ],
+     [
+      "Extra Bonus",
+      "It adds 3 to the value of your bonus."
+     ],
+     [
+      "Bumpers",
+      "Each pop bumper hit is worth 100 points."
+     ],
+     [
+      "Tilt",
+      "A tilt does not eliminate you from the game."
+     ],
+     [
+      "Replay",
+      "At the end of the game, a number shows on the backbox. If it matches the last two digits of your score, you win a replay."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

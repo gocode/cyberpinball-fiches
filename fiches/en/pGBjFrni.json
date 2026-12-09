@@ -1,0 +1,58 @@
+{
+ "guide": {
+  "id": "quick-draw",
+  "vps": [
+   "pGBjFrni"
+  ],
+  "title": "Quick Draw",
+  "sub": "Gottlieb · 1975",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Score as many points as you can. *Hit the drop targets* to raise your bonus, and complete *A-B-C* to make the table more generous. Start with these two objectives."
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Drop Targets",
+      "Each target you knock down and count advances the bonus, up to 15,000."
+     ],
+     [
+      "Special at the Holes",
+      "Knock down 5 targets: the ejector holes light up for the Special."
+     ],
+     [
+      "Black Targets",
+      "Knock down all 10 targets. They stand back up, then the 8 yellow ones drop. Aim for the 2 black ones in the center: 5,000 points each."
+     ],
+     [
+      "A-B-C",
+      "Complete the upper lanes. You raise the value of the holes and bring the bumpers up to 100 points."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Ejector Holes",
+      "Aim for the left hole and the right hole: up to 4,000 points, or the Special if it is lit."
+     ],
+     [
+      "Extra Ball and Bonus",
+      "The A-B-C sequence also lights the Extra Ball, the Double Bonus and the Triple Bonus."
+     ],
+     [
+      "Outer Lanes",
+      "When their Special is lit, passing through an outer lane awards it."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

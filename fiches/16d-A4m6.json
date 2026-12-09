@@ -1,0 +1,56 @@
+{
+ "guide": {
+  "id": "atlantis",
+  "vps": [
+   "16d-A4m6"
+  ],
+  "title": "Atlantis",
+  "sub": "Gottlieb · 1975",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {},
+    "intro": "Fais avancer la séquence *jusqu’au numéro 9* pour allumer les specials. Chaque special rapporte une partie gratuite.",
+    "note": "Commence par les passages et cibles jaunes allumés, et par les cibles tombantes."
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Séquence",
+      "Fais-la progresser avec un élément jaune allumé, ou en abattant toutes les cibles tombantes."
+     ],
+     [
+      "Jaunes",
+      "Passages et cibles jaunes valent 500. Allumés, ils font avancer la séquence et valent 3000 en partie à 5 billes, 5000 à 3 billes."
+     ],
+     [
+      "Cibles tombantes",
+      "Abats-les toutes : tu marques 5000, la séquence avance et elles se relèvent."
+     ],
+     [
+      "Special",
+      "Passe le numéro 9 de la séquence, puis vise les specials allumés."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Partie gratuite",
+      "En fin de partie, un numéro s’affiche au fronton. S’il correspond aux deux derniers chiffres de ton score, tu gagnes une partie."
+     ],
+     [
+      "Réglage 3 ou 5 billes",
+      "Regarde le nombre de billes de ta partie : il change la valeur des éléments jaunes allumés."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

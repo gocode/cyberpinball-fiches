@@ -1,0 +1,59 @@
+{
+ "guide": {
+  "id": "fast-and-furious",
+  "vps": [
+   "ZYQe6vnRnu"
+  ],
+  "title": "Fast and Furious",
+  "sub": "Original · 2022",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "You have 3 balls. Start the *Multiball*, chain the loops for the *Jackpot*, and build your points by hitting the speed levels.",
+    "note": "Start with the ramp: it lights the traffic lights."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Shoot the ramp to light the traffic lights.",
+     "Lock 3 balls in the hideout.",
+     "The Multiball starts: the chase is on."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Supercharger",
+      "Aim for the outer loop to start the magnetic accelerator. Chain the loops to gain speed and grab the Jackpot."
+     ],
+     [
+      "Gear Shift",
+      "The plunger works as a gear lever. Shift gears at the ideal speed to multiply scores and bonuses."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Extra Ball",
+      "Complete target sets or reach loop levels to light it. Then go get it from the eject hole."
+     ],
+     [
+      "Kickback",
+      "Keep the left outlane lit to keep the automatic ball return."
+     ],
+     [
+      "Magna-Save",
+      "Ball heading for the right outlane? Press the extra flipper button: the magnet can save it."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

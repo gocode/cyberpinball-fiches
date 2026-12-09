@@ -1,0 +1,85 @@
+{
+ "guide": {
+  "id": "volkan-steel-and-metal",
+  "vps": [
+   "_sH_iZxRdK"
+  ],
+  "title": "Volkan Steel and Metal",
+  "sub": "Original · 2023",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Honore les commandes de métaux et d’alliages, et *garde un maximum d’argent* : c’est ton score.",
+    "note": "Commence par regarder les inserts qui clignotent : ils montrent ce que réclame la commande."
+   },
+   {
+    "title": "Les commandes",
+    "steps": [
+     "Réunis ce qui clignote : vapeur, électricité, charbon, minerais ou Strontium. Les quantités changent selon la commande.",
+     "Vise la coupelle Coal : le charbon attise le four et fait monter le haut fourneau à la bonne température.",
+     "Quand tout est réuni, la porte du Blast Furnace s’ouvre.",
+     "Tire dedans pour terminer la commande et toucher le bonus."
+    ]
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "MULTIBALL CHALLENGE : à chaque nouvelle bille, touche les deux cibles fléchées PostsUp qui clignotent.",
+     "Tire ensuite dans le Stoke Furnace pour lancer le multiball.",
+     "Le multiball démarre aussi tout seul aux niveaux 5 et 10.",
+     "HURRY UP, niveaux 2 à 4 et 6 à 9 : à la fin du chrono du multiball, tire deux fois dans le Blast Furnace. Trois Hurry Up au maximum."
+    ]
+   },
+   {
+    "title": "Tweed contre Baron",
+    "tips": [
+     [
+      "Choisir son camp",
+      "Avant de lancer la première bille, choisis Tweed ou Baron avec les boutons de flipper. Le mode à deux se choisit aussi à ce moment."
+     ],
+     [
+      "Seul",
+      "Ton argent va chez Tweed. Les deux cibles bleues l’envoient sur le score de Baron. Les deux cibles vertes le ramènent chez Tweed."
+     ],
+     [
+      "À deux",
+      "Tweed est le joueur 1, Baron le joueur 2. Les cibles font passer les points à l’adversaire : surveille les lumières pour savoir qui encaisse."
+     ],
+     [
+      "Victoire à deux",
+      "Le plus riche en fin de partie prend le contrôle de Volkan."
+     ],
+     [
+      "Multiplicateur",
+      "Après 4 changements de contrôle, les scores doublent. Après 4 de plus, ils triplent."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Étoiles et couloirs",
+      "Les étoiles allument les couloirs intérieurs et extérieurs. Réunis-les tous pour le multiplicateur de couloir. Tout se réinitialise quand un couloir est touché."
+     ],
+     [
+      "ADD-A-BALL BONUSES",
+      "Bonus progressif quand le Stoke Furnace ou le total des bumpers atteint 15, 25, 45 et 70, puis tous les 30."
+     ],
+     [
+      "Extra ball",
+      "Vise 15 couloirs intérieurs allumés, 25 coups sur la cible Carbon, 5 fois toutes les cibles tombantes au même niveau. Puis touche Carbon pour l’activer."
+     ],
+     [
+      "Scores de niveau",
+      "Les points comptent double au niveau 10 et triple au niveau 11."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

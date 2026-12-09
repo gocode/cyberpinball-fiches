@@ -1,0 +1,59 @@
+{
+ "guide": {
+  "id": "bad-cats-in-space",
+  "vps": [
+   "R6d_6FN_T7"
+  ],
+  "title": "Bad Cats In Space",
+  "sub": "Original · 2026",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Remplis le Fish Bowl pour allumer le *Galaxy Jackpot*, et lance le *Rocket Multiball* pour marquer gros.",
+    "note": "Commence par les cibles allumées et les orbites : elles font avancer le jeu."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Tire l’orbite gauche ou droite pour avancer vers le Rocket Multiball.",
+     "Complète les couloirs Rocket pour lancer le multiball.",
+     "Profite des billes en jeu pour faire grimper ton score."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Cosmic Targets",
+      "Vise les séries de cibles allumées : tu avances les modes, allumes des fonctions et montes ton Bonus."
+     ],
+     [
+      "Galaxy Jackpot",
+      "Ramasse des Laser Fish jusqu’à remplir le Fish Bowl. Tire ensuite le Jackpot allumé pour un très gros gain."
+     ],
+     [
+      "Moon Hop",
+      "Une orbite l’allume. Touche les cibles Moon dans l’ordre pour monter un combo. Finis la séquence pour le gros prix."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Bonus X",
+      "Cibles, orbites et combos augmentent le multiplicateur de ton Bonus, jusqu’à 5X."
+     ],
+     [
+      "Extra Ball",
+      "Réussis les tirs clés et les modes pour l’allumer, puis tire-la pour gagner une bille."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

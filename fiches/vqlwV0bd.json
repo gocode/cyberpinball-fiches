@@ -1,0 +1,61 @@
+{
+ "guide": {
+  "id": "michael-jordan",
+  "vps": [
+   "vqlwV0bd"
+  ],
+  "title": "Michael Jordan",
+  "sub": "Data East · 1992",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Abats les cibles tombantes pour lancer le *Multiball*, puis va chercher les *Jackpots* à la rampe. En parallèle, vise le *Shootout* et les *Stunts*.",
+    "note": "Commence par les bancs de cibles tombantes."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Complète les bancs de cibles tombantes pour allumer le Chicago Stadium.",
+     "Tire dans le Chicago Stadium (trou 2) pour lancer le Multiball.",
+     "Monte la rampe pour prendre le Jackpot.",
+     "Réussis les tirs 1st, 2nd et 3rd NBA Championship pour allumer le Double Jackpot.",
+     "Enchaîne encore la rampe pour le Quadruple Jackpot."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Shootout",
+      "Fais des tirs en orbite pour allumer les 6 Rings. Marque ensuite 6 paniers avec le bouton de la borne, avant de subir une faute."
+     ],
+     [
+      "Stunts",
+      "Complète 1st, 2nd et 3rd NBA Championship pour empocher la valeur du Stunt et voir son animation à l’écran."
+     ],
+     [
+      "Super Stunt",
+      "Réunis les 5 Stunts : tu gagnes 50 millions et l’animation spéciale."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Skill Shot",
+      "Au lancement, vise le panier allumé avec le pistolet en façade de la borne : 2 millions, et la bille est en jeu."
+     ],
+     [
+      "Extra Ball et Millions",
+      "Monte plusieurs fois par la Freeway : elle allume l’Extra Ball et rapporte des millions."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

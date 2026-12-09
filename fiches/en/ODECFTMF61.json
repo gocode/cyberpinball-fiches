@@ -1,0 +1,55 @@
+{
+ "guide": {
+  "id": "hot-racers",
+  "vps": [
+   "ODECFTMF61"
+  ],
+  "title": "Hot Racers",
+  "sub": "Original · 2026",
+  "source": "Written for Cyber Pinball from the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Turn off the rollovers and drop the drop targets. This moves you toward the *extra ball* and the *special*, and gives you more play time.",
+    "note": "Start with the X, Y and Z rollovers: they count toward the extra ball and the bonus."
+   },
+   {
+    "title": "Extra Time",
+    "tips": [
+     [
+      "Gaining time",
+      "Turn off all the top rollover lamps to add time units."
+     ],
+     [
+      "Right bank",
+      "Drop all its targets: this also adds time."
+     ],
+     [
+      "When it plays",
+      "Your extra time starts after you lose your last ball."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Extra ball",
+      "Turn off the three X, Y and Z rollovers to advance the extra ball lamps."
+     ],
+     [
+      "Special",
+      "Drop all the drop targets to advance the special lamps."
+     ],
+     [
+      "Dragon flame bonus",
+      "To collect the whole accumulated dragon flame bonus, turn off the top rollovers and X, Y, Z, or go through the right lane."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

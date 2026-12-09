@@ -1,0 +1,59 @@
+{
+ "guide": {
+  "id": "space-race",
+  "vps": [
+   "VgVurMOsQU"
+  ],
+  "title": "Space Race",
+  "sub": "Recel · 1977",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Fais grimper ton *bonus* : il s’ajoute à ton score à la fin de chaque bille. Vise les deux rangées de cinq cibles tombantes, à gauche et à droite.",
+    "note": "Commence par vider une rangée de cibles tombantes."
+   },
+   {
+    "title": "Double Bonus et Extra Ball",
+    "tips": [
+     [
+      "Cibles tombantes",
+      "Abats-les pour faire avancer le bonus. Elles allument aussi des couloirs et une cible du côté opposé."
+     ],
+     [
+      "Double Bonus",
+      "Complète une rangée pour allumer la cible centrale. Touche-la pour doubler le bonus."
+     ],
+     [
+      "Extra Ball",
+      "Une rangée complète allume aussi le couloir du haut, du même côté. Passe dedans pour gagner une bille."
+     ],
+     [
+      "Remise en place",
+      "Quand tu obtiens le Double Bonus, les rangées de cibles se relèvent."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Cibles fixes",
+      "Les cibles placées derrière les cibles tombantes font aussi avancer le bonus."
+     ],
+     [
+      "Couloirs de retour",
+      "La bille y roule lentement. Bloque-la sur le flipper ou renvoie-la tout de suite, sans tenter de transfert."
+     ],
+     [
+      "Couloirs extérieurs",
+      "La haute séparation peut y pousser une bille qui rebondit. Secoue la table tôt pour la sauver."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

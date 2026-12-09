@@ -1,0 +1,62 @@
+{
+ "guide": {
+  "id": "family-guy",
+  "vps": [
+   "qdNbj2SA"
+  ],
+  "title": "Family Guy",
+  "sub": "Stern · 2007",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Lance *Stewie Pinball* sur le mini-plateau et allume les visages de la famille pour décrocher *Stewie Multiball*. Vise aussi *Fart Multiball* et *Crazy Chris*.",
+    "note": "Commence par frapper les billes captives pour épeler PINBALL."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Frappe les billes captives jusqu’à épeler PINBALL.",
+     "Tire ensuite dans le trou TV : *Stewie Pinball* démarre sur le mini-plateau.",
+     "Là-haut, chaque tir réussi ajoute une lettre au nom d’un membre de la famille.",
+     "Complète un nom pour allumer le visage du personnage sur le plateau.",
+     "Réunis tous les visages pour lancer *Stewie Multiball*.",
+     "Pour *Fart Multiball*, abats les 4 cibles tombantes F-A-R-T et progresse vers son départ."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Evil Monkey",
+      "Touche la cible Chris, en haut à gauche. La cible du singe s’abaisse et ta récompense Evil Monkey avance."
+     ],
+     [
+      "Crazy Chris",
+      "Décroche les 5 récompenses Evil Monkey pour le démarrer."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Death",
+      "Abats la cible tombante Death, seule sur son banc. Un plot de sauvegarde de bille se lève."
+     ],
+     [
+      "Extra Ball",
+      "Enchaîne plusieurs fois la rampe gauche pour allumer le tir d’Extra Ball."
+     ],
+     [
+      "TV",
+      "Passe par le spinner de l’orbite droite pour allumer la TV."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

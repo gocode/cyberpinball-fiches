@@ -1,0 +1,62 @@
+{
+ "guide": {
+  "id": "24",
+  "vps": [
+   "P15WeTaO"
+  ],
+  "title": "24",
+  "sub": "Stern · 2009",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Déclenche les *trois multiballs* : Suitcase, Sniper et Safe House. En parallèle, fais avancer les *24 Scenes*.",
+    "note": "Pour commencer, vise la rampe gauche : elle qualifie la Suitcase."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Suitcase Multiball : qualifie la Suitcase par la rampe gauche.",
+     "Passe ensuite par la rampe droite pour bloquer les billes dans la Suitcase et lancer le multiball.",
+     "Sniper : touche les bumpers ou le Sniper pour lancer Sniper Hurry-Up.",
+     "Vise alors le Sniper : tu encaisses le Hurry-Up et démarres Sniper Multiball.",
+     "Safe House : touche les cibles tombantes ou la Safe House pour lancer Terrorist Hurry-Up.",
+     "Vise alors la Safe House : tu encaisses le Hurry-Up et démarres Safe House Multiball."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Mole Hurry-Up",
+      "Frappe les cibles Mole pour le lancer. Encaisse-le par la rampe gauche : les multiplicateurs Mole X s’allument."
+     ],
+     [
+      "24 Scenes",
+      "Tire les flèches 24 allumées pour avancer dans les scènes. Compléter les cibles CHLOE les fait aussi avancer."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "CTU Lanes",
+      "Complète les couloirs du haut, C-T-U, pour monter le multiplicateur de bonus."
+     ],
+     [
+      "CELL Lanes",
+      "Complète les couloirs du bas, C-E-L-L, pour allumer la cible Cell Phone."
+     ],
+     [
+      "Mystery Award",
+      "Touche la cible Cell Phone allumée pour le recevoir."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

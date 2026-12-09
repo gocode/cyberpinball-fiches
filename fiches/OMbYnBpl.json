@@ -1,0 +1,91 @@
+{
+ "guide": {
+  "id": "monopoly",
+  "vps": [
+   "OMbYnBpl"
+  ],
+  "title": "Monopoly",
+  "sub": "Stern · 2001",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Fais le tour du plateau et réunis *les huit groupes de propriétés* pour lancer LAND GRAB. Commence par viser ROLL & COLLECT quand il est allumé.",
+    "steps": [
+     "Tire sur ROLL & COLLECT : les dés te font avancer.",
+     "Rallume ROLL & COLLECT avec la rampe droite.",
+     "Tombe sur un groupe pas encore acquis : tu le gagnes en entier et son mode démarre.",
+     "Lis l’afficheur pour savoir comment jouer ce mode."
+    ]
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Avance sur le plateau jusqu’à GO pour allumer le LOCK.",
+     "Bloque 2 billes par la rampe centrale.",
+     "Monte la rampe droite pour lancer le MULTIBALL.",
+     "Pour le Jackpot, vise la rampe gauche ou ELECTRIC COMPANY.",
+     "Rallume le Jackpot avec la rampe du train.",
+     "Tomber pile sur JUST VISITING, FREE PARKING ou GO TO JAIL lance aussi un multiball."
+    ]
+   },
+   {
+    "title": "Mode final",
+    "steps": [
+     "Réunis les huit groupes de propriétés.",
+     "LAND GRAB démarre : un multiball à 4 billes, en temps limité.",
+     "Construis des maisons et des hôtels pour marquer des points."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "CASH GRAB",
+      "La rampe gauche ferme la porte de la banque. Frappe la porte fermée pour épeler B-A-N-K. Ensuite, toutes les rampes rapportent gros."
+     ],
+     [
+      "CHANCE",
+      "Quand il est allumé, tire dans le trou CHANCE à gauche : récompense au hasard."
+     ],
+     [
+      "Propriétés",
+      "Chaque arrêt sur une propriété rapporte 1000 fois son prix d’achat. Un terrain à 200 $ vaut 200 000 points."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Skill shot",
+      "Au lancement, mets la bille dans le trou WATER WORKS."
+     ],
+     [
+      "Extra ball",
+      "Les bumpers du haut chargent ELECTRIC COMPANY. Monte son pourcentage très haut."
+     ],
+     [
+      "Bonus X",
+      "Complète les couloirs A-B-C ou réussis les boucles extérieures allumées."
+     ],
+     [
+      "Bonus de fin",
+      "Il compte tes tours de plateau, tes gares et tes groupes. Il vaut au moins 5000 points."
+     ],
+     [
+      "Special",
+      "Il se prend dans le couloir de sortie gauche, quand il est allumé."
+     ],
+     [
+      "Réflexe",
+      "Vise les tirs qui clignotent et regarde l’afficheur dès que tu peux."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

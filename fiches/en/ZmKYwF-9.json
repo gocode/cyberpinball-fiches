@@ -1,0 +1,55 @@
+{
+ "guide": {
+  "id": "big-shot",
+  "vps": [
+   "ZmKYwF-9"
+  ],
+  "title": "Big Shot",
+  "sub": "Gottlieb · 1974",
+  "source": "Written for Cyber Pinball from an instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "shots": {},
+    "intro": "Score as many points as you can and aim for the Special. To light it, hit *numbers 1 to 8* or *numbers 8 to 15*."
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Special",
+      "Complete one of the two series, 1 to 8 or 8 to 15. The “Special When Lit” then lights up alternately."
+     ],
+     [
+      "Drop targets",
+      "Knock them down: these drop targets are worth 500 points."
+     ],
+     [
+      "Bumper",
+      "Aim for it when it is lit. It is then worth 100 points in a 5-ball game, or 1000 points in a 3-ball game."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Lottery Replay",
+      "At the end of the game, a number appears on the backbox. If it matches the last two digits of your score, you win 1 replay."
+     ],
+     [
+      "Tilt",
+      "A tilt does not eliminate you from the game."
+     ],
+     [
+      "Two Players",
+      "Play solo or with one other player. Watch the backbox to know whose turn it is."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

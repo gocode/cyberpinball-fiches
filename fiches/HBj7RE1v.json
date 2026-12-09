@@ -1,0 +1,59 @@
+{
+ "guide": {
+  "id": "4-square",
+  "vps": [
+   "HBj7RE1v"
+  ],
+  "title": "4 Square",
+  "sub": "Gottlieb · 1971",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Marque un maximum de points. Ta priorité : *boucler la séquence 1-2-3-4*, encore et encore, pour faire monter les valeurs de la table.",
+    "note": "Commence par les numéros 1 à 4."
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Séquence 1-2-3-4",
+      "Boucle-la pour empocher 500 points. Elle repart ensuite de zéro."
+     ],
+     [
+      "1re et 2e fois",
+      "La première fait grimper la valeur des couloirs du haut. La deuxième, celle des cibles jaunes."
+     ],
+     [
+      "3e fois",
+      "Les cibles vertes prennent plus de valeur."
+     ],
+     [
+      "4e fois",
+      "Les cibles vertes s'allument pour le Special seulement. Vise-les pour gagner 1 partie gratuite."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Partie en 3 billes",
+      "Touche le 1 ou le 4 : les deux sont validés d'un coup."
+     ],
+     [
+      "Points de base",
+      "Couloirs du haut, cibles jaunes et cibles vertes valent 50 points, sauf autre valeur indiquée sur la table."
+     ],
+     [
+      "Loterie",
+      "En fin de partie, si le dernier chiffre de ton score correspond au numéro affiché au fronton, tu gagnes 1 partie gratuite."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

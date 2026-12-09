@@ -1,0 +1,60 @@
+{
+ "guide": {
+  "id": "301-bullseye",
+  "vps": [
+   "jJ-U4acSur"
+  ],
+  "title": "301 Bullseye",
+  "sub": "Grand Products · 1986",
+  "source": "Written for Cyber Pinball from the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "shots": {},
+    "intro": "Spell D-A-R-T to light *GRAND WIN*, then send the ball into the top cup: you win a *\"301\"* game.",
+    "note": "Start by completing the letters D-A-R-T."
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "BULLSEYE",
+      "Aim for the top cup: Bullseye scores 50,000 points."
+     ],
+     [
+      "Dart Numbers",
+      "Aim for the left and right cups or the targets. Each number you get is worth 1,000 to 20,000 points."
+     ],
+     [
+      "GRAND WIN",
+      "Once D-A-R-T is spelled, return to the top cup to confirm your \"301\" game."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Extra ball",
+      "Win 2 \"301\" games to light the extra ball in the inner lanes. Depends on machine settings."
+     ],
+     [
+      "Special",
+      "Win 5 \"301\" games to light the special in the outer lanes. Depends on machine settings."
+     ],
+     [
+      "\"301\" special",
+      "Win your 6th \"301\" game and it is awarded to you. Depends on machine settings."
+     ],
+     [
+      "Tilt",
+      "Nudge with care: tilt penalizes you on the current ball."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

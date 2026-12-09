@@ -1,0 +1,89 @@
+{
+ "guide": {
+  "id": "mass-effect",
+  "vps": [
+   "RdBgVaYCBg"
+  ],
+  "title": "Mass Effect",
+  "sub": "Original · 2026",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Réunis les grands exploits de la table pour allumer *Fate of the Galaxy*, puis décide du sort de la galaxie. Commence par la banque centrale de 3 cibles : elle lance les *Attack Waves*."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Normandy Fire Support : passe par l’orbite centrale pour allumer le lock.",
+     "Bloque 3 billes dans cette orbite. Tu gagnes Silaris Armor, Cyclonic Shield et Thanix Cannon, puis le multiball à 3 billes part.",
+     "Vise rampes et orbites pour les Jackpots. Prends les 5 pour allumer le Super Jackpot mobile.",
+     "Cerberus Strike : complète les cibles CERBERUS, puis tire dans le scoop Citadel.",
+     "Touche les 4 soldats avant la fin du temps pour lancer un multiball à 2 billes."
+    ]
+   },
+   {
+    "title": "Mode final",
+    "steps": [
+     "Réussis Normandy Fire Support, Mako Deployed et le multiball Cerberus Strike.",
+     "Réussis aussi Suicide Mission, Crucible Online et un 5-way Jump Combo.",
+     "Fate of the Galaxy s’allume : tire dans le scoop Citadel pour le lancer.",
+     "Pendant le multiball, marque les points affichés pour trancher le sort de la galaxie."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Attack Waves",
+      "Complète les 3 cibles centrales, puis tire au centre pour frapper le Reaper. Bats les 6 vagues pour obtenir Crucible Online."
+     ],
+     [
+      "Suicide Mission",
+      "Complète une escouade (Tech, Biotic, Hybrid ou Combat) pour un hurry-up : tire au centre. Les 4 tirs réussis lancent un multiball à 4 billes. Vise rampes et orbites."
+     ],
+     [
+      "Jump Combos",
+      "Tant que les flèches rouges sont allumées, enchaîne rampes et orbites."
+     ],
+     [
+      "Deploy Mako",
+      "Atteins le nombre de coups de bumpers affiché pour marquer gros."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Super Skill Shot",
+      "Garde le flipper gauche enfoncé au lancement. Vise ensuite une flèche clignotante : tu prends l’interrupt N7 Paragon/Renegade."
+     ],
+     [
+      "Extra Ball",
+      "Allume-la avec les Attack Waves ou les couloirs du bas. Va la chercher au scoop Citadel."
+     ],
+     [
+      "Kickbacks",
+      "Gagne des points Paragon et Renegade aux orbites et rampes de gauche et de droite pour les activer."
+     ],
+     [
+      "Biotic Powers",
+      "MAGNA-SAVE gauche : choisis Stasis, Throw, Pull ou Barrier. MAGNA-SAVE droit : déclenche le pouvoir."
+     ],
+     [
+      "Reaper Cannon",
+      "Pendant les combats contre le Reaper, son canon peut dévier ta bille. Guette le son de charge."
+     ],
+     [
+      "Options",
+      "Coupe les bonus spéciaux de la table dans le menu F12. Ceux liés aux modes se coupent aussi avec les deux MAGNA-SAVE ensemble."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

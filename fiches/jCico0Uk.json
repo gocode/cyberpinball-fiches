@@ -1,0 +1,67 @@
+{
+ "guide": {
+  "id": "lost-in-space",
+  "vps": [
+   "jCico0Uk"
+  ],
+  "title": "Lost in Space",
+  "sub": "Sega · 1998",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Lance les trois multiballs : *Robot*, *Condition Red* et *Fighter*. Réunis-les sur une même bille pour le *3-IN-1 BONUS*, qui vaut 25M.",
+    "note": "Pour commencer, vise les tirs qui clignotent."
+   },
+   {
+    "title": "Robot Multiball",
+    "steps": [
+     "Épelle R-O-B-O-T pour allumer le multiball.",
+     "Tire ensuite dans le Robot pour le lancer.",
+     "Pendant le multiball, frappe les tirs allumés : chacun vaut 5M et donne une lettre de WARNING.",
+     "Complète WARNING pour allumer le Robot.",
+     "Tire alors dans le Robot : les Super Jackpots de 20M sont illimités."
+    ]
+   },
+   {
+    "title": "Condition Red et Fighter",
+    "steps": [
+     "*Condition Red* : touche les cibles verte, puis jaune, puis rouge.",
+     "Après 3 touches sur le rouge, tire l'orbite droite pour démarrer.",
+     "Encaisse les Jackpots à la rampe. Complète les trois couleurs pour ajouter 10M au Jackpot.",
+     "*Fighter* : complète les couloirs du haut pour avancer le décompte. Le spinner allumé compte comme un couloir.",
+     "Pendant Fighter, vise les orbites ou le spinner pour les Jackpots.",
+     "Frappe les bumpers pour faire monter ce Jackpot."
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Planets",
+      "Tire la rampe pour avancer de planète en planète et marquer des points."
+     ],
+     [
+      "Extra Ball",
+      "45 rampes l'allument. Tire encore la rampe pour la prendre."
+     ],
+     [
+      "Mystery",
+      "Allume le trou Mystery avec l'inlane droit ou le spinner allumé. Tires-y pour un prix au hasard."
+     ],
+     [
+      "Bumpers",
+      "Complète les couloirs du haut pour augmenter leur valeur."
+     ],
+     [
+      "3-IN-1 BONUS",
+      "Joue les trois multiballs pendant une seule bille : 25M."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

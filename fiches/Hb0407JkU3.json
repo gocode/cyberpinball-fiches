@@ -1,0 +1,67 @@
+{
+ "guide": {
+  "id": "the-atarians",
+  "vps": [
+   "Hb0407JkU3"
+  ],
+  "title": "The Atarians",
+  "sub": "Atari · 1976",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Marque un maximum de points. *Fais monter le bonus*, puis encaisse-le. Complète les séquences pour viser le SPECIAL et l’EXTRA BALL.",
+    "note": "Commence par les cibles et les passages marqués « Advance Bonus »."
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Bonus",
+      "Touche les cibles et passe sur les rollovers « Advance Bonus » pour le faire grimper."
+     ],
+     [
+      "A-T-A-R-I",
+      "Allume les cinq lettres pour doubler le bonus."
+     ],
+     [
+      "Encaisser",
+      "Envoie la bille dans le trou « Collect Bonus ». Le bonus est aussi compté quand la bille quitte le plateau."
+     ],
+     [
+      "Séquence 1-9",
+      "Allume-la de 1 à 9 pour activer un SPECIAL tournant."
+     ],
+     [
+      "Extra ball",
+      "Fais avancer la séquence d’extra ball. Elle allume le trou « Extra Ball When Lit » : vise-le alors."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "SPECIAL",
+      "Selon le réglage de la table, il vaut 10 000 points ou une partie gratuite."
+     ],
+     [
+      "Billes",
+      "Une partie se joue en 3 ou 5 billes, selon le réglage."
+     ],
+     [
+      "Tilt",
+      "Secoue avec mesure : après un tilt, la bille en jeu ne marque plus rien."
+     ],
+     [
+      "Match",
+      "Si la fonction est active, les deux derniers chiffres de ton score égaux au « Match Display » en fin de partie donnent une partie gratuite."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

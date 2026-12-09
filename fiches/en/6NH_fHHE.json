@@ -1,0 +1,63 @@
+{
+ "guide": {
+  "id": "queen-of-hearts",
+  "vps": [
+   "6NH_fHHE"
+  ],
+  "title": "Queen of Hearts",
+  "sub": "Gottlieb · 1952",
+  "source": "Written for Cyber Pinball from an instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "You have 5 balls to win *replays*. Aim for the *specials*, make a *poker hand* with the holes and raise your score.",
+    "note": "Start with numbers 1 to 6, in order."
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Numbers 1 to 6",
+      "Hit them in order, from 1 to 6. The rollunder gates then light up for the Special."
+     ],
+     [
+      "Top rollovers",
+      "Complete the four top lanes. A rollover then lights up for the Special."
+     ],
+     [
+      "Special",
+      "Pass over the lit rollover or under a lit gate: you win 1 replay."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Straight",
+      "Place one ball in each hole: 2 replays."
+     ],
+     [
+      "Full House",
+      "Put 3 balls in one hole and 2 in another: 1 replay."
+     ],
+     [
+      "Four of a Kind",
+      "Gather 4 balls in the same hole: 2 replays."
+     ],
+     [
+      "Five of a Kind",
+      "Lodge all 5 balls in a single hole: 5 replays."
+     ],
+     [
+      "Score",
+      "Some scores give 1 replay. The card lists thresholds from 22 to 45 points, and others from 5 700 000 to 7 500 000."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

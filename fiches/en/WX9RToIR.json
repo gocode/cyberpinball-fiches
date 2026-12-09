@@ -1,0 +1,51 @@
+{
+ "guide": {
+  "id": "junk-yard",
+  "vps": [
+   "WX9RToIR"
+  ],
+  "title": "Junk Yard",
+  "sub": "Williams · 1996",
+  "source": "Written for Cyber Pinball based on an instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Your objective: *beat Crazy Bob in outer space* (Outer Space).",
+    "note": "Start by collecting scrap metal to build your jalopy."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Hit the crane to spell MULTIBALL.",
+     "Then shoot the center to start the multiball.",
+     "When the Jackpot is lit, aim past the crane to collect it."
+    ]
+   },
+   {
+    "title": "Final Mode: Outer Space",
+    "steps": [
+     "Collect scrap metal (junk) and assemble your jalopy.",
+     "Go on adventures to earn fireworks.",
+     "Use the fireworks to take off toward Outer Space.",
+     "Up there, beat Crazy Bob."
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Extra Ball",
+      "Collect scrap metal to light the Extra Ball."
+     ],
+     [
+      "Display",
+      "Keep an eye on the display: it gives you other instructions."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

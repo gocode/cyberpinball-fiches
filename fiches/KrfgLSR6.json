@@ -1,0 +1,60 @@
+{
+ "guide": {
+  "id": "cheetah",
+  "vps": [
+   "KrfgLSR6"
+  ],
+  "title": "Cheetah",
+  "sub": "Stern · 1980",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {},
+    "intro": "Fais tomber les cibles *1 à 5 dans l’ordre*, et recommence. Chaque série réussie ouvre de nouvelles récompenses. Fais aussi grimper ton *bonus* et son multiplicateur.",
+    "note": "Commence par la série de cibles tombantes 1 à 5."
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Série 1 à 5",
+      "1re fois : le couloir Collect Bonus s’allume. 2e fois : le bonus monte au maximum, 100,000."
+     ],
+     [
+      "Extra Ball et Special",
+      "3e série : le couloir de retour s’allume pour l’Extra Ball. 4e série : le couloir extérieur s’allume pour le Special."
+     ],
+     [
+      "Multiplicateur de bonus",
+      "Abats les 3 cibles du banc du haut. Le banc de 3 du milieu l’augmente aussi, si sa lampe est allumée."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Spinners",
+      "3 lampes bleues augmentent la valeur du spinner gauche. 3 lampes jaunes font de même pour le droit."
+     ],
+     [
+      "Lampes rouges et ambre",
+      "3 rouges allument le Special au couloir du kicker latéral. 3 ambre allument l’Extra Ball au spinner du demi-tour."
+     ],
+     [
+      "Avancer le bonus",
+      "Couloir extérieur : 30,000. Couloir de retour du milieu : 10,000. Chaque cible tombante du milieu droit : 10,000."
+     ],
+     [
+      "Bumpers et tilt",
+      "Chaque bumper rapporte 1,000. Un tilt ne te fait perdre que la bille en cours."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

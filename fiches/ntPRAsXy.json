@@ -1,0 +1,63 @@
+{
+ "guide": {
+  "id": "paragon",
+  "vps": [
+   "ntPRAsXy"
+  ],
+  "title": "Paragon",
+  "sub": "Bally · 1979",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Complète les lettres *P-A-R-A-G-O-N*. La Paragon Saucer s’allume alors pour le *Special* et 28 000 points.",
+    "note": "Commence par la Paragon Saucer et les cibles de la Valley of Demons."
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Paragon Saucer / Valley of Demons",
+      "Touche les cibles ou loge la bille dans la saucer : 3 000 points, bonus avancé et une lettre allumée acquise."
+     ],
+     [
+      "Treasure Chamber",
+      "Loge la bille : 5 000 points et la récompense allumée. La suite des récompenses avance."
+     ],
+     [
+      "Golden Cliffs",
+      "Loge la bille pour marquer la valeur allumée et la faire progresser."
+     ],
+     [
+      "Waterfall Lane",
+      "Passe dans ce couloir : 1 000 points ou la valeur allumée, et le bonus avance."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Bonus",
+      "Fais monter l’échelle au centre du plateau. Vise le Super Bonus et les multiplicateurs."
+     ],
+     [
+      "Bumpers et spinner",
+      "Ils rapportent 100 points par coup. Préfère les saucers et les lettres."
+     ],
+     [
+      "Extra ball",
+      "Tu en gagnes une au maximum par bille en jeu."
+     ],
+     [
+      "Tilt",
+      "Secoue avec mesure : un tilt te coûte la bille en cours, pas la partie."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

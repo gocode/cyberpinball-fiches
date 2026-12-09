@@ -1,0 +1,50 @@
+{
+ "guide": {
+  "id": "mars-trek",
+  "vps": [
+   "wisBSsn3Tc"
+  ],
+  "title": "Mars Trek",
+  "sub": "Sonic · 1977",
+  "source": "Written for Cyber Pinball from the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Objective",
+    "all": true,
+    "intro": "Complete *MARS TREK* to earn the *Special*. Along the way, aim for the double bonus and the extra ball.",
+    "note": "Start with the MARS and TREK targets."
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "MARS",
+      "Hit the MARS targets: 10,000 points."
+     ],
+     [
+      "TREK",
+      "Hit TREK at the center target: 10,000 points."
+     ],
+     [
+      "Double Bonus",
+      "Complete E and K to light it."
+     ],
+     [
+      "Extra Ball",
+      "Raise the bonus to 50,000 to light the extra ball. Pass through the \"Run-Way\" lane while it is lit to win it."
+     ],
+     [
+      "Lottery",
+      "At the end of the game, if the last 3 digits of your score match the numbers lit on the backglass, you win 1 free game."
+     ],
+     [
+      "Tilt",
+      "Don't nudge too hard: tilt penalizes the ball in play, without eliminating you from the game."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

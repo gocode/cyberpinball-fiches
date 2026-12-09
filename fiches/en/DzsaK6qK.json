@@ -1,0 +1,72 @@
+{
+ "guide": {
+  "id": "mary-shelley-s-frankenstein",
+  "vps": [
+   "DzsaK6qK"
+  ],
+  "title": "Mary Shelley's Frankenstein",
+  "sub": "Sega · 1995",
+  "source": "Written for Cyber Pinball from the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The goal",
+    "all": true,
+    "intro": "Aim for the *multiballs*: the main one at North Pole, the other with Geneva. Also complete the *FRANKENSTEIN targets* to start bonuses.",
+    "note": "Start with the ramp: it lights the lock."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Shoot up the ramp to light the lock.",
+     "Lock the ball at North Pole (vertical eject hole): you play with 2 balls.",
+     "Send balls back to North Pole to go from 3 to 6 balls.",
+     "Then shoot for the JACKPOTS."
+    ]
+   },
+   {
+    "title": "Other modes",
+    "tips": [
+     [
+      "FRANKENSTEIN",
+      "Complete the targets to start the flashing bonus. Change Scene advances the choice."
+     ],
+     [
+      "Free targets",
+      "North Pole, Sarcophagus and Ice Cave can complete FRANKENSTEIN targets for you."
+     ],
+     [
+      "Geneva Multiball",
+      "Shoot the bottom hole, Geneva, when it is lit: you earn a letter. Complete the word. Relight it via the left orbit or the right return lane."
+     ],
+     [
+      "Sarcophagus",
+      "Light it via the left orbit. Then shoot the top hole to collect the accumulated value."
+     ],
+     [
+      "Ice Cave",
+      "With only one ball in play, shoot the Ice Cave to get a reward."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Skill shot",
+      "Hit The Switch to collect the value highlighted on the display."
+     ],
+     [
+      "Alive!",
+      "When lit, this kickback returns the ball that went into the outer left lane to you. Relight it at the Ice Cave."
+     ],
+     [
+      "Extra Ball Buy-in",
+      "Press its button during play to enable the ball buy-in at the end."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

@@ -1,0 +1,89 @@
+{
+ "guide": {
+  "id": "masters-of-the-universe",
+  "vps": [
+   "Ua8rVDhy"
+  ],
+  "title": "Masters of the Universe",
+  "sub": "Original · 2018",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Collect all *46 collectibles*: figurines, vehicles and playsets. The complete collection gives *GAME COMPLETED* and a one-billion bonus.",
+    "note": "Start with the Ripper ramp, the Castle ramp or the He-Man hole. They are locked at first: 2 shots unlock them by default."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Ripper, Castle and He-Man Multiball: aim for the Ripper ramp, the Castle ramp or the He-Man hole. After 2 shots it's ready, the 3rd one starts it.",
+     "Skeletor Multiball (9 balls): knock down the 3 Skeletor targets, then lock balls in the hole behind them. Then raise the targets to start it.",
+     "Hit the 4 Jackpot targets (the ramps, the He-Man hole and the bumpers) to light the *Super Jackpot*.",
+     "During the Super Jackpot, send the remaining balls into the Skeletor hole. The last one gives a collectible and ends the mode.",
+     "In multiball, the bumpers score more when there are more balls in play."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Main Modes",
+      "There are 16, with 3 shots each to start. Each completed mode gives a collectible and cannot be replayed in the same game."
+     ],
+     [
+      "Progress",
+      "Progress toward a mode is kept after a lost ball. If you miss a started mode, it resets to zero."
+     ],
+     [
+      "Toggle Modes",
+      "The upper loops or the Ripper target change the mode of one shot. Light on: press Action briefly to change all open shots."
+     ],
+     [
+      "Man-E Modes",
+      "8 modes. Activate Man-E on the He-Man hole, shoot it 3 times, choose with the flippers and confirm with Action."
+     ],
+     [
+      "Mekaneck Mystery",
+      "Pass 5 times through the left orbit or the upper right loop. Aim for the He-Man hole when Mystery flashes: a playset, vehicle or figurine at random."
+     ],
+     [
+      "Extra Collectibles",
+      "Light on, 3 shots: Castle ramp for a playset, Ripper ramp for a vehicle, He-Man hole for a figurine."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Skill Shot",
+      "After the launch, aim for the upper right loop (Skeletor Skill Shot) or the Ripper target (Beastman Botched Skill Shot)."
+     ],
+     [
+      "Orko Shot",
+      "When it's lit, hold Action for half a second. Orko catches the ball, then aim for a nearby lit target or save it."
+     ],
+     [
+      "Bonus X",
+      "Light all the inner and outer lanes. The flippers move the lights. The bonus is multiplied when the ball drains."
+     ],
+     [
+      "Extra Ball",
+      "Awarded by Castle Multiball: hit the 2 targets at the entrance of the Castle ramp, then the Extra Ball target."
+     ],
+     [
+      "Power Perks",
+      "Start freezes the ball so you can choose a perk. Your collectibles can be exchanged for Power Perks or Power Points."
+     ],
+     [
+      "Small Extras",
+      "Bumpers: BattleCat figurine. RAM-IT! save activated: Ram Man figurine."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

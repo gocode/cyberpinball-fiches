@@ -1,0 +1,55 @@
+{
+ "guide": {
+  "id": "north-pole",
+  "vps": [
+   "WFLSRtkX"
+  ],
+  "title": "North Pole",
+  "sub": "Playmatic · 1967",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Marque un maximum de points. *Éteins les numéros 1, 2 et 3 dans l’ordre* pour viser une partie à gagner au trou.",
+    "note": "Commence par le 1, puis le 2, puis le 3."
+   },
+   {
+    "title": "Bonus et trou",
+    "tips": [
+     [
+      "Numéros 1-2-3",
+      "Éteins-les dans l’ordre. La récompense est une partie, liée au trou."
+     ],
+     [
+      "Trou",
+      "Loges-y la bille pour encaisser les deux cumuls de bonus."
+     ],
+     [
+      "Bonus double",
+      "Quand le double est allumé, les cumuls de bonus paient deux fois plus."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Points",
+      "Suis les valeurs indiquées sur la table."
+     ],
+     [
+      "Fin de partie",
+      "Une dernière chance de gain dépend du hasard."
+     ],
+     [
+      "TILT",
+      "Ne bouge pas la machine : le TILT te fait perdre la bille en jeu."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}
