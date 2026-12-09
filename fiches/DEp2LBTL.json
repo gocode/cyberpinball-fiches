@@ -1,0 +1,73 @@
+{
+ "guide": {
+  "id": "hurricane",
+  "vps": [
+   "DEp2LBTL"
+  ],
+  "title": "Hurricane",
+  "sub": "Williams · 1991",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Fais un tour à la fête foraine et vise le plus gros score. *Lance le multiball au Juggler* et enchaîne la Hurricane Ramp.",
+    "note": "Commence par la série de 3 cibles : elle allume les locks."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Complète la série de 3 cibles pour allumer les locks.",
+     "Bloque 2 billes dans le Juggler : le multiball à 3 billes démarre.",
+     "Vise la Hurricane Ramp pour 1, 2 puis 5 millions.",
+     "Fais durer le multiball : chaque seconde jouée te donne ensuite une seconde de Multiple Scoring.",
+     "Au 3e multiball, le Special s’allume."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Clown Time",
+      "Complète le visage du clown, puis passe par la Hurricane pour lancer le mode."
+     ],
+     [
+      "Pendant Clown Time",
+      "Chaque cible vaut 50K. Les tirs majeurs montent : 500K, 750K, 1 million, etc."
+     ],
+     [
+      "Mystery",
+      "Touche les 4 cibles Cat, puis va au Juggler chercher la surprise."
+     ],
+     [
+      "Ferris Wheel",
+      "Les bumpers font monter sa valeur. Quand elle est allumée, emprunte la grande roue pour encaisser."
+     ],
+     [
+      "Dunk the Dummy",
+      "Fais monter le multiplicateur de bonus : 2x à 6x, puis 1 million. Un multiplicateur clignotant allume l’Extra Ball."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Skill Shot",
+      "Juste après le lancer, tire dans la Hurricane Ramp : 250K, 500K, etc."
+     ],
+     [
+      "Hurricane Ramp",
+      "Enchaîne les tirs : tu marques 1 million et gagnes une lettre de PALACE."
+     ],
+     [
+      "Comet Ramp",
+      "Enchaîne les tirs : 50K, 100K, 200K, 300K, puis des millions sans limite."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

@@ -1,0 +1,76 @@
+{
+ "guide": {
+  "id": "disney-tron-legacy-limited-edition",
+  "vps": [
+   "akYNyhNO"
+  ],
+  "title": "Disney TRON Legacy (Limited Edition)",
+  "sub": "Stern · 2011",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Avance dans les modes pour allumer les *9 premières lampes centrales*. Vise ensuite *Sea of Simulation* et *Portal Multiball*.",
+    "note": "Pour commencer, frappe les 3 cibles centrales et ouvre la voie vers Disc Multiball."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Disc Multiball : tire sur les 3 cibles centrales jusqu’à ce qu’elles s’abaissent et découvrent le disque tournant.",
+     "Frappe le disque pour lancer le multiball. Vise ensuite les tirs Disc pour les jackpots.",
+     "Light Cycle Multiball : qualifie-le avec les tirs Light Cycle, puis démarre-le au tir Video Game.",
+     "Quorra Multiball : enchaîne les passages dans la boucle intérieure gauche, celle du spinner. Lance-le ensuite au tir Video Game."
+    ]
+   },
+   {
+    "title": "Mode final",
+    "steps": [
+     "Surveille les 9 premières lampes centrales : elles marquent ta progression.",
+     "Sea of Simulation : amène chacune des 9 à clignoter ou à rester allumée. Enchaîne alors les tirs des modes, pour des scores de plus en plus gros.",
+     "Portal Multiball : il faut les 9 lampes allumées fixes. Joue bien chacun des autres modes pour le qualifier."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "TRON",
+      "Abats toutes les cibles tombantes pour allumer les bonus chronométrés Double Scoring, Bumper et Spinner."
+     ],
+     [
+      "Zuse Fast Scoring",
+      "Complète les cibles Z-U-S-E : pendant un temps limité, tous les contacts rapportent gros."
+     ],
+     [
+      "C-L-U Hurryup",
+      "Allume C-L-U dans les couloirs de retour, puis tire au Video Game pour le démarrer."
+     ],
+     [
+      "Gem Hurryup",
+      "Passe plusieurs fois dans la boucle intérieure droite pour le lancer. Reprends cette boucle pour les récompenses."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Skill shot doux",
+      "Lance la bille doucement pour l’envoyer vers Flynn’s Arcade."
+     ],
+     [
+      "Skill shot fort",
+      "Garde le bouton gauche enfoncé et lance fort. Vise la rampe droite avec le flipper en haut à gauche."
+     ],
+     [
+      "Flynn’s Arcade",
+      "Tire au Video Game pour une récompense mystère."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

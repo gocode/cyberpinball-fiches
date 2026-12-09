@@ -1,0 +1,61 @@
+{
+ "guide": {
+  "id": "guns-n-roses",
+  "vps": [
+   "M7FYR1GJ"
+  ],
+  "title": "Guns N' Roses",
+  "sub": "Data East · 1994",
+  "source": "Written for Cyber Pinball from the workshop's instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Recruit the band members to start the *Multi-Ball*, then go for the *Jackpots* on the ramps.",
+    "note": "Start by aiming for the Up-Kicker: that's where you add band members."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Shoot the Up-Kicker to add band members.",
+     "Then start the Multi-Ball via the \"GUNS\" ramp or the Up-Kicker.",
+     "Aim for the ramps to collect the Jackpots.",
+     "After the Jackpots, shoot the Up-Kicker: you score the Paradise City Jackpot.",
+     "Repeat this cycle to light the Super Jackpot, then go get it at the Mini-Orbit."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Guitar Features",
+      "Shoot the Eject to hit prizes based on your level. The gun trigger locks or unlocks the lit option."
+     ],
+     [
+      "Mystery",
+      "Pass through the Mini-Orbit to light the Mystery Award. Collect it at the center hole."
+     ],
+     [
+      "Snake Pit",
+      "Shoot the orbits to light it. Then enter via the \"GUNS\" ramp."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Skill Shot",
+      "At the start of each ball, choose a prize from four: Add-A-Band Member, Guitar Feature, Super Pops or Mystery."
+     ],
+     [
+      "Extra Ball Buy-In",
+      "Press its button during play: the option will activate at the end of the game."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

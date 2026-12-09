@@ -1,0 +1,60 @@
+{
+ "guide": {
+  "id": "the-getaway-high-speed-ii",
+  "vps": [
+   "cCV4A6uc"
+  ],
+  "title": "The Getaway - High Speed II",
+  "sub": "Williams · 1992",
+  "source": "Written for Cyber Pinball from the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Light the locks with the traffic light targets, then *lock 3 balls* to break the red light and start the multiball.",
+    "note": "Start with the green, yellow and red targets."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Hit the green, yellow and red targets to light the locks.",
+     "Lock 3 balls: the multiball starts.",
+     "Send the ball up the Supercharger ramp to light the Jackpot.",
+     "Complete the Supercharger ramp loops, then aim for the lock for the Jackpot and Super Jackpot."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Supercharger Multi-Ball",
+      "Lift balls up the Supercharger ramp. Each loop scores millions."
+     ],
+     [
+      "Video Mode",
+      "Steer the car with the flipper buttons. Change speed with the Shift command."
+     ],
+     [
+      "Redline Mania",
+      "Everything is lit: collect as much as you can."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Gear Award",
+      "Chain Speed loops to push the tachometer up into the red zone."
+     ],
+     [
+      "Extra Ball",
+      "Go through the lit Freeway loops to light the Extra Ball."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

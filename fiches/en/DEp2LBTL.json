@@ -1,0 +1,73 @@
+{
+ "guide": {
+  "id": "hurricane",
+  "vps": [
+   "DEp2LBTL"
+  ],
+  "title": "Hurricane",
+  "sub": "Williams · 1991",
+  "source": "Written for Cyber Pinball from the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Take a trip to the fairground and aim for the top score. *Start multiball at the Juggler* and chain the Hurricane Ramp.",
+    "note": "Start with the 3-target bank: it lights the locks."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Complete the 3-target bank to light the locks.",
+     "Lock 2 balls in the Juggler: 3-ball multiball starts.",
+     "Shoot the Hurricane Ramp for 1, 2, then 5 million.",
+     "Keep multiball going: every second you play then gives you one second of Multiple Scoring.",
+     "On the 3rd multiball, the Special lights up."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Clown Time",
+      "Complete the clown's face, then go through the Hurricane to start the mode."
+     ],
+     [
+      "During Clown Time",
+      "Each target is worth 50K. Major shots increase: 500K, 750K, 1 million, etc."
+     ],
+     [
+      "Mystery",
+      "Hit the 4 Cat targets, then go to the Juggler to collect the surprise."
+     ],
+     [
+      "Ferris Wheel",
+      "Bumpers raise its value. When it's lit, take the big wheel to cash in."
+     ],
+     [
+      "Dunk the Dummy",
+      "Raise the bonus multiplier: 2x up to 6x, then 1 million. A flashing multiplier lights the Extra Ball."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Skill Shot",
+      "Right after the launch, shoot the Hurricane Ramp: 250K, 500K, etc."
+     ],
+     [
+      "Hurricane Ramp",
+      "Chain your shots: score 1 million and earn a letter of PALACE."
+     ],
+     [
+      "Comet Ramp",
+      "Chain your shots: 50K, 100K, 200K, 300K, then millions with no limit."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

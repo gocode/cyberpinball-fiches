@@ -1,0 +1,61 @@
+{
+ "guide": {
+  "id": "guns-n-roses",
+  "vps": [
+   "M7FYR1GJ"
+  ],
+  "title": "Guns N' Roses",
+  "sub": "Data East · 1994",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Recrute les membres du groupe pour lancer le *Multi-Ball*, puis va chercher les *Jackpots* sur les rampes.",
+    "note": "Commence par viser l’Up-Kicker : c’est là que tu ajoutes des membres."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Tire dans l’Up-Kicker pour ajouter des membres du groupe.",
+     "Lance ensuite le Multi-Ball par la rampe « GUNS » ou par l’Up-Kicker.",
+     "Vise les rampes pour encaisser les Jackpots.",
+     "Après les Jackpots, tire dans l’Up-Kicker : tu marques le Paradise City Jackpot.",
+     "Recommence ce cycle pour allumer le Super Jackpot, puis va le chercher à la Mini-Orbit."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Guitar Features",
+      "Tire dans l’Eject pour toucher des prix selon ton niveau. La gâchette du pistolet verrouille ou déverrouille l’option allumée."
+     ],
+     [
+      "Mystery",
+      "Passe par la Mini-Orbit pour allumer le Mystery Award. Va le prendre au trou central."
+     ],
+     [
+      "Snake Pit",
+      "Tire dans les orbites pour l’allumer. Entre ensuite par la rampe « GUNS »."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Skill Shot",
+      "À chaque début de bille, choisis un prix parmi quatre : Add-A-Band Member, Guitar Feature, Super Pops ou Mystery."
+     ],
+     [
+      "Extra Ball Buy-In",
+      "Appuie sur son bouton pendant la partie : l’option s’activera à la fin du jeu."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

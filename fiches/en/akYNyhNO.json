@@ -1,0 +1,76 @@
+{
+ "guide": {
+  "id": "disney-tron-legacy-limited-edition",
+  "vps": [
+   "akYNyhNO"
+  ],
+  "title": "Disney TRON Legacy (Limited Edition)",
+  "sub": "Stern · 2011",
+  "source": "Written for Cyber Pinball from an instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Advance through the modes to light the *9 center lamps first*. Then aim for *Sea of Simulation* and *Portal Multiball*.",
+    "note": "To start, hit the 3 center targets and open the way to Disc Multiball."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Disc Multiball: shoot the 3 center targets until they drop and reveal the spinning disc.",
+     "Hit the disc to start the multiball. Then aim for the Disc shots for jackpots.",
+     "Light Cycle Multiball: qualify it with the Light Cycle shots, then start it at the Video Game shot.",
+     "Quorra Multiball: go through the left inner loop, the one with the spinner, several times. Then launch it at the Video Game shot."
+    ]
+   },
+   {
+    "title": "Final Mode",
+    "steps": [
+     "Watch the 9 first center lamps: they mark your progress.",
+     "Sea of Simulation: get each of the 9 to flash or stay lit. Then chain the mode shots for higher and higher scores.",
+     "Portal Multiball: you need all 9 lamps lit steady. Play each of the other modes well to qualify it."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "TRON",
+      "Clear all the drop targets to light the timed bonuses Double Scoring, Bumper and Spinner."
+     ],
+     [
+      "Zuse Fast Scoring",
+      "Complete the Z-U-S-E targets: for a limited time, every hit scores big."
+     ],
+     [
+      "C-L-U Hurryup",
+      "Light C-L-U in the return lanes, then shoot the Video Game to start it."
+     ],
+     [
+      "Gem Hurryup",
+      "Go through the right inner loop several times to start it. Keep using this loop for the rewards."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Soft skill shot",
+      "Launch the ball gently to send it to Flynn's Arcade."
+     ],
+     [
+      "Strong skill shot",
+      "Hold the left button down and launch hard. Aim for the right ramp with the upper-left flipper."
+     ],
+     [
+      "Flynn's Arcade",
+      "Shoot the Video Game for a mystery reward."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

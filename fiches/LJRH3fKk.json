@@ -1,0 +1,56 @@
+{
+ "guide": {
+  "id": "white-water",
+  "vps": [
+   "LJRH3fKk"
+  ],
+  "title": "White Water",
+  "sub": "Williams · 1993",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Descends la rivière en raft. Pour avancer, *vise les HAZARDS qui clignotent*.",
+    "note": "Commence par suivre les HAZARDS clignotants."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Touche les cibles LITE & LOCK.",
+     "Quand le voyant vert clignote, envoie la bille dans No Way Out pour la bloquer.",
+     "Bloque 3 billes pour lancer le multiball.",
+     "Vise ensuite Insanity Falls pour enchaîner les jackpots."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Whirlpool",
+      "Passe par Insanity Falls pour l’allumer. Vise-le ensuite pour gagner le prix Boulder Garden qui clignote."
+     ],
+     [
+      "Big Foot Hot Foot",
+      "Touche 2 cibles Hot Foot pour distraire Big Foot. Vise alors sa grotte pour le jackpot."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Skill shot",
+      "Lance la bille jusqu’au flipper du haut, puis envoie-la dans Insanity Falls."
+     ],
+     [
+      "R-I-V-E-R",
+      "Complète le mot : ton multiplicateur de bonus monte et les HAZARDS valent plus."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

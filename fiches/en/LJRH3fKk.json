@@ -1,0 +1,56 @@
+{
+ "guide": {
+  "id": "white-water",
+  "vps": [
+   "LJRH3fKk"
+  ],
+  "title": "White Water",
+  "sub": "Williams · 1993",
+  "source": "Written for Cyber Pinball from the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Ride the river on a raft. To move forward, *aim for the flashing HAZARDS*.",
+    "note": "Start by following the flashing HAZARDS."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Hit the LITE & LOCK targets.",
+     "When the green light flashes, shoot the ball into No Way Out to lock it.",
+     "Lock 3 balls to start multiball.",
+     "Then aim for Insanity Falls to chain jackpots."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Whirlpool",
+      "Go through Insanity Falls to light it. Then shoot it to win the flashing Boulder Garden prize."
+     ],
+     [
+      "Big Foot Hot Foot",
+      "Hit 2 Hot Foot targets to distract Big Foot. Then shoot his cave for the jackpot."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Skill shot",
+      "Launch the ball up to the top flipper, then send it into Insanity Falls."
+     ],
+     [
+      "R-I-V-E-R",
+      "Complete the word: your bonus multiplier goes up and HAZARDS are worth more."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

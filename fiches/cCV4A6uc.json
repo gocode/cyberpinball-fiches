@@ -1,0 +1,60 @@
+{
+ "guide": {
+  "id": "the-getaway-high-speed-ii",
+  "vps": [
+   "cCV4A6uc"
+  ],
+  "title": "The Getaway - High Speed II",
+  "sub": "Williams · 1992",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Allume les locks avec les cibles du feu tricolore, puis *bloque 3 billes* pour griller le feu rouge et lancer le multiball.",
+    "note": "Commence par les cibles verte, jaune et rouge."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Touche les cibles verte, jaune et rouge pour allumer les locks.",
+     "Bloque 3 billes : le multiball démarre.",
+     "Envoie la bille dans la rampe Supercharger pour allumer le Jackpot.",
+     "Termine les boucles de la rampe Supercharger, puis vise le lock pour le Jackpot et le Super Jackpot."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Supercharger Multi-Ball",
+      "Monte les billes dans la rampe Supercharger. Chaque boucle rapporte des millions."
+     ],
+     [
+      "Video Mode",
+      "Dirige la voiture avec les boutons de flipper. Change de vitesse avec la commande Shift."
+     ],
+     [
+      "Redline Mania",
+      "Tout est allumé : ramasse un maximum."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Gear Award",
+      "Enchaîne les boucles Speed pour faire monter le compte-tours jusqu’à la zone rouge."
+     ],
+     [
+      "Extra Ball",
+      "Passe dans les boucles Freeway allumées pour allumer l’Extra Ball."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}
