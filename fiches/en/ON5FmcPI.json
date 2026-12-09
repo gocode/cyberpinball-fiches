@@ -1,0 +1,66 @@
+{
+ "guide": {
+  "id": "star-wars",
+  "vps": [
+   "ON5FmcPI"
+  ],
+  "title": "Star Wars",
+  "sub": "Data East · 1992",
+  "source": "Written for Cyber Pinball from the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Advance the Yavin Moons to *open the Death Star* and start *Tri-Ball*. Then go for the Jackpot.",
+    "note": "Start by aiming for the Death Star target."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Hit the Death Star target to advance the Yavin Moons.",
+     "Once all the moons are collected, the Death Star opens. Shoot the ball into it: Tri-Ball starts.",
+     "In Tri-Ball, hit the target once: the Jackpot lights up at the ramp.",
+     "Hit the target again to raise its value.",
+     "Go up the ramp to collect the Jackpot.",
+     "The target then drops. Enter the Death Star before the timer runs out: Double Jackpot."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Speeder Bike Mode",
+      "Complete the five X-Wing targets. Then aim for the inner lane at the top right."
+     ],
+     [
+      "The Force",
+      "When the Left Scoop is lit, aim for it. Watch the dot display."
+     ],
+     [
+      "The Force's Hidden Prize",
+      "Collect the four Force prizes to reveal it. Then go back into the Left Scoop to take it."
+     ],
+     [
+      "Hyperspace",
+      "Hit the drop target bank three times to light the ramp. Go up the ramp to hit the prize(s)."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Skill Shot",
+      "A ship moves on the display. Shoot it down with the fire button on the handle at the front of the cabinet."
+     ],
+     [
+      "Hyperspeed Countdown",
+      "During the bonus countdown, press a flipper button to switch to fast speed."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

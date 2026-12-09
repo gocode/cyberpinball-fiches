@@ -1,0 +1,65 @@
+{
+ "guide": {
+  "id": "time-machine",
+  "vps": [
+   "pQsqGpS1"
+  ],
+  "title": "Time Machine",
+  "sub": "Data East · 1988",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Travel back in time to the 50s to *play the multiball*. Also aim for the *million* of STARWARP at the center ramp.",
+    "note": "Start with the left and right ramps."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Shoot the left and right ramps to travel back in time to the multiball.",
+     "Know your era: triangles for the 70s, circles for the 60s, squares for the 50s.",
+     "In multiball, hit the targets to raise the Jackpot value.",
+     "Still in multiball, aim for the center ramp: it awards the Special.",
+     "Play two multiballs in the same game: the Extra Ball lights up at the outlanes."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "STARWARP",
+      "Spell the word by completing the ramps and the upper lanes. The center ramp is then worth 1 million."
+     ],
+     [
+      "Mini Jackpot",
+      "Complete STARWARP 3 times. It is worth 100K on ball 1, 200K on ball 2, 300K on ball 3."
+     ],
+     [
+      "Einstein Shot",
+      "Build up energy at the bumpers. Go through a return lane, then shoot the opposite ramp to collect it."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Upper Lanes",
+      "They score the value shown on the backbox and advance STARWARP."
+     ],
+     [
+      "Extra Ball",
+      "The 6X marker on the upper lanes lights it."
+     ],
+     [
+      "Laser Kick",
+      "To relight it, shoot the left or right ramp while it flashes."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

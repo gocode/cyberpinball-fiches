@@ -1,0 +1,81 @@
+{
+ "guide": {
+  "id": "world-cup-soccer",
+  "vps": [
+   "GXsgeoz_"
+  ],
+  "title": "World Cup Soccer",
+  "sub": "Bally · 1994",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Marque des buts et voyage de ville en ville. *Atteins Los Angeles* pour jouer la World Cup Final Match.",
+    "note": "Commence par viser le but dès que le ballon tourne."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Réussis les tirs BUILD qui clignotent pour compléter le ballon.",
+     "Le ballon complet allume le Lock sur les deux rampes.",
+     "Tire dans le trou Final Draw pour lancer le multiball.",
+     "Marque un but : tu prends le Jackpot et ton rang monte.",
+     "Tire dans l'une des deux rampes pour rallumer le Jackpot au but."
+    ]
+   },
+   {
+    "title": "Mode final",
+    "steps": [
+     "Gagne des tickets : complète les couloirs du haut ou les deux rampes.",
+     "Tire dans le couloir du spinner pour rejoindre la ville qui clignote.",
+     "Voyage jusqu'à Los Angeles pour lancer la World Cup Final Match."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Goal",
+      "Tire au but quand le ballon tourne. Complète les boutons de passage au sol pour rallumer le but."
+     ],
+     [
+      "Ultra Feature",
+      "Chaque but en allume une. Profites-en pour marquer gros."
+     ],
+     [
+      "T.V.",
+      "Elle s'allume tous les 4 buts et donne une épreuve chronométrée."
+     ],
+     [
+      "Tea Party",
+      "Va à Boston pour déclencher ce Hurry Up."
+     ],
+     [
+      "Striker",
+      "Tire dans le trou en haut au centre pour un prix Striker au hasard."
+     ],
+     [
+      "S-T-R-I-K-E-R",
+      "Touche les cibles du Striker pour épeler son nom."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Skill Shot",
+      "Complète les 3 couloirs : tu gagnes 30 millions et avances d'une ville."
+     ],
+     [
+      "Extra Ball",
+      "Voyage jusqu'à Washington D.C. pour l'allumer."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

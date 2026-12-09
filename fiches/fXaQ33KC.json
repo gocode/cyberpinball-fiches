@@ -1,0 +1,65 @@
+{
+ "guide": {
+  "id": "tales-from-the-crypt",
+  "vps": [
+   "fXaQ33KC"
+  ],
+  "title": "Tales from the Crypt",
+  "sub": "Data East · 1993",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Épelle *C-R-Y-P-T* pour ouvrir la voie au *multiball*, puis enchaîne les jackpots. En chemin, lance les *Creature Feature* de la roue centrale.",
+    "note": "Commence par viser la cible pierre tombale."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Frappe la pierre tombale pour épeler C-R-Y-P-T. Le mot complet la fait descendre.",
+     "Tire ensuite sur la tombe abaissée ou dans le spinner central : le multiball démarre.",
+     "Jackpot : monte la rampe gauche. Le spinner gauche fait grimper sa valeur.",
+     "Double Jackpot : après le Jackpot, monte la rampe droite. Le spinner droit augmente sa valeur.",
+     "Monster Jackpot : après le Double, épelle à nouveau C-R-Y-P-T, puis tire sur la tombe abaissée."
+    ]
+   },
+   {
+    "title": "Creature Feature",
+    "tips": [
+     [
+      "Démarrer",
+      "Vise le scoop central pour lancer le Creature Feature allumé sur la roue."
+     ],
+     [
+      "Rallumer",
+      "Passe dans un spinner allumé pour réactiver le scoop central."
+     ],
+     [
+      "Verrouiller",
+      "Avec une seule bille en jeu, la poignée de porte bloque ou débloque le choix allumé sur la roue."
+     ],
+     [
+      "Changer",
+      "Quand le choix est débloqué, un spinner allumé le fait changer."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Skill shot",
+      "Lance la bille avec la poignée de porte vers les cibles tombantes de la guillotine. Touche celle qui est allumée."
+     ],
+     [
+      "Door Prize",
+      "Choisis une porte à l’écran avec un des flippers. Ouvre-la avec la poignée pour gagner son prix."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

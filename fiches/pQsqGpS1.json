@@ -1,0 +1,65 @@
+{
+ "guide": {
+  "id": "time-machine",
+  "vps": [
+   "pQsqGpS1"
+  ],
+  "title": "Time Machine",
+  "sub": "Data East · 1988",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Remonte le temps jusqu’aux années 50 pour *jouer le multiball*. Vise aussi le *million* de STARWARP à la rampe centrale.",
+    "note": "Commence par les rampes gauche et droite."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Tire les rampes gauche et droite pour reculer dans le temps vers le multiball.",
+     "Repère ton époque : triangles pour les années 70, cercles pour les 60, carrés pour les 50.",
+     "En multiball, touche les cibles pour faire monter la valeur du Jackpot.",
+     "Toujours en multiball, vise la rampe centrale : elle donne le Special.",
+     "Joue deux multiballs dans la même partie : l’Extra Ball s’allume aux couloirs de sortie."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "STARWARP",
+      "Épelle le mot avec les rampes et les couloirs du haut complétés. La rampe centrale vaut alors 1 million."
+     ],
+     [
+      "Mini Jackpot",
+      "Réussis STARWARP 3 fois. Il vaut 100K à la bille 1, 200K à la bille 2, 300K à la bille 3."
+     ],
+     [
+      "Einstein Shot",
+      "Fais grimper l’énergie aux bumpers. Passe par un couloir de retour, puis tire la rampe opposée pour l’encaisser."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Couloirs du haut",
+      "Ils rapportent la valeur affichée au fronton et font avancer STARWARP."
+     ],
+     [
+      "Extra Ball",
+      "Le repère 6X des couloirs du haut l’allume."
+     ],
+     [
+      "Laser Kick",
+      "Pour le rallumer, tire la rampe gauche ou droite quand elle clignote."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

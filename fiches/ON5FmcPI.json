@@ -1,0 +1,66 @@
+{
+ "guide": {
+  "id": "star-wars",
+  "vps": [
+   "ON5FmcPI"
+  ],
+  "title": "Star Wars",
+  "sub": "Data East · 1992",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Fais progresser les lunes de Yavin pour *ouvrir la Death Star* et lancer *Tri-Ball*. Va ensuite chercher le Jackpot.",
+    "note": "Commence par viser la cible Death Star."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Frappe la cible Death Star pour avancer les Yavin Moons.",
+     "Toutes les lunes acquises, la Death Star s’ouvre. Envoie la bille dedans : Tri-Ball démarre.",
+     "En Tri-Ball, touche la cible une fois : le Jackpot s’allume à la rampe.",
+     "Retouche la cible pour faire grimper sa valeur.",
+     "Monte la rampe pour encaisser le Jackpot.",
+     "La cible tombe alors. Entre dans la Death Star avant la fin du chrono : Double Jackpot."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Speeder Bike Mode",
+      "Valide les cinq cibles X-Wing. Vise ensuite le couloir intérieur en haut à droite."
+     ],
+     [
+      "The Force",
+      "Quand le trou de gauche (Left Scoop) est allumé, vises-y. Regarde l’afficheur à points."
+     ],
+     [
+      "Prix caché de la Force",
+      "Réunis les quatre prix de la Force pour le révéler. Retourne dans le trou de gauche pour le prendre."
+     ],
+     [
+      "Hyperspace",
+      "Tire trois fois dans le bloc de trois cibles tombantes pour allumer la rampe. Monte-la pour toucher le ou les prix."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Skill Shot",
+      "Un vaisseau bouge sur l’afficheur. Abats-le avec le bouton de tir de la poignée, à l’avant de la borne."
+     ],
+     [
+      "Hyperspeed Countdown",
+      "Pendant le décompte du bonus, presse un bouton de flipper pour passer en vitesse rapide."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

@@ -1,0 +1,81 @@
+{
+ "guide": {
+  "id": "world-cup-soccer",
+  "vps": [
+   "GXsgeoz_"
+  ],
+  "title": "World Cup Soccer",
+  "sub": "Bally · 1994",
+  "source": "Written for Cyber Pinball from the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Score goals and travel from city to city. *Reach Los Angeles* to play the World Cup Final Match.",
+    "note": "Start by aiming for the goal as soon as the ball is in play."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Make the flashing BUILD shots to complete the ball.",
+     "The complete ball lights the Lock on both ramps.",
+     "Shoot into the Final Draw hole to start multiball.",
+     "Score a goal: you take the Jackpot and your rank goes up.",
+     "Shoot into either of the two ramps to relight the Jackpot at the goal."
+    ]
+   },
+   {
+    "title": "Final Mode",
+    "steps": [
+     "Earn tickets: complete the upper lanes or both ramps.",
+     "Shoot into the spinner lane to join the flashing city.",
+     "Travel to Los Angeles to start the World Cup Final Match."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Goal",
+      "Shoot at the goal when the ball is in play. Complete the ground pass buttons to relight the goal."
+     ],
+     [
+      "Ultra Feature",
+      "Each goal lights one. Use it to score big."
+     ],
+     [
+      "T.V.",
+      "It lights every 4 goals and gives a timed challenge."
+     ],
+     [
+      "Tea Party",
+      "Go to Boston to start this Hurry Up."
+     ],
+     [
+      "Striker",
+      "Shoot into the top center hole for a random Striker prize."
+     ],
+     [
+      "S-T-R-I-K-E-R",
+      "Hit the Striker targets to spell its name."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Skill Shot",
+      "Complete the 3 lanes: you win 30 million and advance one city."
+     ],
+     [
+      "Extra Ball",
+      "Travel to Washington D.C. to light it."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

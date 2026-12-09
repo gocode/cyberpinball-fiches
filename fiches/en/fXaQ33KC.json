@@ -1,0 +1,65 @@
+{
+ "guide": {
+  "id": "tales-from-the-crypt",
+  "vps": [
+   "fXaQ33KC"
+  ],
+  "title": "Tales from the Crypt",
+  "sub": "Data East · 1993",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Spell *C-R-Y-P-T* to open the way to *multiball*, then chain the jackpots. Along the way, launch the *Creature Feature* from the center wheel.",
+    "note": "Start by aiming for the tombstone target."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Hit the tombstone to spell C-R-Y-P-T. Completing the word lowers it.",
+     "Then shoot the lowered grave or the center spinner: multiball starts.",
+     "Jackpot: climb the left ramp. The left spinner raises its value.",
+     "Double Jackpot: after the Jackpot, climb the right ramp. The right spinner increases its value.",
+     "Monster Jackpot: after the Double, spell C-R-Y-P-T again, then shoot the lowered grave."
+    ]
+   },
+   {
+    "title": "Creature Feature",
+    "tips": [
+     [
+      "Start",
+      "Aim for the center scoop to launch the lit Creature Feature on the wheel."
+     ],
+     [
+      "Relight",
+      "Pass through a lit spinner to reactivate the center scoop."
+     ],
+     [
+      "Lock",
+      "With a single ball in play, the door handle locks or unlocks the lit choice on the wheel."
+     ],
+     [
+      "Change",
+      "When the choice is unlocked, a lit spinner changes it."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Skill shot",
+      "Launch the ball with the door handle toward the drop targets of the guillotine. Hit the one that is lit."
+     ],
+     [
+      "Door Prize",
+      "Choose a door on screen with one of the flippers. Open it with the handle to win its prize."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

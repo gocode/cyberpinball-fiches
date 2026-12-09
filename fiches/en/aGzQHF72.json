@@ -1,0 +1,59 @@
+{
+ "guide": {
+  "id": "judge-dredd",
+  "vps": [
+   "aGzQHF72"
+  ],
+  "title": "Judge Dredd",
+  "sub": "Bally · 1993",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "shots": {},
+    "intro": "Rule the game: *stop the criminals*, start the modes and trigger the *Multiball*. You play with 3 balls per game.",
+    "note": "To start, aim for the drop targets J-U-D-G-E and the lit Crime Scenes."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Knock down all the *J-U-D-G-E* drop targets.",
+     "Then lock balls in the planet to start the *Multiball*."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Starting a mode",
+      "Finish the \"Chain Feature Count-up\": the flashing mode starts."
+     ],
+     [
+      "Choosing your mode",
+      "Press the side buttons on the cabinet to choose the mode you want. You can do this at any time during the game."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Extra Ball",
+      "Shoot the lit Crime Scenes to stop the criminals. This lights the Extra Ball targets."
+     ],
+     [
+      "Fast Bonus",
+      "At the end of a ball, press a side button to scroll the bonus faster."
+     ],
+     [
+      "Buy Extra Ball",
+      "Game over? One credit gives you one more ball. You keep your score and your progress."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}
