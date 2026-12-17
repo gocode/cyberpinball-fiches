@@ -1,0 +1,83 @@
+{
+ "guide": {
+  "id": "attack-on-titan",
+  "vps": [
+   "hmDnWj5wzP"
+  ],
+  "title": "Attack on Titan",
+  "sub": "Original · 2022",
+  "source": "Written for Cyber Pinball from the rules text stored in the table and script excerpts read from the cabinet.",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Goal",
+    "all": true,
+    "intro": "Chain missions to earn *Armin Discoveries*. The third starts *Levi Squad*, the tenth opens *Founding Titan*, the Wizard mode.",
+    "note": "Start with the targets and ramps: they raise the jackpots and multipliers."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "WARRIOR: hit the red multiball to light the letters of the word. Once complete, the multiball starts.",
+     "BASEMENT: hit 3 drop targets while the green arrow flashes. The basement opens.",
+     "Lock 3 balls in the basement to start the Basement multiball.",
+     "SCOUT: complete and light all five Scout Missions to start this multiball.",
+     "LEVI SQUAD: it arrives with your third Armin Discovery."
+    ]
+   },
+   {
+    "title": "Final mode",
+    "steps": [
+     "Shoot the white ?? and collect jackpots.",
+     "Complete other objectives to light Armin at the left ramp.",
+     "Shoot that ramp to validate a discovery.",
+     "Repeat until the tenth discovery."
+    ],
+    "final": "The tenth discovery starts FOUNDING TITAN, the Wizard mode."
+   },
+   {
+    "title": "Other modes",
+    "tips": [
+     [
+      "TITAN CHALLENGE",
+      "Hit the flashing white arrows to spell the Japanese title of the series. Then enter the basement to start the challenge."
+     ],
+     [
+      "SCOUT MISSIONS",
+      "Hit bumpers, orbits, ramps, spinners and targets. Each shot lights and raises the jackpot."
+     ],
+     [
+      "EXECUTE TITANS",
+      "Knock down the 4 flashing X targets, then shoot the ramps to raise the table multipliers."
+     ],
+     [
+      "LEVI SAVE",
+      "Aim for the far-left lane. Several Levi calls raise the left, right and center stops."
+     ],
+     [
+      "ODM LOOPS",
+      "Chain ODM loops to raise the jackpot. After the 5th loop, you can collect it."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Soundtrack",
+      "Before each ball launch, use the flippers to choose your music."
+     ],
+     [
+      "Multiplier",
+      "The table multiplier caps at 3. No need to keep pushing once it's reached."
+     ],
+     [
+      "Bumpers",
+      "They score points on every hit and count toward Scout Missions."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

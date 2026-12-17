@@ -1,0 +1,135 @@
+{
+ "guide": {
+  "id": "sonic-the-hedgehog",
+  "vps": [
+   "ojcmHOaZ"
+  ],
+  "title": "Sonic The Hedgehog",
+  "sub": "Original · 2005",
+  "source": "Written for Cyber Pinball based on the rules text stored in the table and script excerpts read from the cabinet.",
+  "shots": {
+   "1": {
+    "name": "Bottom drop targets",
+    "el": "DropTarget2",
+    "at": [
+     391,
+     986
+    ]
+   },
+   "2": {
+    "name": "Top drop targets",
+    "el": "DropTarget5",
+    "at": [
+     216,
+     230
+    ]
+   },
+   "3": {
+    "name": "Center hole",
+    "el": "Kicker1",
+    "at": [
+     596,
+     741
+    ]
+   },
+   "4": {
+    "name": "Left side hole",
+    "el": "Kicker2",
+    "at": [
+     58,
+     562
+    ]
+   },
+   "5": {
+    "name": "Top left hole",
+    "el": "Kicker3",
+    "at": [
+     320,
+     71
+    ]
+   },
+   "6": {
+    "name": "Right loop",
+    "el": "Gate1b",
+    "at": [
+     750,
+     157
+    ]
+   },
+   "7": {
+    "name": "Top lanes",
+    "el": "Trigger2",
+    "at": [
+     574,
+     223
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "The goal",
+    "all": true,
+    "shots": {
+     "1": "Drops",
+     "2": "Drops",
+     "3": "Lock",
+     "4": "Lock",
+     "5": "Multiball",
+     "6": "Invincibility",
+     "7": "Bonus X"
+    },
+    "intro": "Clear both sets of drop targets to light the *locks*, lock two balls, then start *multiball* through the top left hole.",
+    "note": "Start with the bottom drop targets [1], then the top ones [2]."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Knock down the 3 bottom drop targets [1] and the 3 top ones [2].",
+     "The center hole [3] and left side hole [4] light up: lock one ball in each.",
+     "With two balls locked, the top left hole [5] lights up: shoot into it to start multiball.",
+     "During multiball, shoot the top left hole [5] for the 250 000-point Jackpot.",
+     "When two balls are lost, normal play resumes. Then you must complete the drop targets twice to relight the locks."
+    ]
+   },
+   {
+    "title": "Other modes",
+    "tips": [
+     [
+      "Hurry Up",
+      "Hit the 5 standup targets (top and bottom) to start it. You have 10 seconds to aim for a hole [3] [4] [5] or the drop target in front of the bottom hole. A ball locked on the left [4] scores nothing here."
+     ],
+     [
+      "Invincibility",
+      "Go through the right loop [6] 3 times: the kickback, rescue gate and center post stay active for 20 seconds."
+     ],
+     [
+      "Savers",
+      "The kickback and rescue gate are active at the start, but each works only once. To re-arm them, hit a bottom target when the purple light flashes (it lights up when you pass through an inlane)."
+     ],
+     [
+      "Center post",
+      "Go through the left lane to light the top loop. Then shoot it: the post holds for 15 seconds."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Bonus X",
+      "Complete the 3 top lanes [7] to raise the multiplier up to 5X. It resets to zero on each ball."
+     ],
+     [
+      "Extra Ball",
+      "A bonus ball is awarded at 750 000 points, then at 1 500 000."
+     ],
+     [
+      "Quick rescue",
+      "A ball lost within the first 5 seconds is returned."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

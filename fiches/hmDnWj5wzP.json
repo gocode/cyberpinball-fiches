@@ -1,0 +1,83 @@
+{
+ "guide": {
+  "id": "attack-on-titan",
+  "vps": [
+   "hmDnWj5wzP"
+  ],
+  "title": "Attack on Titan",
+  "sub": "Original · 2022",
+  "source": "Rédigée pour Cyber Pinball d’après le texte de règles rangé dans la table, les extraits du script de la table, relevés par la borne.",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Enchaîne les missions pour décrocher des *Armin Discoveries*. La troisième lance *Levi Squad*, la dixième ouvre le *Founding Titan*, le mode Wizard.",
+    "note": "Commence par les cibles et les rampes : elles font monter les jackpots et les multiplicateurs."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "WARRIOR : touche la bille multiball rouge pour allumer les lettres du mot. Une fois complet, le multiball démarre.",
+     "BASEMENT : touche 3 cibles tombantes pendant que la flèche verte clignote. Le sous-sol s'ouvre.",
+     "Verrouille 3 billes dans le sous-sol pour lancer le multiball Basement.",
+     "SCOUT : termine et allume les cinq Scout Missions pour déclencher ce multiball.",
+     "LEVI SQUAD : il arrive avec ta troisième Armin Discovery."
+    ]
+   },
+   {
+    "title": "Mode final",
+    "steps": [
+     "Cible le ?? blanc et encaisse des jackpots.",
+     "Accomplis d'autres objectifs pour allumer Armin à la rampe gauche.",
+     "Tire dans cette rampe pour valider une discovery.",
+     "Répète jusqu'à la dixième discovery."
+    ],
+    "final": "La dixième discovery lance FOUNDING TITAN, le mode Wizard."
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "TITAN CHALLENGE",
+      "Touche les flèches blanches clignotantes pour écrire le titre japonais de la série. Entre ensuite dans le sous-sol pour commencer le défi."
+     ],
+     [
+      "SCOUT MISSIONS",
+      "Touche bumpers, orbites, rampes, spinners et cibles. Chaque tir allume et fait grimper le jackpot."
+     ],
+     [
+      "EXECUTE TITANS",
+      "Abats les 4 cibles X clignotantes, puis tire dans les rampes pour monter les multiplicateurs du plateau."
+     ],
+     [
+      "LEVI SAVE",
+      "Vise le couloir tout à gauche. Plusieurs appels de Levi relèvent les butées gauche, droite et centre."
+     ],
+     [
+      "ODM LOOPS",
+      "Enchaîne les boucles ODM pour monter le jackpot. Après la 5e boucle, tu peux l'encaisser."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Soundtrack",
+      "Avant chaque lancer de bille, utilise les flippers pour choisir ta musique."
+     ],
+     [
+      "Multiplicateur",
+      "Le multiplicateur du plateau plafonne à 3. Inutile d'insister une fois atteint."
+     ],
+     [
+      "Bumpers",
+      "Ils rapportent des points à chaque touche et comptent pour les Scout Missions."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

@@ -1,0 +1,141 @@
+{
+ "guide": {
+  "id": "beetlejuice-beetlejuice",
+  "vps": [
+   "PadFAp9Oes"
+  ],
+  "title": "Beetlejuice Beetlejuice",
+  "sub": "Original · 2026",
+  "source": "Rédigée pour Cyber Pinball d’après le texte de règles rangé dans la table, les extraits du script de la table, relevés par la borne.",
+  "shots": {
+   "1": {
+    "name": "Lock",
+    "el": "Lock",
+    "at": [
+     439,
+     389
+    ]
+   },
+   "2": {
+    "name": "Jackal Hole",
+    "el": "JackalHole",
+    "at": [
+     153,
+     572
+    ]
+   },
+   "3": {
+    "name": "Rampe gauche",
+    "el": "LeftRampDone",
+    "at": [
+     327,
+     232
+    ]
+   },
+   "4": {
+    "name": "Orbite gauche",
+    "el": "sw8",
+    "at": [
+     107,
+     266
+    ]
+   },
+   "5": {
+    "name": "Orbite droite",
+    "el": "sw7",
+    "at": [
+     876,
+     333
+    ]
+   },
+   "6": {
+    "name": "Cible Target9",
+    "el": "Target9",
+    "at": [
+     614,
+     677
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {
+     "1": "Verrou",
+     "2": "Jackpot / extra ball",
+     "3": "Jackpot",
+     "4": "Jackpot",
+     "5": "Jackpot",
+     "6": "Super Jackpot / Battle"
+    },
+    "intro": "*Verrouille 3 billes* dans le Lock pour lancer le multiball principal, puis encaisse les jackpots. Termine par le Super Jackpot.",
+    "note": "Commence par le Lock [1] quand sa lumière est allumée."
+   },
+   {
+    "title": "Multiball",
+    "paths": [
+     [
+      "l",
+      1
+     ]
+    ],
+    "steps": [
+     "Tire dans le Lock [1] quand sa lumière de verrou est allumée : chaque bille est annoncée (BALL 1 LOCKED, etc.).",
+     "À la 3e bille verrouillée, le multiball principal démarre après un court délai.",
+     "Le multiball compte jusqu'à 5 billes en même temps.",
+     "Frappe les jackpots clignotants : Lock [1], Jackal Hole [2], rampe [3], orbites [4] et [5].",
+     "Quand la cible [6] clignote, touche-la pour le Super Jackpot, puis les jackpots se rallument.",
+     "Quand il ne reste qu'une bille, le multiball s'arrête et les jackpots s'éteignent."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Battle",
+      "Touche la cible [6] quand aucun Battle n'est en cours : la table en choisit un. Chaque Battle récompense un type de tir précis."
+     ],
+     [
+      "Battles de tirs",
+      "Selon le Battle : spinners (+3000 par tour), bumpers (+5000 par coup), rampe gauche [3] (+100000), orbites [4] et [5] (+70000)."
+     ],
+     [
+      "Battles de cibles",
+      "Selon le Battle : la rangée de six cibles rapporte 10000 par cible, la paire de cibles latérales 25000 par coup."
+     ],
+     [
+      "Battles à lumières",
+      "Dans certains Battles, des tirs clignotent : rampe, orbites, cibles. Chacun vaut 100000 quand tu le touches."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Skill shot",
+      "Au lancer, vise la cible [6] ou la voie en haut à droite pour le skill shot."
+     ],
+     [
+      "Ball saver",
+      "Une bille perdue tôt est rendue pendant 20 secondes."
+     ],
+     [
+      "Extra ball",
+      "Le Jackal Hole [2] donne une extra ball quand sa lumière clignote. Allumé fixe, il lance une roulette d'awards."
+     ],
+     [
+      "Outlanes",
+      "Si leur lumière est allumée, les couloirs extérieurs (50000) offrent 5 secondes de ball saver."
+     ],
+     [
+      "Multiplicateur",
+      "Les multiplicateurs de bonus et de terrain montent jusqu'à 5x."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

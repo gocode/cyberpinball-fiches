@@ -1,0 +1,176 @@
+{
+ "guide": {
+  "id": "albator",
+  "vps": [
+   "c9m2IPJEQn"
+  ],
+  "title": "Albator",
+  "sub": "Original · 2022",
+  "source": "Written for Cyber Pinball based on the rules text stored in the table, and script excerpts read from the cabinet.",
+  "shots": {
+   "1": {
+    "name": "Center hole",
+    "el": "Kicker003",
+    "at": [
+     457,
+     214
+    ]
+   },
+   "2": {
+    "name": "Left lock",
+    "el": "Kicker001",
+    "at": [
+     164,
+     559
+    ]
+   },
+   "3": {
+    "name": "Right lock",
+    "el": "Kicker002",
+    "at": [
+     757,
+     419
+    ]
+   },
+   "4": {
+    "name": "Left lock target",
+    "el": "Target001",
+    "at": [
+     101,
+     764
+    ]
+   },
+   "5": {
+    "name": "Target behind the drops",
+    "el": "Target005",
+    "at": [
+     808,
+     947
+    ]
+   },
+   "6": {
+    "name": "Right drop targets",
+    "el": "Target003",
+    "at": [
+     791,
+     953
+    ]
+   },
+   "7": {
+    "name": "Left targets (start)",
+    "el": "Target009",
+    "at": [
+     80,
+     1069
+    ]
+   },
+   "8": {
+    "name": "Upper left target",
+    "el": "Target006",
+    "at": [
+     212,
+     788
+    ]
+   },
+   "9": {
+    "name": "Top lanes",
+    "el": "Trigger009",
+    "at": [
+     371,
+     201
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "Goal",
+    "all": true,
+    "shots": {
+     "1": "Multiball",
+     "2": "Lock",
+     "3": "Lock",
+     "4": "Active lock",
+     "5": "Bonus X",
+     "6": "Drops",
+     "7": "Extra Ball",
+     "8": "Extra Ball",
+     "9": "Special"
+    },
+    "intro": "Lock balls in both locks, then shoot the *center hole [1]* to start multiball. Then, each shot into that hole collects the *Jackpot*.",
+    "note": "Start with the right lock [3]: the first ball lights the arrow, the next one gets locked."
+   },
+   {
+    "title": "Multiball",
+    "paths": [
+     [
+      "l",
+      4
+     ],
+     [
+      "l",
+      2
+     ],
+     [
+      "r",
+      3
+     ],
+     [
+      "r",
+      1
+     ]
+    ],
+    "steps": [
+     "Hit the lock target [4]: the left lock [2] becomes active. Then shoot up the left ramp to lock the ball.",
+     "Right ramp [3]: the first ball lights the arrow, the second one gets locked. Any further balls go to the left lock.",
+     "Shoot the center hole [1] with at least one ball locked: multiball starts with 1 or 2 extra balls.",
+     "During multiball, you can no longer lock balls.",
+     "Shoot the center hole [1]: you collect the Jackpot.",
+     "The Jackpot starts at 50000, grows with the bonus, and carries over from one game to the next until someone collects it."
+    ]
+   },
+   {
+    "title": "Other modes",
+    "tips": [
+     [
+      "Extra Ball",
+      "Hit the left targets [7] in order, one at a time, while their lamp flashes, working your way up to the upper target [8]. The Extra Ball lights up: hit the upper target [8] again to take it."
+     ],
+     [
+      "Special",
+      "Each lane [9] lights one of the 5 white lamps. Once all 5 are lit, the SPECIAL lamps at the bottom light up: they give one credit."
+     ],
+     [
+      "Drop targets",
+      "Each target that drops is worth 1000. Knock them all down: 5000, then 15000, then 35000. They pop back up after 5 seconds."
+     ],
+     [
+      "Bonus X",
+      "Hit the target behind the middle drop [5]: the bonus multiplier goes up and the right lane gate opens. It closes when you lose a ball or after one use."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Skill shot",
+      "At launch, 3 lamps alternate. The one that is lit when the ball reaches the top lanes [9] sets the value of the shot."
+     ],
+     [
+      "Bumpers",
+      "Each drop target knocked down lights a bumper, which then scores much more."
+     ],
+     [
+      "Max bonus",
+      "The multiplier caps at X5. Beyond that, each award is worth 50000 points."
+     ],
+     [
+      "Multiplayer",
+      "A player can steal the locked balls of the other players."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

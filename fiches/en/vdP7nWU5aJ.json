@@ -1,0 +1,93 @@
+{
+ "guide": {
+  "id": "brainscan",
+  "vps": [
+   "vdP7nWU5aJ"
+  ],
+  "title": "BrainScan",
+  "sub": "Original · 2026",
+  "source": "Written for Cyber Pinball from excerpts of the table script, read off the cabinet, instruction card (workshop copy).",
+  "shots": {
+   "1": {
+    "name": "Mission 1 Target",
+    "el": "TargetCenter1",
+    "at": [
+     47,
+     561
+    ]
+   },
+   "2": {
+    "name": "Mission 2 Target",
+    "el": "TargetCenter2",
+    "at": [
+     159,
+     743
+    ]
+   },
+   "3": {
+    "name": "Mission 3 Target",
+    "el": "TargetCenter3",
+    "at": [
+     778,
+     1003
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "shots": {
+     "1": "Mission 1",
+     "2": "Mission 2",
+     "3": "Mission 3"
+    },
+    "intro": "Start the *Murder Missions* by hitting the mission targets, then chain the Super Jackpots. Next, aim for the *Mind Control* multiball.",
+    "note": "Start with the flashing Disc Lanes. They start the CD-ROM and open the missions."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Send balls into the Brainscan Terminal.",
+     "Lock 3 balls in the Terminal.",
+     "The *Mind Control* multiball starts with 3 balls in play."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Murder Missions",
+      "They start when you hit the mission targets. Each target starts its own mission [1] [2] [3]."
+     ],
+     [
+      "Trickster Modes",
+      "Finish the mission targets to survive each hypnotic nightmare. You score Super Jackpots."
+     ],
+     [
+      "Igor",
+      "Hit the Computer Drop Targets to activate Igor. They also award Extra Balls and board multipliers."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "One mission at a time",
+      "During a mission, the other two targets only score 100 points. Finish the current mission before starting another."
+     ],
+     [
+      "Bonus",
+      "Inlanes and outlanes raise the bonus. Outlanes are worth more when their lights are lit."
+     ],
+     [
+      "Tilt",
+      "Three nudges too close together cause a tilt. The flippers cut out."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

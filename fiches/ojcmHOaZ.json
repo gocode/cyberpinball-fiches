@@ -1,0 +1,135 @@
+{
+ "guide": {
+  "id": "sonic-the-hedgehog",
+  "vps": [
+   "ojcmHOaZ"
+  ],
+  "title": "Sonic The Hedgehog",
+  "sub": "Original · 2005",
+  "source": "Rédigée pour Cyber Pinball d’après le texte de règles rangé dans la table, les extraits du script de la table, relevés par la borne.",
+  "shots": {
+   "1": {
+    "name": "Drop targets du bas",
+    "el": "DropTarget2",
+    "at": [
+     391,
+     986
+    ]
+   },
+   "2": {
+    "name": "Drop targets du haut",
+    "el": "DropTarget5",
+    "at": [
+     216,
+     230
+    ]
+   },
+   "3": {
+    "name": "Trou du milieu",
+    "el": "Kicker1",
+    "at": [
+     596,
+     741
+    ]
+   },
+   "4": {
+    "name": "Trou latéral gauche",
+    "el": "Kicker2",
+    "at": [
+     58,
+     562
+    ]
+   },
+   "5": {
+    "name": "Trou haut gauche",
+    "el": "Kicker3",
+    "at": [
+     320,
+     71
+    ]
+   },
+   "6": {
+    "name": "Boucle droite",
+    "el": "Gate1b",
+    "at": [
+     750,
+     157
+    ]
+   },
+   "7": {
+    "name": "Lanes du haut",
+    "el": "Trigger2",
+    "at": [
+     574,
+     223
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {
+     "1": "Drops",
+     "2": "Drops",
+     "3": "Lock",
+     "4": "Lock",
+     "5": "Multiball",
+     "6": "Invincibilité",
+     "7": "Bonus X"
+    },
+    "intro": "Abats les deux séries de drop targets pour allumer les *verrous*, bloque deux billes, puis lance le *multiball* par le trou haut gauche.",
+    "note": "Commence par les drop targets du bas [1], puis ceux du haut [2]."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Fais tomber les 3 drop targets du bas [1] et les 3 du haut [2].",
+     "Les trous du milieu [3] et du côté gauche [4] s'allument : verrouille une bille dans chacun.",
+     "Avec deux billes bloquées, le trou haut gauche [5] s'allume : tire dedans pour lancer le multiball.",
+     "Pendant le multiball, retire dans le trou haut gauche [5] pour le Jackpot de 250 000 points.",
+     "Quand deux billes sont perdues, le jeu normal reprend. Ensuite, il faut compléter les drop targets deux fois pour rallumer les verrous."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Hurry Up",
+      "Touche les 5 cibles fixes (hautes et basses) pour le lancer. Tu as 10 secondes pour viser un trou [3] [4] [5] ou le drop target devant le trou du bas. Une bille verrouillée à gauche [4] ne rapporte rien ici."
+     ],
+     [
+      "Invincibility",
+      "Passe 3 fois dans la boucle droite [6] : kickback, porte de sauvetage et poteau central restent actifs 20 secondes."
+     ],
+     [
+      "Savers",
+      "Kickback et porte de sauvetage sont actifs au départ, mais ne servent qu'une fois. Pour les réarmer, touche une cible basse quand le voyant violet clignote (il s'allume en passant dans une inlane)."
+     ],
+     [
+      "Poteau central",
+      "Passe par la lane gauche pour allumer la boucle du haut. Tire-la ensuite : le poteau tient 15 secondes."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Bonus X",
+      "Complète les 3 lanes du haut [7] pour monter le multiplicateur jusqu'à 5X. Il repart à zéro à chaque bille."
+     ],
+     [
+      "Extra Ball",
+      "Une bille bonus tombe à 750 000 points, puis à 1 500 000."
+     ],
+     [
+      "Sauvetage rapide",
+      "Une bille perdue dans les 5 premières secondes est rendue."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

@@ -1,0 +1,176 @@
+{
+ "guide": {
+  "id": "albator",
+  "vps": [
+   "c9m2IPJEQn"
+  ],
+  "title": "Albator",
+  "sub": "Original · 2022",
+  "source": "Rédigée pour Cyber Pinball d’après le texte de règles rangé dans la table, les extraits du script de la table, relevés par la borne.",
+  "shots": {
+   "1": {
+    "name": "Trou central",
+    "el": "Kicker003",
+    "at": [
+     457,
+     214
+    ]
+   },
+   "2": {
+    "name": "Lock gauche",
+    "el": "Kicker001",
+    "at": [
+     164,
+     559
+    ]
+   },
+   "3": {
+    "name": "Lock droite",
+    "el": "Kicker002",
+    "at": [
+     757,
+     419
+    ]
+   },
+   "4": {
+    "name": "Cible de lock gauche",
+    "el": "Target001",
+    "at": [
+     101,
+     764
+    ]
+   },
+   "5": {
+    "name": "Cible derrière les drops",
+    "el": "Target005",
+    "at": [
+     808,
+     947
+    ]
+   },
+   "6": {
+    "name": "Drop targets droits",
+    "el": "Target003",
+    "at": [
+     791,
+     953
+    ]
+   },
+   "7": {
+    "name": "Cibles gauches (début)",
+    "el": "Target009",
+    "at": [
+     80,
+     1069
+    ]
+   },
+   "8": {
+    "name": "Cible haute gauche",
+    "el": "Target006",
+    "at": [
+     212,
+     788
+    ]
+   },
+   "9": {
+    "name": "Couloirs du haut",
+    "el": "Trigger009",
+    "at": [
+     371,
+     201
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {
+     "1": "Multiball",
+     "2": "Lock",
+     "3": "Lock",
+     "4": "Active lock",
+     "5": "Bonus X",
+     "6": "Drops",
+     "7": "Extra Ball",
+     "8": "Extra Ball",
+     "9": "Special"
+    },
+    "intro": "Bloque des billes dans les deux locks, puis tire dans le *trou central [1]* pour lancer le multiball. Là, chaque tir dans ce trou encaisse le *Jackpot*.",
+    "note": "Commence par le lock droit [3] : la première bille allume la flèche, la suivante se bloque."
+   },
+   {
+    "title": "Multiball",
+    "paths": [
+     [
+      "l",
+      4
+     ],
+     [
+      "l",
+      2
+     ],
+     [
+      "r",
+      3
+     ],
+     [
+      "r",
+      1
+     ]
+    ],
+    "steps": [
+     "Touche la cible de lock [4] : le lock gauche [2] devient actif. Tire ensuite dans la rampe gauche pour bloquer la bille.",
+     "Rampe droite [3] : la première bille allume la flèche, la deuxième se bloque. Les suivantes partent au lock gauche.",
+     "Tire dans le trou central [1] avec au moins une bille bloquée : le multiball démarre avec 1 ou 2 billes en plus.",
+     "Pendant le multiball, on ne peut plus bloquer de billes.",
+     "Retire dans le trou central [1] : tu encaisses le Jackpot.",
+     "Le Jackpot démarre à 50000, grimpe avec le bonus et reste d'une partie à l'autre jusqu'à ce qu'on le prenne."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Extra Ball",
+      "Touche les cibles gauches [7] dans l'ordre, une à la fois, quand leur lampe clignote, en remontant jusqu'à la cible haute [8]. L'Extra Ball s'allume : retouche la cible haute [8] pour le prendre."
+     ],
+     [
+      "Special",
+      "Chaque couloir [9] allume une des 5 lampes blanches. Les 5 allumées, les lampes SPECIAL du bas s'allument : elles donnent un crédit."
+     ],
+     [
+      "Drop targets",
+      "Chaque cible tombée vaut 1000. Abats-les toutes : 5000, puis 15000, puis 35000. Elles remontent après 5 secondes."
+     ],
+     [
+      "Bonus X",
+      "Touche la cible derrière le drop du milieu [5] : le multiplicateur de bonus monte et la porte du couloir droit s'ouvre. Elle se referme à la perte de bille ou après usage."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Skill shot",
+      "Au lancer, 3 lampes alternent. Celle qui est allumée quand la bille arrive dans les couloirs du haut [9] donne la valeur du tir."
+     ],
+     [
+      "Bumpers",
+      "Chaque drop target abattu allume un bumper, qui rapporte alors bien plus."
+     ],
+     [
+      "Bonus max",
+      "Le multiplicateur plafonne à X5. Au-delà, chaque gain rapporte 50000 points."
+     ],
+     [
+      "Multijoueur",
+      "Un joueur peut voler les billes bloquées des autres."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

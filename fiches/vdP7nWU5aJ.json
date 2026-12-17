@@ -1,0 +1,93 @@
+{
+ "guide": {
+  "id": "brainscan",
+  "vps": [
+   "vdP7nWU5aJ"
+  ],
+  "title": "BrainScan",
+  "sub": "Original · 2026",
+  "source": "Rédigée pour Cyber Pinball d’après les extraits du script de la table, relevés par la borne, carte d'instructions (copie de l'atelier).",
+  "shots": {
+   "1": {
+    "name": "Cible Mission 1",
+    "el": "TargetCenter1",
+    "at": [
+     47,
+     561
+    ]
+   },
+   "2": {
+    "name": "Cible Mission 2",
+    "el": "TargetCenter2",
+    "at": [
+     159,
+     743
+    ]
+   },
+   "3": {
+    "name": "Cible Mission 3",
+    "el": "TargetCenter3",
+    "at": [
+     778,
+     1003
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {
+     "1": "Mission 1",
+     "2": "Mission 2",
+     "3": "Mission 3"
+    },
+    "intro": "Lance les *Murder Missions* en touchant les cibles de mission, puis enchaîne les Super Jackpots. Vise ensuite le *Mind Control* multiball.",
+    "note": "Commence par les Disc Lanes clignotantes : elles démarrent le CD-ROM et ouvrent les missions."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Envoie des billes dans le Brainscan Terminal.",
+     "Verrouille 3 billes dans le Terminal.",
+     "Le *Mind Control* multiball démarre avec 3 billes en jeu."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Murder Missions",
+      "Elles démarrent quand tu touches les cibles de mission. Chaque cible lance sa propre mission [1] [2] [3]."
+     ],
+     [
+      "Trickster Modes",
+      "Termine les cibles de mission pour survivre à chaque cauchemar hypnotique. Tu marques des Super Jackpots."
+     ],
+     [
+      "Igor",
+      "Touche les Computer Drop Targets pour activer Igor. Ils donnent aussi des Extra Balls et des multiplicateurs de plateau."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Une mission à la fois",
+      "Pendant une mission, les deux autres cibles ne rapportent que 100 points. Finis la mission en cours avant d'en lancer une autre."
+     ],
+     [
+      "Bonus",
+      "Les inlanes et les outlanes font monter le bonus. Les outlanes valent plus quand leurs lumières sont allumées."
+     ],
+     [
+      "Tilt",
+      "Trois secousses trop rapprochées donnent un tilt. Les flippers se coupent."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

@@ -1,0 +1,141 @@
+{
+ "guide": {
+  "id": "beetlejuice-beetlejuice",
+  "vps": [
+   "PadFAp9Oes"
+  ],
+  "title": "Beetlejuice Beetlejuice",
+  "sub": "Original · 2026",
+  "source": "Written for Cyber Pinball based on the rules text stored in the table, and on script excerpts read from the cabinet.",
+  "shots": {
+   "1": {
+    "name": "Lock",
+    "el": "Lock",
+    "at": [
+     439,
+     389
+    ]
+   },
+   "2": {
+    "name": "Jackal Hole",
+    "el": "JackalHole",
+    "at": [
+     153,
+     572
+    ]
+   },
+   "3": {
+    "name": "Left ramp",
+    "el": "LeftRampDone",
+    "at": [
+     327,
+     232
+    ]
+   },
+   "4": {
+    "name": "Left orbit",
+    "el": "sw8",
+    "at": [
+     107,
+     266
+    ]
+   },
+   "5": {
+    "name": "Right orbit",
+    "el": "sw7",
+    "at": [
+     876,
+     333
+    ]
+   },
+   "6": {
+    "name": "Target9 target",
+    "el": "Target9",
+    "at": [
+     614,
+     677
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "The goal",
+    "all": true,
+    "shots": {
+     "1": "Lock",
+     "2": "Jackpot / extra ball",
+     "3": "Jackpot",
+     "4": "Jackpot",
+     "5": "Jackpot",
+     "6": "Super Jackpot / Battle"
+    },
+    "intro": "*Lock 3 balls* in the Lock to start the main multiball, then collect the jackpots. Finish with the Super Jackpot.",
+    "note": "Start with the Lock [1] when its light is on."
+   },
+   {
+    "title": "Multiball",
+    "paths": [
+     [
+      "l",
+      1
+     ]
+    ],
+    "steps": [
+     "Shoot into the Lock [1] when its lock light is on: each ball is announced (BALL 1 LOCKED, etc.).",
+     "When the 3rd ball is locked, the main multiball starts after a short delay.",
+     "The multiball counts up to 5 balls at the same time.",
+     "Hit the flashing jackpots: Lock [1], Jackal Hole [2], ramp [3], orbits [4] and [5].",
+     "When target [6] flashes, hit it for the Super Jackpot, then the jackpots light up again.",
+     "When only one ball is left, the multiball ends and the jackpots go out."
+    ]
+   },
+   {
+    "title": "Other modes",
+    "tips": [
+     [
+      "Battle",
+      "Hit target [6] when no Battle is running: the table picks one. Each Battle rewards one specific type of shot."
+     ],
+     [
+      "Shot Battles",
+      "Depending on the Battle: spinners (+3000 per turn), bumpers (+5000 per hit), left ramp [3] (+100000), orbits [4] and [5] (+70000)."
+     ],
+     [
+      "Target Battles",
+      "Depending on the Battle: the row of six targets scores 10000 per target, the pair of side targets 25000 per hit."
+     ],
+     [
+      "Light Battles",
+      "In some Battles, shots flash: ramp, orbits, targets. Each one is worth 100000 when you hit it."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Skill shot",
+      "On the launch, aim for target [6] or the top-right lane for the skill shot."
+     ],
+     [
+      "Ball saver",
+      "A ball lost early is returned for 20 seconds."
+     ],
+     [
+      "Extra ball",
+      "The Jackal Hole [2] gives an extra ball when its light flashes. Lit solid, it starts an awards spin."
+     ],
+     [
+      "Outlanes",
+      "If their light is on, the outer lanes (50000) give 5 seconds of ball saver."
+     ],
+     [
+      "Multiplier",
+      "Bonus and playfield multipliers go up to 5x."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}
