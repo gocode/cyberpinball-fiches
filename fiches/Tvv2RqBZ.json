@@ -1,0 +1,204 @@
+{
+ "guide": {
+  "id": "blade-runner-2049",
+  "vps": [
+   "Tvv2RqBZ"
+  ],
+  "title": "Blade Runner 2049",
+  "sub": "Original · 2020",
+  "source": "Rédigée pour Cyber Pinball d’après le texte de règles rangé dans la table, les extraits du script de la table, relevés par la borne.",
+  "shots": {
+   "1": {
+    "name": "Boucle gauche",
+    "el": "LeftLoopTrigger",
+    "at": [
+     61,
+     418
+    ]
+   },
+   "2": {
+    "name": "Boucle droite",
+    "el": "RightLoopTrigger",
+    "at": [
+     865,
+     285
+    ]
+   },
+   "3": {
+    "name": "Trou Venusaur",
+    "el": "VenusaurHole",
+    "at": [
+     695,
+     275
+    ]
+   },
+   "4": {
+    "name": "Trou des œufs",
+    "el": "EggHole",
+    "at": [
+     403,
+     268
+    ]
+   },
+   "5": {
+    "name": "Pokemon Center",
+    "el": "PokemonCenter",
+    "at": [
+     279,
+     37
+    ]
+   },
+   "6": {
+    "name": "Spinner",
+    "el": "Spinner",
+    "at": [
+     896,
+     549
+    ]
+   },
+   "7": {
+    "name": "Rampe centre",
+    "el": "CenterRampDone",
+    "at": [
+     149,
+     193
+    ]
+   },
+   "8": {
+    "name": "Rampe droite",
+    "el": "RightRampDone",
+    "at": [
+     563,
+     348
+    ]
+   },
+   "9": {
+    "name": "Cibles Pikachu",
+    "el": [
+     "PikaTarget1",
+     "PikaTarget2",
+     "PikaTarget3",
+     "PikaTarget4",
+     "PikaTarget5",
+     "PikaTarget6",
+     "PikaTarget7"
+    ],
+    "at": [
+     74,
+     1283
+    ]
+   },
+   "10": {
+    "name": "Cibles de verrou",
+    "el": [
+     "VenusaurLock1",
+     "VenusaurLock2"
+    ],
+    "at": [
+     545,
+     724
+    ]
+   },
+   "11": {
+    "name": "Entrée des œufs",
+    "el": "EggEntrance",
+    "at": [
+     311,
+     575
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {
+     "1": "Boucle",
+     "2": "Boucle",
+     "3": "Verrou",
+     "4": "Œuf",
+     "5": "Balle+",
+     "6": "Pièces",
+     "7": "Rampe",
+     "8": "Rampe",
+     "9": "Pikachu",
+     "10": "Verrou",
+     "11": "Charizard"
+    },
+    "intro": "Fais le *plus gros score*. Les plus gros points viennent des *œufs éclos* et des *Pokémon capturés*.",
+    "note": "Commence par les boucles [1] [2] : elles font monter le niveau Pokémon, qui multiplie beaucoup de gains."
+   },
+   {
+    "title": "Multiball",
+    "paths": [
+     [
+      "r",
+      3
+     ]
+    ],
+    "steps": [
+     "Verrouille 3 billes pour lancer le *Venusaur multiball* : tire dans les cibles [10] et le trou [3].",
+     "La machine à sous du trou central peut aussi le lancer.",
+     "Pendant le multiball, les jackpots s'activent : tire les rampes [7] [8].",
+     "Le *Jackpot* démarre à 250 000 et gagne 100 000 à chaque tir.",
+     "Le *Super Jackpot* vaut le jackpot multiplié par le niveau Pokémon."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Catch'em",
+      "2 minutes. Se lance par le trou central si au moins 2 lumières de niveau brillent. Allume les lumières de capture : perdre la bille arrête le mode."
+     ],
+     [
+      "Egg Mode",
+      "Touche les cibles d'œuf (20 000 chacune), les 4 donnent 200 000. Finis par le trou [4] : l'œuf éclot pour 3 000 000."
+     ],
+     [
+      "Charizard",
+      "2 minutes. Éclos 3 œufs ou passe par la machine à sous, puis tire l'entrée [11] : 500 000 par coup."
+     ],
+     [
+      "Pikachu target mode",
+      "2 minutes. Les 7 cibles [9] clignotent et valent 3 fois leur score normal."
+     ],
+     [
+      "Coin frenzy",
+      "2 minutes. Tire 3 fois la rampe centre [7] ou passe par la machine à sous. Touche les lumières « collect » : 50 pièces chacune."
+     ],
+     [
+      "Loop / Ramp Bonus",
+      "Seulement par la machine à sous, 2 minutes. Chaque boucle (ou rampe complète) donne un jackpot."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Pièces",
+      "Spinner [6], lumières de pièce et couloirs des flippers donnent des pièces. À 250 pièces, tire le Pokemon Center [5] pour améliorer ta bille."
+     ],
+     [
+      "Machine à sous",
+      "Si moins de 2 niveaux sont allumés, le trou central lance une machine à sous. La boucle gauche change le Pokémon actif."
+     ],
+     [
+      "Balle en plus",
+      "La lumière d'extra ball s'allume après 5 Pokémon capturés, ou via la machine à sous."
+     ],
+     [
+      "Combos",
+      "Inlane droit puis boucle gauche, cibles gauches ou cible Charizard rapporte un bonus. Inlane gauche puis boucle droite ou cibles droites aussi."
+     ],
+     [
+      "Bonus de fin",
+      "Chaque œuf éclos rapporte 100 000 et chaque Pokémon 50 000. À la dernière bille, chaque pièce restante vaut 1000."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

@@ -1,0 +1,134 @@
+{
+ "guide": {
+  "id": "cactus-jack-s",
+  "vps": [
+   "QDWTicJY"
+  ],
+  "title": "Cactus Jack's",
+  "sub": "Gottlieb · 1991",
+  "source": "Written for Cyber Pinball based on the rulebook text stored in the table.",
+  "shots": {
+   "1": {
+    "name": "Lock (top upper kicker)",
+    "el": "UpperVUK",
+    "at": [
+     403,
+     296
+    ]
+   },
+   "2": {
+    "name": "Top Spot (top right corner)",
+    "el": "sw41",
+    "at": [
+     853,
+     93
+    ]
+   },
+   "3": {
+    "name": "Top rollovers",
+    "el": [
+     "sw15",
+     "sw25",
+     "sw35",
+     "sw45"
+    ],
+    "at": [
+     567,
+     260
+    ]
+   },
+   "4": {
+    "name": "Thorny Surprise right saucer",
+    "el": "LowerHole",
+    "at": [
+     794,
+     1100
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "shots": {
+     "1": "Lock / multiball",
+     "2": "Relights the Lock",
+     "3": "Bonus x",
+     "4": "Thorny Surprise"
+    },
+    "intro": "Launch fruits onto the cactus group. *You can only launch fruits during multiball.* Raise the fruit value, then collect it in multiball.",
+    "note": "Start with the Lock [1] when it is lit."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Shoot the Lock [1] when it is lit: you start a 2-ball multiball.",
+     "To relight the Lock, hit the Top Spot target [2] (50,000 points).",
+     "Another start: a Thorny Surprise [4] of the Instant Multiball type sends a 2nd ball to the plunger.",
+     "During multiball, follow the Throw Fruit lights: right targets, two middle targets, top right target, and both ramps.",
+     "Each launch scores the value of the lit fruit: Egg 100,000, Banana 200,000, Tomato 300,000, Pumpkin 400,000, Watermelon 500,000.",
+     "Raise the fruit by hitting the lit drop targets (2 groups). At Watermelon, hitting the drop targets again scores 500,000."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Banjo Bonus",
+      "Hurry up: hit all the banjo-lit targets (one on the right, two in the middle). The value drops, then rises through the upper left lane before reaching zero. Starts at 400,000, then 1,000,000, then 2,000,000."
+     ],
+     [
+      "Banjo, 4th time",
+      "On the 4th activation, the 3rd top rollover gives a credit. Afterwards the bonus restarts at 2,000,000."
+     ],
+     [
+      "Thorny Surprise",
+      "The saucer [4] gives 20,000 points and a prize. Lit at the start of each ball; to relight it, complete the right return lane. Off during multiball, Banjo and Jack's Pot."
+     ],
+     [
+      "Jack's Pot",
+      "Thorny prize: climb the left ramp in 14 seconds for 3,000,000."
+     ],
+     [
+      "Pop Bumpers",
+      "For 20 seconds, each bumper is worth 100,000 instead of 3,000."
+     ],
+     [
+      "Other Thorny Prizes",
+      "Extra Ball lit on the left, Advance Fruit, Advance Multiplier, Banjo Bonus, Catchup (multiplayer), or 5,000 points."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Quick Shot",
+      "When you come down the left return, the right ramp is lit: hit it before any other contact. 100,000, then 200,000; the 3rd time: Pop Bumper Round, then 500,000."
+     ],
+     [
+      "Left ramp",
+      "Chain shots without touching any other contact: 10,000, 20,000, 40,000, 1,000,000, then Jack's Pot 3,000,000. Any other contact resets to 10,000."
+     ],
+     [
+      "Rollovers [3]",
+      "Complete the bottom rollovers to raise the multiplier up to x7. The flippers change the lanes. At x5, Extra Ball at the left return; at x6, Special at the right exit."
+     ],
+     [
+      "Top rollovers",
+      "If the ball is on the upper level, each rollover is worth 20,000 and the full series 220,000."
+     ],
+     [
+      "Extra Ball",
+      "Complete the 9 letters EXTRA BALL in front of the right ramp. They stay from one game to the next."
+     ],
+     [
+      "End of ball",
+      "The bonus is worth the lit fruit multiplied by the multiplier."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

@@ -1,0 +1,103 @@
+{
+ "guide": {
+  "id": "mario-andretti",
+  "vps": [
+   "5hMM5fg8"
+  ],
+  "title": "Mario Andretti",
+  "sub": "Gottlieb · 1995",
+  "source": "Written for Cyber Pinball from the rules text stored in the table.",
+  "shots": {
+   "1": {
+    "name": "Right Hole",
+    "el": "Kicker3",
+    "at": [
+     856,
+     1047
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "shots": {
+     "1": "Pit In / Track Award"
+    },
+    "intro": "Win races by moving your car around the 17-space track. *Finish three races in 1st place* (Victory Circle) to start the World Championship.",
+    "note": "Start with the skill shot, then move your car with the green shots and Spinning Cars. Watch your fuel: you start with 5 gallons, and each lap uses 1."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Start it with a skill shot (2nd rollover), with Checkered Flag, with Mystery, or automatically on ball 3 if you haven't played one yet.",
+     "Start: hit both sides of the Hairpin Turn and the Right Loop, 10 million each.",
+     "Then: the same shots, the Tach and the right Jackpot target are worth 20 million.",
+     "Then Right Hole [1] is added: every shot gives a Jackpot.",
+     "After 5 Jackpots, the left ramp lights up for the Super Jackpot. Then the loop starts over.",
+     "Your progress carries over from one multiball to the next, until you collect a Super Jackpot."
+    ]
+   },
+   {
+    "title": "Final Mode",
+    "steps": [
+     "Win 3 races in 1st place.",
+     "The World Championship starts: two skill shots, then 3 balls.",
+     "All the big shots move the cars around the track."
+    ],
+    "final": "Each completed lap is worth a Super Jackpot."
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Redline Round",
+      "Multiball with 2 balls. Hit the Tach 5 times, then each shot is worth 50 million. Warning: ball saves turn off during this mode."
+     ],
+     [
+      "Pass/Yield Round",
+      "One ball. Green shots raise the price, a red shot stops the mode. Collect at the Right Hole."
+     ],
+     [
+      "Spin Cars Round",
+      "Multiball with 3 balls. Each car spin gives a Jackpot: shoot the Hairpin Turn or the cars."
+     ],
+     [
+      "Race Strategy",
+      "Lit at the left ramp after a lap that doesn't finish the race. Gives a bonus for the ball: 10 million on a shot, doubled Jackpot, etc."
+     ],
+     [
+      "Stop Watch",
+      "Shoot the Right Loop to start the stopwatch, then again to stop it. Under 3 seconds: Super Jackpot +100 million."
+     ],
+     [
+      "Track Award",
+      "Lit at the Right Hole every lap. The award depends on your space number on the track."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Skill shot",
+      "Hit the captive ball: the higher it climbs, the better the award (Jackpot, Lock Ball, Race Strategy, Crash and Burn)."
+     ],
+     [
+      "Fuel",
+      "Low on fuel? Shoot the lit Right Hole [1] for Pit In: +3 gallons."
+     ],
+     [
+      "Ball Saves",
+      "Start of ball: kickback, diverter and post are active. Then the slingshots alternate which save is active."
+     ],
+     [
+      "End of Game",
+      "Each remaining gallon is worth 10 million."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

@@ -1,0 +1,204 @@
+{
+ "guide": {
+  "id": "blade-runner-2049",
+  "vps": [
+   "Tvv2RqBZ"
+  ],
+  "title": "Blade Runner 2049",
+  "sub": "Original · 2020",
+  "source": "Written for Cyber Pinball from the rules text stored in the table, and script excerpts read from the cabinet.",
+  "shots": {
+   "1": {
+    "name": "Left loop",
+    "el": "LeftLoopTrigger",
+    "at": [
+     61,
+     418
+    ]
+   },
+   "2": {
+    "name": "Right loop",
+    "el": "RightLoopTrigger",
+    "at": [
+     865,
+     285
+    ]
+   },
+   "3": {
+    "name": "Venusaur hole",
+    "el": "VenusaurHole",
+    "at": [
+     695,
+     275
+    ]
+   },
+   "4": {
+    "name": "Egg hole",
+    "el": "EggHole",
+    "at": [
+     403,
+     268
+    ]
+   },
+   "5": {
+    "name": "Pokemon Center",
+    "el": "PokemonCenter",
+    "at": [
+     279,
+     37
+    ]
+   },
+   "6": {
+    "name": "Spinner",
+    "el": "Spinner",
+    "at": [
+     896,
+     549
+    ]
+   },
+   "7": {
+    "name": "Center ramp",
+    "el": "CenterRampDone",
+    "at": [
+     149,
+     193
+    ]
+   },
+   "8": {
+    "name": "Right ramp",
+    "el": "RightRampDone",
+    "at": [
+     563,
+     348
+    ]
+   },
+   "9": {
+    "name": "Pikachu targets",
+    "el": [
+     "PikaTarget1",
+     "PikaTarget2",
+     "PikaTarget3",
+     "PikaTarget4",
+     "PikaTarget5",
+     "PikaTarget6",
+     "PikaTarget7"
+    ],
+    "at": [
+     74,
+     1283
+    ]
+   },
+   "10": {
+    "name": "Lock targets",
+    "el": [
+     "VenusaurLock1",
+     "VenusaurLock2"
+    ],
+    "at": [
+     545,
+     724
+    ]
+   },
+   "11": {
+    "name": "Egg entrance",
+    "el": "EggEntrance",
+    "at": [
+     311,
+     575
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "The goal",
+    "all": true,
+    "shots": {
+     "1": "Loop",
+     "2": "Loop",
+     "3": "Lock",
+     "4": "Egg",
+     "5": "Ball+",
+     "6": "Coins",
+     "7": "Ramp",
+     "8": "Ramp",
+     "9": "Pikachu",
+     "10": "Lock",
+     "11": "Charizard"
+    },
+    "intro": "Get the *highest score*. The biggest points come from *hatched eggs* and *captured Pokemon*.",
+    "note": "Start with loops [1] [2]: they raise the Pokemon level, which multiplies many rewards."
+   },
+   {
+    "title": "Multiball",
+    "paths": [
+     [
+      "r",
+      3
+     ]
+    ],
+    "steps": [
+     "Lock 3 balls to start the *Venusaur multiball*: shoot the targets [10] and the hole [3].",
+     "The slot machine in the center hole can also start it.",
+     "During multiball, jackpots activate: shoot the ramps [7] [8].",
+     "The *Jackpot* starts at 250,000 and gains 100,000 with each shot.",
+     "The *Super Jackpot* is worth the jackpot multiplied by the Pokemon level."
+    ]
+   },
+   {
+    "title": "Other modes",
+    "tips": [
+     [
+      "Catch'em",
+      "2 minutes. Starts through the center hole if at least 2 level lights are lit. Light the capture lights: losing the ball ends the mode."
+     ],
+     [
+      "Egg Mode",
+      "Hit the egg targets (20,000 each); all 4 give 200,000. Finish through the hole [4]: the egg hatches for 3,000,000."
+     ],
+     [
+      "Charizard",
+      "2 minutes. Hatch 3 eggs or go through the slot machine, then shoot the entrance [11]: 500,000 per shot."
+     ],
+     [
+      "Pikachu target mode",
+      "2 minutes. The 7 targets [9] flash and are worth 3 times their normal score."
+     ],
+     [
+      "Coin frenzy",
+      "2 minutes. Shoot the center ramp [7] 3 times or go through the slot machine. Hit the \"collect\" lights: 50 coins each."
+     ],
+     [
+      "Loop / Ramp Bonus",
+      "Only through the slot machine, 2 minutes. Each loop (or completed ramp) gives a jackpot."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Coins",
+      "The spinner [6], coin lights and flipper lanes give coins. At 250 coins, shoot the Pokemon Center [5] to upgrade your ball."
+     ],
+     [
+      "Slot machine",
+      "If fewer than 2 levels are lit, the center hole starts a slot machine. The left loop changes the active Pokemon."
+     ],
+     [
+      "Extra ball",
+      "The extra ball light turns on after 5 captured Pokemon, or through the slot machine."
+     ],
+     [
+      "Combos",
+      "Right inlane then left loop, left targets, or the Charizard target gives a bonus. Left inlane then right loop or right targets also works."
+     ],
+     [
+      "End bonus",
+      "Each hatched egg gives 100,000 and each Pokemon 50,000. On the last ball, each remaining coin is worth 1,000."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

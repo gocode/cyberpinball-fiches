@@ -1,0 +1,134 @@
+{
+ "guide": {
+  "id": "cactus-jack-s",
+  "vps": [
+   "QDWTicJY"
+  ],
+  "title": "Cactus Jack's",
+  "sub": "Gottlieb · 1991",
+  "source": "Rédigée pour Cyber Pinball d’après le texte de règles rangé dans la table.",
+  "shots": {
+   "1": {
+    "name": "Lock (upkicker du haut)",
+    "el": "UpperVUK",
+    "at": [
+     403,
+     296
+    ]
+   },
+   "2": {
+    "name": "Top Spot (coin haut droit)",
+    "el": "sw41",
+    "at": [
+     853,
+     93
+    ]
+   },
+   "3": {
+    "name": "Rollovers du haut",
+    "el": [
+     "sw15",
+     "sw25",
+     "sw35",
+     "sw45"
+    ],
+    "at": [
+     567,
+     260
+    ]
+   },
+   "4": {
+    "name": "Saucer droit Thorny Surprise",
+    "el": "LowerHole",
+    "at": [
+     794,
+     1100
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {
+     "1": "Lock / multiball",
+     "2": "Relance le Lock",
+     "3": "Bonus x",
+     "4": "Thorny Surprise"
+    },
+    "intro": "Lance des fruits sur le groupe de cactus. *Tu ne peux lancer des fruits que pendant le multiball.* Fais monter la valeur du fruit, puis encaisse-la en multiball.",
+    "note": "Commence par le Lock [1] quand il est allumé."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Tire dans le Lock [1] quand il est allumé : tu lances un multiball à 2 billes.",
+     "Pour rallumer le Lock, touche la cible Top Spot [2] (50 000 points).",
+     "Autre départ : un Thorny Surprise [4] de type Instant Multiball envoie une 2e bille au plunger.",
+     "Pendant le multiball, suis les lumières Throw Fruit : cibles de droite, deux cibles du milieu, cible en haut à droite, et les deux rampes.",
+     "Chaque lancer rapporte la valeur du fruit allumé : Egg 100 000, Banana 200 000, Tomato 300 000, Pumpkin 400 000, Watermelon 500 000.",
+     "Fais monter le fruit en touchant les drop targets allumés (2 groupes). À Watermelon, retoucher les drop targets redonne 500 000."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Banjo Bonus",
+      "Hurry up : touche toutes les cibles à lumière banjo (une à droite, deux au milieu). La valeur descend, monte par le couloir haut gauche avant zéro. Départ à 400 000, puis 1 000 000, puis 2 000 000."
+     ],
+     [
+      "Banjo, 4e fois",
+      "À la 4e activation, le 3e rollover du haut donne un crédit. Ensuite le bonus repart à 2 000 000."
+     ],
+     [
+      "Thorny Surprise",
+      "Le saucer [4] donne 20 000 points et un prix. Allumé au début de chaque bille ; pour le rallumer, finis le couloir de retour droit. Éteint pendant multiball, Banjo et Jack's Pot."
+     ],
+     [
+      "Jack's Pot",
+      "Prix Thorny : monte la rampe gauche en 14 secondes pour 3 000 000."
+     ],
+     [
+      "Pop Bumpers",
+      "Pendant 20 secondes, chaque bumper vaut 100 000 au lieu de 3 000."
+     ],
+     [
+      "Autres prix Thorny",
+      "Extra Ball allumé à gauche, Advance Fruit, Advance Multiplier, Banjo Bonus, Catchup (multijoueur), ou 5 000 points."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Quick Shot",
+      "Quand tu descends par le retour gauche, la rampe droite est allumée : touche-la avant tout autre contact. 100 000, puis 200 000, 3e fois : Pop Bumper Round, ensuite 500 000."
+     ],
+     [
+      "Rampe gauche",
+      "Enchaîne les tirs sans toucher d'autre contact : 10 000, 20 000, 40 000, 1 000 000, puis Jack's Pot 3 000 000. Tout autre contact remet à 10 000."
+     ],
+     [
+      "Rollovers [3]",
+      "Finis les rollovers du bas pour monter le multiplicateur jusqu'à x7. Les flippers changent les lanes. À x5, Extra Ball au retour gauche ; à x6, Special à la sortie droite."
+     ],
+     [
+      "Rollovers en haut",
+      "Si la bille est sur le niveau haut, chaque rollover vaut 20 000 et la série complète 220 000."
+     ],
+     [
+      "Extra Ball",
+      "Complète les 9 lettres EXTRA BALL devant la rampe droite. Elles restent d'une partie à l'autre."
+     ],
+     [
+      "Fin de bille",
+      "Le bonus vaut le fruit allumé multiplié par le multiplicateur."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

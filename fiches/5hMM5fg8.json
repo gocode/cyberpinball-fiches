@@ -1,0 +1,103 @@
+{
+ "guide": {
+  "id": "mario-andretti",
+  "vps": [
+   "5hMM5fg8"
+  ],
+  "title": "Mario Andretti",
+  "sub": "Gottlieb · 1995",
+  "source": "Rédigée pour Cyber Pinball d’après le texte de règles rangé dans la table.",
+  "shots": {
+   "1": {
+    "name": "Right Hole",
+    "el": "Kicker3",
+    "at": [
+     856,
+     1047
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {
+     "1": "Pit In / Track Award"
+    },
+    "intro": "Gagne des courses en faisant avancer ta voiture sur le circuit de 17 cases. *Termine trois courses en 1re place* (Victory Circle) pour lancer le World Championship.",
+    "note": "Commence par le skill shot, puis fais avancer ta voiture avec les tirs verts et les Spinning Cars. Surveille ton carburant : tu as 5 gallons au départ et chaque tour en consomme 1."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Lance-le par skill shot (2e rollover), par Checkered Flag, par Mystery, ou automatiquement à la bille 3 si tu n'en as pas encore joué.",
+     "Départ : touche les deux côtés du Hairpin Turn et la Right Loop, 10 millions chacun.",
+     "Ensuite : les mêmes tirs, le Tach et la cible Jackpot de droite valent 20 millions.",
+     "Puis le Right Hole [1] s'ajoute : chaque tir donne un Jackpot.",
+     "Après les 5 Jackpots, la rampe gauche s'allume pour le Super Jackpot. Ensuite, la boucle recommence.",
+     "Ta progression est conservée d'un multiball à l'autre, jusqu'à ce que tu encaisses un Super Jackpot."
+    ]
+   },
+   {
+    "title": "Mode final",
+    "steps": [
+     "Gagne 3 courses en 1re place.",
+     "Le World Championship démarre : deux skill shots, puis 3 billes.",
+     "Tous les grands tirs font avancer les voitures sur le circuit."
+    ],
+    "final": "Chaque tour complété rapporte un Super Jackpot."
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Redline Round",
+      "Multiball à 2 billes. Touche 5 fois le Tach, puis chaque tir vaut 50 millions. Attention : les sécurités de bille tombent alors."
+     ],
+     [
+      "Pass/Yield Round",
+      "Une bille. Les tirs verts font monter le prix, un tir rouge arrête le mode. Encaisse au Right Hole."
+     ],
+     [
+      "Spin Cars Round",
+      "Multiball à 3 billes. Chaque rotation des voitures donne un Jackpot : tire le Hairpin Turn ou les voitures."
+     ],
+     [
+      "Race Strategy",
+      "Allumé à la rampe gauche après un tour qui ne finit pas la course. Donne un bonus pour la bille : 10 millions sur un tir, Jackpot doublé, etc."
+     ],
+     [
+      "Stop Watch",
+      "Tire la Right Loop pour lancer le chrono, puis encore pour l'arrêter. Moins de 3 secondes : Super Jackpot +100 millions."
+     ],
+     [
+      "Track Award",
+      "Allumé au Right Hole à chaque tour. Le prix dépend du numéro de ta case sur le circuit."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Skill shot",
+      "Frappe la bille captive : plus elle monte haut, meilleur est le prix (Jackpot, Lock Ball, Race Strategy, Crash and Burn)."
+     ],
+     [
+      "Carburant",
+      "À court d'essence, tire le Right Hole [1] allumé pour Pit In : +3 gallons."
+     ],
+     [
+      "Sécurités",
+      "Début de bille : kickback, diverter et post sont actifs. Ensuite, les slingshots alternent la sécurité active."
+     ],
+     [
+      "Fin de partie",
+      "Chaque gallon restant vaut 10 millions."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}
