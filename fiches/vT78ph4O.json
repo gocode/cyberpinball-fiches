@@ -1,0 +1,159 @@
+{
+ "guide": {
+  "id": "demolition-man",
+  "vps": [
+   "vT78ph4O"
+  ],
+  "title": "Demolition Man",
+  "sub": "Williams · 1994",
+  "source": "Rédigée pour Cyber Pinball d’après le texte de règles rangé dans la table.",
+  "shots": {
+   "1": {
+    "name": "Rampe gauche",
+    "el": "leftrampenterspinner",
+    "at": [
+     391,
+     579
+    ]
+   },
+   "2": {
+    "name": "Rampe centrale (AcMag)",
+    "el": "centerrampspinner",
+    "at": [
+     571,
+     283
+    ]
+   },
+   "3": {
+    "name": "Rampe droite",
+    "el": "rightrampenterspinner",
+    "at": [
+     850,
+     836
+    ]
+   },
+   "4": {
+    "name": "Side Ramp",
+    "el": "siderampenterspinner",
+    "at": [
+     811,
+     585
+    ]
+   },
+   "5": {
+    "name": "Underground",
+    "el": "BottomPopperHole",
+    "at": [
+     708,
+     570
+    ]
+   },
+   "6": {
+    "name": "Retina Scan",
+    "el": "RetinaKicker",
+    "at": [
+     93,
+     1009
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {
+     "1": "Combo / Quick Freeze",
+     "2": "Combo",
+     "3": "Claw / Super Jackpot",
+     "4": "Combo",
+     "5": "Computer",
+     "6": "Retina Scan"
+    },
+    "intro": "Enchaîne les *combos* : chaque tir réussi allume les suivants. Fais monter les modes du Claw jusqu'à *Demolition Time*, puis les quatre multiballs.",
+    "note": "Commence par la rampe droite [3] quand elle est allumée : c'est la porte du Claw."
+   },
+   {
+    "title": "Multiball",
+    "paths": [
+     [
+      "r",
+      3
+     ]
+    ],
+    "steps": [
+     "Allume les lampes Freeze avec les cibles jaunes, puis verrouille les billes par la rampe gauche [1] ou le Claw.",
+     "Lance la multiball par le Top Lock (boucle gauche) ou par Lock Freeze au Claw.",
+     "Fortress (1 bille gelée) : Jackpots rampe centrale [2], Underground [5], rampe gauche [1]. Puis Super Jackpot rampe droite [3].",
+     "Museum (2 billes gelées) : tous les tirs valent un Jackpot, puis Super Jackpot à la rampe droite [3].",
+     "Wasteland ressemble à Fortress, avec plusieurs Jackpots allumés en même temps.",
+     "Cryo-Prison : les Jackpots gonflent le Super Jackpot, que tu encaisses à la rampe droite [3]."
+    ]
+   },
+   {
+    "title": "Mode final",
+    "steps": [
+     "Joue les cinq modes du Claw pour allumer Demolition Time.",
+     "Entre par l'Underground [5] quand la lumière bleue est allumée.",
+     "Tous les tirs majeurs valent 15M et restent allumés tant que plusieurs billes sont en jeu.",
+     "Complète les cinq cibles jaunes : bille en plus et Jackpot plus gros. Perdre une bille le diminue."
+    ],
+    "final": "Après les quatre multiballs, un *Demolition Jackpot* s'allume à la rampe droite [3]. Lancer une multiball avant de l'encaisser le fait disparaître."
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Start AcMag",
+      "Tire en rafale dans la rampe centrale [2] : chaque tir réussi rapporte un peu plus."
+     ],
+     [
+      "Lock Freeze",
+      "Verrouille les billes qu'il te faut, ou démarre la multiball avec une bille gelée en plus."
+     ],
+     [
+      "Prison Break",
+      "15M de départ. Un tir réflexe dans l'Underground [5] double, dans la Side Ramp [4] triple. Il allume aussi Car Chase."
+     ],
+     [
+      "Super Jets",
+      "Les bumpers valent 1M pièce sur 25 coups ; chaque cible jaune ajoute des coups."
+     ],
+     [
+      "Capture Simon",
+      "Trois tirs parmi les sept majeurs, 5M chacun, plus 25M si tu finis."
+     ],
+     [
+      "Retina Scan",
+      "Fais heurter l'œil par la bille [6]. Au bon nombre de coups, un Explode Hurry Up s'allume sur quatre tirs. Trois coups allument une Extra Ball."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Skill Shot",
+      "Depuis le flipper haut gauche, monte la Side Ramp [4] : c'est le premier combo, 5M. Chaque skill shot réussi augmente les combos suivants."
+     ],
+     [
+      "Combos",
+      "5M, puis 6M, 7M... Un tir non allumé allume les suivants. Chaque série de 10 combos allume le Computer."
+     ],
+     [
+      "Computer",
+      "Vise l'Underground [5] : récompense au hasard (Extra Ball, bonus, Explodes...)."
+     ],
+     [
+      "Rollovers MTL",
+      "Ils montent le multiplicateur de bonus et allument le Claw. Le 5x allume l'Extra Ball."
+     ],
+     [
+      "Poignées",
+      "Les boutons pouce, pressés ensemble, déclenchent des bonus cachés (Jackpot secret en multiball)."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

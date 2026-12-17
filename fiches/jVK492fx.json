@@ -1,0 +1,91 @@
+{
+ "guide": {
+  "id": "jurassic-park",
+  "vps": [
+   "jVK492fx"
+  ],
+  "title": "Jurassic Park",
+  "sub": "Original · 2022",
+  "source": "Rédigée pour Cyber Pinball d’après les extraits du script de la table, relevés par la borne.",
+  "shots": {
+   "1": {
+    "name": "Hélico",
+    "el": "Thelimulti",
+    "at": [
+     904,
+     1079
+    ]
+   },
+   "2": {
+    "name": "Kicker croco",
+    "el": "K7",
+    "at": [
+     257,
+     287
+    ]
+   },
+   "3": {
+    "name": "Cibles hélico",
+    "el": [
+     "Thelli1",
+     "Thelli2",
+     "Thelli3",
+     "Thelli4",
+     "Thelli5"
+    ],
+    "at": [
+     589,
+     321
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {
+     "1": "Multiball",
+     "2": "Super Jackpot",
+     "3": "5 cibles"
+    },
+    "intro": "Marque un maximum de points sur *5 billes*. Vise l'hélico [1] pour ajouter une bille, le croco [2] pour le Super Jackpot, et abats les cibles de l'hélico [3].",
+    "note": "Commence par les cibles [3] : chacune rapporte des points."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Touche l'hélico [1] tant qu'il est présent sur la table : 50 000 points et une bille en plus.",
+     "La table accepte jusqu'à 6 billes en même temps.",
+     "Passe par le kicker [2] : il rapporte 15 000 points et allume les lumières du croco.",
+     "Tire ensuite dans la cible CROCO : le Super Jackpot vaut 70 000 points."
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Ball saver",
+      "Tu as 20 secondes de bille sauvée au début de chaque bille."
+     ],
+     [
+      "Cibles hélico",
+      "Chaque cible [3] vaut 5 000 points. Touche-les toutes."
+     ],
+     [
+      "Voies de sortie",
+      "Les voies latérales basses rapportent 50 000 points. Si leur lumière est allumée, elles redonnent 5 secondes de bille sauvée."
+     ],
+     [
+      "Voies du haut",
+      "Les voies du haut valent 5 000 points chacune. Au lancer, elles donnent le skill shot."
+     ],
+     [
+      "Cibles voiture",
+      "Quatre cibles rapportent 5 000, 10 000, 15 000 et 20 000 points."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

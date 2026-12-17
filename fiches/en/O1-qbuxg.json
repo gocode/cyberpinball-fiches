@@ -1,0 +1,131 @@
+{
+ "guide": {
+  "id": "funhouse",
+  "vps": [
+   "O1-qbuxg"
+  ],
+  "title": "Funhouse",
+  "sub": "Williams · 1990",
+  "source": "Written for Cyber Pinball from the rules text kept in the table, instruction card (workshop copy).",
+  "shots": {
+   "1": {
+    "name": "Rudy's Hideout",
+    "el": "sw65",
+    "at": [
+     638,
+     451
+    ]
+   },
+   "2": {
+    "name": "Rudy's Mouth",
+    "el": "Sw51",
+    "at": [
+     612,
+     593
+    ]
+   },
+   "3": {
+    "name": "Trapdoor",
+    "el": "TrapDrop",
+    "at": [
+     699,
+     714
+    ]
+   },
+   "4": {
+    "name": "Jet bumpers",
+    "el": "Bumper1",
+    "at": [
+     593,
+     959
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "shots": {
+     "1": "Skill shot",
+     "2": "Midnight Multiball",
+     "3": "Trapdoor",
+     "4": "Clock"
+    },
+    "intro": "Advance the clock to *midnight* to put Rudy to sleep. His mouth then opens: shoot the ball into it to start *Midnight Multiball*.",
+    "note": "Start by launching the ball for the skill shot [1], then advance the clock with every shot you can."
+   },
+   {
+    "title": "Midnight Multiball",
+    "paths": [
+     [
+      "plunger",
+      1
+     ],
+     [
+      "r",
+      3
+     ]
+    ],
+    "steps": [
+     "The clock starts at 8:00 on standard setting. Each shot advances it: center ramp, Wind Tunnel, Hidden Hallway, Trapdoor, S-T-E-P targets, or Superdog.",
+     "At 11:30, the Hidden Hallway lock starts blinking. Lock one ball: the clock moves to 11:45 and another ball is served.",
+     "Lock a second ball: midnight arrives and Rudy falls asleep. His mouth opens.",
+     "Shoot the ball into the mouth [2]: 1M, or 2M if Million is lit. The multiball starts.",
+     "Shoot into the Trapdoor [3]: 2M the first time. The center ramp reopens it, for 3M then +1M each time, up to 10M.",
+     "When only one ball is left, make at least one Trapdoor shot to reset the clock to 5:00. Otherwise, you have a few seconds to lock the ball again."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Quick Multiball",
+      "Starts from the Mystery Mirror. Two balls, and each shot on Rudy is worth 1M. The clock does not go past 11:25 during this time."
+     ],
+     [
+      "Frenzy",
+      "Light Frenzy with the steps, then shoot into the Trapdoor [3]. Each target adds to the bonus, paid out at end of ball."
+     ],
+     [
+      "Super Frenzy",
+      "Win all six Mirror prizes, then shoot into the Wind Tunnel. The starting bonus is much bigger."
+     ],
+     [
+      "Superdog",
+      "20 seconds during which each Superdog target is worth 200K, then more and more."
+     ],
+     [
+      "Trapdoor Open",
+      "Go around the Trapdoor loop to open it for about 8 seconds. It is worth 500K, then 750K, then 1M, with more loops each time."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Skill shot",
+      "Shoot gently so the ball makes the top loop and drops back into Rudy's Hideout [1]: 250K, 500K, 750K, then 1M."
+     ],
+     [
+      "Jet bumpers",
+      "The lane under the bumpers [4] lights an unlit bumper or makes a lit bumper blink. Blinking, each bumper gives 10 minutes."
+     ],
+     [
+      "Special",
+      "Set the clock to 11:30 a second time in the game: the Special lights come on the outlanes."
+     ],
+     [
+      "Combo 3-Way",
+      "Center ramp, right Gangway, then the Trapdoor loop, quickly: 500K. A shot on Rudy right after gives 1M."
+     ],
+     [
+      "Extra Ball",
+      "Light it via the Mirror, the steps or the Gangway, then shoot the ball into the Hidden Hallway."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

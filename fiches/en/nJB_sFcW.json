@@ -1,0 +1,48 @@
+{
+ "guide": {
+  "id": "sorcerer",
+  "vps": [
+   "nJB_sFcW"
+  ],
+  "title": "Sorcerer",
+  "sub": "Williams · 1985",
+  "source": "Written for Cyber Pinball from the rules text stored in the table, instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "shots": {},
+    "intro": "Hit the targets to spell *SORCERER*, then chain the left ramp to start 2-ball multiballs. No complicated rules: the game relies on your aim.",
+    "note": "Start with the targets, then aim for the left ramp as soon as you can."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Shoot the left ramp: it starts a 2-ball multiball.",
+     "Re-shoot it often: you can repeat this multiball as much as you like.",
+     "During multiball, the 3X and 5X multipliers can activate.",
+     "Keep going through the ramp once 5X is reached: ramps beyond that are counted."
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "SORCERER Letters",
+      "Every letter spelled counts. The operator menu mentions a Special on the table earned by validating these letters."
+     ],
+     [
+      "Bonus",
+      "The bonus can be kept from one ball to the next, if the operator has enabled this option."
+     ],
+     [
+      "Targets",
+      "Targets that drop back reset after a delay set by the operator."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

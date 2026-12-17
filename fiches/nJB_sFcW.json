@@ -1,0 +1,48 @@
+{
+ "guide": {
+  "id": "sorcerer",
+  "vps": [
+   "nJB_sFcW"
+  ],
+  "title": "Sorcerer",
+  "sub": "Williams · 1985",
+  "source": "Rédigée pour Cyber Pinball d’après le texte de règles rangé dans la table, carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {},
+    "intro": "Abats les cibles pour épeler *SORCERER*, puis enchaîne la rampe gauche pour lancer des multiballs à 2 billes. Pas de règles compliquées : le jeu repose sur ton adresse.",
+    "note": "Commence par les cibles, puis vise la rampe gauche dès que tu peux."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Tire dans la rampe gauche : elle lance un multiball à 2 billes.",
+     "Relance-la souvent : tu peux refaire ce multiball à volonté.",
+     "Pendant le multiball, des multiplicateurs 3X et 5X peuvent s'activer.",
+     "Continue de passer par la rampe quand le 5X est atteint : les rampes au-delà sont comptées."
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Lettres SORCERER",
+      "Chaque lettre épelée compte. Le menu opérateur parle d'un Special sur la table obtenu en validant ces lettres."
+     ],
+     [
+      "Bonus",
+      "Le bonus peut être conservé d'une bille à l'autre, si l'opérateur a activé cette option."
+     ],
+     [
+      "Cibles",
+      "Les cibles qui retombent se réarment avec un délai réglable par l'opérateur."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

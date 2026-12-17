@@ -1,0 +1,159 @@
+{
+ "guide": {
+  "id": "demolition-man",
+  "vps": [
+   "vT78ph4O"
+  ],
+  "title": "Demolition Man",
+  "sub": "Williams · 1994",
+  "source": "Written for Cyber Pinball from the rules text stored in the table.",
+  "shots": {
+   "1": {
+    "name": "Left Ramp",
+    "el": "leftrampenterspinner",
+    "at": [
+     391,
+     579
+    ]
+   },
+   "2": {
+    "name": "Center Ramp (AcMag)",
+    "el": "centerrampspinner",
+    "at": [
+     571,
+     283
+    ]
+   },
+   "3": {
+    "name": "Right Ramp",
+    "el": "rightrampenterspinner",
+    "at": [
+     850,
+     836
+    ]
+   },
+   "4": {
+    "name": "Side Ramp",
+    "el": "siderampenterspinner",
+    "at": [
+     811,
+     585
+    ]
+   },
+   "5": {
+    "name": "Underground",
+    "el": "BottomPopperHole",
+    "at": [
+     708,
+     570
+    ]
+   },
+   "6": {
+    "name": "Retina Scan",
+    "el": "RetinaKicker",
+    "at": [
+     93,
+     1009
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "shots": {
+     "1": "Combo / Quick Freeze",
+     "2": "Combo",
+     "3": "Claw / Super Jackpot",
+     "4": "Combo",
+     "5": "Computer",
+     "6": "Retina Scan"
+    },
+    "intro": "Chain the *combos*: each successful shot lights the next ones. Advance the Claw modes up to *Demolition Time*, then the four multiballs.",
+    "note": "Start with the right ramp [3] when it is lit: it is the Claw's gate."
+   },
+   {
+    "title": "Multiball",
+    "paths": [
+     [
+      "r",
+      3
+     ]
+    ],
+    "steps": [
+     "Light the Freeze lamps with the yellow targets, then lock balls through the left ramp [1] or the Claw.",
+     "Start the multiball via the Top Lock (left loop) or via Lock Freeze at the Claw.",
+     "Fortress (1 frozen ball): Jackpots at center ramp [2], Underground [5], left ramp [1]. Then Super Jackpot at right ramp [3].",
+     "Museum (2 frozen balls): every shot is worth a Jackpot, then Super Jackpot at the right ramp [3].",
+     "Wasteland is like Fortress, with several Jackpots lit at the same time.",
+     "Cryo-Prison: Jackpots build up the Super Jackpot, which you collect at the right ramp [3]."
+    ]
+   },
+   {
+    "title": "Final Mode",
+    "steps": [
+     "Play the five Claw modes to light Demolition Time.",
+     "Enter through the Underground [5] when the blue light is on.",
+     "All major shots are worth 15M and stay lit as long as several balls are in play.",
+     "Complete the five yellow targets: extra ball and bigger Jackpot. Losing a ball reduces it."
+    ],
+    "final": "After the four multiballs, a *Demolition Jackpot* lights at the right ramp [3]. Starting a multiball before collecting it makes it disappear."
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Start AcMag",
+      "Shoot in bursts into the center ramp [2]: each successful shot scores a bit more."
+     ],
+     [
+      "Lock Freeze",
+      "Lock the balls you need, or start the multiball with one extra frozen ball."
+     ],
+     [
+      "Prison Break",
+      "15M to start. A quick shot into the Underground [5] doubles it, into the Side Ramp [4] triples it. It also lights Car Chase."
+     ],
+     [
+      "Super Jets",
+      "Bumpers are worth 1M each for 25 hits; each yellow target adds hits."
+     ],
+     [
+      "Capture Simon",
+      "Three shots among the seven majors, 5M each, plus 25M if you finish."
+     ],
+     [
+      "Retina Scan",
+      "Make the ball hit the eye [6]. At the right number of hits, an Explode Hurry Up lights for four shots. Three hits light an Extra Ball."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Skill Shot",
+      "From the upper-left flipper, go up the Side Ramp [4]: it's the first combo, 5M. Each successful skill shot boosts the following combos."
+     ],
+     [
+      "Combos",
+      "5M, then 6M, 7M... An unlit shot lights the next ones. Each series of 10 combos lights the Computer."
+     ],
+     [
+      "Computer",
+      "Aim for the Underground [5]: random reward (Extra Ball, bonus, Explodes...)."
+     ],
+     [
+      "Rollovers MTL",
+      "They raise the bonus multiplier and light the Claw. The 5x lights the Extra Ball."
+     ],
+     [
+      "Handles",
+      "The thumb buttons, pressed together, trigger hidden bonuses (secret Jackpot in multiball)."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

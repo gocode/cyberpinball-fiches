@@ -1,0 +1,101 @@
+{
+ "guide": {
+  "id": "accept",
+  "vps": [
+   "5tq-eB6P"
+  ],
+  "title": "Accept",
+  "sub": "Original · 2019",
+  "source": "Written for Cyber Pinball based on the rules text stored in the table.",
+  "shots": {
+   "1": {
+    "name": "Left targets",
+    "el": [
+     "DropTarget1",
+     "DropTarget2",
+     "DropTarget3"
+    ],
+    "at": [
+     212,
+     807
+    ]
+   },
+   "2": {
+    "name": "Right targets",
+    "el": [
+     "DropTarget4",
+     "DropTarget5",
+     "DropTarget6"
+    ],
+    "at": [
+     950,
+     808
+    ]
+   },
+   "3": {
+    "name": "Captive balls",
+    "el": [
+     "CircularTarget1",
+     "CircularTarget2",
+     "CircularTarget3"
+    ],
+    "at": [
+     581,
+     712
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "The goal",
+    "all": true,
+    "shots": {
+     "1": "Russian/Roulette",
+     "2": "Russian/Roulette",
+     "3": "Balls to the Wall"
+    },
+    "intro": "Build up your score with the *drop targets*, the *loops* and the *captive balls*. Then aim for *METAL HEART* by lighting the top eject.",
+    "note": "Start by dropping a row of 3 targets [1] or [2]: it lights the Russian and Roulette loops."
+   },
+   {
+    "title": "Modes and loops",
+    "tips": [
+     [
+      "RUSSIAN / ROULETTE",
+      "Drop a row of 3 targets [1] or [2] to light these loops. Each shot scores double its value. That value rises from 10,000 to 60,000."
+     ],
+     [
+      "SPECIAL",
+      "At 60,000, the loops light the outlanes. They light alternately: a Special becomes possible."
+     ],
+     [
+      "METAL HEART",
+      "Drop all six targets [1] [2] while the 100,000 lamp is lit. The top eject then lights to launch Metal Heart."
+     ],
+     [
+      "BALLS TO THE WALL",
+      "Send the captive balls [3] against the Balls to the Wall targets. You score the highest lit values. The shot lanes light for 50,000 and to release balls."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Multiplier",
+      "Completing 1-2-3-4 raises the multiplier from 2X to 5X."
+     ],
+     [
+      "Six targets",
+      "Dropping the six flashing targets [1] [2] scores from 10,000 to 100,000 points."
+     ],
+     [
+      "Captive balls",
+      "Hit the captive balls [3] while the values flash: these are the highest."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

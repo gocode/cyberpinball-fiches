@@ -1,0 +1,131 @@
+{
+ "guide": {
+  "id": "funhouse",
+  "vps": [
+   "O1-qbuxg"
+  ],
+  "title": "Funhouse",
+  "sub": "Williams · 1990",
+  "source": "Rédigée pour Cyber Pinball d’après le texte de règles rangé dans la table, carte d'instructions (copie de l'atelier).",
+  "shots": {
+   "1": {
+    "name": "Rudy's Hideout",
+    "el": "sw65",
+    "at": [
+     638,
+     451
+    ]
+   },
+   "2": {
+    "name": "Bouche de Rudy",
+    "el": "Sw51",
+    "at": [
+     612,
+     593
+    ]
+   },
+   "3": {
+    "name": "Trapdoor",
+    "el": "TrapDrop",
+    "at": [
+     699,
+     714
+    ]
+   },
+   "4": {
+    "name": "Jet bumpers",
+    "el": "Bumper1",
+    "at": [
+     593,
+     959
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {
+     "1": "Skill shot",
+     "2": "Midnight Multiball",
+     "3": "Trapdoor",
+     "4": "Horloge"
+    },
+    "intro": "Fais avancer l'horloge jusqu'à *minuit* pour endormir Rudy. Sa bouche s'ouvre alors : envoie la bille dedans pour lancer *Midnight Multiball*.",
+    "note": "Commence par lancer la bille pour le skill shot [1], puis fais monter l'horloge avec tous les coups possibles."
+   },
+   {
+    "title": "Midnight Multiball",
+    "paths": [
+     [
+      "plunger",
+      1
+     ],
+     [
+      "r",
+      3
+     ]
+    ],
+    "steps": [
+     "L'horloge démarre à 8:00 en réglage standard. Chaque coup l'avance : rampe centrale, Wind Tunnel, Hidden Hallway, Trapdoor, cibles S-T-E-P ou Superdog.",
+     "À 11:30, le lock du Hidden Hallway clignote. Bloque une bille : l'horloge passe à 11:45 et une autre bille est servie.",
+     "Bloque une deuxième bille : minuit arrive et Rudy s'endort. Sa bouche s'ouvre.",
+     "Envoie la bille dans la bouche [2] : 1M, ou 2M si Million est allumé. Le multiball démarre.",
+     "Tire dans la Trapdoor [3] : 2M la première fois. La rampe centrale la rouvre, pour 3M puis +1M à chaque coup, jusqu'à 10M.",
+     "Quand il ne reste qu'une bille, joue au moins un coup Trapdoor pour remettre l'horloge à 5:00. Sinon, tu as quelques secondes pour reverrouiller la bille."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Quick Multiball",
+      "Vient du Mystery Mirror. Deux billes, et chaque coup sur Rudy vaut 1M. L'horloge ne dépasse pas 11:25 pendant ce temps."
+     ],
+     [
+      "Frenzy",
+      "Allume Frenzy avec les marches, puis tire dans la Trapdoor [3]. Chaque cible ajoute au bonus, versé en fin de bille."
+     ],
+     [
+      "Super Frenzy",
+      "Gagne les six prix du Mirror, puis tire dans le Wind Tunnel. Le bonus de départ est bien plus gros."
+     ],
+     [
+      "Superdog",
+      "20 secondes pendant lesquelles chaque cible Superdog rapporte 200K, puis de plus en plus."
+     ],
+     [
+      "Trapdoor ouverte",
+      "Fais le tour de la boucle Trapdoor pour l'ouvrir environ 8 secondes. Elle vaut 500K, puis 750K, puis 1M, avec plus de boucles à chaque fois."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Skill shot",
+      "Tire à faible puissance pour que la bille fasse la boucle du haut et retombe dans Rudy's Hideout [1] : 250K, 500K, 750K, puis 1M."
+     ],
+     [
+      "Jet bumpers",
+      "Le couloir sous les bumpers [4] allume un bumper éteint ou fait clignoter un bumper allumé. Clignotant, chaque bumper donne 10 minutes."
+     ],
+     [
+      "Special",
+      "Passe l'horloge à 11:30 une seconde fois dans la partie : les lumières Special s'allument sur les outlanes."
+     ],
+     [
+      "Combo 3-Way",
+      "Rampe centrale, Gangway droit, puis boucle Trapdoor, vite : 500K. Un coup sur Rudy juste après donne 1M."
+     ],
+     [
+      "Extra Ball",
+      "Allume-le par le Mirror, les marches ou le Gangway, puis envoie la bille dans le Hidden Hallway."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

@@ -1,0 +1,91 @@
+{
+ "guide": {
+  "id": "jurassic-park",
+  "vps": [
+   "jVK492fx"
+  ],
+  "title": "Jurassic Park",
+  "sub": "Original · 2022",
+  "source": "Written for Cyber Pinball based on the table's script excerpts, read from the cabinet.",
+  "shots": {
+   "1": {
+    "name": "Helicopter",
+    "el": "Thelimulti",
+    "at": [
+     904,
+     1079
+    ]
+   },
+   "2": {
+    "name": "Croc kicker",
+    "el": "K7",
+    "at": [
+     257,
+     287
+    ]
+   },
+   "3": {
+    "name": "Helicopter targets",
+    "el": [
+     "Thelli1",
+     "Thelli2",
+     "Thelli3",
+     "Thelli4",
+     "Thelli5"
+    ],
+    "at": [
+     589,
+     321
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "The goal",
+    "all": true,
+    "shots": {
+     "1": "Multiball",
+     "2": "Super Jackpot",
+     "3": "5 targets"
+    },
+    "intro": "Score as many points as you can on *5 balls*. Aim for the helicopter [1] to add a ball, the croc [2] for the Super Jackpot, and knock down the helicopter targets [3].",
+    "note": "Start with the targets [3]: each one scores points."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Hit the helicopter [1] while it is active on the table: 50,000 points and one extra ball.",
+     "The table accepts up to 6 balls at the same time.",
+     "Go through the kicker [2]: it scores 15,000 points and lights up the croc's lights.",
+     "Then shoot into the CROC target: the Super Jackpot is worth 70,000 points."
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Ball saver",
+      "You get 20 seconds of ball saver at the start of each ball."
+     ],
+     [
+      "Helicopter targets",
+      "Each target [3] is worth 5,000 points. Hit them all."
+     ],
+     [
+      "Outlanes",
+      "The lower side outlanes are worth 50,000 points. If their light is on, they give back 5 seconds of ball saver."
+     ],
+     [
+      "Upper lanes",
+      "Each upper lane is worth 5,000 points. On the plunge, they give the skill shot."
+     ],
+     [
+      "Car targets",
+      "Four targets score 5,000, 10,000, 15,000 and 20,000 points."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}
