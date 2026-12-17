@@ -1,0 +1,83 @@
+{
+ "guide": {
+  "id": "rock",
+  "vps": [
+   "Dl0GyuuP"
+  ],
+  "title": "Rock",
+  "sub": "Gottlieb · 1985",
+  "source": "Rédigée pour Cyber Pinball d’après le texte de règles rangé dans la table.",
+  "shots": {
+   "1": {
+    "name": "Cibles 4 (série)",
+    "el": [
+     "sw40",
+     "sw50",
+     "sw60",
+     "sw70"
+    ],
+    "at": [
+     169,
+     117
+    ]
+   },
+   "2": {
+    "name": "Cibles 5 (allumées)",
+    "el": [
+     "sw51",
+     "sw61",
+     "sw71",
+     "sw62",
+     "sw72"
+    ],
+    "at": [
+     265,
+     899
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {
+     "1": "Special",
+     "2": "Bonus"
+    },
+    "intro": "Le gros prix est *Special*. Fais tomber les 4 cibles [1] *dans l'ordre* : chaque série réussie monte le niveau de score, et Special s'allume au *niveau 4*.",
+    "note": "Commence par les cibles [1], puis profite des cibles [2] pour gonfler le bonus."
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Double Scoring",
+      "Passe dans la boucle centrale (en rollunder) : le double score s'allume pour un temps limité. Enchaîne tes tirs payants pendant ce temps."
+     ],
+     [
+      "Extra Ball",
+      "Finis la séquence bonus « Rock and Roll Lives » pour allumer la bille gratuite. Passe ensuite la boucle centrale et le rollover latéral gauche pour la gagner."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Bonus",
+      "Une cible [2] allumée avance le bonus de deux crans. Les rollovers latéraux n'avancent que d'un cran."
+     ],
+     [
+      "Multiplicateur",
+      "Touche les trois rollovers du haut pour faire monter le multiplicateur de bonus."
+     ],
+     [
+      "Special",
+      "Respecte l'ordre sur les cibles [1] : c'est la seule façon de monter le niveau jusqu'à Special."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

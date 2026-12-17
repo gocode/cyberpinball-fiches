@@ -1,0 +1,56 @@
+{
+ "guide": {
+  "id": "lap-by-lap",
+  "vps": [
+   "EEfGrLOOuL"
+  ],
+  "title": "Lap by Lap",
+  "sub": "Inder · 1986",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {},
+    "intro": "Fais avancer la voiture pour boucler les *25 Vueltas*, fais monter le *Bonus* et vise *Extra Ball* et *Special*.",
+    "note": "Commence par la boucle Advance Car : elle nourrit le Bonus et les 25 Vueltas."
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Advance Car",
+      "La grande boucle en fer à cheval fait avancer la voiture. La carte la relie à Especial, aux 25 Vueltas et aux multiplicateurs de Bonus."
+     ],
+     [
+      "25 Vueltas",
+      "C'est le circuit de 25 tours. Chaque passage dans la boucle te rapproche de la fin."
+     ],
+     [
+      "Bonus",
+      "Les multiplicateurs x2, x3, x4 et x5 s'allument en jouant. Ils alimentent la colonne Bonus de 1 à 10, qui se paie x1000."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Extra Ball",
+      "Les couloirs hauts gauche et droit, la rampe et les couloirs bas pointent vers Extra Ball. Allume les casques 7-8 (bas gauche) et 3-4 (bas droit)."
+     ],
+     [
+      "Special",
+      "Les casques 5 à 8 et 1 à 4 des couloirs de sortie mènent à Special. La carte indique que la perte de bille dans ces couloirs donne Special."
+     ],
+     [
+      "Special Scoring",
+      "Le score de 2 500 000 est associé à Special Scoring. Pour le reste, suis les combinaisons imprimées sur le plateau."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

@@ -1,0 +1,56 @@
+{
+ "guide": {
+  "id": "lap-by-lap",
+  "vps": [
+   "EEfGrLOOuL"
+  ],
+  "title": "Lap by Lap",
+  "sub": "Inder · 1986",
+  "source": "Written for Cyber Pinball from the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "shots": {},
+    "intro": "Advance the car to complete the *25 Vueltas*, build up the *Bonus* and aim for *Extra Ball* and *Special*.",
+    "note": "Start with the Advance Car loop: it feeds the Bonus and the 25 Vueltas."
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Advance Car",
+      "The large horseshoe loop advances the car. The card links it to Especial, the 25 Vueltas and the Bonus multipliers."
+     ],
+     [
+      "25 Vueltas",
+      "This is the 25-lap track. Each pass through the loop brings you closer to the end."
+     ],
+     [
+      "Bonus",
+      "The x2, x3, x4 and x5 multipliers light up during play. They feed the Bonus column from 1 to 10, which pays x1000."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Extra Ball",
+      "The upper left and right lanes, the ramp and the lower lanes point to Extra Ball. Light helmets 7-8 (lower left) and 3-4 (lower right)."
+     ],
+     [
+      "Special",
+      "Helmets 5 to 8 and 1 to 4 on the exit lanes lead to Special. The card says that losing a ball in these lanes gives Special."
+     ],
+     [
+      "Special Scoring",
+      "The score of 2,500,000 is tied to Special Scoring. For the rest, follow the combinations printed on the playfield."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

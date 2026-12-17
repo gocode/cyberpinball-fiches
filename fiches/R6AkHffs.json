@@ -1,0 +1,46 @@
+{
+ "guide": {
+  "id": "abba",
+  "vps": [
+   "R6AkHffs"
+  ],
+  "title": "ABBA",
+  "sub": "Original · 2020",
+  "source": "Rédigée pour Cyber Pinball d’après le texte de règles rangé dans la table.",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Vise le *SPECIAL*. Abats les cibles tombantes pour allumer PASSAGEM DO ALEM, puis abats-les encore pour allumer ESPECIAL à la sortie « Outside World ».",
+    "note": "Commence par les cibles tombantes : tout part d'elles."
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "PASSAGEM DO ALEM",
+      "Fais tomber les cibles d'affilée pour l'allumer. Une fois allumé, une deuxième série de cibles allume ESPECIAL."
+     ],
+     [
+      "FONTE DA JUVENTUDE",
+      "Fais tomber les cibles des gardiens pour avancer ses lumières. Le premier prix allumé est EXTRA BALL. Ensuite, la course vise le SPECIAL."
+     ],
+     [
+      "Flèches des gardiens",
+      "Boucle dans PASSAGEM DO ALEM et dans le tunnel du haut (TUNEL DO TEMP) pour les allumer."
+     ],
+     [
+      "Time tunnel",
+      "Abats les cibles tombantes voisines pour l'allumer."
+     ],
+     [
+      "Bonus",
+      "Une cible allumée et non protégée rapporte le bonus et 1 000 points. Éteins les lumières 1, 2 et 3 pour multiplier le bonus."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

@@ -1,0 +1,46 @@
+{
+ "guide": {
+  "id": "abba",
+  "vps": [
+   "R6AkHffs"
+  ],
+  "title": "ABBA",
+  "sub": "Original · 2020",
+  "source": "Written for Cyber Pinball based on the rules text stored in the table.",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The goal",
+    "all": true,
+    "intro": "Aim for the *SPECIAL*. Knock down the drop targets to light PASSAGEM DO ALEM, then knock them down again to light ESPECIAL at the \"Outside World\" exit.",
+    "note": "Start with the drop targets: everything starts from them."
+   },
+   {
+    "title": "Other modes",
+    "tips": [
+     [
+      "PASSAGEM DO ALEM",
+      "Knock down the targets in a row to light it. Once lit, a second set of targets lights ESPECIAL."
+     ],
+     [
+      "FONTE DA JUVENTUDE",
+      "Knock down the guardian targets to advance its lights. The first prize lit is EXTRA BALL. Then the race aims for the SPECIAL."
+     ],
+     [
+      "Guardian arrows",
+      "Loop through PASSAGEM DO ALEM and the upper tunnel (TUNEL DO TEMP) to light them."
+     ],
+     [
+      "Time tunnel",
+      "Knock down the neighboring drop targets to light it."
+     ],
+     [
+      "Bonus",
+      "A lit, unprotected target scores the bonus and 1,000 points. Turn off lights 1, 2 and 3 to multiply the bonus."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

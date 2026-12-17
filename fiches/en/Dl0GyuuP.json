@@ -1,0 +1,83 @@
+{
+ "guide": {
+  "id": "rock",
+  "vps": [
+   "Dl0GyuuP"
+  ],
+  "title": "Rock",
+  "sub": "Gottlieb · 1985",
+  "source": "Written for Cyber Pinball from the rules text stored in the table.",
+  "shots": {
+   "1": {
+    "name": "Targets 4 (series)",
+    "el": [
+     "sw40",
+     "sw50",
+     "sw60",
+     "sw70"
+    ],
+    "at": [
+     169,
+     117
+    ]
+   },
+   "2": {
+    "name": "Targets 5 (lit)",
+    "el": [
+     "sw51",
+     "sw61",
+     "sw71",
+     "sw62",
+     "sw72"
+    ],
+    "at": [
+     265,
+     899
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "The goal",
+    "all": true,
+    "shots": {
+     "1": "Special",
+     "2": "Bonus"
+    },
+    "intro": "The big prize is *Special*. Knock down the 4 targets [1] *in order*: each completed series raises the score level, and Special lights at *level 4*.",
+    "note": "Start with targets [1], then use targets [2] to build up the bonus."
+   },
+   {
+    "title": "Other modes",
+    "tips": [
+     [
+      "Double Scoring",
+      "Shoot through the center loop (rollunder): double scoring lights up for a limited time. Chain your scoring shots while it lasts."
+     ],
+     [
+      "Extra Ball",
+      "Finish the \"Rock and Roll Lives\" bonus sequence to light the extra ball. Then go through the center loop and the left side rollover to collect it."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Bonus",
+      "A lit [2] target advances the bonus by two steps. Side rollovers only advance it by one step."
+     ],
+     [
+      "Multiplier",
+      "Hit all three upper rollovers to raise the bonus multiplier."
+     ],
+     [
+      "Special",
+      "Follow the order on targets [1]: it's the only way to raise the level up to Special."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}
