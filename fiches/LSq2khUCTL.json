@@ -1,0 +1,139 @@
+{
+ "guide": {
+  "id": "hiphop",
+  "vps": [
+   "LSq2khUCTL"
+  ],
+  "title": "Hiphop",
+  "sub": "Original · 2024",
+  "source": "Rédigée pour Cyber Pinball d’après le texte de règles rangé dans la table, les extraits du script de la table, relevés par la borne.",
+  "shots": {
+   "1": {
+    "name": "Lock",
+    "el": "Lock",
+    "at": [
+     440,
+     266
+    ]
+   },
+   "2": {
+    "name": "Cible Target9",
+    "el": "Target9",
+    "at": [
+     614,
+     677
+    ]
+   },
+   "3": {
+    "name": "Jackal Hole",
+    "el": "JackalHole",
+    "at": [
+     153,
+     572
+    ]
+   },
+   "4": {
+    "name": "Rampe gauche",
+    "el": "LeftRampDone",
+    "at": [
+     327,
+     232
+    ]
+   },
+   "5": {
+    "name": "Orbite gauche",
+    "el": "sw8",
+    "at": [
+     107,
+     266
+    ]
+   },
+   "6": {
+    "name": "Orbite droite",
+    "el": "sw7",
+    "at": [
+     876,
+     333
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {
+     "1": "Lock",
+     "2": "Super Jackpot",
+     "3": "Jackpot / extra",
+     "4": "Jackpot",
+     "5": "Jackpot",
+     "6": "Jackpot"
+    },
+    "intro": "Enchaîne les *batailles* et verrouille *3 billes* pour lancer le multiball. Pendant les jackpots, vise les coups allumés, puis finis par la cible [2] pour le Super Jackpot.",
+    "note": "Commence par les lanes du haut et la cible [2] : elle choisit une bataille quand aucune n'est en cours."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Quand la lumière du lock est allumée, envoie la bille dans le Lock [1].",
+     "Chaque bille verrouillée s'annonce à l'écran (BALL 1 LOCKED, etc.).",
+     "À la 3e bille verrouillée, le multiball démarre environ 2 secondes plus tard.",
+     "Pendant le multiball, il peut y avoir jusqu'à 5 billes en jeu.",
+     "Vise les coups allumés [1] [3] [4] [5] [6] pour encaisser les jackpots.",
+     "Termine par la cible [2] allumée : c'est le Super Jackpot, puis les jackpots se relancent."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Bataille : spinners",
+      "Fais tourner les deux spinners : chaque tour rapporte un bonus et compte vers la victoire."
+     ],
+     [
+      "Bataille : bumpers",
+      "Tape dans les bumpers : chaque coup donne 5 000 points en plus et compte vers la victoire."
+     ],
+     [
+      "Bataille : rampe",
+      "Répète la rampe gauche [4] : 100 000 points par passage."
+     ],
+     [
+      "Bataille : orbites",
+      "Boucle les orbites [5] [6] : 70 000 points par passage."
+     ],
+     [
+      "Bataille : cibles",
+      "Touche les cibles du plateau pour marquer ; les six cibles centrales valent 10 000 chacune dans l'une des batailles."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Ball saver",
+      "Une bille perdue tout de suite après le lancement revient en jeu : environ 20 secondes de protection."
+     ],
+     [
+      "Skill shot",
+      "Au lancer, vise la cible [2] ou la lane tout à droite en haut pour le skill shot."
+     ],
+     [
+      "Lanes du bas",
+      "Les lanes d'extrémité donnent 50 000 points, et un ball saver de 5 secondes si leur lumière est allumée."
+     ],
+     [
+      "Jackal Hole",
+      "Si sa lumière est allumée, il donne un prix aléatoire ou une extra ball [3]."
+     ],
+     [
+      "Multiplicateurs",
+      "Bonus et plateau montent jusqu'à 5x maximum."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

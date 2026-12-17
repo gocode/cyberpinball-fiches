@@ -1,0 +1,178 @@
+{
+ "guide": {
+  "id": "agentic",
+  "vps": [
+   "rS703ee2qR"
+  ],
+  "title": "Agentic",
+  "sub": "Original · 2026",
+  "source": "Rédigée pour Cyber Pinball d’après le texte de règles rangé dans la table, les extraits du script de la table, relevés par la borne, carte d'instructions (copie de l'atelier).",
+  "shots": {
+   "1": {
+    "name": "Sinkhole",
+    "el": "Sinkhole",
+    "at": [
+     569,
+     715
+    ]
+   },
+   "2": {
+    "name": "Rampe gauche",
+    "el": "swRampLIn",
+    "at": [
+     422,
+     968
+    ]
+   },
+   "3": {
+    "name": "Rampe droite",
+    "el": "swRampRIn",
+    "at": [
+     716,
+     968
+    ]
+   },
+   "4": {
+    "name": "Boucle gauche",
+    "el": "swLoopLIn",
+    "at": [
+     257,
+     788
+    ]
+   },
+   "5": {
+    "name": "Boucle droite",
+    "el": "swLoopRIn",
+    "at": [
+     881,
+     788
+    ]
+   },
+   "6": {
+    "name": "Cibles CODE",
+    "el": [
+     "swCodeL",
+     "swCodeR"
+    ],
+    "at": [
+     568,
+     790
+    ]
+   },
+   "7": {
+    "name": "Scoop LOAD",
+    "el": "LoadSink",
+    "at": [
+     569,
+     285
+    ]
+   },
+   "8": {
+    "name": "Lanes T-O-O-L",
+    "el": [
+     "sw9",
+     "sw8",
+     "sw7",
+     "sw6"
+    ],
+    "at": [
+     568,
+     286
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {
+     "1": "Lance la mission",
+     "2": "Outils",
+     "3": "Outils",
+     "4": "Orbite",
+     "5": "Orbite"
+    },
+    "intro": "Monte l'échelle de *CHATBOT à SELF-IMPROVE*. Chaque niveau demande une mission réussie et une amélioration pleine. Ensuite, le mode WIZARD t'attend.",
+    "note": "Commence par le skill shot sur les lanes T-O-O-L [8], puis tire dans le Sinkhole [1] pour lancer la mission allumée."
+   },
+   {
+    "title": "Multiball MULTI-AGENT",
+    "paths": [
+     [
+      "l",
+      6
+     ],
+     [
+      "l",
+      1
+     ]
+    ],
+    "steps": [
+     "Touche les cibles CODE [6] pour verrouiller. Il faut 2 verrous.",
+     "Le 3e tir dans le Sinkhole [1] lance un multiball à 3 billes.",
+     "Les jackpots sont les rampes [2] [3] et les boucles [4] [5]. Ils valent plus avec plus de billes en jeu.",
+     "Quand tous les jackpots sont faits, tire dans le Sinkhole [1] pour le Super Jackpot.",
+     "Ensuite les jackpots se rallument pour un nouveau tour."
+    ]
+   },
+   {
+    "title": "Mode final WIZARD",
+    "steps": [
+     "Termine d'abord la mission OVERSIGHT (3 propositions).",
+     "Réussis 4 tirs EVAL en 90 secondes. La cible GPU est obligatoire.",
+     "Le Sinkhole [1] verrouille 2 billes.",
+     "Rouge = SCALE, vert = SECURE : c'est un pari.",
+     "Fais 5 SECURE pour ouvrir le FINALE."
+    ],
+    "final": "Le FINALE s'ouvre après 5 SECURE. Il conclut le mode WHAT-IF : SINGULARITY."
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "INFERENCE RUN",
+      "La lane centrale s'allume : tire-y vite."
+     ],
+     [
+      "SCALE OR SECURE",
+      "Pari sur l'échelle latérale."
+     ],
+     [
+      "Missions",
+      "GROUNDING : 3 tirs majeurs. TOOL USE : 5 rampes. DEPLOY : les deux racks, puis DEADLINE. ORCHESTRATE : en multiball."
+     ],
+     [
+      "Modes rapides",
+      "Ils se débloquent au niveau 5."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Skill shot",
+      "Vise la lane T-O-O-L qui clignote [8]. Les flippers changent la lane allumée."
+     ],
+     [
+      "Améliorations",
+      "VRAM, GPU, CONTEXT, CACHE, BATCH. CONTEXT a besoin de VRAM, sinon OUT OF MEMORY."
+     ],
+     [
+      "Aides",
+      "CHECKPOINT et RETRY (kickback gauche). ROLLBACK rattrape la bille à la sortie droite. FINE-TUNE donne une bille supplémentaire au Sinkhole."
+     ],
+     [
+      "PROMPT ROULETTE",
+      "30 pops allument la roulette au scoop LOAD [7] : award au hasard."
+     ],
+     [
+      "Tilt",
+      "2 avertissements, le 3e = HALLUCINATION. Flipper gauche tenu 1 s, bille retenue = statut."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

@@ -1,0 +1,88 @@
+{
+ "guide": {
+  "id": "inhabiting-mars",
+  "vps": [
+   "dDzRgD5u_0"
+  ],
+  "title": "Inhabiting Mars",
+  "sub": "Original · 2023",
+  "source": "Written for Cyber Pinball from excerpts of the table's script, read off the cabinet.",
+  "shots": {
+   "1": {
+    "name": "Left scoop",
+    "el": "LeftScoop",
+    "at": [
+     61,
+     997
+    ]
+   },
+   "2": {
+    "name": "Right scoop",
+    "el": "LeftScoop2",
+    "at": [
+     890,
+     760
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "Goal",
+    "all": true,
+    "shots": {
+     "1": "Multiball 3",
+     "2": "Multiball 5"
+    },
+    "intro": "Aim for the highest score. *Both scoops* start the multiballs, then pay out jackpots. Drop targets, bumpers and spinners add points in between.",
+    "note": "Start with a scoop [1] or [2] to launch a multiball."
+   },
+   {
+    "title": "Multiball",
+    "paths": [
+     [
+      "l",
+      1
+     ],
+     [
+      "r",
+      2
+     ]
+    ],
+    "steps": [
+     "Shoot the ball into the left scoop [1]: Multiball 3 starts (3 balls added).",
+     "Shoot the ball into the right scoop [2]: Multiball 5 starts (5 balls added).",
+     "Each scoop starts its multiball only once per ball in play.",
+     "Then, the left scoop [1] awards a JACKPOT of 10,000.",
+     "The right scoop [2] awards a SUPERJACKPOT of 25,000.",
+     "The multiball ends when only one ball is left."
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Ball saver",
+      "A ball lost early is returned (20 s in the launch lane). The message is BALL SAVED."
+     ],
+     [
+      "Top drop targets",
+      "Knock down the six targets of a set: they come back up and you earn a bonus of 5 times the value of one target."
+     ],
+     [
+      "Target20 in multiball",
+      "During a multiball, knock it down when its light flashes: the ball saver goes to 30 s."
+     ],
+     [
+      "Bumpers and spinners",
+      "Four bumpers and three spinners score points on every hit. Slingshots give 210 points."
+     ],
+     [
+      "Multiplier",
+      "The top drop targets seem to advance a multiplier, capped at 3x."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

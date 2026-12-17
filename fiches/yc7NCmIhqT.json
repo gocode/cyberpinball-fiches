@@ -1,0 +1,206 @@
+{
+ "guide": {
+  "id": "buffy-the-vampire-slayer",
+  "vps": [
+   "yc7NCmIhqT"
+  ],
+  "title": "Buffy the Vampire Slayer",
+  "sub": "Original · 2022",
+  "source": "Rédigée pour Cyber Pinball d’après le texte de règles rangé dans la table, les extraits du script de la table, relevés par la borne.",
+  "shots": {
+   "1": {
+    "name": "Captive ball",
+    "el": "Target6",
+    "at": [
+     547,
+     423
+    ]
+   },
+   "2": {
+    "name": "Cibles gauches",
+    "el": [
+     "Target1",
+     "Target2",
+     "Target3"
+    ],
+    "at": [
+     130,
+     1189
+    ]
+   },
+   "3": {
+    "name": "Cibles droites",
+    "el": [
+     "Target10",
+     "Target11"
+    ],
+    "at": [
+     808,
+     1136
+    ]
+   },
+   "4": {
+    "name": "Cibles bleues",
+    "el": [
+     "Target4",
+     "Target5",
+     "Target7",
+     "Target8",
+     "Target9"
+    ],
+    "at": [
+     490,
+     721
+    ]
+   },
+   "5": {
+    "name": "Spinners",
+    "el": [
+     "Spinner1",
+     "Spinner2"
+    ],
+    "at": [
+     504,
+     805
+    ]
+   },
+   "6": {
+    "name": "Pop bumpers",
+    "el": [
+     "Bumper1",
+     "Bumper2",
+     "Bumper3"
+    ],
+    "at": [
+     716,
+     316
+    ]
+   },
+   "7": {
+    "name": "Lock",
+    "el": "lock",
+    "at": [
+     880,
+     992
+    ]
+   },
+   "8": {
+    "name": "Pyramide",
+    "el": "PyramidKicker",
+    "at": [
+     249,
+     310
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {
+     "1": "Battle / Jackpot",
+     "2": "Ball save",
+     "3": "Lock",
+     "4": "Mystery",
+     "5": "Spinners",
+     "6": "Bumpers",
+     "7": "Lock",
+     "8": "Mystery"
+    },
+    "intro": "*Gagne les 12 battles*, puis affronte Mordekai the Summoner. Une battle est tirée au hasard : quand « start battle » clignote, tire la rampe centrale pour la lancer.",
+    "note": "Commence par la captive ball [1] : hors battle, elle change la battle choisie. Une battle déjà finie ne revient pas avant la fin de toutes les autres."
+   },
+   {
+    "title": "Multiball",
+    "paths": [
+     [
+      "r",
+      3
+     ],
+     [
+      "r",
+      7
+     ]
+    ],
+    "steps": [
+     "Touche les cibles droites [3] : la lumière de lock s'allume.",
+     "Envoie la bille dans le lock [7]. Rallume la lumière avec les cibles droites avant chaque bille suivante.",
+     "À la 3e bille verrouillée, une nouvelle bille part du plunger et les 3 billes sont libérées : la Main Multiball démarre.",
+     "Touche les deux rampes pour prendre les Jackpots, puis la captive ball [1] pour les réactiver.",
+     "Jackpot de départ : 100 000. Quand « increase Jackpot » est allumé (cibles droites avec le lock allumé), la captive ball [1] ajoute 50 000.",
+     "Après 4 ou 8 battles gagnées, tire la rampe centrale : Grand Cathedral ou City of the Gods, 3 billes. Touche la lumière active, qui change toutes les 4 s."
+    ]
+   },
+   {
+    "title": "Mode final",
+    "steps": [
+     "Termine les 12 battles : le combat contre Mordekai the Summoner démarre.",
+     "C'est un multiball à 5 billes. Les billes verrouillées sont libérées et d'autres s'ajoutent jusqu'à 5.",
+     "Tous les coups valent le double et tous les Jackpots sont actifs.",
+     "Prends tous les Jackpots : la lumière Super Jackpot s'allume.",
+     "Touche la captive ball [1] pour encaisser le Super Jackpot et relancer les Jackpots."
+    ],
+    "final": "Le mode finit quand la dernière bille se perd. Les battles sont alors remises à zéro et tu rejoues avec des scores plus hauts."
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Serpent Yards / Calakmul",
+      "Serpent Yards : spinners [5], +3000 par tour, 200 tours. Calakmul : pop bumpers [6], +5000 par touche, 100 touches."
+     ],
+     [
+      "Sierra de Chiapas / Karnak",
+      "Sierra de Chiapas : 10 rampes à 100 000. Karnak : 10 orbites gauche ou droite à 70 000 chacune."
+     ],
+     [
+      "Copán / The Pit",
+      "7 tirs lumineux à 100 000. Copán : tout est allumé d'un coup. The Pit : une lumière à la fois."
+     ],
+     [
+      "Palenque / Chichén Itzá",
+      "Palenque : 50 cibles à 10 000. Chichén Itzá : 20 cibles gauches ou droites [2][3] à 25 000."
+     ],
+     [
+      "Bonampak / Uxmal",
+      "Bonampak : 10 touches sur la captive ball [1]. Uxmal : 20 cibles bleues [4] à 50 000."
+     ],
+     [
+      "Monte Albán / Valley of the Jaguar",
+      "Monte Albán : rampes et orbites en alternance, 10 tirs à 100 000. Valley of the Jaguar : portes du haut ouvertes, 5 boucles complètes à 140 000."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Skill shot",
+      "Touche la lumière au-dessus des bumpers, ou plonge fort et touche la captive ball [1] en moins de 6 s. Valeur de départ : 500 000, +250 000 à chaque réussite."
+     ],
+     [
+      "Ball save",
+      "Touche les 3 cibles gauches [2] pour protéger une outlane. Les slingshots changent l'outlane protégée. Chaque série ajoute 500 points au spinner [5]."
+     ],
+     [
+      "Mystery",
+      "Touche les 5 cibles bleues [4] puis la pyramide [8]. Récompenses possibles : multiball à 2 billes, battle finie, extra ball, ball saver de 20 s."
+     ],
+     [
+      "Machine Gun",
+      "6 tirs dans la rampe droite allument Machine Gun : 30 s pour prendre le Jackpot de cette rampe."
+     ],
+     [
+      "Multiplicateurs",
+      "Bonus jusqu'à 5x avec les 2 lanes du haut et les 2 inlanes. Tous les 30 coups de bumper [6], touche la captive ball [1] pour monter le multiplicateur du plateau (5x max)."
+     ],
+     [
+      "Conseil",
+      "Lance vite la Main Multiball : les battles se finissent plus facilement. L'écran indique ce qu'il reste à faire."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

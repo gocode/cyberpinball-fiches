@@ -1,0 +1,178 @@
+{
+ "guide": {
+  "id": "agentic",
+  "vps": [
+   "rS703ee2qR"
+  ],
+  "title": "Agentic",
+  "sub": "Original · 2026",
+  "source": "Written for Cyber Pinball from the rulebook text stored in the table, script excerpts read from the machine, and the instruction card (workshop copy).",
+  "shots": {
+   "1": {
+    "name": "Sinkhole",
+    "el": "Sinkhole",
+    "at": [
+     569,
+     715
+    ]
+   },
+   "2": {
+    "name": "Left ramp",
+    "el": "swRampLIn",
+    "at": [
+     422,
+     968
+    ]
+   },
+   "3": {
+    "name": "Right ramp",
+    "el": "swRampRIn",
+    "at": [
+     716,
+     968
+    ]
+   },
+   "4": {
+    "name": "Left loop",
+    "el": "swLoopLIn",
+    "at": [
+     257,
+     788
+    ]
+   },
+   "5": {
+    "name": "Right loop",
+    "el": "swLoopRIn",
+    "at": [
+     881,
+     788
+    ]
+   },
+   "6": {
+    "name": "CODE targets",
+    "el": [
+     "swCodeL",
+     "swCodeR"
+    ],
+    "at": [
+     568,
+     790
+    ]
+   },
+   "7": {
+    "name": "LOAD scoop",
+    "el": "LoadSink",
+    "at": [
+     569,
+     285
+    ]
+   },
+   "8": {
+    "name": "T-O-O-L lanes",
+    "el": [
+     "sw9",
+     "sw8",
+     "sw7",
+     "sw6"
+    ],
+    "at": [
+     568,
+     286
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "The goal",
+    "all": true,
+    "shots": {
+     "1": "Start the mission",
+     "2": "Tools",
+     "3": "Tools",
+     "4": "Orbit",
+     "5": "Orbit"
+    },
+    "intro": "Climb the ladder from *CHATBOT to SELF-IMPROVE*. Each level requires one successful mission and one full upgrade. Then WIZARD mode awaits you.",
+    "note": "Start with the skill shot on the T-O-O-L lanes [8], then shoot the Sinkhole [1] to start the lit mission."
+   },
+   {
+    "title": "MULTI-AGENT multiball",
+    "paths": [
+     [
+      "l",
+      6
+     ],
+     [
+      "l",
+      1
+     ]
+    ],
+    "steps": [
+     "Hit the CODE targets [6] to lock. You need 2 locks.",
+     "The 3rd shot into the Sinkhole [1] starts a 3-ball multiball.",
+     "The jackpots are the ramps [2] [3] and the loops [4] [5]. They are worth more with more balls in play.",
+     "When all jackpots are collected, shoot the Sinkhole [1] for the Super Jackpot.",
+     "Then the jackpots relight for a new round."
+    ]
+   },
+   {
+    "title": "WIZARD final mode",
+    "steps": [
+     "First complete the OVERSIGHT mission (3 proposals).",
+     "Make 4 EVAL shots in 90 seconds. The GPU target is mandatory.",
+     "The Sinkhole [1] locks 2 balls.",
+     "Red = SCALE, green = SECURE: it's a gamble.",
+     "Make 5 SECURE to open the FINALE."
+    ],
+    "final": "The FINALE opens after 5 SECURE. It concludes the WHAT-IF : SINGULARITY mode."
+   },
+   {
+    "title": "Other modes",
+    "tips": [
+     [
+      "INFERENCE RUN",
+      "The center lane lights up: shoot it quickly."
+     ],
+     [
+      "SCALE OR SECURE",
+      "Bet on the side scoop."
+     ],
+     [
+      "Missions",
+      "GROUNDING: 3 major shots. TOOL USE: 5 ramps. DEPLOY: both racks, then DEADLINE. ORCHESTRATE: during multiball."
+     ],
+     [
+      "Quick modes",
+      "They unlock at level 5."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Skill shot",
+      "Aim for the flashing T-O-O-L lane [8]. The flippers change the lit lane."
+     ],
+     [
+      "Upgrades",
+      "VRAM, GPU, CONTEXT, CACHE, BATCH. CONTEXT needs VRAM, otherwise OUT OF MEMORY."
+     ],
+     [
+      "Helpers",
+      "CHECKPOINT and RETRY (left kickback). ROLLBACK catches the ball at the right outlane. FINE-TUNE gives an extra ball to the Sinkhole."
+     ],
+     [
+      "PROMPT ROULETTE",
+      "30 pops light the roulette at the LOAD scoop [7]: random award."
+     ],
+     [
+      "Tilt",
+      "2 warnings, the 3rd = HALLUCINATION. Hold the left flipper 1 s, held ball = status."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

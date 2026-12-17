@@ -1,0 +1,163 @@
+{
+ "guide": {
+  "id": "hannibal-lecter",
+  "vps": [
+   "sirB_LGt7x"
+  ],
+  "title": "Hannibal Lecter",
+  "sub": "Original · 2022",
+  "source": "Rédigée pour Cyber Pinball d’après le texte de règles rangé dans la table, les extraits du script de la table, relevés par la borne.",
+  "shots": {
+   "1": {
+    "name": "Lock",
+    "el": "Lock",
+    "at": [
+     440,
+     266
+    ]
+   },
+   "2": {
+    "name": "Jackal Hole",
+    "el": "JackalHole",
+    "at": [
+     153,
+     572
+    ]
+   },
+   "3": {
+    "name": "Rampe gauche",
+    "el": "LeftRampDone",
+    "at": [
+     327,
+     232
+    ]
+   },
+   "4": {
+    "name": "Orbite gauche",
+    "el": "sw8",
+    "at": [
+     107,
+     266
+    ]
+   },
+   "5": {
+    "name": "Orbite droite",
+    "el": "sw7",
+    "at": [
+     876,
+     333
+    ]
+   },
+   "6": {
+    "name": "Cible Battle",
+    "el": "Target9",
+    "at": [
+     614,
+     677
+    ]
+   },
+   "7": {
+    "name": "Spinners",
+    "el": [
+     "Spinner1",
+     "Spinner2"
+    ],
+    "at": [
+     94,
+     782
+    ]
+   },
+   "8": {
+    "name": "Bumpers",
+    "el": "Bumper1",
+    "at": [
+     580,
+     398
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {
+     "1": "Lock",
+     "2": "Jackal Hole",
+     "3": "Rampe",
+     "4": "Orbite",
+     "5": "Orbite",
+     "6": "Battle",
+     "7": "Spinner",
+     "8": "Bumper"
+    },
+    "intro": "Verrouille *3 billes* dans le Lock [1] pour lancer le multiball. Enchaîne ensuite les Jackpots, puis le *Super Jackpot*. Entre-temps, lance des Battles avec la cible [6].",
+    "note": "Commence par la cible [6] pour démarrer une Battle, puis vise le Lock [1]."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Attends que la lumière de verrouillage du Lock [1] soit allumée.",
+     "Tire dans le Lock [1] : la borne compte une bille verrouillée.",
+     "Répète jusqu'à 3 billes verrouillées : le Main Multiball démarre environ 2 secondes après.",
+     "Pendant le multiball, des lumières de Jackpot clignotent. Vise le Lock [1], le Jackal Hole [2], la rampe [3] ou les orbites [4] [5] pour les prendre.",
+     "Le Super Jackpot se prend sur la cible [6] quand sa lumière clignote."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Battle (lancement)",
+      "Frappe la cible [6] quand aucune Battle n'est en cours : la borne en choisit une."
+     ],
+     [
+      "Battle Spinners",
+      "Fais tourner les spinners [7] : chaque tour rapporte un bonus en plus du score normal."
+     ],
+     [
+      "Battle Bumpers",
+      "Tape dans les bumpers [8] : chaque coup ajoute 5000 points."
+     ],
+     [
+      "Battle Rampe",
+      "Passe dans la rampe gauche [3] : 100000 points à chaque passage."
+     ],
+     [
+      "Battle Orbites",
+      "Enchaîne les orbites [4] et [5] : 70000 points par passage."
+     ],
+     [
+      "Battle Cibles",
+      "Frappe les cibles du centre et de la zone haute : 10000 points chacune. Les cibles latérales en donnent 25000."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Skill shot",
+      "Juste après le lancer, vise la cible [6] ou la voie de droite en haut pour valider le skill shot."
+     ],
+     [
+      "Ball saver",
+      "Tu as 20 secondes de protection au début de la bille. Les couloirs de sortie donnent aussi 5 secondes quand leur lumière est allumée."
+     ],
+     [
+      "Jackal Hole",
+      "Quand sa lumière est allumée, le Jackal Hole [2] donne un award aléatoire ou une bille supplémentaire."
+     ],
+     [
+      "Multiplicateurs",
+      "Le bonus et le multiplicateur du plateau montent jusqu'à 5x. Allume les voies du haut pour les faire monter."
+     ],
+     [
+      "Partie",
+      "Tu joues 3 billes par partie. Ne secoue pas trop la borne : un tilt annule le bonus."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

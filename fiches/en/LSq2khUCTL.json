@@ -1,0 +1,139 @@
+{
+ "guide": {
+  "id": "hiphop",
+  "vps": [
+   "LSq2khUCTL"
+  ],
+  "title": "Hiphop",
+  "sub": "Original · 2024",
+  "source": "Written for Cyber Pinball based on the rules text stored in the table, and excerpts from the table script, read from the cabinet.",
+  "shots": {
+   "1": {
+    "name": "Lock",
+    "el": "Lock",
+    "at": [
+     440,
+     266
+    ]
+   },
+   "2": {
+    "name": "Target9 Target",
+    "el": "Target9",
+    "at": [
+     614,
+     677
+    ]
+   },
+   "3": {
+    "name": "Jackal Hole",
+    "el": "JackalHole",
+    "at": [
+     153,
+     572
+    ]
+   },
+   "4": {
+    "name": "Left ramp",
+    "el": "LeftRampDone",
+    "at": [
+     327,
+     232
+    ]
+   },
+   "5": {
+    "name": "Left orbit",
+    "el": "sw8",
+    "at": [
+     107,
+     266
+    ]
+   },
+   "6": {
+    "name": "Right orbit",
+    "el": "sw7",
+    "at": [
+     876,
+     333
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "The goal",
+    "all": true,
+    "shots": {
+     "1": "Lock",
+     "2": "Super Jackpot",
+     "3": "Jackpot / extra",
+     "4": "Jackpot",
+     "5": "Jackpot",
+     "6": "Jackpot"
+    },
+    "intro": "Chain *battles* and lock *3 balls* to start the multiball. During the jackpots, aim for the lit shots, then finish with target [2] for the Super Jackpot.",
+    "note": "Start with the top lanes and target [2]: it picks a battle when none is in progress."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "When the lock light is on, shoot the ball into Lock [1].",
+     "Each locked ball is announced on screen (BALL 1 LOCKED, etc.).",
+     "When the 3rd ball is locked, the multiball starts about 2 seconds later.",
+     "During the multiball, up to 5 balls can be in play.",
+     "Aim for the lit shots [1] [3] [4] [5] [6] to collect the jackpots.",
+     "Finish with target [2] lit: it's the Super Jackpot, then the jackpots start again."
+    ]
+   },
+   {
+    "title": "Other modes",
+    "tips": [
+     [
+      "Battle: spinners",
+      "Spin both spinners: each turn gives a bonus and counts toward victory."
+     ],
+     [
+      "Battle: bumpers",
+      "Hit the bumpers: each hit gives 5,000 extra points and counts toward victory."
+     ],
+     [
+      "Battle: ramp",
+      "Repeat the left ramp [4]: 100,000 points per pass."
+     ],
+     [
+      "Battle: orbits",
+      "Loop the orbits [5] [6]: 70,000 points per pass."
+     ],
+     [
+      "Battle: targets",
+      "Hit the playfield targets to score; the six center targets are worth 10,000 each in one of the battles."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Ball saver",
+      "A ball lost right after launch comes back into play: about 20 seconds of protection."
+     ],
+     [
+      "Skill shot",
+      "On the launch, aim for target [2] or the far-right top lane for the skill shot."
+     ],
+     [
+      "Bottom lanes",
+      "The end lanes give 50,000 points, and a 5-second ball saver if their light is on."
+     ],
+     [
+      "Jackal Hole",
+      "If its light is on, it gives a random prize or an extra ball [3]."
+     ],
+     [
+      "Multipliers",
+      "Bonus and playfield go up to 5x maximum."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

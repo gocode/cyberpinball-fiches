@@ -1,0 +1,163 @@
+{
+ "guide": {
+  "id": "hannibal-lecter",
+  "vps": [
+   "sirB_LGt7x"
+  ],
+  "title": "Hannibal Lecter",
+  "sub": "Original · 2022",
+  "source": "Written for Cyber Pinball based on the rules text stored in the table, and script excerpts captured by the cabinet.",
+  "shots": {
+   "1": {
+    "name": "Lock",
+    "el": "Lock",
+    "at": [
+     440,
+     266
+    ]
+   },
+   "2": {
+    "name": "Jackal Hole",
+    "el": "JackalHole",
+    "at": [
+     153,
+     572
+    ]
+   },
+   "3": {
+    "name": "Left ramp",
+    "el": "LeftRampDone",
+    "at": [
+     327,
+     232
+    ]
+   },
+   "4": {
+    "name": "Left orbit",
+    "el": "sw8",
+    "at": [
+     107,
+     266
+    ]
+   },
+   "5": {
+    "name": "Right orbit",
+    "el": "sw7",
+    "at": [
+     876,
+     333
+    ]
+   },
+   "6": {
+    "name": "Battle target",
+    "el": "Target9",
+    "at": [
+     614,
+     677
+    ]
+   },
+   "7": {
+    "name": "Spinners",
+    "el": [
+     "Spinner1",
+     "Spinner2"
+    ],
+    "at": [
+     94,
+     782
+    ]
+   },
+   "8": {
+    "name": "Bumpers",
+    "el": "Bumper1",
+    "at": [
+     580,
+     398
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "The goal",
+    "all": true,
+    "shots": {
+     "1": "Lock",
+     "2": "Jackal Hole",
+     "3": "Ramp",
+     "4": "Orbit",
+     "5": "Orbit",
+     "6": "Battle",
+     "7": "Spinner",
+     "8": "Bumper"
+    },
+    "intro": "Lock *3 balls* in the Lock [1] to start the multiball. Then chain the Jackpots, and finally the *Super Jackpot*. In between, start Battles with the target [6].",
+    "note": "Start with the target [6] to launch a Battle, then aim for the Lock [1]."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Wait until the Lock [1] lock light is on.",
+     "Shoot into the Lock [1]: the display counts one locked ball.",
+     "Repeat until 3 balls are locked: the Main Multiball starts about 2 seconds later.",
+     "During the multiball, Jackpot lights flash. Aim for the Lock [1], the Jackal Hole [2], the ramp [3] or the orbits [4] [5] to collect them.",
+     "The Super Jackpot is collected on the target [6] when its light flashes."
+    ]
+   },
+   {
+    "title": "Other modes",
+    "tips": [
+     [
+      "Battle (launch)",
+      "Hit the target [6] when no Battle is running: the machine picks one."
+     ],
+     [
+      "Battle Spinners",
+      "Spin the spinners [7]: each turn gives a bonus on top of the normal score."
+     ],
+     [
+      "Battle Bumpers",
+      "Hit the bumpers [8]: each hit adds 5000 points."
+     ],
+     [
+      "Battle Ramp",
+      "Go through the left ramp [3]: 100000 points each pass."
+     ],
+     [
+      "Battle Orbits",
+      "Chain the orbits [4] and [5]: 70000 points per pass."
+     ],
+     [
+      "Battle Targets",
+      "Hit the centre and upper-zone targets: 10000 points each. The side targets give 25000."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Skill shot",
+      "Right after the launch, aim for the target [6] or the upper right lane to complete the skill shot."
+     ],
+     [
+      "Ball saver",
+      "You get 20 seconds of ball saver at the start of the ball. The exit lanes also give 5 seconds when their light is on."
+     ],
+     [
+      "Jackal Hole",
+      "When its light is on, the Jackal Hole [2] gives a random award or an extra ball."
+     ],
+     [
+      "Multipliers",
+      "The board bonus and multiplier go up to 5x. Light the upper lanes to raise them."
+     ],
+     [
+      "Game",
+      "You play 3 balls per game. Don't shake the machine too hard: a tilt cancels the bonus."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

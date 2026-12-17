@@ -1,0 +1,88 @@
+{
+ "guide": {
+  "id": "inhabiting-mars",
+  "vps": [
+   "dDzRgD5u_0"
+  ],
+  "title": "Inhabiting Mars",
+  "sub": "Original · 2023",
+  "source": "Rédigée pour Cyber Pinball d’après les extraits du script de la table, relevés par la borne.",
+  "shots": {
+   "1": {
+    "name": "Scoop gauche",
+    "el": "LeftScoop",
+    "at": [
+     61,
+     997
+    ]
+   },
+   "2": {
+    "name": "Scoop droit",
+    "el": "LeftScoop2",
+    "at": [
+     890,
+     760
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {
+     "1": "Multiball 3",
+     "2": "Multiball 5"
+    },
+    "intro": "Fais le plus gros score. *Les deux scoops* lancent les multiballs, puis rapportent des jackpots. Les drop targets, bumpers et spinners font monter les points entre deux.",
+    "note": "Commence par un scoop [1] ou [2] pour lancer un multiball."
+   },
+   {
+    "title": "Multiball",
+    "paths": [
+     [
+      "l",
+      1
+     ],
+     [
+      "r",
+      2
+     ]
+    ],
+    "steps": [
+     "Envoie la bille dans le scoop gauche [1] : Multiball 3 démarre (3 billes ajoutées).",
+     "Envoie la bille dans le scoop droit [2] : Multiball 5 démarre (5 billes ajoutées).",
+     "Chaque scoop ne lance son multiball qu'une fois par bille en jeu.",
+     "Ensuite, le scoop gauche [1] donne un JACKPOT de 10 000.",
+     "Le scoop droit [2] donne un SUPERJACKPOT de 25 000.",
+     "Le multiball se termine quand il ne reste plus qu'une bille."
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Ball saver",
+      "Une bille perdue tôt est rendue (20 s dans le couloir de lancement). Le message est BALL SAVED."
+     ],
+     [
+      "Drop targets du haut",
+      "Abats les six cibles d'une série : elles remontent et tu gagnes un bonus de 5 fois la valeur d'une cible."
+     ],
+     [
+      "Target20 en multiball",
+      "Pendant un multiball, abats-la quand son voyant clignote : le ball saver passe à 30 s."
+     ],
+     [
+      "Bumpers et spinners",
+      "Quatre bumpers et trois spinners rapportent des points à chaque touche. Les slingshots donnent 210 points."
+     ],
+     [
+      "Multiplicateur",
+      "Les drop targets du haut semblent pousser un multiplicateur, limité à 3x."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}
