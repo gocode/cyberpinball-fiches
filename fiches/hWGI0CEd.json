@@ -1,0 +1,76 @@
+{
+ "guide": {
+  "id": "child-s-play",
+  "vps": [
+   "hWGI0CEd"
+  ],
+  "title": "Child's Play",
+  "sub": "Original · 2017",
+  "source": "Rédigée pour Cyber Pinball d’après les extraits du script de la table, relevés par la borne.",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Marque un maximum de points sur *3 billes* par partie. Des parties gratuites (replays) se gagnent à 58 000, 76 000 et 100 000 points.",
+    "note": "Commence par les lanes A, B et C : elles font monter ton bonus."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Abats les 5 cibles du banc gauche de Chucky : 3 billes s'ajoutent.",
+     "Fais de même avec le banc droit de Chucky pour relancer un autre multiball de 3 billes.",
+     "Pendant le multiball, les cibles en haut sur les côtés rapportent 10 000 points au lieu de 2 500.",
+     "Le multiball s'arrête quand il ne reste plus qu'une bille en jeu."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Lanes A, B, C",
+      "Allume les trois lanes. Chaque lampe allumée augmente les points des bumpers et des trous."
+     ],
+     [
+      "Extra Bonus",
+      "A, B et C allumées : bonus ×2. Sur la dernière bille, il passe à ×3."
+     ],
+     [
+      "Drop targets spéciaux",
+      "Abats les deux rangées de 5 cibles : les cibles tombées rapportent 5 000 points au lieu de 500."
+     ],
+     [
+      "Special des trous",
+      "Avec A, B et C allumées, vide une rangée de 5 cibles pour allumer le Special d'un trou. Entre dedans pour gagner une partie gratuite."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Trous latéraux",
+      "Chaque trou donne 1 000 points, plus 1 000 par lettre allumée parmi A, B et C."
+     ],
+     [
+      "Bumper du haut",
+      "Il rapporte 5 000 points à chaque touche."
+     ],
+     [
+      "Bonus",
+      "Les drop targets font monter le bonus, jusqu'à 55 niveaux. Il est payé à la fin de la bille, à 1 000 points par niveau, multiplié."
+     ],
+     [
+      "Special",
+      "Le bumper du milieu fait passer le Special d'un trou à l'autre."
+     ],
+     [
+      "Tilt",
+      "Ne secoue pas trop : un tilt éteint les lampes et te prive du bonus."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

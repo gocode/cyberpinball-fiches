@@ -1,0 +1,204 @@
+{
+ "guide": {
+  "id": "daft-punk-interstella-5555",
+  "vps": [
+   "J2Lie_N-Yf"
+  ],
+  "title": "Daft Punk - Interstella 5555",
+  "sub": "Original · 2024",
+  "source": "Written for Cyber Pinball based on the rulebook text stored in the table, and excerpts from the table script, read from the cabinet.",
+  "shots": {
+   "1": {
+    "name": "Left loop",
+    "el": "LeftLoopTrigger",
+    "at": [
+     61,
+     418
+    ]
+   },
+   "2": {
+    "name": "Right loop",
+    "el": "RightLoopTrigger",
+    "at": [
+     865,
+     285
+    ]
+   },
+   "3": {
+    "name": "Venusaur hole",
+    "el": "VenusaurHole",
+    "at": [
+     695,
+     275
+    ]
+   },
+   "4": {
+    "name": "Egg hole",
+    "el": "EggHole",
+    "at": [
+     403,
+     268
+    ]
+   },
+   "5": {
+    "name": "Egg targets",
+    "el": [
+     "EggTarget1",
+     "EggTarget2",
+     "EggTarget3",
+     "EggTarget4"
+    ],
+    "at": [
+     151,
+     358
+    ]
+   },
+   "6": {
+    "name": "Pikachu targets",
+    "el": [
+     "PikaTarget1",
+     "PikaTarget2",
+     "PikaTarget3",
+     "PikaTarget4",
+     "PikaTarget5",
+     "PikaTarget6",
+     "PikaTarget7"
+    ],
+    "at": [
+     74,
+     1283
+    ]
+   },
+   "7": {
+    "name": "Spinner",
+    "el": "Spinner",
+    "at": [
+     896,
+     549
+    ]
+   },
+   "8": {
+    "name": "Center hole",
+    "el": "CatchHole",
+    "at": [
+     316,
+     983
+    ]
+   },
+   "9": {
+    "name": "Center ramp",
+    "el": "CenterRampDone",
+    "at": [
+     149,
+     193
+    ]
+   },
+   "10": {
+    "name": "Right ramp",
+    "el": "RightRampDone",
+    "at": [
+     563,
+     348
+    ]
+   },
+   "11": {
+    "name": "Pokemon Center",
+    "el": "PokemonCenter",
+    "at": [
+     279,
+     37
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "The goal",
+    "all": true,
+    "shots": {
+     "1": "Loop",
+     "2": "Loop",
+     "3": "Multiball",
+     "4": "Egg",
+     "5": "Egg Mode",
+     "6": "Pikachu",
+     "7": "Coins",
+     "8": "Catch'em / slot",
+     "9": "Ramp",
+     "10": "Ramp",
+     "11": "Ball upgrade"
+    },
+    "intro": "Make the *best score*. The biggest points come from *hatched eggs* and *captured Pokémon*.",
+    "note": "Start with loops [1] [2]: they raise the Pokémon level, which multiplies many rewards."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Start the Venusaur multiball by locking 3 balls, or via the slot machine [8].",
+     "During multiball, jackpots are active: shoot the ramps [9] [10].",
+     "The Jackpot starts at 250,000 and gains 100,000 with each jackpot hit.",
+     "The Super Jackpot (Venusaur multiball only) is worth the jackpot × the Pokémon level.",
+     "In multiplayer, you can steal another player's locked balls."
+    ]
+   },
+   {
+    "title": "Other modes",
+    "tips": [
+     [
+      "Catch'em",
+      "The center hole [8] starts it if at least 2 level lights are on. You have 2 minutes; losing the ball stops it. Each light hit is worth 10,000 × level, the end of the mode 250,000 × level."
+     ],
+     [
+      "Egg Mode",
+      "Targets [5]: 20,000 each, 200,000 for all 4. Then shoot the hole [4] to hatch the egg: 3,000,000."
+     ],
+     [
+      "Charizard",
+      "Earned by hatching 3 eggs or via the slot machine. 2 minutes, 500,000 per shot into the entrance."
+     ],
+     [
+      "Pikachu target",
+      "2 minutes, the 7 targets [6] flash and are worth 3 times their value."
+     ],
+     [
+      "Coin frenzy",
+      "Started by 3 shots into the center ramp [9] or the slot machine. Hit the \"collect\" lights for 50 coins each."
+     ],
+     [
+      "Loop / Ramp Bonus",
+      "Only via the slot machine, 2 minutes: one jackpot per loop, or per completed ramp."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Slot machine",
+      "The center hole [8] starts the slot machine if fewer than 2 levels are on. The left loop [1] changes the active Pokémon."
+     ],
+     [
+      "Pokémon level",
+      "Each pass through the right loop [2] raises the level up to 4. Loops: 2500 × level."
+     ],
+     [
+      "Coins",
+      "The spinner [7], coin lights and lanes give them. At 250 coins, shoot the Pokemon Center [11] to upgrade the ball. On the last ball, each remaining coin is worth 1000."
+     ],
+     [
+      "Combos",
+      "Right inlane then left Pikachu targets: 10,000. Left inlane 2 then right targets: 10,000. Left inlane 2 then right loop: 20,000."
+     ],
+     [
+      "Extra Ball",
+      "It lights up after 5 Pokémon captured, or via the slot machine."
+     ],
+     [
+      "Bonus",
+      "Egg hatched: 100,000. Pokémon captured: 50,000. Each hole: 5,000. 100 bumpers hit: 100,000."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

@@ -1,0 +1,133 @@
+{
+ "guide": {
+  "id": "daredevil-and-the-defenders",
+  "vps": [
+   "vyhtZif09Z"
+  ],
+  "title": "Daredevil and the Defenders",
+  "sub": "Original · 2024",
+  "source": "Rédigée pour Cyber Pinball d’après le texte de règles rangé dans la table, les extraits du script de la table, relevés par la borne.",
+  "shots": {
+   "1": {
+    "name": "Boucle gauche",
+    "el": "LeftLoopTrigger",
+    "at": [
+     61,
+     418
+    ]
+   },
+   "2": {
+    "name": "Boucle droite",
+    "el": "RightLoopTrigger",
+    "at": [
+     865,
+     285
+    ]
+   },
+   "3": {
+    "name": "Spinner",
+    "el": "Spinner",
+    "at": [
+     896,
+     549
+    ]
+   },
+   "4": {
+    "name": "Cibles MURDOCK gauches",
+    "el": [
+     "PikaTarget1",
+     "PikaTarget2",
+     "PikaTarget3",
+     "PikaTarget4"
+    ],
+    "at": [
+     77,
+     1286
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {
+     "1": "Change le vilain actif",
+     "2": "Boucle, points et combos",
+     "3": "Cash + 1000",
+     "4": "Allume MURDOCK"
+    },
+    "intro": "Fais le *meilleur score*. Les plus gros points viennent des *bases secrètes* trouvées et des *vilains capturés*.",
+    "note": "Commence par les cibles [4] et le spinner [3] pour ramasser du cash, puis cherche les bases."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Kingpin Multiball : verrouille 3 billes.",
+     "Mysterio Mystery : tire 10 fois la rampe centrale, ou passe par la slot machine.",
+     "Pendant Mysterio, touche les lumières COLLECT : 50 points d'argent chacune.",
+     "Pendant un multiball, les Jackpots sont actifs : joue les rampes. Il démarre à 250.000 et monte de 100.000 à chaque prise.",
+     "Pendant Kingpin Multiball, le Super Jackpot vaut le Jackpot multiplié par le niveau de peur."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Villain Takedown",
+      "2 minutes pour capturer les vilains. Perdre la bille termine le mode. Il démarre au trou central si 2 niveaux ou plus sont allumés."
+     ],
+     [
+      "Slot machine",
+      "Le trou central la lance si moins de 2 niveaux sont allumés. Elle peut donner des modes en plus et une Extra Ball."
+     ],
+     [
+      "Bullseye",
+      "Lancé en trouvant des bases ou via la slot machine. 2 minutes : chaque tir dans l'entrée vaut 500.000."
+     ],
+     [
+      "Murdock",
+      "2 minutes, les 7 cibles clignotent et rapportent 3 fois leur valeur."
+     ],
+     [
+      "Punisher Loop",
+      "Slot machine seulement. 1 minute : chaque boucle donne un Jackpot."
+     ],
+     [
+      "Purple Man Ramp",
+      "Slot machine seulement. 30 secondes, un Jackpot par rampe complète, mais les flippers sont inversés."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Bases",
+      "Chaque cible de base vaut 20.000, les 4 donnent 200.000. Tire dans le trou et complète BASE : 3.000.000."
+     ],
+     [
+      "Extra Ball",
+      "Elle s'allume après 5 vilains capturés, ou via la slot machine."
+     ],
+     [
+      "Combos",
+      "Inlane droit puis cibles gauches [4] : 10.000. Inlane gauche 2 puis boucle droite [2] : 20.000."
+     ],
+     [
+      "Bonus de fin de bille",
+      "Chaque vilain capturé ajoute 50.000, chaque base 100.000. Allume tous les couloirs pour monter le multiplicateur."
+     ],
+     [
+      "Dernière bille",
+      "Le cash restant est converti : 1000 points par unité."
+     ],
+     [
+      "Multijoueur",
+      "Tu peux voler les billes verrouillées des autres joueurs."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

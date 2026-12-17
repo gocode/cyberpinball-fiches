@@ -1,0 +1,204 @@
+{
+ "guide": {
+  "id": "daft-punk-interstella-5555",
+  "vps": [
+   "J2Lie_N-Yf"
+  ],
+  "title": "Daft Punk - Interstella 5555",
+  "sub": "Original · 2024",
+  "source": "Rédigée pour Cyber Pinball d’après le texte de règles rangé dans la table, les extraits du script de la table, relevés par la borne.",
+  "shots": {
+   "1": {
+    "name": "Boucle gauche",
+    "el": "LeftLoopTrigger",
+    "at": [
+     61,
+     418
+    ]
+   },
+   "2": {
+    "name": "Boucle droite",
+    "el": "RightLoopTrigger",
+    "at": [
+     865,
+     285
+    ]
+   },
+   "3": {
+    "name": "Trou Venusaur",
+    "el": "VenusaurHole",
+    "at": [
+     695,
+     275
+    ]
+   },
+   "4": {
+    "name": "Trou de l'œuf",
+    "el": "EggHole",
+    "at": [
+     403,
+     268
+    ]
+   },
+   "5": {
+    "name": "Cibles Egg",
+    "el": [
+     "EggTarget1",
+     "EggTarget2",
+     "EggTarget3",
+     "EggTarget4"
+    ],
+    "at": [
+     151,
+     358
+    ]
+   },
+   "6": {
+    "name": "Cibles Pikachu",
+    "el": [
+     "PikaTarget1",
+     "PikaTarget2",
+     "PikaTarget3",
+     "PikaTarget4",
+     "PikaTarget5",
+     "PikaTarget6",
+     "PikaTarget7"
+    ],
+    "at": [
+     74,
+     1283
+    ]
+   },
+   "7": {
+    "name": "Spinner",
+    "el": "Spinner",
+    "at": [
+     896,
+     549
+    ]
+   },
+   "8": {
+    "name": "Trou central",
+    "el": "CatchHole",
+    "at": [
+     316,
+     983
+    ]
+   },
+   "9": {
+    "name": "Rampe centre",
+    "el": "CenterRampDone",
+    "at": [
+     149,
+     193
+    ]
+   },
+   "10": {
+    "name": "Rampe droite",
+    "el": "RightRampDone",
+    "at": [
+     563,
+     348
+    ]
+   },
+   "11": {
+    "name": "Pokemon Center",
+    "el": "PokemonCenter",
+    "at": [
+     279,
+     37
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {
+     "1": "Boucle",
+     "2": "Boucle",
+     "3": "Multiball",
+     "4": "Œuf",
+     "5": "Egg Mode",
+     "6": "Pikachu",
+     "7": "Pièces",
+     "8": "Catch'em / slot",
+     "9": "Rampe",
+     "10": "Rampe",
+     "11": "Ball upgrade"
+    },
+    "intro": "Fais le *meilleur score*. Les plus gros points viennent des *œufs éclos* et des *Pokémon capturés*.",
+    "note": "Commence par les boucles [1] [2] : elles font monter le niveau Pokémon, qui multiplie beaucoup de gains."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Lance le Venusaur multiball en verrouillant 3 billes, ou via la slot machine [8].",
+     "Pendant le multiball, les jackpots sont actifs : tire dans les rampes [9] [10].",
+     "Le Jackpot démarre à 250 000 et gagne 100 000 à chaque jackpot touché.",
+     "Le Super Jackpot (Venusaur multiball seulement) vaut le jackpot × le niveau Pokémon.",
+     "En multi-joueur, tu peux voler les billes verrouillées d'un autre joueur."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Catch'em",
+      "Le trou central [8] le lance si au moins 2 lumières de niveau sont allumées. Tu as 2 minutes ; perdre la bille l'arrête. Chaque lumière touchée vaut 10 000 × niveau, la fin du mode 250 000 × niveau."
+     ],
+     [
+      "Egg Mode",
+      "Cibles [5] : 20 000 chacune, 200 000 pour les 4. Tire ensuite dans le trou [4] pour éclore l'œuf : 3 000 000."
+     ],
+     [
+      "Charizard",
+      "S'obtient en éclosant 3 œufs ou par la slot machine. 2 minutes, 500 000 par tir dans l'entrée."
+     ],
+     [
+      "Pikachu target",
+      "2 minutes, les 7 cibles [6] clignotent et valent 3 fois leur valeur."
+     ],
+     [
+      "Coin frenzy",
+      "Lancé par 3 tirs dans la rampe centre [9] ou la slot machine. Touche les lumières « collect » pour 50 pièces chacune."
+     ],
+     [
+      "Loop / Ramp Bonus",
+      "Uniquement via la slot machine, 2 minutes : un jackpot par boucle, ou par rampe complète."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Slot machine",
+      "Le trou central [8] lance la slot machine si moins de 2 niveaux sont allumés. La boucle gauche [1] change le Pokémon actif."
+     ],
+     [
+      "Niveau Pokémon",
+      "Chaque passage dans la boucle droite [2] monte le niveau jusqu'à 4. Boucles : 2500 × niveau."
+     ],
+     [
+      "Pièces",
+      "Spinner [7], lumières de pièces et couloirs en donnent. À 250 pièces, tire au Pokemon Center [11] pour améliorer la bille. À la dernière bille, chaque pièce restante vaut 1000."
+     ],
+     [
+      "Combos",
+      "Inlane droit puis cibles Pikachu gauches : 10 000. Inlane gauche 2 puis cibles droites : 10 000. Inlane gauche 2 puis boucle droite : 20 000."
+     ],
+     [
+      "Extra Ball",
+      "Elle s'allume après 5 Pokémon capturés, ou par la slot machine."
+     ],
+     [
+      "Bonus",
+      "Œuf éclos : 100 000. Pokémon capturé : 50 000. Chaque trou : 5000. 100 bumpers touchés : 100 000."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

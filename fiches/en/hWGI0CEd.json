@@ -1,0 +1,76 @@
+{
+ "guide": {
+  "id": "child-s-play",
+  "vps": [
+   "hWGI0CEd"
+  ],
+  "title": "Child's Play",
+  "sub": "Original · 2017",
+  "source": "Written for Cyber Pinball based on extracts from the table script, read from the cabinet.",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Score as many points as you can on *3 balls* per game. Free games (replays) are awarded at 58,000, 76,000 and 100,000 points.",
+    "note": "Start with lanes A, B and C: they raise your bonus."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Clear the 5 targets on Chucky's left bank: 3 balls are added.",
+     "Do the same with Chucky's right bank to start another 3-ball multiball.",
+     "During multiball, the upper side targets award 10,000 points instead of 2,500.",
+     "Multiball ends when only one ball remains in play."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Lanes A, B, C",
+      "Light all three lanes. Each lit lamp increases the points of the bumpers and holes."
+     ],
+     [
+      "Extra Bonus",
+      "A, B and C lit: bonus ×2. On the last ball, it goes up to ×3."
+     ],
+     [
+      "Special Drop Targets",
+      "Clear both rows of 5 targets: the targets that fall award 5,000 points instead of 500."
+     ],
+     [
+      "Hole Special",
+      "With A, B and C lit, clear one row of 5 targets to light the Special of a hole. Enter it to win a free game."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Side Holes",
+      "Each hole gives 1,000 points, plus 1,000 per lit letter among A, B and C."
+     ],
+     [
+      "Top Bumper",
+      "It awards 5,000 points on each hit."
+     ],
+     [
+      "Bonus",
+      "Drop targets raise the bonus, up to 55 levels. It is paid at the end of the ball, at 1,000 points per level, multiplied."
+     ],
+     [
+      "Special",
+      "The middle bumper moves the Special from one hole to another."
+     ],
+     [
+      "Tilt",
+      "Don't shake too hard: a tilt turns off the lamps and costs you the bonus."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

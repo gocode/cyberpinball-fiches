@@ -1,0 +1,159 @@
+{
+ "guide": {
+  "id": "deadpool",
+  "vps": [
+   "K3qwGUCAYu"
+  ],
+  "title": "Deadpool",
+  "sub": "Stern · 2018",
+  "source": "Rédigée pour Cyber Pinball d’après le texte de règles rangé dans la table, les extraits du script de la table, relevés par la borne, la feuille libre de Pinball Rule Sheets (CC0).",
+  "shots": {
+   "1": {
+    "name": "Scoop",
+    "el": "HellHouse",
+    "at": [
+     294,
+     474
+    ]
+   },
+   "2": {
+    "name": "Spinner gauche",
+    "el": "Spinner001",
+    "at": [
+     98,
+     843
+    ]
+   },
+   "3": {
+    "name": "Cibles DEAD",
+    "el": "Target001",
+    "at": [
+     112,
+     1272
+    ]
+   },
+   "4": {
+    "name": "Cible SNIKT",
+    "el": "Target014",
+    "at": [
+     453,
+     372
+    ]
+   },
+   "5": {
+    "name": "Rampe droite",
+    "el": "Trigger013",
+    "at": [
+     159,
+     92
+    ]
+   },
+   "6": {
+    "name": "Cibles OOF",
+    "el": "Target009",
+    "at": [
+     497,
+     784
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {
+     "1": "Battle / Quest",
+     "2": "Disco",
+     "3": "DEAD",
+     "4": "SNIKT",
+     "5": "Ninja lock",
+     "6": "Lil' Deadpool"
+    },
+    "intro": "Enchaîne les *Battles* et les *Quests*, lance les multiballs, puis vise la *Final Battle* contre Mr. Sinister.",
+    "note": "Commence par le scoop [1] : une Battle y est allumée au début de chaque bille."
+   },
+   {
+    "title": "Multiball",
+    "paths": [
+     [
+      "r",
+      5
+     ],
+     [
+      "l",
+      2
+     ]
+    ],
+    "steps": [
+     "Ninja Multiball : verrouille 3 billes dans la rampe droite [5]. Le verrou est allumé dès le début de partie.",
+     "Disco Multiball : fais tourner le spinner gauche [2] 60 fois, sans autre mode en cours.",
+     "Mechsuit Multiball (4 billes) : encaisse 45 armes au scoop [1] en touchant d'abord les tirs blancs.",
+     "Lil' Deadpool Multiball : abats les cibles OOF [6], touche la cible derrière 2 fois, puis relance une bille.",
+     "Sauron Multiball : gagne les 3 Battles, puis fais les rampes gauche et droite 2 fois chacune."
+    ]
+   },
+   {
+    "title": "Mode final",
+    "steps": [
+     "Joue Sauron Multiball et gagne les 2 Quests.",
+     "Gagne aussi les 3 Battles de niveau 2 et joue Mechsuit Multiball.",
+     "Tire dans le scoop [1] pour lancer la Final Battle.",
+     "Phase 1 (45 s, une bille) : fais les 4 tirs Team-Up.",
+     "Phase 2 (70 s, multiball) : tire les bleus pour les Jackpots."
+    ],
+    "final": "Dans les 15 dernières secondes, vise le Final Shot. Un Special s'allume ensuite."
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Battles",
+      "Juggernaut, Mystique, Sabretooth : fais les tirs allumés, puis le scoop [1] dans les 10 s pour finir l'ennemi."
+     ],
+     [
+      "Quests",
+      "Tire l'orbite droite, prends les chimichangas orange, puis le scoop [1]. T-Rex Quest : 5 bombes. Megalodon Quest : 5 tirs sur le rouge."
+     ],
+     [
+      "Katanarama Time",
+      "Complète les diamants des rampes pour 30 s de tirs qui montent de 250k chacun."
+     ],
+     [
+      "Berserker Rage",
+      "Après 4 tirs au centre, vise la boucle centrale pour 45 s de spinner."
+     ],
+     [
+      "Lil' Deadpool",
+      "Modes dans l'ordre : Multiball, Frenzy, puis Bounce."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Skill shot",
+      "Plonge dans la voie BAM! qui clignote. Tu peux la changer avant le lancer."
+     ],
+     [
+      "Super Skill Shot",
+      "Garde le flipper gauche enfoncé et monte la rampe droite [5]."
+     ],
+     [
+      "SNIKT",
+      "Fais rebondir la bille sur SNIKT [4] vers la rampe droite : Playfield X temporaire, jusqu'à 5x."
+     ],
+     [
+      "BOOM",
+      "Épelle BOOM aux retours de lane. Le bouton BOOM allume le meilleur tir."
+     ],
+     [
+      "DEADPOOL",
+      "Finis DEAD [3] pour allumer une Battle. Finis POOL pour le verrou Ninja."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

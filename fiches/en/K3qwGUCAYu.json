@@ -1,0 +1,159 @@
+{
+ "guide": {
+  "id": "deadpool",
+  "vps": [
+   "K3qwGUCAYu"
+  ],
+  "title": "Deadpool",
+  "sub": "Stern · 2018",
+  "source": "Written for Cyber Pinball based on the rule text stored in the table, script excerpts extracted from the machine, and the free sheet from Pinball Rule Sheets (CC0).",
+  "shots": {
+   "1": {
+    "name": "Scoop",
+    "el": "HellHouse",
+    "at": [
+     294,
+     474
+    ]
+   },
+   "2": {
+    "name": "Left spinner",
+    "el": "Spinner001",
+    "at": [
+     98,
+     843
+    ]
+   },
+   "3": {
+    "name": "DEAD targets",
+    "el": "Target001",
+    "at": [
+     112,
+     1272
+    ]
+   },
+   "4": {
+    "name": "SNIKT target",
+    "el": "Target014",
+    "at": [
+     453,
+     372
+    ]
+   },
+   "5": {
+    "name": "Right ramp",
+    "el": "Trigger013",
+    "at": [
+     159,
+     92
+    ]
+   },
+   "6": {
+    "name": "OOF targets",
+    "el": "Target009",
+    "at": [
+     497,
+     784
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "Goal",
+    "all": true,
+    "shots": {
+     "1": "Battle / Quest",
+     "2": "Disco",
+     "3": "DEAD",
+     "4": "SNIKT",
+     "5": "Ninja lock",
+     "6": "Lil' Deadpool"
+    },
+    "intro": "Chain *Battles* and *Quests*, start the multiballs, then aim for the *Final Battle* against Mr. Sinister.",
+    "note": "Start with the scoop [1]: a Battle is lit there at the start of each ball."
+   },
+   {
+    "title": "Multiball",
+    "paths": [
+     [
+      "r",
+      5
+     ],
+     [
+      "l",
+      2
+     ]
+    ],
+    "steps": [
+     "Ninja Multiball: lock 3 balls in the right ramp [5]. The lock is lit from the start of the game.",
+     "Disco Multiball: spin the left spinner [2] 60 times, with no other mode running.",
+     "Mechsuit Multiball (4 balls): collect 45 weapons at the scoop [1] by hitting the white shots first.",
+     "Lil' Deadpool Multiball: knock down the OOF targets [6], hit the target behind them twice, then relaunch a ball.",
+     "Sauron Multiball: win the 3 Battles, then make the left and right ramps 2 times each."
+    ]
+   },
+   {
+    "title": "Final mode",
+    "steps": [
+     "Play Sauron Multiball and win the 2 Quests.",
+     "Also win the 3 level 2 Battles and play Mechsuit Multiball.",
+     "Shoot into the scoop [1] to start the Final Battle.",
+     "Phase 1 (45 s, one ball): make the 4 Team-Up shots.",
+     "Phase 2 (70 s, multiball): shoot the blue shots for Jackpots."
+    ],
+    "final": "In the last 15 seconds, aim for the Final Shot. A Special then lights up."
+   },
+   {
+    "title": "Other modes",
+    "tips": [
+     [
+      "Battles",
+      "Juggernaut, Mystique, Sabretooth: hit the lit shots, then the scoop [1] within 10 s to finish the enemy."
+     ],
+     [
+      "Quests",
+      "Shoot the right orbit, grab the orange chimichangas, then the scoop [1]. T-Rex Quest: 5 bombs. Megalodon Quest: 5 shots on the red."
+     ],
+     [
+      "Katanarama Time",
+      "Complete the diamonds on the ramps for 30 s of shots worth 250k each, increasing."
+     ],
+     [
+      "Berserker Rage",
+      "After 4 center shots, aim for the center loop for 45 s of spinner."
+     ],
+     [
+      "Lil' Deadpool",
+      "Modes in order: Multiball, Frenzy, then Bounce."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Skill shot",
+      "Dive into the flashing BAM! lane. You can change it before the launch."
+     ],
+     [
+      "Super Skill Shot",
+      "Keep the left flipper held down and climb the right ramp [5]."
+     ],
+     [
+      "SNIKT",
+      "Bounce the ball off SNIKT [4] toward the right ramp: temporary Playfield X, up to 5x."
+     ],
+     [
+      "BOOM",
+      "Spell BOOM at the lane returns. The BOOM button lights the best shot."
+     ],
+     [
+      "DEADPOOL",
+      "Complete DEAD [3] to light a Battle. Complete POOL for the Ninja lock."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

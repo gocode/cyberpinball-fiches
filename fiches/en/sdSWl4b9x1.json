@@ -1,0 +1,77 @@
+{
+ "guide": {
+  "id": "ac-dc-back-in-black-limited-edition",
+  "vps": [
+   "sdSWl4b9x1"
+  ],
+  "title": "AC/DC Back In Black (Limited Edition)",
+  "sub": "Stern · 2012",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "shots": {},
+    "intro": "Play the *songs* on the jukebox to boost each zone's score. Light multiballs by shooting the right ramp, which charges the Cannon. Play all the songs to start the *Encore*.",
+    "note": "Start by choosing a song on the jukebox, using the flipper buttons, then FIRE."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Jam Multiball: shoot the left ramp, then the right ramp to light it.",
+     "Album Multiball: complete the AC/DC, T.N.T. or ROCK targets to light it.",
+     "Tour Multiball: go through the left loop/spinner, or the right loop/jukebox, to light it.",
+     "In all three cases, then shoot the right ramp: it charges the Cannon and starts the multiball."
+    ]
+   },
+   {
+    "title": "Final Mode",
+    "steps": [
+     "Play all the songs to start the Encore.",
+     "Finish the Encore to hit the Encore Progressive Jackpot."
+    ],
+    "final": "Encore Progressive Jackpot: earned by finishing the Encore."
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Songs",
+      "Each song in progress raises the score of a specific zone: bumpers, ramps, loops, targets or bell."
+     ],
+     [
+      "Super Features",
+      "During a song, aim for the flashing music notes. This starts a Super Feature: Targets, Lanes, Loops or Combos."
+     ],
+     [
+      "Cannon",
+      "Spell FIRE to qualify Cannon Fodder, Cannon Volley or Cannon Chaos. Shoot the right ramp to charge and fire the Cannon."
+     ],
+     [
+      "Lower Playfield",
+      "Complete the flashing Devil Horns to qualify the lower playfield at the jukebox."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Extra Ball",
+      "Complete AC/DC, T.N.T. and ROCK to light Extra Ball at the right loop."
+     ],
+     [
+      "Special",
+      "Complete AC/DC, T.N.T. and ROCK to light Special. Do it a second time to collect it."
+     ],
+     [
+      "Songs",
+      "Back In Black counts for AC/DC, Highway To Hell for the right ramp, War Machine for the left loop/spinner. Rock N Roll Train counts for the left ramp."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

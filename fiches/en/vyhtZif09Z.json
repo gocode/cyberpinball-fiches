@@ -1,0 +1,133 @@
+{
+ "guide": {
+  "id": "daredevil-and-the-defenders",
+  "vps": [
+   "vyhtZif09Z"
+  ],
+  "title": "Daredevil and the Defenders",
+  "sub": "Original · 2024",
+  "source": "Written for Cyber Pinball from the rulebook text stored in the table, and script extracts read from the machine.",
+  "shots": {
+   "1": {
+    "name": "Left Loop",
+    "el": "LeftLoopTrigger",
+    "at": [
+     61,
+     418
+    ]
+   },
+   "2": {
+    "name": "Right Loop",
+    "el": "RightLoopTrigger",
+    "at": [
+     865,
+     285
+    ]
+   },
+   "3": {
+    "name": "Spinner",
+    "el": "Spinner",
+    "at": [
+     896,
+     549
+    ]
+   },
+   "4": {
+    "name": "Left MURDOCK Targets",
+    "el": [
+     "PikaTarget1",
+     "PikaTarget2",
+     "PikaTarget3",
+     "PikaTarget4"
+    ],
+    "at": [
+     77,
+     1286
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "shots": {
+     "1": "Change the active villain",
+     "2": "Loop, points and combos",
+     "3": "Cash + 1000",
+     "4": "Light MURDOCK"
+    },
+    "intro": "Make the *best score*. The biggest points come from the *secret bases* you find and the *villains you capture*.",
+    "note": "Start with targets [4] and the spinner [3] to collect cash, then look for the bases."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Kingpin Multiball: lock 3 balls.",
+     "Mysterio Mystery: hit the center ramp 10 times, or go through the slot machine.",
+     "During Mysterio, hit the COLLECT lights: 50 silver points each.",
+     "During a multiball, Jackpots are active: shoot the ramps. It starts at 250,000 and goes up by 100,000 with each hit.",
+     "During Kingpin Multiball, the Super Jackpot is worth the Jackpot multiplied by the fear level."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Villain Takedown",
+      "2 minutes to capture the villains. Losing the ball ends the mode. It starts at the center hole if 2 or more levels are lit."
+     ],
+     [
+      "Slot Machine",
+      "The center hole launches it if fewer than 2 levels are lit. It can award extra modes and an Extra Ball."
+     ],
+     [
+      "Bullseye",
+      "Started by finding bases or through the slot machine. 2 minutes: each shot into the entrance is worth 500,000."
+     ],
+     [
+      "Murdock",
+      "2 minutes, the 7 targets flash and score 3 times their value."
+     ],
+     [
+      "Punisher Loop",
+      "Slot machine only. 1 minute: each loop gives a Jackpot."
+     ],
+     [
+      "Purple Man Ramp",
+      "Slot machine only. 30 seconds, one Jackpot per completed ramp, but the flippers are reversed."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Bases",
+      "Each base target is worth 20,000, the 4 give 200,000. Shoot the hole and complete BASE: 3,000,000."
+     ],
+     [
+      "Extra Ball",
+      "It lights after 5 villains are captured, or through the slot machine."
+     ],
+     [
+      "Combos",
+      "Right inlane then left targets [4]: 10,000. Left inlane 2 then right loop [2]: 20,000."
+     ],
+     [
+      "End-of-Ball Bonus",
+      "Each captured villain adds 50,000, each base 100,000. Light all the lanes to raise the multiplier."
+     ],
+     [
+      "Last Ball",
+      "Remaining cash is converted: 1000 points per unit."
+     ],
+     [
+      "Multiplayer",
+      "You can steal the locked balls of other players."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}
