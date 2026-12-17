@@ -1,0 +1,70 @@
+{
+ "guide": {
+  "id": "rush-le-tribute",
+  "vps": [
+   "7lsNTneBfU"
+  ],
+  "title": "Rush LE Tribute",
+  "sub": "Original · 2025",
+  "source": "Written for Cyber Pinball from the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "shots": {},
+    "intro": "Collect colored albums by hitting the targets, then *cash them in at the Time Machine* to advance the modes. Then chain multiballs.",
+    "note": "Start with the blue, red, or green targets (2 per color), then aim for the Time Machine."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Far Cry: hit both Green Lock targets. Then shoot the ramp to light the Green Top Kicker. One shot into it starts the multiball.",
+     "Subdivisions: hit the Time Machine 4 times to start it.",
+     "Headlong Flight: the Drum POPs raise the level. Green = points x2.",
+     "Headlong Flight, yellow level: drum solo mode. You have 15 s to advance, and each hit adds time.",
+     "Headlong Flight, red level: the multiball starts. At the scoop, all return lanes light Mystery."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "The Spirit of Radio",
+      "Collect the blue albums with the 2 blue targets, then cash them in at the Time Machine. The solid blue arrows lower the radio waves. The spinner retunes the shots."
+     ],
+     [
+      "The Big Money",
+      "Collect the red albums with the 2 red targets, then cash them in at the Time Machine. The red arrows make you pass 3 rounds."
+     ],
+     [
+      "Limelight",
+      "Collect the green albums with the 2 green targets, then cash them in at the Time Machine. The green arrows raise the fame %. Shots that flash fast are worth more. At 100 % you win. The 15 s timer restarts with each shot or Time Machine hit."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Roll the Bones Mystery",
+      "Roll through the three Roll the Bones return lanes to light them. The scoop then gives a Mystery award."
+     ],
+     [
+      "Instrument Drop Targets",
+      "Aim for the flashing targets. Knock down all three to reveal a hidden target. The white arrow resets everything."
+     ],
+     [
+      "Bastille Day Hurryup",
+      "Complete two R-U-S-H target sets to activate it."
+     ],
+     [
+      "Credits",
+      "The machine requires 4 coins to play."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

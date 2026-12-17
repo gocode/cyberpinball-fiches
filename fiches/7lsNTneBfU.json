@@ -1,0 +1,70 @@
+{
+ "guide": {
+  "id": "rush-le-tribute",
+  "vps": [
+   "7lsNTneBfU"
+  ],
+  "title": "Rush LE Tribute",
+  "sub": "Original · 2025",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {},
+    "intro": "Ramasse des albums de couleur en touchant les cibles, puis *encaisse-les à la Time Machine* pour faire avancer les modes. Enchaîne ensuite les multiballs.",
+    "note": "Commence par les cibles bleues, rouges ou vertes (2 par couleur), puis vise la Time Machine."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Far Cry : touche les deux cibles Green Lock. Tire ensuite dans la rampe pour allumer le Green Top Kicker. Un seul coup dedans lance le multiball.",
+     "Subdivisions : touche la Time Machine 4 fois pour le lancer.",
+     "Headlong Flight : les Drum POPs font monter le niveau. Vert = points x2.",
+     "Headlong Flight, niveau jaune : mode solo de batterie. Tu as 15 s pour avancer, chaque coup rallonge le temps.",
+     "Headlong Flight, niveau rouge : le multiball démarre. Au scoop, tous les couloirs de retour allument Mystery."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "The Spirit of Radio",
+      "Prends les albums bleus avec les 2 cibles bleues, puis encaisse à la Time Machine. Les flèches bleues pleines baissent les ondes radio. Le spinner réaccorde les tirs."
+     ],
+     [
+      "The Big Money",
+      "Prends les albums rouges avec les 2 cibles rouges, puis encaisse à la Time Machine. Les flèches rouges te font passer 3 manches."
+     ],
+     [
+      "Limelight",
+      "Prends les albums verts avec les 2 cibles vertes, puis encaisse à la Time Machine. Les flèches vertes font monter le fame %. Les tirs qui clignotent vite valent plus. À 100 % tu gagnes. Le chrono de 15 s repart à chaque tir ou coup à la Time Machine."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Roll the Bones Mystery",
+      "Roule sur les trois couloirs de retour Roll the Bones pour les allumer. Le scoop donne alors un prix Mystery."
+     ],
+     [
+      "Instrument Drop Targets",
+      "Vise les cibles qui clignotent. Fais tomber les trois pour révéler une cible cachée. La flèche blanche remet le tout à zéro."
+     ],
+     [
+      "Bastille Day Hurryup",
+      "Finis deux séries de cibles R-U-S-H pour l'activer."
+     ],
+     [
+      "Crédits",
+      "La borne demande 4 pièces pour jouer."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

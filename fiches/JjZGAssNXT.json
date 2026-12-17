@@ -1,0 +1,78 @@
+{
+ "guide": {
+  "id": "x-men-wolverine-le",
+  "vps": [
+   "JjZGAssNXT"
+  ],
+  "title": "X-Men Wolverine LE",
+  "sub": "Stern · 2012",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Enchaîne les modes X-Men pour affronter les méchants, puis *Dark Phoenix*. Finis tous les modes X-Men pour atteindre *Danger Room*. Lance aussi les multiballs.",
+    "note": "Commence par le Wolverine ou le Magneto : ils mènent aux multiballs."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Magneto : vise Magneto ou les icônes vertes clignotantes pour capturer des billes.",
+     "Avec 4 billes capturées, le multiball Magneto démarre. Frapper plusieurs fois la bille capturée le lance aussi.",
+     "Weapon X : touche plusieurs fois la cible Wolverine pour lancer la phase Wolverine.",
+     "Finis cette phase en marquant les tirs X-Men allumés.",
+     "Retouche ensuite Wolverine pour démarrer le multiball Weapon X.",
+     "Hellfire Club et Brotherhood : complète les groupes de cibles, puis tire dans l'éjecteur gauche pour choisir un méchant et lancer le multiball."
+    ]
+   },
+   {
+    "title": "Mode final",
+    "steps": [
+     "Bats tous les méchants pour affronter Dark Phoenix.",
+     "Termine tous les modes X-Men pour aller en Danger Room."
+    ],
+    "final": "Dark Phoenix, puis Danger Room : bats tous les méchants, finis tous les modes X-Men."
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "X-Men",
+      "Vise les icônes X-Men allumées pour découvrir leurs pouvoirs."
+     ],
+     [
+      "Iceman Ramp",
+      "Tire plusieurs fois dans la rampe Iceman pour lancer un mode chronométré. Pendant le mode, répète le tir pour marquer au maximum."
+     ],
+     [
+      "Nightcrawler",
+      "Tire dans l'éjecteur gauche pour tenter de trouver Nightcrawler et lancer son mode mystère."
+     ],
+     [
+      "Gambit",
+      "Envoie la bille dans les bumpers Gambit vers l'orbite gauche. Touche ensuite le bumper le plus à droite avec le flipper haut."
+     ],
+     [
+      "Blackbird",
+      "Complète les rollovers Blackbird pour allumer Mystery. Tire ensuite dans l'éjecteur gauche pour lancer les X-Men contre leurs ennemis."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Combos",
+      "Cherche les combinaisons de tirs secrètes : elles font monter ton multiplicateur de bonus."
+     ],
+     [
+      "Éjecteur gauche",
+      "Il sert à Nightcrawler, Blackbird et au choix du méchant. Vérifie ce qui est allumé avant de tirer."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

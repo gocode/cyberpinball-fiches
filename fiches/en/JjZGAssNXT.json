@@ -1,0 +1,78 @@
+{
+ "guide": {
+  "id": "x-men-wolverine-le",
+  "vps": [
+   "JjZGAssNXT"
+  ],
+  "title": "X-Men Wolverine LE",
+  "sub": "Stern · 2012",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Chain the X-Men modes to face the villains, then *Dark Phoenix*. Finish all the X-Men modes to reach *Danger Room*. Also start the multiballs.",
+    "note": "Start with Wolverine or Magneto: they lead to the multiballs."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Magneto: aim for Magneto or the flashing green icons to capture balls.",
+     "With 4 balls captured, the Magneto multiball starts. Hitting the captured ball several times also starts it.",
+     "Weapon X: hit the Wolverine target several times to start the Wolverine phase.",
+     "Finish this phase by scoring the lit X-Men shots.",
+     "Then hit Wolverine again to start the Weapon X multiball.",
+     "Hellfire Club and Brotherhood: complete the target banks, then shoot the left eject to choose a villain and start the multiball."
+    ]
+   },
+   {
+    "title": "Final Mode",
+    "steps": [
+     "Defeat all the villains to face Dark Phoenix.",
+     "Finish all the X-Men modes to go to Danger Room."
+    ],
+    "final": "Dark Phoenix, then Danger Room: defeat all the villains, finish all the X-Men modes."
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "X-Men",
+      "Aim for the lit X-Men icons to discover their powers."
+     ],
+     [
+      "Iceman Ramp",
+      "Shoot the Iceman ramp several times to start a timed mode. During the mode, repeat the shot to score as much as possible."
+     ],
+     [
+      "Nightcrawler",
+      "Shoot the left eject to try to find Nightcrawler and start his mystery mode."
+     ],
+     [
+      "Gambit",
+      "Send the ball into the Gambit bumpers toward the left orbit. Then hit the rightmost bumper with the upper flipper."
+     ],
+     [
+      "Blackbird",
+      "Complete the Blackbird rollovers to light Mystery. Then shoot the left eject to launch the X-Men against their enemies."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Combos",
+      "Look for secret shot combinations: they raise your bonus multiplier."
+     ],
+     [
+      "Left Eject",
+      "It is used for Nightcrawler, Blackbird and choosing the villain. Check what is lit before you shoot."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}
