@@ -1,0 +1,198 @@
+{
+ "guide": {
+  "id": "clue",
+  "vps": [
+   "eUtQ8FCu"
+  ],
+  "title": "Clue",
+  "sub": "Original · 2018",
+  "source": "Written for Cyber Pinball from the rules text stored in the table, and from excerpts of the table's script, read off the cabinet.",
+  "shots": {
+   "1": {
+    "name": "Left ramp",
+    "el": "LeftRampDone",
+    "at": [
+     275,
+     58
+    ]
+   },
+   "2": {
+    "name": "Right ramp",
+    "el": "RightRampDone",
+    "at": [
+     826,
+     105
+    ]
+   },
+   "3": {
+    "name": "Scoop mode",
+    "el": "ModeKicker",
+    "at": [
+     98,
+     1062
+    ]
+   },
+   "4": {
+    "name": "Center scoop (cabinet)",
+    "el": "CabinetKicker",
+    "at": [
+     387,
+     438
+    ]
+   },
+   "5": {
+    "name": "Secret Passage",
+    "el": "SecretPassageKicker",
+    "at": [
+     619,
+     338
+    ]
+   },
+   "6": {
+    "name": "Hole under left ramp",
+    "el": "RampKicker",
+    "at": [
+     201,
+     639
+    ]
+   },
+   "7": {
+    "name": "Lock targets",
+    "el": [
+     "LockTarget1",
+     "LockTarget2"
+    ],
+    "at": [
+     149,
+     795
+    ]
+   },
+   "8": {
+    "name": "R-E-D lanes",
+    "el": [
+     "swR",
+     "swE",
+     "swD"
+    ],
+    "at": [
+     273,
+     252
+    ]
+   },
+   "9": {
+    "name": "Bullet targets",
+    "el": [
+     "sw1",
+     "sw2",
+     "sw3",
+     "sw4"
+    ],
+    "at": [
+     746,
+     981
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "Goal",
+    "all": true,
+    "shots": {
+     "1": "Key",
+     "2": "Motive",
+     "3": "Start the mode",
+     "4": "Weapon",
+     "5": "Murder",
+     "7": "Lock",
+     "8": "Skill shot"
+    },
+    "intro": "Complete the *7 modes* to start the final multiball. Collect the lit blue targets: 3 of them light the *scoop mode* [3].",
+    "note": "Start with the skill shot on the R-E-D lanes [8], then aim for the blue targets."
+   },
+   {
+    "title": "Multiball",
+    "paths": [
+     [
+      "l",
+      7
+     ]
+    ],
+    "steps": [
+     "Hit both lock targets [7] on either side of the left ramp to open the gate.",
+     "Send the ball under the ramp [6] to lock it.",
+     "It takes 1 hit per target for the 1st ball, 2 for the 2nd, 3 for the 3rd.",
+     "Search the House (3 balls): complete the lit green targets to collect Jackpots.",
+     "After 5 Jackpots, the Super Jackpot lights for 20 seconds.",
+     "Murder Multiball (3 balls): starts after 3 modes are finished. Hit the lit green targets, which are picked at random."
+    ]
+   },
+   {
+    "title": "Final mode",
+    "steps": [
+     "Finish the 7 modes.",
+     "Take Em Away Multiball then starts, with up to 6 balls."
+    ],
+    "final": "The jackpot details for this multiball are not known: play it like a normal multiball."
+   },
+   {
+    "title": "Other modes",
+    "tips": [
+     [
+      "Starting a mode",
+      "Light the scoop mode with 3 blue targets, then shoot into it [3]. A victim is picked at random."
+     ],
+     [
+      "1. The key",
+      "Shoot the left ramp [1] 3 times, then the ball drops under the ramp [6]: you collect the key."
+     ],
+     [
+      "2. The weapon",
+      "Go get the weapon from the center scoop [4]."
+     ],
+     [
+      "3. The motive",
+      "Take the motive via the right ramp [2]."
+     ],
+     [
+      "4. The murder",
+      "Shoot into the Secret Passage [5], behind the fireplace, to finish the victim."
+     ],
+     [
+      "Relaunch",
+      "Collect 3 more blue targets to relight the scoop mode."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Skill shot",
+      "Shoot the flashing R-E-D lane [8]. The value goes up with each success."
+     ],
+     [
+      "Bonus",
+      "Complete the top R-E-D lanes: 2x, 4x, 6x multiplier, then Extra Ball."
+     ],
+     [
+      "Mystery",
+      "Hit the 4 bullet targets [9] to light Mystery in the scoop mode."
+     ],
+     [
+      "Feed The Dogs",
+      "3 full passes through the bottom lanes light it for 30 seconds. At 10, Extra Ball lights."
+     ],
+     [
+      "Clue Frenzy",
+      "After 100 bumper hits, all targets are worth double for 30 seconds."
+     ],
+     [
+      "Blue targets",
+      "They raise the end-of-ball bonus and the base value of the jackpot."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

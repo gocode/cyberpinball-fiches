@@ -1,0 +1,158 @@
+{
+ "guide": {
+  "id": "aladdin",
+  "vps": [
+   "lQ0KnHAZNx"
+  ],
+  "title": "Aladdin",
+  "sub": "Original · 2026",
+  "source": "Rédigée pour Cyber Pinball d’après les extraits du script de la table, relevés par la borne, carte d'instructions (copie de l'atelier).",
+  "shots": {
+   "1": {
+    "name": "Kicker multiball",
+    "el": "Kicker004",
+    "at": [
+     819,
+     1309
+    ]
+   },
+   "2": {
+    "name": "Scoop Jafar",
+    "el": "Kicker001",
+    "at": [
+     599,
+     1189
+    ]
+   },
+   "3": {
+    "name": "Rampe Jackpot",
+    "el": "Trigger007",
+    "at": [
+     296,
+     603
+    ]
+   },
+   "4": {
+    "name": "Cible Raisha",
+    "el": "Target004",
+    "at": [
+     417,
+     501
+    ]
+   },
+   "5": {
+    "name": "Cible Najwa",
+    "el": "Target005",
+    "at": [
+     455,
+     561
+    ]
+   },
+   "6": {
+    "name": "Cible Tasmine",
+    "el": "Target006",
+    "at": [
+     472,
+     631
+    ]
+   },
+   "7": {
+    "name": "Spinner gauche",
+    "el": "Spinner001",
+    "at": [
+     268,
+     1111
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {
+     "1": "Lock / Multiball",
+     "2": "Scoop : histoire",
+     "3": "Jackpot",
+     "4": "Raisha",
+     "5": "Najwa",
+     "6": "Tasmine",
+     "7": "Spinner"
+    },
+    "intro": "Fais avancer l'*histoire d'Aladdin* avec le scoop [2], lance des modes, puis verrouille des billes dans [1] pour le *multiball*. Gagne des billes extra et un Special en montant les scores.",
+    "note": "Commence par le scoop [2] et les trois cibles [4] [5] [6]."
+   },
+   {
+    "title": "Multiball",
+    "paths": [
+     [
+      "plunger",
+      1
+     ]
+    ],
+    "steps": [
+     "Vise le kicker [1] quand son verrou est prêt.",
+     "Il faut trois billes verrouillées en tout.",
+     "Le Multiball démarre à la dernière bille verrouillée.",
+     "Il peut y avoir 6 billes au maximum.",
+     "Quand il ne reste qu'une bille, le multiball s'arrête.",
+     "Tire la rampe [3] pour un Jackpot."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Mega Tapi",
+      "Entre dans le scoop [2] aux étapes 2, 4 et 8 de l'histoire, hors multiball."
+     ],
+     [
+      "Boss",
+      "Entre dans le scoop [2] à l'étape 6 de l'histoire."
+     ],
+     [
+      "Snake",
+      "Entre dans le scoop [2] à l'étape 10. Les cibles Snake du bas préparent ce mode."
+     ],
+     [
+      "Raisha / Najwa / Tasmine",
+      "Touche la cible [4], [5] ou [6] deux fois : la première allume, la seconde lance le mode."
+     ],
+     [
+      "Najwa",
+      "Pendant ce mode, frappe les bumpers pour le terminer."
+     ],
+     [
+      "Tasmine",
+      "Pendant ce mode, fais tourner le spinner [7] pour le terminer."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Ball saver",
+      "Il dure 15 secondes après le lancer de la bille."
+     ],
+     [
+      "Voies",
+      "Allume les 4 voies du bas (outlanes et inlanes) : cela fait progresser un bonus."
+     ],
+     [
+      "Multiplicateur",
+      "Le bonus et le plateau montent jusqu'à 3x."
+     ],
+     [
+      "Extra ball",
+      "Un score de 50 millions donne une bille extra ; 100 et 150 millions aussi des récompenses."
+     ],
+     [
+      "Tilt",
+      "Un tilt annule seulement la bille en cours."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

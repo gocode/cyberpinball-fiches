@@ -1,0 +1,198 @@
+{
+ "guide": {
+  "id": "clue",
+  "vps": [
+   "eUtQ8FCu"
+  ],
+  "title": "Clue",
+  "sub": "Original · 2018",
+  "source": "Rédigée pour Cyber Pinball d’après le texte de règles rangé dans la table, les extraits du script de la table, relevés par la borne.",
+  "shots": {
+   "1": {
+    "name": "Rampe gauche",
+    "el": "LeftRampDone",
+    "at": [
+     275,
+     58
+    ]
+   },
+   "2": {
+    "name": "Rampe droite",
+    "el": "RightRampDone",
+    "at": [
+     826,
+     105
+    ]
+   },
+   "3": {
+    "name": "Mode scoop",
+    "el": "ModeKicker",
+    "at": [
+     98,
+     1062
+    ]
+   },
+   "4": {
+    "name": "Center scoop (cabinet)",
+    "el": "CabinetKicker",
+    "at": [
+     387,
+     438
+    ]
+   },
+   "5": {
+    "name": "Secret Passage",
+    "el": "SecretPassageKicker",
+    "at": [
+     619,
+     338
+    ]
+   },
+   "6": {
+    "name": "Trou sous rampe gauche",
+    "el": "RampKicker",
+    "at": [
+     201,
+     639
+    ]
+   },
+   "7": {
+    "name": "Lock targets",
+    "el": [
+     "LockTarget1",
+     "LockTarget2"
+    ],
+    "at": [
+     149,
+     795
+    ]
+   },
+   "8": {
+    "name": "Lanes R-E-D",
+    "el": [
+     "swR",
+     "swE",
+     "swD"
+    ],
+    "at": [
+     273,
+     252
+    ]
+   },
+   "9": {
+    "name": "Bullet targets",
+    "el": [
+     "sw1",
+     "sw2",
+     "sw3",
+     "sw4"
+    ],
+    "at": [
+     746,
+     981
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {
+     "1": "Clé",
+     "2": "Motive",
+     "3": "Lance le mode",
+     "4": "Arme",
+     "5": "Meurtre",
+     "7": "Lock",
+     "8": "Skill shot"
+    },
+    "intro": "Boucle les *7 modes* pour déclencher le multiball final. Ramasse des cibles bleues allumées : 3 d'entre elles allument le *mode scoop* [3].",
+    "note": "Commence par le skill shot sur les lanes R-E-D [8], puis vise les cibles bleues."
+   },
+   {
+    "title": "Multiball",
+    "paths": [
+     [
+      "l",
+      7
+     ]
+    ],
+    "steps": [
+     "Touche les deux lock targets [7] de part et d'autre de la rampe gauche pour ouvrir la trappe.",
+     "Envoie la bille sous la rampe [6] pour la verrouiller.",
+     "Il faut 1 touche par cible pour la 1re bille, 2 pour la 2e, 3 pour la 3e.",
+     "Search the House (3 billes) : complète les cibles vertes allumées pour encaisser des Jackpots.",
+     "Après 5 Jackpots, le Super Jackpot s'allume pendant 20 secondes.",
+     "Murder Multiball (3 billes) : il démarre après 3 modes finis. Touche les cibles vertes allumées, tirées au hasard."
+    ]
+   },
+   {
+    "title": "Mode final",
+    "steps": [
+     "Finis les 7 modes.",
+     "Take em away Multiball se lance alors, avec jusqu'à 6 billes."
+    ],
+    "final": "Le détail des jackpots de ce multiball n'est pas connu : joue-le comme un multiball normal."
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Lancer un mode",
+      "Allume le mode scoop avec 3 cibles bleues, puis tire dedans [3]. Une victime est choisie au hasard."
+     ],
+     [
+      "1. La clé",
+      "Tire 3 fois la rampe gauche [1], puis la bille tombe sous la rampe [6] : tu récupères la clé."
+     ],
+     [
+      "2. L'arme",
+      "Va chercher l'arme dans le center scoop [4]."
+     ],
+     [
+      "3. Le motive",
+      "Prends le motive par la rampe droite [2]."
+     ],
+     [
+      "4. Le meurtre",
+      "Tire dans le Secret Passage [5], derrière la cheminée, pour finir la victime."
+     ],
+     [
+      "Relancer",
+      "Ramasse 3 autres cibles bleues pour rallumer le mode scoop."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Skill shot",
+      "Tire la lane R-E-D [8] qui clignote. La valeur monte à chaque réussite."
+     ],
+     [
+      "Bonus",
+      "Finis les lanes R-E-D du haut : multiplicateur 2x, 4x, 6x, puis Extra Ball."
+     ],
+     [
+      "Mystery",
+      "Touche les 4 bullet targets [9] pour allumer Mystery au mode scoop."
+     ],
+     [
+      "Feed The Dogs",
+      "3 passages complets dans les lanes du bas l'allument 30 secondes. À 10, l'Extra Ball s'allume."
+     ],
+     [
+      "Clue Frenzy",
+      "Après 100 coups de bumper, toutes les cibles valent double pendant 30 secondes."
+     ],
+     [
+      "Cibles bleues",
+      "Elles gonflent le bonus de fin de bille et la valeur de base du jackpot."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

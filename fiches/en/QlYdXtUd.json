@@ -1,0 +1,155 @@
+{
+ "guide": {
+  "id": "goldorak",
+  "vps": [
+   "QlYdXtUd"
+  ],
+  "title": "Goldorak",
+  "sub": "Original · 2017",
+  "source": "Written for Cyber Pinball based on table script extracts, read from the cabinet.",
+  "shots": {
+   "1": {
+    "name": "Jackpot Ramp",
+    "el": "ramptrigger",
+    "at": [
+     361,
+     56
+    ]
+   },
+   "2": {
+    "name": "Golgoth Kicker",
+    "el": "Golgothkicker1",
+    "at": [
+     607,
+     543
+    ]
+   },
+   "3": {
+    "name": "Left ramp target",
+    "el": "LeftRampTarget",
+    "at": [
+     159,
+     926
+    ]
+   },
+   "4": {
+    "name": "Right ramp target",
+    "el": "RightRampTarget",
+    "at": [
+     292,
+     854
+    ]
+   },
+   "5": {
+    "name": "Bumpers",
+    "el": [
+     "Bumper1",
+     "Bumper2"
+    ],
+    "at": [
+     313,
+     416
+    ]
+   },
+   "6": {
+    "name": "Extra Ball target",
+    "el": "Target3",
+    "at": [
+     778,
+     1008
+    ]
+   },
+   "7": {
+    "name": "Left combo lane",
+    "el": "Trigger14",
+    "at": [
+     90,
+     961
+    ]
+   },
+   "8": {
+    "name": "Right combo lane",
+    "el": "Trigger2",
+    "at": [
+     884,
+     1000
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "shots": {
+     "1": "Jackpot",
+     "2": "Jackpot",
+     "3": "Target",
+     "4": "Target",
+     "5": "Attack",
+     "6": "Extra Ball"
+    },
+    "intro": "Score as many points as possible over 5 balls. *The big points come from multiball*: hit the jackpots at the ramp and the Golgoth kicker.",
+    "note": "Start with targets [3] and [4], then aim for the ramp [1]."
+   },
+   {
+    "title": "Multiball",
+    "paths": [
+     [
+      "r",
+      1
+     ],
+     [
+      "r",
+      2
+     ]
+    ],
+    "steps": [
+     "Play with several balls at once: up to 5 on the table.",
+     "As soon as there are at least 2 balls, shoot the ramp [1]: *250,000* points.",
+     "The Golgoth kicker [2] also scores 250,000 with 2 or more balls.",
+     "Back down to one ball: the GO FOR MULTIBALL message invites you to start it again.",
+     "With 2 balls left after losing a ball in multiball, the Extra Ball target [6] lights up."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Attack",
+      "Hit the bumpers [5]: 15 hits in total light up Attack. The hits are shown on screen."
+     ],
+     [
+      "Ramp targets",
+      "Hit targets [3] and [4]: the message SHOOT RAMP appears, then shoot the ramp. Once both are completed, each hit is worth 20,000, only with one ball."
+     ],
+     [
+      "Extra Ball",
+      "When it flashes, hit target [6]: you earn one extra ball and 25,000 points."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Combo",
+      "Chain [7] then [8] (or the reverse): 5,000 points plus a tenth of your score. It counts toward the multiball combo."
+     ],
+     [
+      "Ball saver",
+      "Light the 4 bottom lanes (2 inner, 2 outer): the last one lights a 10-second ball saver."
+     ],
+     [
+      "Outlanes",
+      "Outlanes are worth 5,000, inlanes 1,000. The left kickback is worth 2,500 when lit."
+     ],
+     [
+      "Spinners",
+      "Each spinner turn is worth 5,000 points."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

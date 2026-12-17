@@ -1,0 +1,121 @@
+{
+ "guide": {
+  "id": "attack-revenge-from-mars",
+  "vps": [
+   "SDo4Nb9X"
+  ],
+  "title": "Attack & Revenge from Mars",
+  "sub": "Original · 2015",
+  "source": "Written for Cyber Pinball based on the rules text stored in the table.",
+  "shots": {
+   "1": {
+    "name": "Left ramp",
+    "at": [
+     174,
+     575
+    ]
+   },
+   "2": {
+    "name": "Right ramp",
+    "at": [
+     805,
+     276
+    ]
+   },
+   "3": {
+    "name": "Bumpers",
+    "el": "Bumper2",
+    "at": [
+     303,
+     381
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "Goal",
+    "all": true,
+    "shots": {
+     "1": "Big-O-Beam",
+     "2": "Tractor Beam",
+     "3": "Super Jets"
+    },
+    "intro": "Defend five countries against the flying saucers, then attack Mars. *Drop the force field* in front of the saucer, then hit the targets behind it.",
+    "note": "Start with the skill shot, then aim for the center targets to start an Attack Wave."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Shoot into the middle orbit: the first time, it lights the lock.",
+     "Shoot into the same orbit again to lock a ball.",
+     "Lock 3 balls to start the multiball.",
+     "During the multiball, hit orbits and ramps for jackpots, including [1] and [2].",
+     "After 5 jackpots, the Super Jackpot lights up and changes shot every few seconds.",
+     "At the end of the multiball, you have a short delay to finish the jackpots, then 10 s for the Super Jackpot."
+    ]
+   },
+   {
+    "title": "Final mode",
+    "steps": [
+     "Collect at least one Super Jackpot during the multiball.",
+     "Start Super Jets with the bumpers [3].",
+     "Play the Martian Attack and Total Annihilation multiball.",
+     "Conquer Mars and complete a 5-shot combo.",
+     "Shoot into the right eject to start Rule the Universe."
+    ],
+    "final": "Everything is lit, balls protected for a while: rack up 5 billion points before the multiball ends."
+   },
+   {
+    "title": "Other modes",
+    "tips": [
+     [
+      "Attack Wave",
+      "Each saucer you hit falls into the pit; when it's weak enough, aim for the center hole to destroy it. This mode does not end if you lose the ball."
+     ],
+     [
+      "Attack Mars",
+      "After the 5 countries, drop the force field, then enter the hole 10 times: the tenth one destroys Mars."
+     ],
+     [
+      "Martian Attack",
+      "Complete the Martian targets, then shoot into the right eject. Hit all 4 target groups before time runs out to move to 2 balls."
+     ],
+     [
+      "Total Annihilation",
+      "Complete Capture, Big-O-Beam [1], Tractor Beam [2] and Atomic Blaster; each one starts a Hurry-Up. Completing all 4 starts the 4-ball multiball."
+     ],
+     [
+      "Super Jets",
+      "Make enough bumper hits [3] (counter on screen) to earn big points."
+     ],
+     [
+      "Stroke of Luck",
+      "Lights up when you complete the bottom lanes. Shoot into the right eject for a random prize."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Super skill shot",
+      "Hold the left flipper while launching the ball, then quickly hit any flashing shot: 50 million points and the shot is completed."
+     ],
+     [
+      "Extra Ball",
+      "Complete Attack Waves or the bottom lanes, then shoot into the right eject."
+     ],
+     [
+      "Combos",
+      "Chain ramps and orbits as long as the red arrows are lit."
+     ],
+     [
+      "Stacking",
+      "Modes don't stop when another one starts: chain them together."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

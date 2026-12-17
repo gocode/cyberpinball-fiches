@@ -1,0 +1,81 @@
+{
+ "guide": {
+  "id": "chrono-trigger",
+  "vps": [
+   "Rm2lCa2kGn"
+  ],
+  "title": "Chrono Trigger",
+  "sub": "Original · 2022",
+  "source": "Written for Cyber Pinball from the rules text stored in the table and script excerpts read by the cabinet.",
+  "shots": {
+   "1": {
+    "name": "Center ramp",
+    "el": "CenterRampDone",
+    "at": [
+     150,
+     194
+    ]
+   },
+   "2": {
+    "name": "Far right lane (Level up)",
+    "el": "RightLoopTrigger",
+    "at": [
+     865,
+     285
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "The goal",
+    "all": true,
+    "shots": {
+     "1": "New member",
+     "2": "Level up"
+    },
+    "intro": "*Defeat Lavos to save the world.* Before the final battle, you must gather the 6 team members and the 7 ultimate weapons.",
+    "note": "Start with the ramp [1] as soon as you have 250 GP, then level up through the lane [2] to start battles."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Party member: collect 250 GP, then shoot the center ramp [1]. This recruits a character and starts a multiball.",
+     "Triple Tech: hit all the TECH ATK targets, then send the ball into the Triple Tech lane.",
+     "Lavos: hit 2 KILL targets, then enter the LAVOS hole to lock a ball.",
+     "Lock 3 balls to start the Lavos multiball."
+    ]
+   },
+   {
+    "title": "Final mode",
+    "steps": [
+     "Recruit all 6 team members.",
+     "Earn the 7 ultimate weapons: defeat the level 4 bosses, or hit all the orange targets, then enter the chest hole.",
+     "Face Lavos: it has several forms, and you must defeat them all."
+    ],
+    "final": "Defeat all of Lavos's forms to truly beat the game."
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Random Battle",
+      "Level up through the lane [2] to start a timed battle. Level 2: normal enemies. Level 3: bosses. Level 4: ultimate bosses, which give a weapon."
+     ],
+     [
+      "During a battle",
+      "Characters light up in turn with their arrow. Shoot the lit arrow to attack. Bring the enemy's HP to 0 to win."
+     ],
+     [
+      "Slots",
+      "With Random Battle off, enter the hole with the lit character to play their slots. They award bonuses, an extra ball, 15 s protection and GP."
+     ],
+     [
+      "Earn GP",
+      "Ayla's slots: shoot the lane where the C is lit (50 GP). Each MAGUS lane also gives GP. Change slot character with the far left lane."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

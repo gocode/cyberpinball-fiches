@@ -1,0 +1,81 @@
+{
+ "guide": {
+  "id": "chrono-trigger",
+  "vps": [
+   "Rm2lCa2kGn"
+  ],
+  "title": "Chrono Trigger",
+  "sub": "Original · 2022",
+  "source": "Rédigée pour Cyber Pinball d’après le texte de règles rangé dans la table, les extraits du script de la table, relevés par la borne.",
+  "shots": {
+   "1": {
+    "name": "Rampe centrale",
+    "el": "CenterRampDone",
+    "at": [
+     150,
+     194
+    ]
+   },
+   "2": {
+    "name": "Couloir extrême droite (Level up)",
+    "el": "RightLoopTrigger",
+    "at": [
+     865,
+     285
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {
+     "1": "Nouveau membre",
+     "2": "Level up"
+    },
+    "intro": "*Bats Lavos pour sauver le monde.* Avant le combat final, il faut réunir les 6 membres de l'équipe et les 7 armes ultimes.",
+    "note": "Commence par la rampe [1] dès que tu as 250gp, puis monte de niveau par le couloir [2] pour lancer des combats."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Party member : cumule 250gp, puis tire dans la rampe centrale [1]. Ça recrute un perso et lance un multiball.",
+     "Triple Tech : touche toutes les cibles TECH ATK, puis envoie la bille dans le couloir Triple Tech.",
+     "Lavos : touche 2 cibles KILL, puis entre dans le trou LAVOS pour verrouiller une bille.",
+     "Verrouille 3 billes pour démarrer le multiball Lavos."
+    ]
+   },
+   {
+    "title": "Mode final",
+    "steps": [
+     "Recrute les 6 membres de l'équipe.",
+     "Gagne les 7 armes ultimes : bats les boss de niveau 4, ou touche toutes les cibles orange puis entre dans le trou du coffre.",
+     "Affronte Lavos : il a plusieurs formes, tu dois les vaincre toutes."
+    ],
+    "final": "Bats toutes les formes de Lavos pour finir vraiment le jeu."
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Random Battle",
+      "Monte de niveau par le couloir [2] pour lancer un combat chronométré. Niveau 2 : ennemis normaux. Niveau 3 : boss. Niveau 4 : boss ultimes, qui donnent une arme."
+     ],
+     [
+      "Pendant un combat",
+      "Les persos s'allument tour à tour avec leur flèche. Tire dans la flèche allumée pour attaquer. Mets les PV de l'ennemi à 0 pour gagner."
+     ],
+     [
+      "Slots",
+      "Sans Random Battle allumé, entre dans le trou avec le perso allumé pour jouer ses slots. Ils donnent bonus, bille en plus, protection de 15 s et GP."
+     ],
+     [
+      "Gagner du GP",
+      "Slots d'Ayla : tire dans le couloir où le C est allumé (50gp). Chaque couloir MAGUS rapporte aussi du GP. Change de perso de slots par le couloir extrême gauche."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

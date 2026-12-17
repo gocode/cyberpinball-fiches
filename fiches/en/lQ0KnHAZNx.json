@@ -1,0 +1,158 @@
+{
+ "guide": {
+  "id": "aladdin",
+  "vps": [
+   "lQ0KnHAZNx"
+  ],
+  "title": "Aladdin",
+  "sub": "Original · 2026",
+  "source": "Written for Cyber Pinball from excerpts of the table script, read from the machine, and the instruction card (workshop copy).",
+  "shots": {
+   "1": {
+    "name": "Kicker multiball",
+    "el": "Kicker004",
+    "at": [
+     819,
+     1309
+    ]
+   },
+   "2": {
+    "name": "Scoop Jafar",
+    "el": "Kicker001",
+    "at": [
+     599,
+     1189
+    ]
+   },
+   "3": {
+    "name": "Jackpot ramp",
+    "el": "Trigger007",
+    "at": [
+     296,
+     603
+    ]
+   },
+   "4": {
+    "name": "Raisha target",
+    "el": "Target004",
+    "at": [
+     417,
+     501
+    ]
+   },
+   "5": {
+    "name": "Najwa target",
+    "el": "Target005",
+    "at": [
+     455,
+     561
+    ]
+   },
+   "6": {
+    "name": "Tasmine target",
+    "el": "Target006",
+    "at": [
+     472,
+     631
+    ]
+   },
+   "7": {
+    "name": "Left spinner",
+    "el": "Spinner001",
+    "at": [
+     268,
+     1111
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "The goal",
+    "all": true,
+    "shots": {
+     "1": "Lock / Multiball",
+     "2": "Scoop: story",
+     "3": "Jackpot",
+     "4": "Raisha",
+     "5": "Najwa",
+     "6": "Tasmine",
+     "7": "Spinner"
+    },
+    "intro": "Advance the *Aladdin story* with the scoop [2], start modes, then lock balls in [1] for *multiball*. Earn extra balls and a Special by building up your scores.",
+    "note": "Start with the scoop [2] and the three targets [4] [5] [6]."
+   },
+   {
+    "title": "Multiball",
+    "paths": [
+     [
+      "plunger",
+      1
+     ]
+    ],
+    "steps": [
+     "Aim for the kicker [1] when its lock is ready.",
+     "You need three locked balls in total.",
+     "Multiball starts when the last ball is locked.",
+     "There can be 6 balls at most.",
+     "When only one ball is left, multiball ends.",
+     "Shoot the ramp [3] for a Jackpot."
+    ]
+   },
+   {
+    "title": "Other modes",
+    "tips": [
+     [
+      "Mega Tapi",
+      "Enter the scoop [2] at story steps 2, 4 and 8, outside multiball."
+     ],
+     [
+      "Boss",
+      "Enter the scoop [2] at story step 6."
+     ],
+     [
+      "Snake",
+      "Enter the scoop [2] at step 10. The lower Snake targets prepare this mode."
+     ],
+     [
+      "Raisha / Najwa / Tasmine",
+      "Hit target [4], [5] or [6] twice: the first lights it, the second starts the mode."
+     ],
+     [
+      "Najwa",
+      "During this mode, hit the bumpers to finish it."
+     ],
+     [
+      "Tasmine",
+      "During this mode, spin the spinner [7] to finish it."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Ball saver",
+      "It lasts 15 seconds after the ball is launched."
+     ],
+     [
+      "Lanes",
+      "Light the 4 lower lanes (outlanes and inlanes): this advances a bonus."
+     ],
+     [
+      "Multiplier",
+      "The bonus and the playfield multiplier go up to 3x."
+     ],
+     [
+      "Extra ball",
+      "A score of 50 million earns an extra ball; 100 and 150 million also earn rewards."
+     ],
+     [
+      "Tilt",
+      "A tilt only cancels the current ball."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

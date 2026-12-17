@@ -1,0 +1,121 @@
+{
+ "guide": {
+  "id": "attack-revenge-from-mars",
+  "vps": [
+   "SDo4Nb9X"
+  ],
+  "title": "Attack & Revenge from Mars",
+  "sub": "Original · 2015",
+  "source": "Rédigée pour Cyber Pinball d’après le texte de règles rangé dans la table.",
+  "shots": {
+   "1": {
+    "name": "Rampe gauche",
+    "at": [
+     174,
+     575
+    ]
+   },
+   "2": {
+    "name": "Rampe droite",
+    "at": [
+     805,
+     276
+    ]
+   },
+   "3": {
+    "name": "Bumpers",
+    "el": "Bumper2",
+    "at": [
+     303,
+     381
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {
+     "1": "Big-O-Beam",
+     "2": "Tractor Beam",
+     "3": "Super Jets"
+    },
+    "intro": "Défends cinq pays contre les soucoupes, puis attaque Mars. *Fais tomber le champ de force* devant la soucoupe, puis frappe les cibles derrière.",
+    "note": "Commence par le skill shot, puis vise les cibles du centre pour lancer une Attack Wave."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Tire dans l'orbite du milieu : la première fois, ça allume le lock.",
+     "Retire dans la même orbite pour verrouiller une bille.",
+     "Verrouille 3 billes pour lancer le multiball.",
+     "Pendant le multiball, touche orbites et rampes pour les jackpots, dont [1] et [2].",
+     "Après les 5 jackpots, le Super Jackpot s'allume et change de tir toutes les quelques secondes.",
+     "À la fin du multiball, tu as encore un petit délai pour finir les jackpots, puis 10 s pour le Super Jackpot."
+    ]
+   },
+   {
+    "title": "Mode final",
+    "steps": [
+     "Encaisse au moins un Super Jackpot en multiball.",
+     "Lance Super Jets avec les bumpers [3].",
+     "Joue le multiball Martian Attack et Total Annihilation.",
+     "Conquiers Mars et réussis un combo à 5 tirs.",
+     "Tire dans l'éjecteur de droite pour démarrer Rule the Universe."
+    ],
+    "final": "Tout est allumé, billes protégées un moment : cumule 5 milliards de points avant la fin du multiball."
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Attack Wave",
+      "Chaque soucoupe touchée l'abîme ; quand elle est assez faible, vise le trou central pour la détruire. Ce mode ne s'arrête pas si tu perds la bille."
+     ],
+     [
+      "Attack Mars",
+      "Après les 5 pays, fais tomber le champ de force, puis entre 10 fois dans le trou : la dixième détruit Mars."
+     ],
+     [
+      "Martian Attack",
+      "Complète les cibles Martian, puis tire dans l'éjecteur de droite. Touche les 4 groupes de cibles avant la fin du temps pour passer en 2 billes."
+     ],
+     [
+      "Total Annihilation",
+      "Complète Capture, Big-O-Beam [1], Tractor Beam [2] et Atomic Blaster, chacun lance un Hurry-Up. Les 4 réussis lancent le multiball à 4 billes."
+     ],
+     [
+      "Super Jets",
+      "Fais assez de touches de bumpers [3] (compteur à l'écran) pour gagner de gros points."
+     ],
+     [
+      "Stroke of Luck",
+      "S'allume en complétant les couloirs du bas. Tire dans l'éjecteur de droite pour un prix au hasard."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Super skill shot",
+      "Maintiens le flipper gauche en lançant la bille, puis touche vite n'importe quel tir clignotant : 50 millions et le tir est complété."
+     ],
+     [
+      "Extra Ball",
+      "Complète des Attack Waves ou les couloirs du bas, puis tire dans l'éjecteur de droite."
+     ],
+     [
+      "Combos",
+      "Enchaîne rampes et orbites tant que les flèches rouges sont allumées."
+     ],
+     [
+      "Cumul",
+      "Les modes ne s'arrêtent pas quand un autre démarre : enchaîne-les."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}

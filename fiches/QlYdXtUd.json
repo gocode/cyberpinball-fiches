@@ -1,0 +1,155 @@
+{
+ "guide": {
+  "id": "goldorak",
+  "vps": [
+   "QlYdXtUd"
+  ],
+  "title": "Goldorak",
+  "sub": "Original · 2017",
+  "source": "Rédigée pour Cyber Pinball d’après les extraits du script de la table, relevés par la borne.",
+  "shots": {
+   "1": {
+    "name": "Rampe Jackpot",
+    "el": "ramptrigger",
+    "at": [
+     361,
+     56
+    ]
+   },
+   "2": {
+    "name": "Kicker Golgoth",
+    "el": "Golgothkicker1",
+    "at": [
+     607,
+     543
+    ]
+   },
+   "3": {
+    "name": "Cible rampe gauche",
+    "el": "LeftRampTarget",
+    "at": [
+     159,
+     926
+    ]
+   },
+   "4": {
+    "name": "Cible rampe droite",
+    "el": "RightRampTarget",
+    "at": [
+     292,
+     854
+    ]
+   },
+   "5": {
+    "name": "Bumpers",
+    "el": [
+     "Bumper1",
+     "Bumper2"
+    ],
+    "at": [
+     313,
+     416
+    ]
+   },
+   "6": {
+    "name": "Cible Extra Ball",
+    "el": "Target3",
+    "at": [
+     778,
+     1008
+    ]
+   },
+   "7": {
+    "name": "Passage gauche combo",
+    "el": "Trigger14",
+    "at": [
+     90,
+     961
+    ]
+   },
+   "8": {
+    "name": "Passage droit combo",
+    "el": "Trigger2",
+    "at": [
+     884,
+     1000
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {
+     "1": "Jackpot",
+     "2": "Jackpot",
+     "3": "Cible",
+     "4": "Cible",
+     "5": "Attack",
+     "6": "Extra Ball"
+    },
+    "intro": "Fais le plus de points possible sur 5 billes. *Les gros points viennent du multiball* : joue les jackpots à la rampe et au kicker Golgoth.",
+    "note": "Commence par les cibles [3] et [4], puis vise la rampe [1]."
+   },
+   {
+    "title": "Multiball",
+    "paths": [
+     [
+      "r",
+      1
+     ],
+     [
+      "r",
+      2
+     ]
+    ],
+    "steps": [
+     "Joue avec plusieurs billes en même temps : jusqu'à 5 sur la table.",
+     "Dès qu'il y a au moins 2 billes, tire dans la rampe [1] : *250 000* points.",
+     "Le kicker Golgoth [2] rapporte aussi 250 000 avec 2 billes ou plus.",
+     "Reviens à une seule bille : le message GO FOR MULTIBALL t'invite à relancer.",
+     "Avec 2 billes restantes après la perte d'une bille en multiball, la cible Extra Ball [6] s'allume."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Attack",
+      "Frappe les bumpers [5] : 15 touches au total allument l'Attack. Les touches s'affichent à l'écran."
+     ],
+     [
+      "Cibles rampe",
+      "Touche les cibles [3] et [4] : le message SHOOT RAMP apparaît, puis tire la rampe. Une fois les deux validées, chaque touche vaut 20 000, seulement avec une bille."
+     ],
+     [
+      "Extra Ball",
+      "Quand elle clignote, touche la cible [6] : tu gagnes une bille de plus et 25 000 points."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Combo",
+      "Enchaîne [7] puis [8] (ou l'inverse) : 5 000 points plus un dixième de ton score. Ça compte pour le multiball combo."
+     ],
+     [
+      "Ball saver",
+      "Allume les 4 lanes du bas (2 intérieures, 2 extérieures) : la dernière allume un ball saver de 10 secondes."
+     ],
+     [
+      "Outlanes",
+      "Les outlanes rapportent 5 000, les inlanes 1 000. Le kickback de gauche rapporte 2 500 quand il est allumé."
+     ],
+     [
+      "Spinners",
+      "Chaque tour de spinner vaut 5 000 points."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false
+}
