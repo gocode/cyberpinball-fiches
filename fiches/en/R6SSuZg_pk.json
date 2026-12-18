@@ -1,0 +1,188 @@
+{
+ "guide": {
+  "id": "indiana-jones-the-last-movie",
+  "vps": [
+   "R6SSuZg_pk"
+  ],
+  "title": "Indiana Jones - The Last Movie",
+  "sub": "Original · 2023",
+  "source": "Written for Cyber Pinball from the rules text stored in the table and script excerpts read from the cabinet.",
+  "shots": {
+   "1": {
+    "name": "Captive ball",
+    "el": "CapTrigger1",
+    "at": [
+     229,
+     303
+    ]
+   },
+   "2": {
+    "name": "Pyramid",
+    "el": "PyramidKicker",
+    "at": [
+     619,
+     445
+    ]
+   },
+   "3": {
+    "name": "Light the Jungle targets",
+    "el": [
+     "Target1",
+     "Target2",
+     "Target3"
+    ],
+    "at": [
+     355,
+     976
+    ]
+   },
+   "4": {
+    "name": "Light Lock targets",
+    "el": [
+     "Target10",
+     "Target11"
+    ],
+    "at": [
+     126,
+     1301
+    ]
+   },
+   "5": {
+    "name": "Blue targets",
+    "el": [
+     "Target4",
+     "Target5",
+     "Target7",
+     "Target8",
+     "Target9"
+    ],
+    "at": [
+     336,
+     627
+    ]
+   },
+   "6": {
+    "name": "Spinners",
+    "el": [
+     "Spinner1",
+     "Spinner2"
+    ],
+    "at": [
+     159,
+     1123
+    ]
+   },
+   "7": {
+    "name": "Bumpers",
+    "el": [
+     "Bumper1",
+     "Bumper2",
+     "Bumper3"
+    ],
+    "at": [
+     386,
+     274
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "The goal",
+    "all": true,
+    "shots": {
+     "1": "Choice",
+     "2": "Mystery",
+     "3": "Ball save",
+     "4": "Lock",
+     "5": "Mystery",
+     "6": "Points",
+     "7": "Multiplier"
+    },
+    "intro": "Win the *12 battles* to open the final fight. One battle is picked at random at the start of the game.",
+    "note": "Start the battle through the central ramp. Before that, the captive ball [1] lets you choose another one."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Hit the Light Lock targets [4] to light the lock.",
+     "Lock a ball. Relight the lock with [4] before each new ball.",
+     "When the 3rd ball is locked, the main multiball starts.",
+     "Collect the jackpots on both ramps, then hit the captive ball [1] to relight them.",
+     "Lock lit, [4] also lights Increase Jackpot: hit [1] to add 50,000 to the jackpot, which starts at 100,000.",
+     "You can start or continue a battle during this multiball."
+    ]
+   },
+   {
+    "title": "Final mode",
+    "steps": [
+     "After 4 or 8 battles, shoot the central ramp: 3-ball multiball, *The Grand Cathedral* or *The City of the Gods*.",
+     "Grand Cathedral: the lit shot sweeps the playfield every 4 s. 100,000 per successful shot.",
+     "City of the Gods: the lit shot changes at random every 4 s. 150,000 per successful shot.",
+     "12 battles won: face *Mordekai the Summoner* with 5 balls, doubled shots and lit jackpots.",
+     "Collect all the jackpots, then the Super Jackpot on the captive ball [1]. The jackpots relight.",
+     "The mode ends with the multiball. The battles restart from zero, with higher scores."
+    ]
+   },
+   {
+    "title": "The battles",
+    "tips": [
+     [
+      "Serpent Yards / Calakmul",
+      "200 spinner turns [6], at 3,000 more per turn. / 100 bumper hits [7], at 5,000 more."
+     ],
+     [
+      "Sierra de Chiapas / Karnak",
+      "10 ramp shots at 100,000. / 10 orbit shots at 70,000."
+     ],
+     [
+      "Copán / The Pit",
+      "7 lit shots at 100,000: all together for Copán, one by one for The Pit."
+     ],
+     [
+      "Palenque / Chichén Itzá",
+      "50 targets, all count, at 10,000. / 20 left and right targets [3] [4], at 25,000."
+     ],
+     [
+      "Bonampak / Monte Albán",
+      "10 captive ball [1] hits at 50,000. / 10 shots at 100,000, alternating between ramps and orbits."
+     ],
+     [
+      "Uxmal / Valley of the Jaguar",
+      "20 blue targets [5] at 50,000. / 5 full loops at 140,000, upper doors open."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Skill shot",
+      "Aim for the lit light above the bumpers, or launch harder and hit [1] within 6 s. 500,000, then 250,000 more for each success."
+     ],
+     [
+      "Light the Jungle",
+      "The 3 targets [3] light the ball save of an outer lane and raise the spinners by 500. The slingshots switch sides."
+     ],
+     [
+      "Mystery",
+      "Hit the 5 blue targets [5], then go to the pyramid [2]: points, extra ball, multiball, battle ends…"
+     ],
+     [
+      "Machine Gun",
+      "6 straight ramps start a 30 s hurry up with a jackpot on the right ramp."
+     ],
+     [
+      "Playfield X",
+      "Every 30 bumper hits [7], hit [1] to raise it, up to 5x. It drops one level every 30 s."
+     ],
+     [
+      "Bonus X",
+      "The two upper lanes and the two inner lanes raise the bonus, up to 5x."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

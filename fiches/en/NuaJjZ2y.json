@@ -1,0 +1,190 @@
+{
+ "guide": {
+  "id": "2-in-1",
+  "vps": [
+   "NuaJjZ2y"
+  ],
+  "title": "2 in 1",
+  "sub": "Bally · 1964",
+  "source": "Written for Cyber Pinball from the rules text stored in the table, and script excerpts read from the cabinet.",
+  "shots": {
+   "1": {
+    "name": "Top lane 1",
+    "el": "Trigger1",
+    "at": [
+     317,
+     425
+    ]
+   },
+   "2": {
+    "name": "Top lane 2",
+    "el": "Trigger2",
+    "at": [
+     414,
+     440
+    ]
+   },
+   "3": {
+    "name": "Top lane 3",
+    "el": "Trigger3",
+    "at": [
+     512,
+     458
+    ]
+   },
+   "4": {
+    "name": "Top lane 4",
+    "el": "Trigger4",
+    "at": [
+     608,
+     474
+    ]
+   },
+   "5": {
+    "name": "Top left mushroom",
+    "el": "Bumper7",
+    "at": [
+     180,
+     500
+    ]
+   },
+   "6": {
+    "name": "Top right mushroom",
+    "el": "Bumper8",
+    "at": [
+     741,
+     555
+    ]
+   },
+   "7": {
+    "name": "Left mushroom",
+    "el": "Bumper4",
+    "at": [
+     65,
+     816
+    ]
+   },
+   "8": {
+    "name": "Center mushroom",
+    "el": "Bumper5",
+    "at": [
+     432,
+     1010
+    ]
+   },
+   "9": {
+    "name": "Right mushroom",
+    "el": "Bumper6",
+    "at": [
+     797,
+     833
+    ]
+   },
+   "10": {
+    "name": "Far top left lane",
+    "el": "Trigger5",
+    "at": [
+     102,
+     327
+    ]
+   },
+   "11": {
+    "name": "Bumpers",
+    "el": [
+     "bumper1",
+     "bumper2",
+     "bumper3"
+    ],
+    "at": [
+     444,
+     730
+    ]
+   },
+   "12": {
+    "name": "Bottom lanes",
+    "el": [
+     "Trigger8",
+     "Trigger9"
+    ],
+    "at": [
+     66,
+     1517
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "The goal",
+    "all": true,
+    "shots": {
+     "1": "21: +1",
+     "2": "21: +2",
+     "3": "21: +3",
+     "4": "21: +1",
+     "5": "21: +2",
+     "6": "21: +2",
+     "7": "21: +1",
+     "8": "21: +1",
+     "9": "21: +1",
+     "10": "Points",
+     "11": "Points",
+     "12": "Points"
+    },
+    "intro": "Two games in one: *score points* and raise your *21 total* alongside it. The game is played with 5 balls.",
+    "note": "Start with the top lanes: they serve both counts."
+   },
+   {
+    "title": "The 21 total",
+    "tips": [
+     [
+      "Only when lit",
+      "A top lane or a mushroom raises the 21 total only if its light is on."
+     ],
+     [
+      "The +3 and +2",
+      "Lane [3] adds 3. Lane [2] and mushrooms [5] and [6] add 2."
+     ],
+     [
+      "The +1",
+      "Lanes [1] and [4] and mushrooms [7], [8] and [9] add 1."
+     ],
+     [
+      "A button",
+      "It keeps your 21 total until the end of the current ball."
+     ]
+    ]
+   },
+   {
+    "title": "The points",
+    "tips": [
+     [
+      "Top lanes",
+      "10 points. When lit, [1] and [4] go up to 20, [2] and [3] to 50."
+     ],
+     [
+      "Big points",
+      "Lane [10] and lanes [12] give 10 points, or 50 if they are lit."
+     ],
+     [
+      "Bumpers",
+      "Bumpers [11] give 1 point, or 10 when they are lit."
+     ],
+     [
+      "Mushrooms",
+      "1 point when unlit. When lit: 20 for [5] and [6], 10 for [7], [8] and [9]."
+     ],
+     [
+      "Replay",
+      "The replay levels are at 800, 1000, 1200 and 1400 points."
+     ],
+     [
+      "Tilt",
+      "Don't shake the cabinet twice in a row: that's TILT."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

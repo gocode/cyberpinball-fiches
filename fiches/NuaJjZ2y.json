@@ -1,0 +1,190 @@
+{
+ "guide": {
+  "id": "2-in-1",
+  "vps": [
+   "NuaJjZ2y"
+  ],
+  "title": "2 in 1",
+  "sub": "Bally · 1964",
+  "source": "Rédigée pour Cyber Pinball d’après le texte de règles rangé dans la table, les extraits du script de la table, relevés par la borne.",
+  "shots": {
+   "1": {
+    "name": "Couloir haut 1",
+    "el": "Trigger1",
+    "at": [
+     317,
+     425
+    ]
+   },
+   "2": {
+    "name": "Couloir haut 2",
+    "el": "Trigger2",
+    "at": [
+     414,
+     440
+    ]
+   },
+   "3": {
+    "name": "Couloir haut 3",
+    "el": "Trigger3",
+    "at": [
+     512,
+     458
+    ]
+   },
+   "4": {
+    "name": "Couloir haut 4",
+    "el": "Trigger4",
+    "at": [
+     608,
+     474
+    ]
+   },
+   "5": {
+    "name": "Champignon haut gauche",
+    "el": "Bumper7",
+    "at": [
+     180,
+     500
+    ]
+   },
+   "6": {
+    "name": "Champignon haut droit",
+    "el": "Bumper8",
+    "at": [
+     741,
+     555
+    ]
+   },
+   "7": {
+    "name": "Champignon gauche",
+    "el": "Bumper4",
+    "at": [
+     65,
+     816
+    ]
+   },
+   "8": {
+    "name": "Champignon central",
+    "el": "Bumper5",
+    "at": [
+     432,
+     1010
+    ]
+   },
+   "9": {
+    "name": "Champignon droit",
+    "el": "Bumper6",
+    "at": [
+     797,
+     833
+    ]
+   },
+   "10": {
+    "name": "Couloir tout en haut à gauche",
+    "el": "Trigger5",
+    "at": [
+     102,
+     327
+    ]
+   },
+   "11": {
+    "name": "Bumpers",
+    "el": [
+     "bumper1",
+     "bumper2",
+     "bumper3"
+    ],
+    "at": [
+     444,
+     730
+    ]
+   },
+   "12": {
+    "name": "Couloirs tout en bas",
+    "el": [
+     "Trigger8",
+     "Trigger9"
+    ],
+    "at": [
+     66,
+     1517
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {
+     "1": "21 : +1",
+     "2": "21 : +2",
+     "3": "21 : +3",
+     "4": "21 : +1",
+     "5": "21 : +2",
+     "6": "21 : +2",
+     "7": "21 : +1",
+     "8": "21 : +1",
+     "9": "21 : +1",
+     "10": "Points",
+     "11": "Points",
+     "12": "Points"
+    },
+    "intro": "Deux jeux en un : *marque des points* et fais monter à côté ton *total du 21*. La partie se joue en 5 billes.",
+    "note": "Commence par les couloirs du haut : ils servent aux deux comptes."
+   },
+   {
+    "title": "Le total du 21",
+    "tips": [
+     [
+      "Seulement allumé",
+      "Un couloir du haut ou un champignon ne fait monter le 21 que si sa lumière est allumée."
+     ],
+     [
+      "Les +3 et +2",
+      "Le couloir [3] ajoute 3. Le couloir [2] et les champignons [5] et [6] ajoutent 2."
+     ],
+     [
+      "Les +1",
+      "Les couloirs [1] et [4] et les champignons [7], [8] et [9] ajoutent 1."
+     ],
+     [
+      "Touche A",
+      "Elle garde ton total du 21 jusqu'à la fin de la bille en cours."
+     ]
+    ]
+   },
+   {
+    "title": "Les points",
+    "tips": [
+     [
+      "Couloirs du haut",
+      "10 points. Allumés, [1] et [4] montent à 20, [2] et [3] à 50."
+     ],
+     [
+      "Gros points",
+      "Le couloir [10] et les couloirs [12] donnent 10 points, ou 50 s'ils sont allumés."
+     ],
+     [
+      "Bumpers",
+      "Les bumpers [11] donnent 1 point, ou 10 quand ils sont allumés."
+     ],
+     [
+      "Champignons",
+      "1 point éteints. Allumés : 20 pour [5] et [6], 10 pour [7], [8] et [9]."
+     ],
+     [
+      "Replay",
+      "Les paliers sont à 800, 1000, 1200 et 1400 points."
+     ],
+     [
+      "Tilt",
+      "Ne secoue pas la borne deux fois coup sur coup : c'est le TILT."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

@@ -1,0 +1,146 @@
+{
+ "guide": {
+  "id": "beach-boys",
+  "vps": [
+   "L_BC3DfScm"
+  ],
+  "title": "Beach Boys",
+  "sub": "Original · 2026",
+  "source": "Written for Cyber Pinball based on the rulebook text stored in the table, and excerpts from the table's script, read off the cabinet.",
+  "shots": {
+   "1": {
+    "name": "Top hole",
+    "el": "K1",
+    "at": [
+     510,
+     334
+    ]
+   },
+   "2": {
+    "name": "BEACH BOYS targets",
+    "el": [
+     "Targetb",
+     "TargetE",
+     "TargetA",
+     "TargetC",
+     "TargetH",
+     "TargetBa",
+     "TargetO",
+     "Targety",
+     "TargetS"
+    ],
+    "at": [
+     173,
+     1215
+    ]
+   },
+   "3": {
+    "name": "Spinners",
+    "el": [
+     "Spinner1",
+     "Spinner2"
+    ],
+    "at": [
+     196,
+     470
+    ]
+   },
+   "4": {
+    "name": "Bumpers",
+    "el": [
+     "Bumper1",
+     "Bumper2",
+     "Bumper3"
+    ],
+    "at": [
+     451,
+     636
+    ]
+   },
+   "5": {
+    "name": "Right three targets",
+    "el": [
+     "Target1",
+     "Target2",
+     "Target3"
+    ],
+    "at": [
+     809,
+     716
+    ]
+   },
+   "6": {
+    "name": "Skill shot lane",
+    "el": "sw9",
+    "at": [
+     366,
+     269
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "The goal",
+    "all": true,
+    "shots": {
+     "1": "Multiball",
+     "2": "Letters",
+     "3": "Points",
+     "4": "Points",
+     "5": "Bonus",
+     "6": "Skill shot"
+    },
+    "intro": "Score as many points as you can. *Light the BEACH BOYS letters* and go for an extra ball at the top hole.",
+    "note": "Start with the lettered targets [2]."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Hit the targets [2] to light the BEACH BOYS letters.",
+     "Send the ball into the top hole [1]: *20,000 points*.",
+     "An extra ball is added to play and the letters reset to zero."
+    ]
+   },
+   {
+    "title": "Other modes",
+    "tips": [
+     [
+      "Spinners",
+      "During spinner mode, each spin at [3] scores 3,000 more points and moves you forward."
+     ],
+     [
+      "Bumpers",
+      "During bumper mode, each hit at [4] scores 5,000 more points and moves you forward."
+     ],
+     [
+      "Targets",
+      "Some modes target the [5] targets: follow the flashing lamps, up to 100,000 points per shot."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Skill shot",
+      "At launch, aim for the lane [6]."
+     ],
+     [
+      "Outlane",
+      "Each one is worth 50,000 points. If its lamp is lit, it also gives you 5 seconds of ball save."
+     ],
+     [
+      "Multipliers",
+      "Bonus and playfield multipliers go up to a maximum of x5."
+     ],
+     [
+      "Ball save",
+      "A ball lost while the ball save is active is relaunched."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

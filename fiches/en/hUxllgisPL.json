@@ -1,0 +1,189 @@
+{
+ "guide": {
+  "id": "great-houdini",
+  "vps": [
+   "hUxllgisPL"
+  ],
+  "title": "Great Houdini",
+  "sub": "Original · 2022",
+  "source": "Written for Cyber Pinball based on the rules text stored in the table, and on script excerpts read from the cabinet.",
+  "shots": {
+   "1": {
+    "name": "Far left lane",
+    "el": "Trigger014",
+    "at": [
+     64,
+     468
+    ]
+   },
+   "2": {
+    "name": "Upper left shot",
+    "el": "Trigger016",
+    "at": [
+     169,
+     361
+    ]
+   },
+   "3": {
+    "name": "Upper left target",
+    "el": "Trigger012",
+    "at": [
+     247,
+     376
+    ]
+   },
+   "4": {
+    "name": "Upper center shot",
+    "el": "Trigger015",
+    "at": [
+     506,
+     151
+    ]
+   },
+   "5": {
+    "name": "Lock shot",
+    "el": "Trigger011",
+    "at": [
+     701,
+     139
+    ]
+   },
+   "6": {
+    "name": "Upper right lane",
+    "el": "Trigger009",
+    "at": [
+     869,
+     200
+    ]
+   },
+   "7": {
+    "name": "Right lane",
+    "el": "Trigger013",
+    "at": [
+     892,
+     542
+    ]
+   },
+   "8": {
+    "name": "Bumpers",
+    "el": [
+     "Bumper1",
+     "Bumper2",
+     "Bumper3"
+    ],
+    "at": [
+     355,
+     600
+    ]
+   },
+   "9": {
+    "name": "Right mode pass",
+    "el": "Trigger017",
+    "at": [
+     819,
+     838
+    ]
+   },
+   "10": {
+    "name": "Upper mode pass",
+    "el": "Trigger017a",
+    "at": [
+     281,
+     266
+    ]
+   },
+   "11": {
+    "name": "Upper center pass",
+    "el": "Trigger008",
+    "at": [
+     460,
+     125
+    ]
+   },
+   "12": {
+    "name": "Center pass",
+    "el": "Trigger017b",
+    "at": [
+     315,
+     1192
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "Goal",
+    "all": true,
+    "shots": {
+     "1": "Jackpot",
+     "2": "Combo",
+     "3": "Jackpot",
+     "4": "Combo",
+     "5": "Lock",
+     "6": "Loop",
+     "7": "Extra ball",
+     "8": "Bumpers",
+     "9": "Mode",
+     "10": "Mode",
+     "11": "Loop",
+     "12": "Combo"
+    },
+    "intro": "Score as much as you can in *3 balls*: start modes, lock balls and collect jackpots in multiball.",
+    "note": "Start by passing [9] or [10] to launch a mode."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Shoot [5] to light the lock.",
+     "Return to [5] to lock the first ball.",
+     "During one of the multiballs, shots [1], [3], [5], [6] and [7] award a JACKPOT. Shot [2] does too.",
+     "Each shot is worth 1 million, then increases with each success, up to 5 million.",
+     "When the extra ball is lit, shoot [7] to add it."
+    ]
+   },
+   {
+    "title": "Other modes",
+    "tips": [
+     [
+      "Starting a mode",
+      "With no mode running, pass [9] or [10]."
+     ],
+     [
+      "Lit bumper",
+      "It gives 100,000 points plus about 10% of your score. When off, it is worth only 1,000."
+     ],
+     [
+      "Mystery",
+      "Go through the lower lanes, near the flippers, to validate them."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Loop",
+      "Pass [11], then immediately chain into [1] or [6]."
+     ],
+     [
+      "Combo",
+      "Chain [12] then [4], or [10] then [2]."
+     ],
+     [
+      "Skill shot",
+      "At launch, aim for what is lit for the skill shot. A super skill shot also exists."
+     ],
+     [
+      "Ball saved",
+      "The first ball is protected for 25 seconds."
+     ],
+     [
+      "Multipliers",
+      "The game multiplier and the bonus multiplier go up to x5."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

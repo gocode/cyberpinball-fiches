@@ -1,0 +1,146 @@
+{
+ "guide": {
+  "id": "beach-boys",
+  "vps": [
+   "L_BC3DfScm"
+  ],
+  "title": "Beach Boys",
+  "sub": "Original · 2026",
+  "source": "Rédigée pour Cyber Pinball d’après le texte de règles rangé dans la table, les extraits du script de la table, relevés par la borne.",
+  "shots": {
+   "1": {
+    "name": "Trou du haut",
+    "el": "K1",
+    "at": [
+     510,
+     334
+    ]
+   },
+   "2": {
+    "name": "Cibles BEACH BOYS",
+    "el": [
+     "Targetb",
+     "TargetE",
+     "TargetA",
+     "TargetC",
+     "TargetH",
+     "TargetBa",
+     "TargetO",
+     "Targety",
+     "TargetS"
+    ],
+    "at": [
+     173,
+     1215
+    ]
+   },
+   "3": {
+    "name": "Spinners",
+    "el": [
+     "Spinner1",
+     "Spinner2"
+    ],
+    "at": [
+     196,
+     470
+    ]
+   },
+   "4": {
+    "name": "Bumpers",
+    "el": [
+     "Bumper1",
+     "Bumper2",
+     "Bumper3"
+    ],
+    "at": [
+     451,
+     636
+    ]
+   },
+   "5": {
+    "name": "Trois cibles de droite",
+    "el": [
+     "Target1",
+     "Target2",
+     "Target3"
+    ],
+    "at": [
+     809,
+     716
+    ]
+   },
+   "6": {
+    "name": "Couloir du skill shot",
+    "el": "sw9",
+    "at": [
+     366,
+     269
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {
+     "1": "Multiball",
+     "2": "Lettres",
+     "3": "Points",
+     "4": "Points",
+     "5": "Bonus",
+     "6": "Skill shot"
+    },
+    "intro": "Marque un maximum de points. *Allume les lettres BEACH BOYS* et va chercher une bille de plus au trou du haut.",
+    "note": "Commence par les cibles à lettres [2]."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Touche les cibles [2] pour allumer les lettres de BEACH BOYS.",
+     "Envoie la bille dans le trou du haut [1] : *20 000 points*.",
+     "Une bille s'ajoute en jeu et les lettres repartent à zéro."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Spinners",
+      "Pendant le mode des spinners, chaque tour en [3] rapporte 3 000 points de plus et te fait avancer."
+     ],
+     [
+      "Bumpers",
+      "Pendant le mode des bumpers, chaque coup en [4] rapporte 5 000 points de plus et te fait avancer."
+     ],
+     [
+      "Cibles",
+      "Certains modes visent les cibles [5] : suis les lampes qui clignotent, jusqu'à 100 000 points le tir."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Skill shot",
+      "Au lancement, vise le couloir [6]."
+     ],
+     [
+      "Couloirs de sortie",
+      "Chacun vaut 50 000 points. Si sa lampe est allumée, il t'accorde en plus 5 secondes de sauvegarde de bille."
+     ],
+     [
+      "Multiplicateurs",
+      "Le bonus et le plateau montent au maximum à x5."
+     ],
+     [
+      "Sauvegarde",
+      "Une bille perdue pendant que la sauvegarde est active est relancée."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

@@ -1,0 +1,189 @@
+{
+ "guide": {
+  "id": "great-houdini",
+  "vps": [
+   "hUxllgisPL"
+  ],
+  "title": "Great Houdini",
+  "sub": "Original · 2022",
+  "source": "Rédigée pour Cyber Pinball d’après le texte de règles rangé dans la table, les extraits du script de la table, relevés par la borne.",
+  "shots": {
+   "1": {
+    "name": "Couloir extrême gauche",
+    "el": "Trigger014",
+    "at": [
+     64,
+     468
+    ]
+   },
+   "2": {
+    "name": "Tir haut gauche",
+    "el": "Trigger016",
+    "at": [
+     169,
+     361
+    ]
+   },
+   "3": {
+    "name": "Cible haut gauche",
+    "el": "Trigger012",
+    "at": [
+     247,
+     376
+    ]
+   },
+   "4": {
+    "name": "Tir haut centre",
+    "el": "Trigger015",
+    "at": [
+     506,
+     151
+    ]
+   },
+   "5": {
+    "name": "Tir du verrou",
+    "el": "Trigger011",
+    "at": [
+     701,
+     139
+    ]
+   },
+   "6": {
+    "name": "Couloir haut droit",
+    "el": "Trigger009",
+    "at": [
+     869,
+     200
+    ]
+   },
+   "7": {
+    "name": "Couloir droit",
+    "el": "Trigger013",
+    "at": [
+     892,
+     542
+    ]
+   },
+   "8": {
+    "name": "Bumpers",
+    "el": [
+     "Bumper1",
+     "Bumper2",
+     "Bumper3"
+    ],
+    "at": [
+     355,
+     600
+    ]
+   },
+   "9": {
+    "name": "Passage de mode droit",
+    "el": "Trigger017",
+    "at": [
+     819,
+     838
+    ]
+   },
+   "10": {
+    "name": "Passage de mode haut",
+    "el": "Trigger017a",
+    "at": [
+     281,
+     266
+    ]
+   },
+   "11": {
+    "name": "Passage haut central",
+    "el": "Trigger008",
+    "at": [
+     460,
+     125
+    ]
+   },
+   "12": {
+    "name": "Passage central",
+    "el": "Trigger017b",
+    "at": [
+     315,
+     1192
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {
+     "1": "Jackpot",
+     "2": "Combo",
+     "3": "Jackpot",
+     "4": "Combo",
+     "5": "Verrou",
+     "6": "Boucle",
+     "7": "Bille en plus",
+     "8": "Bumpers",
+     "9": "Mode",
+     "10": "Mode",
+     "11": "Boucle",
+     "12": "Combo"
+    },
+    "intro": "Marque un maximum en *3 billes* : lance des modes, verrouille des billes et encaisse les jackpots en multiball.",
+    "note": "Commence par passer en [9] ou [10] pour lancer un mode."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Tire en [5] pour allumer le verrou.",
+     "Retourne en [5] pour verrouiller la première bille.",
+     "Dans l'un des multiballs, les tirs [1], [3], [5], [6] et [7] donnent un JACKPOT. Le tir [2] aussi.",
+     "Chaque tir vaut 1 million, puis monte à chaque réussite, jusqu'à 5 millions.",
+     "Quand la bille en plus est allumée, tire en [7] pour l'ajouter."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Lancer un mode",
+      "Sans mode en cours, passe en [9] ou [10]."
+     ],
+     [
+      "Bumper allumé",
+      "Il donne 100 000 points plus environ 10 % de ton score. Éteint, il ne vaut que 1 000."
+     ],
+     [
+      "Mystery",
+      "Passe par les couloirs du bas, près des flippers, pour les valider."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Boucle",
+      "Passe en [11], puis enchaîne aussitôt en [1] ou [6]."
+     ],
+     [
+      "Combo",
+      "Enchaîne [12] puis [4], ou [10] puis [2]."
+     ],
+     [
+      "Skill shot",
+      "Au lancement, vise ce qui est allumé pour le skill shot. Il existe aussi un super skill shot."
+     ],
+     [
+      "Bille sauvée",
+      "La première bille est protégée pendant 25 secondes."
+     ],
+     [
+      "Multiplicateurs",
+      "Le multiplicateur de jeu et celui du bonus montent jusqu'à x5."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

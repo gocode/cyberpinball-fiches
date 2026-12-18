@@ -1,0 +1,141 @@
+{
+ "guide": {
+  "id": "men-in-black-trilogy",
+  "vps": [
+   "xvdDmljXmX"
+  ],
+  "title": "Men in Black Trilogy",
+  "sub": "Original · 2024",
+  "source": "Rédigée pour Cyber Pinball d’après les extraits du script de la table, relevés par la borne.",
+  "shots": {
+   "1": {
+    "name": "Spinner droit",
+    "el": "Spinner1",
+    "at": [
+     626,
+     516
+    ]
+   },
+   "2": {
+    "name": "Spinner gauche",
+    "el": "Spinner2",
+    "at": [
+     142,
+     621
+    ]
+   },
+   "3": {
+    "name": "Spinner haut gauche",
+    "el": "Spinner3",
+    "at": [
+     226,
+     405
+    ]
+   },
+   "4": {
+    "name": "Bumpers",
+    "el": [
+     "Bumper1",
+     "Bumper2",
+     "Bumper3"
+    ],
+    "at": [
+     181,
+     879
+    ]
+   },
+   "5": {
+    "name": "Croco Super Jackpot",
+    "el": "jackpotcroco",
+    "at": [
+     300,
+     394
+    ]
+   },
+   "6": {
+    "name": "Couloir du skill shot",
+    "el": "sw9",
+    "at": [
+     69,
+     306
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {
+     "1": "Spinner",
+     "2": "Spinner",
+     "3": "Spinner",
+     "4": "Bumpers",
+     "5": "Croco",
+     "6": "Skill"
+    },
+    "intro": "Marque un maximum en réussissant *les modes* et en profitant du *MIB Multiball*.",
+    "note": "Au lancement, vise d'abord le skill shot en [6]."
+   },
+   {
+    "title": "MIB Multiball",
+    "steps": [
+     "Guette l'annonce *MIB MULTIBALL* : des billes s'ajoutent sur le plateau.",
+     "Selon la façon dont il démarre, tu reçois une ou deux billes de plus.",
+     "Garde au moins deux billes en jeu : avec une seule, le multiball s'arrête."
+    ]
+   },
+   {
+    "title": "Les modes",
+    "tips": [
+     [
+      "Spinners",
+      "Pendant ce mode, chaque tour en [1], [2] ou [3] ajoute 3 000 points."
+     ],
+     [
+      "Bumpers",
+      "Pendant ce mode, chaque coup dans les bumpers [4] ajoute 5 000 points."
+     ],
+     [
+      "Cible allumée",
+      "Certains modes demandent de toucher des cibles quand le tir est allumé : 100 000 points."
+     ],
+     [
+      "Série de cibles",
+      "D'autres modes paient chaque cible touchée 10 000 ou 25 000 points."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Skill shot",
+      "Fais passer la bille en [6] avant de toucher un autre couloir."
+     ],
+     [
+      "Croco",
+      "Le *CROCO SUPER JACKPOT* en [5] vaut 70 000 points."
+     ],
+     [
+      "Bille sauvée",
+      "La protection de bille dure 20 secondes."
+     ],
+     [
+      "Couloirs extérieurs",
+      "Chacun vaut 50 000 points. Si sa lampe est allumée, il relance une protection de 5 secondes."
+     ],
+     [
+      "Quatre cibles",
+      "Complète la série de quatre cibles isolées : chaque touche vaut 10 000 points."
+     ],
+     [
+      "Multiplicateurs",
+      "Le bonus et le plateau peuvent monter jusqu'à x5."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}
