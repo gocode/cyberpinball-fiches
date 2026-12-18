@@ -1,0 +1,161 @@
+{
+ "guide": {
+  "id": "cartoons-rc",
+  "vps": [
+   "we5hKN8Y"
+  ],
+  "title": "CARtoons RC",
+  "sub": "Original · 2017",
+  "source": "Written for Cyber Pinball from the rules text stored in the table and script excerpts read off the cabinet.",
+  "shots": {
+   "1": {
+    "name": "Top lane wires",
+    "el": [
+     "TRed1",
+     "TWhite1",
+     "TGreen1",
+     "TYellow1"
+    ],
+    "at": [
+     490,
+     305
+    ]
+   },
+   "2": {
+    "name": "Red targets",
+    "el": [
+     "DTRedL",
+     "DTRedR"
+    ],
+    "at": [
+     89,
+     868
+    ]
+   },
+   "3": {
+    "name": "Green targets",
+    "el": [
+     "DTGreenL",
+     "DTGreenR"
+    ],
+    "at": [
+     294,
+     750
+    ]
+   },
+   "4": {
+    "name": "White targets",
+    "el": [
+     "DTwhiteL",
+     "DTwhiteR"
+    ],
+    "at": [
+     686,
+     720
+    ]
+   },
+   "5": {
+    "name": "Yellow targets",
+    "el": [
+     "DTYellowL",
+     "DTYellowR"
+    ],
+    "at": [
+     708,
+     994
+    ]
+   },
+   "6": {
+    "name": "Left outlane",
+    "el": "TrigLout",
+    "at": [
+     51,
+     1316
+    ]
+   },
+   "7": {
+    "name": "Right outlane",
+    "el": "TrigRout",
+    "at": [
+     832,
+     1309
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "shots": {
+     "1": "Stars",
+     "2": "Reds",
+     "3": "Greens",
+     "4": "Whites",
+     "5": "Yellows",
+     "6": "Ball Save",
+     "7": "Special"
+    },
+    "intro": "Light the stars, *knock down the 8 targets* and chase the roach to start multiball.",
+    "note": "Start with the lit lane wires: each star you earn raises the target values."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Knock down the 8 targets [2] [3] [4] [5]: the bonus goes to x2 and Special lights. A second set gives x3.",
+     "Chase the roach: hit whatever is near it to make it move.",
+     "It must hide at top right or bottom right, with x3 lit, or with x2, Extra Ball and Special.",
+     "Top bulb broken: Special is enough, then hit the roach hiding there or a shot into the filament.",
+     "Launch the second ball yourself at the plunger. Multiball is not guaranteed on every attempt."
+    ]
+   },
+   {
+    "title": "The Roach and the Light",
+    "tips": [
+     [
+      "Ball Save Roach",
+      "Break the Extra Ball lamp glass, left side: use the left post if it is in play, otherwise through outlane [6]."
+     ],
+     [
+      "Calling the Roach",
+      "Glass broken and Extra Ball off: chase it until it hides on the left. A roach comes to protect your ball."
+     ],
+     [
+      "Power Failure",
+      "A tilt, or sometimes the right slingshot, turns off the table. Small points may then be lost."
+     ],
+     [
+      "Repair",
+      "Shake the table, sometimes several times, without tilting. When power returns, each lit bonus lamp is worth 100 points."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Stars",
+      "Pass over the lit lane wires, top [1] as well as the sides. The four stars light Extra Ball."
+     ],
+     [
+      "Targets",
+      "A target is worth 1,000 points, plus 1,000 per lit star. Star of its colour lit: the bonus advances too."
+     ],
+     [
+      "Ball Save",
+      "Extra Ball lit, pass through [6]: you will replay the same ball."
+     ],
+     [
+      "Special",
+      "Special lit, pass through [7]: free game or extra ball, depending on the setting."
+     ],
+     [
+      "Bonus",
+      "It is paid at end of ball and multiplied by x2 or x3. A tilt makes you lose it."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

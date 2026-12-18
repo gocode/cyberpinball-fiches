@@ -1,0 +1,179 @@
+{
+ "guide": {
+  "id": "foo-fighters",
+  "vps": [
+   "ejYA_lvE"
+  ],
+  "title": "Foo Fighters",
+  "sub": "Original · 2021",
+  "source": "Written for Cyber Pinball from the rules text stored in the table, and script excerpts captured by the cabinet.",
+  "shots": {
+   "1": {
+    "name": "Overlord",
+    "el": "OverlordTarget",
+    "at": [
+     591,
+     252
+    ]
+   },
+   "2": {
+    "name": "Captive ball",
+    "el": "CapTrigger1",
+    "at": [
+     383,
+     473
+    ]
+   },
+   "3": {
+    "name": "Paddle target",
+    "el": "largetarget",
+    "at": [
+     343,
+     893
+    ]
+   },
+   "4": {
+    "name": "Drop targets",
+    "el": [
+     "dt1",
+     "dt2",
+     "dt3"
+    ],
+    "at": [
+     358,
+     906
+    ]
+   },
+   "5": {
+    "name": "Radio targets",
+    "el": [
+     "Target001",
+     "Target002"
+    ],
+    "at": [
+     116,
+     1252
+    ]
+   },
+   "6": {
+    "name": "Right orbit",
+    "el": "Trigger005",
+    "at": [
+     830,
+     1311
+    ]
+   },
+   "7": {
+    "name": "Bot target",
+    "el": "Target005",
+    "at": [
+     683,
+     622
+    ]
+   },
+   "8": {
+    "name": "Bot award",
+    "el": "Target004",
+    "at": [
+     768,
+     1254
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "The goal",
+    "all": true,
+    "shots": {
+     "1": "Multiball",
+     "2": "Charge",
+     "3": "Mods",
+     "4": "Van",
+     "5": "Mystery",
+     "6": "Multiplier",
+     "7": "Bot",
+     "8": "Reward"
+    },
+    "intro": "*Save the cities* and complete the big objectives to reach FooBot Multiball.",
+    "note": "Start with the white arrows. They light the left ramp, which starts a city mode."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Overlord: shoot [1] until its light turns green, then lock a ball in it.",
+     "Then hit the locked ball in [1] enough times to start multiball. It's worth more each time, but takes more shots.",
+     "Area 51: make the right ramp 5 times. Shots lit in red give jackpots.",
+     "When they turn blue, chain the right ramp then [2] for the super jackpot.",
+     "Combotron: make 6 combos on the Combotron icon shots, then aim for the side ramp."
+    ]
+   },
+   {
+    "title": "Final mode",
+    "steps": [
+     "Complete all the big objectives to be able to start FooBot Multiball, a mini final mode.",
+     "Check the status report to track FooBot's parts."
+    ]
+   },
+   {
+    "title": "Other modes",
+    "tips": [
+     [
+      "Cities",
+      "Succeeding on the first try, or changing the van with [3], scores more. Mini final modes at 3 and 6 saved cities."
+     ],
+     [
+      "Mystery",
+      "Hit the [5] targets, then quickly hit one of them again when the white light flashes."
+     ],
+     [
+      "Supersonic Radio",
+      "Fill the radio dial with Mystery to start this mode."
+     ],
+     [
+      "Bot award",
+      "Targets [7] and [8] light it. Take it at [8]: first, a save from the right outer lane."
+     ],
+     [
+      "Modulator Frenzy",
+      "2nd Bot award: shoot [3] to randomly change the van."
+     ],
+     [
+      "Bot Frenzy",
+      "3rd Bot award: left ramp, then the spinner for big points and the targets to multiply them."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Action",
+      "Hit [2] to charge the action button. It then collects lit shots in a mode or multiball."
+     ],
+     [
+      "Combos",
+      "Quickly chain Combotron shots to build up the bonus, then cash it in at [1]."
+     ],
+     [
+      "Rock-o-meter",
+      "[6] raises it toward playfield x2, then x3. Hit [3] to relight [6]."
+     ],
+     [
+      "Ray guns",
+      "The targets in the return lanes multiply the next shot: x2, or x4 with both."
+     ],
+     [
+      "Skill shot",
+      "Left outer lane: 5 000 000. Inner: 2 500 000. [5] targets: 1 000 000."
+     ],
+     [
+      "Skill shot van",
+      "The lit [4] target gives 250 000 and upgrades the van's part."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

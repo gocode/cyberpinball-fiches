@@ -1,0 +1,158 @@
+{
+ "guide": {
+  "id": "disney-moana",
+  "vps": [
+   "4doS43Vh"
+  ],
+  "title": "Disney Moana",
+  "sub": "Original · 2021",
+  "source": "Rédigée pour Cyber Pinball d’après le texte de règles rangé dans la table, les extraits du script de la table, relevés par la borne.",
+  "shots": {
+   "1": {
+    "name": "Passage haut gauche",
+    "el": "Trigger4",
+    "at": [
+     335,
+     349
+    ]
+   },
+   "2": {
+    "name": "Passage haut central",
+    "el": "Trigger5",
+    "at": [
+     430,
+     349
+    ]
+   },
+   "3": {
+    "name": "Passage haut droit",
+    "el": "Trigger6",
+    "at": [
+     526,
+     348
+    ]
+   },
+   "4": {
+    "name": "Passage de droite",
+    "el": "Trigger7",
+    "at": [
+     806,
+     1081
+    ]
+   },
+   "5": {
+    "name": "Cible gauche",
+    "el": "Target1",
+    "at": [
+     111,
+     1041
+    ]
+   },
+   "6": {
+    "name": "Cible droite basse",
+    "el": "Target2",
+    "at": [
+     715,
+     1120
+    ]
+   },
+   "7": {
+    "name": "Cible haute droite, en bas",
+    "el": "Target3",
+    "at": [
+     759,
+     597
+    ]
+   },
+   "8": {
+    "name": "Cible haute droite, au milieu",
+    "el": "Target4",
+    "at": [
+     691,
+     538
+    ]
+   },
+   "9": {
+    "name": "Cible haute droite, en haut",
+    "el": "Target5",
+    "at": [
+     627,
+     473
+    ]
+   },
+   "10": {
+    "name": "Spinner",
+    "el": "Spinner1",
+    "at": [
+     215,
+     971
+    ]
+   },
+   "11": {
+    "name": "Bumper",
+    "el": "Bumper1",
+    "at": [
+     402,
+     716
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {
+     "1": "Double",
+     "2": "Encaisse",
+     "3": "Double",
+     "4": "Triple",
+     "5": "Multi",
+     "6": "Multi",
+     "7": "Multi",
+     "8": "Multi",
+     "9": "Multi",
+     "10": "Bonus",
+     "11": "1000"
+    },
+    "intro": "Marque le plus de points possible. *Fais monter le multiplicateur* avec les 5 cibles et remplis ton bonus de fin de bille.",
+    "note": "Commence par les cibles [5] [6] [7] [8] [9] : chaque nouvelle cible allumée augmente tes points."
+   },
+   {
+    "title": "Score Multiplier",
+    "steps": [
+     "Touche les cibles [5] [6] [7] [8] [9], dans l'ordre que tu veux.",
+     "Chaque cible allumée fait grimper le multiplicateur : x2, x5, x10, x20, puis x40.",
+     "Une fois monté, profites-en : il s'applique à tes points, sauf au bumper [11] qui vaut toujours 1000.",
+     "Il revient à x1 à la bille suivante."
+    ]
+   },
+   {
+    "title": "Double et Triple Bonus",
+    "steps": [
+     "Passe par [1] ou [3] pour allumer le Double Bonus.",
+     "Passe ensuite par [2] pour le prendre : ton bonus comptera double.",
+     "Le Triple Bonus est alors allumé. Passe par [4] pour le prendre."
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Bonus",
+      "Il est compté à la fin de la bille, à 1000 points l'unité. Les cibles le font monter, tout comme le spinner [10] et les slingshots, plus lentement."
+     ],
+     [
+      "Parties offertes",
+      "Vise 560 000, 720 000 puis 999 000 points pour gagner des parties."
+     ],
+     [
+      "Tilt",
+      "Secoue la borne avec retenue : un tilt bloque la table."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

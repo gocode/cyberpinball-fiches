@@ -1,0 +1,161 @@
+{
+ "guide": {
+  "id": "cartoons-rc",
+  "vps": [
+   "we5hKN8Y"
+  ],
+  "title": "CARtoons RC",
+  "sub": "Original · 2017",
+  "source": "Rédigée pour Cyber Pinball d’après le texte de règles rangé dans la table, les extraits du script de la table, relevés par la borne.",
+  "shots": {
+   "1": {
+    "name": "Fils de couloir du haut",
+    "el": [
+     "TRed1",
+     "TWhite1",
+     "TGreen1",
+     "TYellow1"
+    ],
+    "at": [
+     490,
+     305
+    ]
+   },
+   "2": {
+    "name": "Cibles rouges",
+    "el": [
+     "DTRedL",
+     "DTRedR"
+    ],
+    "at": [
+     89,
+     868
+    ]
+   },
+   "3": {
+    "name": "Cibles vertes",
+    "el": [
+     "DTGreenL",
+     "DTGreenR"
+    ],
+    "at": [
+     294,
+     750
+    ]
+   },
+   "4": {
+    "name": "Cibles blanches",
+    "el": [
+     "DTwhiteL",
+     "DTwhiteR"
+    ],
+    "at": [
+     686,
+     720
+    ]
+   },
+   "5": {
+    "name": "Cibles jaunes",
+    "el": [
+     "DTYellowL",
+     "DTYellowR"
+    ],
+    "at": [
+     708,
+     994
+    ]
+   },
+   "6": {
+    "name": "Couloir extérieur gauche",
+    "el": "TrigLout",
+    "at": [
+     51,
+     1316
+    ]
+   },
+   "7": {
+    "name": "Couloir extérieur droit",
+    "el": "TrigRout",
+    "at": [
+     832,
+     1309
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {
+     "1": "Étoiles",
+     "2": "Rouges",
+     "3": "Vertes",
+     "4": "Blanches",
+     "5": "Jaunes",
+     "6": "Ball Save",
+     "7": "Special"
+    },
+    "intro": "Allume les étoiles, *fais tomber les 8 cibles* et poursuis le cafard pour lancer le multiball.",
+    "note": "Commence par les fils de couloir allumés : chaque étoile gagnée fait monter la valeur des cibles."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Fais tomber les 8 cibles [2] [3] [4] [5] : le bonus passe en x2 et Special s’allume. Une seconde série donne x3.",
+     "Poursuis le cafard : touche ce qui est près de lui pour le faire bouger.",
+     "Il doit se cacher en haut à droite ou en bas à droite, avec x3 allumé, ou avec x2, Extra Ball et Special.",
+     "Ampoule du haut cassée : il suffit de Special, puis du cafard caché là ou d’un coup dans le filament.",
+     "Lance toi-même la seconde bille au plunger. Le multiball n’est pas garanti à chaque essai."
+    ]
+   },
+   {
+    "title": "Le cafard et la lumière",
+    "tips": [
+     [
+      "Ball Save Roach",
+      "Casse la vitre de la lampe Extra Ball, côté gauche : avec le clou gauche s’il est en jeu, sinon par le couloir [6]."
+     ],
+     [
+      "Appeler le cafard",
+      "Vitre cassée et Extra Ball éteint : poursuis-le jusqu’à ce qu’il se cache à gauche. Un cafard vient protéger ta bille."
+     ],
+     [
+      "Panne de courant",
+      "Un tilt, ou parfois le slingshot droit, éteint la table. De petits points peuvent alors se perdre."
+     ],
+     [
+      "Réparer",
+      "Secoue la table, parfois plusieurs fois, sans faire tilt. Au retour du courant, chaque lampe de bonus allumée vaut 100 points."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Étoiles",
+      "Passe sur les fils allumés, en haut [1] comme sur les côtés. Les quatre étoiles allument Extra Ball."
+     ],
+     [
+      "Cibles",
+      "Une cible vaut 1 000 points, plus 1 000 par étoile allumée. Étoile de sa couleur allumée : le bonus avance aussi."
+     ],
+     [
+      "Ball Save",
+      "Extra Ball allumé, passe par [6] : tu rejoueras la même bille."
+     ],
+     [
+      "Special",
+      "Special allumé, passe par [7] : partie gratuite ou bille en plus, selon le réglage."
+     ],
+     [
+      "Bonus",
+      "Il est payé en fin de bille et multiplié par x2 ou x3. Un tilt le fait perdre."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

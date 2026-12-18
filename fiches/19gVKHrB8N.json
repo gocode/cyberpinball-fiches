@@ -1,0 +1,123 @@
+{
+ "guide": {
+  "id": "the-fifth-element",
+  "vps": [
+   "19gVKHrB8N"
+  ],
+  "title": "The Fifth Element",
+  "sub": "Original · 2022",
+  "source": "Rédigée pour Cyber Pinball d’après le texte de règles rangé dans la table.",
+  "shots": {
+   "1": {
+    "name": "Orbite gauche",
+    "el": "SPINNER_LEFT",
+    "at": [
+     219,
+     479
+    ]
+   },
+   "2": {
+    "name": "Orbite droite",
+    "el": "T_RIGHTORBIT",
+    "at": [
+     818,
+     283
+    ]
+   },
+   "3": {
+    "name": "Cibles tombantes gauche",
+    "el": "DT_ETERNAL_2",
+    "at": [
+     150,
+     1036
+    ]
+   },
+   "4": {
+    "name": "Cibles tombantes centre",
+    "el": [
+     "DT_ETERNAL_5",
+     "DT_ETERNAL_6"
+    ],
+    "at": [
+     440,
+     736
+    ]
+   },
+   "5": {
+    "name": "Cibles tombantes droite",
+    "el": [
+     "DT_DOOM_2",
+     "DT_DOOM_4"
+    ],
+    "at": [
+     754,
+     401
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {
+     "1": "Lettres",
+     "2": "Lettres",
+     "3": "Bonus",
+     "4": "Bonus",
+     "5": "Bonus"
+    },
+    "intro": "Lance les modes et termine-les *tous* pour décrocher un multiball à 4 billes.",
+    "note": "Commence par épeler LEELOO pour préparer un mode."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Épelle LEELOO : un mode devient disponible.",
+     "Envoie la bille dans l'orbite du haut pour le démarrer.",
+     "Recommence jusqu'à avoir fini tous les modes.",
+     "Tu gagnes alors le *multiball à 4 billes*."
+    ]
+   },
+   {
+    "title": "Cibles tombantes",
+    "tips": [
+     [
+      "Multiplicateur",
+      "Quand le « X » est allumé, abats une série entière ([3], [4] ou [5]) pour monter le multiplicateur de bonus."
+     ],
+     [
+      "Extra Ball",
+      "Termine les trois séries, [3], [4] et [5], pour allumer l'Extra Ball."
+     ],
+     [
+      "RHOD",
+      "Fais tomber les cibles de ces quatre lettres pour des points de bonus."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "MULTIPASS",
+      "Les tirs d'orbite, comme [1] et [2], donnent les lettres de ce mot."
+     ],
+     [
+      "Récompense",
+      "L'orbite du haut sert à encaisser l'Award."
+     ],
+     [
+      "Spinner",
+      "Les cibles Ruby font grimper la valeur du spinner."
+     ],
+     [
+      "Mystery",
+      "Touche les cibles Mystery pour allumer la récompense mystère."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

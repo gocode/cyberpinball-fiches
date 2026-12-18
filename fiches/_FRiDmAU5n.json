@@ -1,0 +1,166 @@
+{
+ "guide": {
+  "id": "tenacious-d",
+  "vps": [
+   "_FRiDmAU5n"
+  ],
+  "title": "Tenacious D",
+  "sub": "Original · 2025",
+  "source": "Rédigée pour Cyber Pinball d’après le texte de règles rangé dans la table.",
+  "shots": {
+   "1": {
+    "name": "Soucoupe de lock",
+    "el": "sw23",
+    "at": [
+     780,
+     323
+    ]
+   },
+   "2": {
+    "name": "Cible Release",
+    "el": "sw24",
+    "at": [
+     465,
+     236
+    ]
+   },
+   "3": {
+    "name": "Couloirs P-I-C-K",
+    "el": [
+     "sw34",
+     "sw35",
+     "sw36",
+     "sw37"
+    ],
+    "at": [
+     401,
+     204
+    ]
+   },
+   "4": {
+    "name": "Cibles de gauche",
+    "el": [
+     "sw25",
+     "sw26",
+     "sw27"
+    ],
+    "at": [
+     312,
+     723
+    ]
+   },
+   "5": {
+    "name": "Cibles du centre droit",
+    "el": [
+     "sw28",
+     "sw29",
+     "sw30"
+    ],
+    "at": [
+     627,
+     771
+    ]
+   },
+   "6": {
+    "name": "Cibles de droite",
+    "el": [
+     "sw31",
+     "sw32",
+     "sw33"
+    ],
+    "at": [
+     789,
+     987
+    ]
+   },
+   "7": {
+    "name": "Spinner",
+    "el": "sw18",
+    "at": [
+     111,
+     473
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {
+     "1": "Lock",
+     "2": "Multiball",
+     "3": "Multiplier",
+     "4": "Bonus",
+     "5": "Bonus",
+     "6": "Bonus",
+     "7": "Spinner"
+    },
+    "intro": "Vise surtout le *multiball* et les *couloirs du haut*. Le multiball et le bonus rapportent bien plus que les bumpers et le spinner.",
+    "note": "Commence par bloquer une bille dans la soucoupe [1]."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "En jeu à une bille, le lock est toujours allumé : envoie la bille dans la soucoupe [1].",
+     "Touche ensuite la cible Release [2] pour lancer le multiball à 2 billes. Tous les scores y sont *doublés*.",
+     "Le lock monte à chaque bille bloquée : 10K, 20K, puis 50K.",
+     "Le Release monte à chaque multiball : 50K, 100K, puis 150K.",
+     "Après 3 multiballs, chaque nouveau départ vaut *200K*.",
+     "Ces valeurs sont conservées d'une bille à l'autre. Le Release reste aussi allumé."
+    ]
+   },
+   {
+    "title": "OFDESTINY",
+    "tips": [
+     [
+      "Bumpers",
+      "Complète un groupe de trois lettres (OFD, EST ou INY) sur les cibles [4] [5] [6] pour allumer les bumpers."
+     ],
+     [
+      "Hold Bonus",
+      "Ce groupe de trois allume aussi l'orbite pendant 7 à 10 secondes. Prends-la vite pour garder ton bonus."
+     ],
+     [
+      "Dernière bille",
+      "Un Hold Bonus sur la dernière bille compte ton bonus une fois de plus, sans le multiplicateur."
+     ],
+     [
+      "Mot complet",
+      "Finis OFDESTINY pour allumer le spinner [7] et les couloirs de retour."
+     ],
+     [
+      "Orbite éteinte",
+      "Elle vaut 25K."
+     ]
+    ]
+   },
+   {
+    "title": "Bonus et astuces",
+    "tips": [
+     [
+      "Bonus de base",
+      "Chaque cible clignotante [4] [5] [6] ajoute 1K. Chaque couloir [3], allumé ou non, ajoute 2K. Maximum 99K."
+     ],
+     [
+      "Multiplicateur",
+      "Complète les quatre couloirs [3] pour le monter, jusqu'à 5X. Le bonus peut alors atteindre 495K."
+     ],
+     [
+      "Lane change",
+      "Déplace les lumières des couloirs avec les boutons de flippers pour viser ceux qui manquent."
+     ],
+     [
+      "Au maximum",
+      "À 5X, chaque série de couloirs complétée vaut 25K."
+     ],
+     [
+      "Nouvelle bille",
+      "Le bonus et le multiplicateur repartent de zéro, sauf si tu as obtenu le Hold Bonus pour le bonus."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

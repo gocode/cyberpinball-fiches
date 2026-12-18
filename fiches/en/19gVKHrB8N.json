@@ -1,0 +1,123 @@
+{
+ "guide": {
+  "id": "the-fifth-element",
+  "vps": [
+   "19gVKHrB8N"
+  ],
+  "title": "The Fifth Element",
+  "sub": "Original · 2022",
+  "source": "Written for Cyber Pinball based on the rules text stored in the table.",
+  "shots": {
+   "1": {
+    "name": "Left orbit",
+    "el": "SPINNER_LEFT",
+    "at": [
+     219,
+     479
+    ]
+   },
+   "2": {
+    "name": "Right orbit",
+    "el": "T_RIGHTORBIT",
+    "at": [
+     818,
+     283
+    ]
+   },
+   "3": {
+    "name": "Left drop targets",
+    "el": "DT_ETERNAL_2",
+    "at": [
+     150,
+     1036
+    ]
+   },
+   "4": {
+    "name": "Center drop targets",
+    "el": [
+     "DT_ETERNAL_5",
+     "DT_ETERNAL_6"
+    ],
+    "at": [
+     440,
+     736
+    ]
+   },
+   "5": {
+    "name": "Right drop targets",
+    "el": [
+     "DT_DOOM_2",
+     "DT_DOOM_4"
+    ],
+    "at": [
+     754,
+     401
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "The goal",
+    "all": true,
+    "shots": {
+     "1": "Letters",
+     "2": "Letters",
+     "3": "Bonus",
+     "4": "Bonus",
+     "5": "Bonus"
+    },
+    "intro": "Start the modes and finish *all* of them to earn a 4-ball multiball.",
+    "note": "Start by spelling LEELOO to prepare a mode."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Spell LEELOO: a mode becomes available.",
+     "Send the ball into the top orbit to start it.",
+     "Repeat until you have finished all the modes.",
+     "You then earn the *4-ball multiball*."
+    ]
+   },
+   {
+    "title": "Drop targets",
+    "tips": [
+     [
+      "Multiplier",
+      "When the \"X\" is lit, knock down a full bank ([3], [4] or [5]) to raise the bonus multiplier."
+     ],
+     [
+      "Extra Ball",
+      "Clear all three banks, [3], [4] and [5], to light the Extra Ball."
+     ],
+     [
+      "RHOD",
+      "Knock down the targets for these four letters for bonus points."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "MULTIPASS",
+      "Orbit shots, such as [1] and [2], give the letters of this word."
+     ],
+     [
+      "Award",
+      "The top orbit is used to collect the Award."
+     ],
+     [
+      "Spinner",
+      "The Ruby targets raise the spinner value."
+     ],
+     [
+      "Mystery",
+      "Hit the Mystery targets to light the mystery award."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

@@ -1,0 +1,166 @@
+{
+ "guide": {
+  "id": "tenacious-d",
+  "vps": [
+   "_FRiDmAU5n"
+  ],
+  "title": "Tenacious D",
+  "sub": "Original · 2025",
+  "source": "Written for Cyber Pinball based on the rules text stored in the table.",
+  "shots": {
+   "1": {
+    "name": "Lock saucer",
+    "el": "sw23",
+    "at": [
+     780,
+     323
+    ]
+   },
+   "2": {
+    "name": "Release target",
+    "el": "sw24",
+    "at": [
+     465,
+     236
+    ]
+   },
+   "3": {
+    "name": "P-I-C-K lanes",
+    "el": [
+     "sw34",
+     "sw35",
+     "sw36",
+     "sw37"
+    ],
+    "at": [
+     401,
+     204
+    ]
+   },
+   "4": {
+    "name": "Left targets",
+    "el": [
+     "sw25",
+     "sw26",
+     "sw27"
+    ],
+    "at": [
+     312,
+     723
+    ]
+   },
+   "5": {
+    "name": "Center right targets",
+    "el": [
+     "sw28",
+     "sw29",
+     "sw30"
+    ],
+    "at": [
+     627,
+     771
+    ]
+   },
+   "6": {
+    "name": "Right targets",
+    "el": [
+     "sw31",
+     "sw32",
+     "sw33"
+    ],
+    "at": [
+     789,
+     987
+    ]
+   },
+   "7": {
+    "name": "Spinner",
+    "el": "sw18",
+    "at": [
+     111,
+     473
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "The goal",
+    "all": true,
+    "shots": {
+     "1": "Lock",
+     "2": "Multiball",
+     "3": "Multiplier",
+     "4": "Bonus",
+     "5": "Bonus",
+     "6": "Bonus",
+     "7": "Spinner"
+    },
+    "intro": "Aim mainly for *multiball* and the *top lanes*. Multiball and bonus score far more than the bumpers and the spinner.",
+    "note": "Start by locking a ball in the saucer [1]."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "In play with one ball, the lock is always lit: send the ball into the saucer [1].",
+     "Then hit the Release target [2] to start the 2-ball multiball. All scores are *doubled* during it.",
+     "The lock goes up with each ball locked: 10K, 20K, then 50K.",
+     "The Release goes up with each multiball: 50K, 100K, then 150K.",
+     "After 3 multiballs, each new launch is worth *200K*.",
+     "These values are kept from one ball to the next. The Release also stays lit."
+    ]
+   },
+   {
+    "title": "OFDESTINY",
+    "tips": [
+     [
+      "Bumpers",
+      "Complete a group of three letters (OFD, EST or INY) on the targets [4] [5] [6] to light the bumpers."
+     ],
+     [
+      "Hold Bonus",
+      "This group of three also lights the orbit for 7 to 10 seconds. Take it quickly to keep your bonus."
+     ],
+     [
+      "Last ball",
+      "A Hold Bonus on the last ball counts your bonus one more time, without the multiplier."
+     ],
+     [
+      "Full word",
+      "Finish OFDESTINY to light the spinner [7] and the return lanes."
+     ],
+     [
+      "Unlit orbit",
+      "It is worth 25K."
+     ]
+    ]
+   },
+   {
+    "title": "Bonus and tips",
+    "tips": [
+     [
+      "Base bonus",
+      "Each flashing target [4] [5] [6] adds 1K. Each lane [3], lit or not, adds 2K. Maximum 99K."
+     ],
+     [
+      "Multiplier",
+      "Complete the four lanes [3] to raise it, up to 5X. The bonus can then reach 495K."
+     ],
+     [
+      "Lane change",
+      "Move the lane lights with the flipper buttons to aim for the ones that are missing."
+     ],
+     [
+      "At maximum",
+      "At 5X, each completed lane series is worth 25K."
+     ],
+     [
+      "New ball",
+      "The bonus and multiplier restart from zero, unless you earned the Hold Bonus for the bonus."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

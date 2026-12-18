@@ -1,0 +1,179 @@
+{
+ "guide": {
+  "id": "foo-fighters",
+  "vps": [
+   "ejYA_lvE"
+  ],
+  "title": "Foo Fighters",
+  "sub": "Original · 2021",
+  "source": "Rédigée pour Cyber Pinball d’après le texte de règles rangé dans la table, les extraits du script de la table, relevés par la borne.",
+  "shots": {
+   "1": {
+    "name": "Overlord",
+    "el": "OverlordTarget",
+    "at": [
+     591,
+     252
+    ]
+   },
+   "2": {
+    "name": "Bille captive",
+    "el": "CapTrigger1",
+    "at": [
+     383,
+     473
+    ]
+   },
+   "3": {
+    "name": "Cible paddle",
+    "el": "largetarget",
+    "at": [
+     343,
+     893
+    ]
+   },
+   "4": {
+    "name": "Cibles tombantes",
+    "el": [
+     "dt1",
+     "dt2",
+     "dt3"
+    ],
+    "at": [
+     358,
+     906
+    ]
+   },
+   "5": {
+    "name": "Cibles radio",
+    "el": [
+     "Target001",
+     "Target002"
+    ],
+    "at": [
+     116,
+     1252
+    ]
+   },
+   "6": {
+    "name": "Orbite droite",
+    "el": "Trigger005",
+    "at": [
+     830,
+     1311
+    ]
+   },
+   "7": {
+    "name": "Cible Bot",
+    "el": "Target005",
+    "at": [
+     683,
+     622
+    ]
+   },
+   "8": {
+    "name": "Bot award",
+    "el": "Target004",
+    "at": [
+     768,
+     1254
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {
+     "1": "Multiball",
+     "2": "Charge",
+     "3": "Mods",
+     "4": "Van",
+     "5": "Mystery",
+     "6": "Multiplicateur",
+     "7": "Bot",
+     "8": "Récompense"
+    },
+    "intro": "*Sauve des villes* et remplis les grands objectifs pour atteindre FooBot Multiball.",
+    "note": "Commence par les flèches blanches : elles allument la rampe gauche, qui lance un mode ville."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Overlord : tire [1] jusqu'à ce que son voyant passe au vert, puis bloques-y une bille.",
+     "Frappe ensuite assez de fois la bille bloquée en [1] pour lancer le multiball. Il vaut plus à chaque fois, mais demande plus de tirs.",
+     "Area 51 : réussis 5 fois la rampe droite. Les tirs allumés en rouge donnent des jackpots.",
+     "Quand ils passent au bleu, enchaîne la rampe droite puis [2] pour le super jackpot.",
+     "Combotron : fais 6 combos sur les tirs à icône Combotron, puis vise la rampe latérale."
+    ]
+   },
+   {
+    "title": "Mode final",
+    "steps": [
+     "Termine tous les grands objectifs pour pouvoir lancer FooBot Multiball, un mini mode final.",
+     "Consulte le rapport d'état pour suivre les pièces de FooBot."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Villes",
+      "Réussir du premier coup ou modifier le van avec [3] rapporte plus. Mini modes finaux à 3 et 6 villes sauvées."
+     ],
+     [
+      "Mystery",
+      "Touche les cibles [5], puis retouche vite l'une d'elles quand le voyant blanc clignote."
+     ],
+     [
+      "Supersonic Radio",
+      "Remplis le cadran radio avec les Mystery pour lancer ce mode."
+     ],
+     [
+      "Bot award",
+      "Les cibles [7] et [8] l'allument. Prends-le en [8] : d'abord une sauvegarde au couloir extérieur droit."
+     ],
+     [
+      "Modulator Frenzy",
+      "2e Bot award : tire [3] pour modifier le van au hasard."
+     ],
+     [
+      "Bot Frenzy",
+      "3e Bot award : rampe gauche, puis le spinner pour les gros points et les cibles pour les multiplier."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Action",
+      "Frappe [2] pour charger le bouton d'action. Il ramasse ensuite des tirs allumés en mode ou multiball."
+     ],
+     [
+      "Combos",
+      "Enchaîne vite les tirs Combotron pour gonfler la prime, puis encaisse-la en [1]."
+     ],
+     [
+      "Rock-o-meter",
+      "[6] le fait monter vers le terrain x2, puis x3. Touche [3] pour rallumer [6]."
+     ],
+     [
+      "Ray guns",
+      "Les cibles des couloirs de retour multiplient le tir suivant : x2, ou x4 avec les deux."
+     ],
+     [
+      "Skill shot",
+      "Couloir gauche extérieur : 5 000 000. Intérieur : 2 500 000. Cibles [5] : 1 000 000."
+     ],
+     [
+      "Skill shot van",
+      "La cible [4] allumée donne 250 000 et améliore la pièce du van."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

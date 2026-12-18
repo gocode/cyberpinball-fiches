@@ -1,0 +1,158 @@
+{
+ "guide": {
+  "id": "disney-moana",
+  "vps": [
+   "4doS43Vh"
+  ],
+  "title": "Disney Moana",
+  "sub": "Original · 2021",
+  "source": "Written for Cyber Pinball based on the rules text stored in the table, and excerpts from the table's script, read from the cabinet.",
+  "shots": {
+   "1": {
+    "name": "Upper left ramp",
+    "el": "Trigger4",
+    "at": [
+     335,
+     349
+    ]
+   },
+   "2": {
+    "name": "Upper center ramp",
+    "el": "Trigger5",
+    "at": [
+     430,
+     349
+    ]
+   },
+   "3": {
+    "name": "Upper right ramp",
+    "el": "Trigger6",
+    "at": [
+     526,
+     348
+    ]
+   },
+   "4": {
+    "name": "Right ramp",
+    "el": "Trigger7",
+    "at": [
+     806,
+     1081
+    ]
+   },
+   "5": {
+    "name": "Left target",
+    "el": "Target1",
+    "at": [
+     111,
+     1041
+    ]
+   },
+   "6": {
+    "name": "Lower right target",
+    "el": "Target2",
+    "at": [
+     715,
+     1120
+    ]
+   },
+   "7": {
+    "name": "Upper right target, bottom",
+    "el": "Target3",
+    "at": [
+     759,
+     597
+    ]
+   },
+   "8": {
+    "name": "Upper right target, middle",
+    "el": "Target4",
+    "at": [
+     691,
+     538
+    ]
+   },
+   "9": {
+    "name": "Upper right target, top",
+    "el": "Target5",
+    "at": [
+     627,
+     473
+    ]
+   },
+   "10": {
+    "name": "Spinner",
+    "el": "Spinner1",
+    "at": [
+     215,
+     971
+    ]
+   },
+   "11": {
+    "name": "Bumper",
+    "el": "Bumper1",
+    "at": [
+     402,
+     716
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "The goal",
+    "all": true,
+    "shots": {
+     "1": "Double",
+     "2": "Collect",
+     "3": "Double",
+     "4": "Triple",
+     "5": "Multi",
+     "6": "Multi",
+     "7": "Multi",
+     "8": "Multi",
+     "9": "Multi",
+     "10": "Bonus",
+     "11": "1000"
+    },
+    "intro": "Score as many points as you can. *Raise the multiplier* with the 5 targets and fill your end-of-ball bonus.",
+    "note": "Start with targets [5] [6] [7] [8] [9]: each new lit target increases your points."
+   },
+   {
+    "title": "Score Multiplier",
+    "steps": [
+     "Hit targets [5] [6] [7] [8] [9], in any order you like.",
+     "Each lit target raises the multiplier: x2, x5, x10, x20, then x40.",
+     "Once it's up, make the most of it: it applies to your points, except the bumper [11], which is always worth 1000.",
+     "It drops back to x1 on the next ball."
+    ]
+   },
+   {
+    "title": "Double and Triple Bonus",
+    "steps": [
+     "Pass through [1] or [3] to light the Double Bonus.",
+     "Then pass through [2] to collect it: your bonus will count double.",
+     "The Triple Bonus is now lit. Pass through [4] to collect it."
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Bonus",
+      "It is counted at the end of the ball, at 1000 points per unit. The targets raise it, as does the spinner [10] and the slingshots, more slowly."
+     ],
+     [
+      "Free games",
+      "Aim for 560,000, 720,000 then 999,000 points to win free games."
+     ],
+     [
+      "Tilt",
+      "Nudge the cabinet with restraint: a tilt locks the table."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}
