@@ -1,0 +1,119 @@
+{
+ "guide": {
+  "id": "minions",
+  "vps": [
+   "0shM2rcl"
+  ],
+  "title": "Minions",
+  "sub": "Original · 2017",
+  "source": "Rédigée pour Cyber Pinball d’après le texte de règles rangé dans la table, les extraits du script de la table, relevés par la borne.",
+  "shots": {
+   "1": {
+    "name": "Couloir extérieur gauche",
+    "el": "LeftOutLaneTrigger",
+    "at": [
+     46,
+     1556
+    ]
+   },
+   "2": {
+    "name": "Couloir intérieur gauche",
+    "el": "LeftInLaneTrigger",
+    "at": [
+     116,
+     1560
+    ]
+   },
+   "3": {
+    "name": "Couloir intérieur droit",
+    "el": "RightInLaneTrigger",
+    "at": [
+     747,
+     1559
+    ]
+   },
+   "4": {
+    "name": "Couloir extérieur droit",
+    "el": "RightOutLaneTrigger",
+    "at": [
+     817,
+     1552
+    ]
+   },
+   "5": {
+    "name": "Minion popups",
+    "at": [
+     428,
+     1115
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {
+     "1": "Couloir",
+     "2": "Couloir",
+     "3": "Couloir",
+     "4": "Couloir",
+     "5": "Popups"
+    },
+    "intro": "Remplis *cinq objectifs* pour pouvoir tenter le *tir à 50 MILLION* : cibles, Hideout et popups, multiball, rampes, couloirs.",
+    "note": "Commence par les cibles et les couloirs [1] [2] [3] [4]."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Lance un multiball et joue-le : il compte pour l'un des cinq objectifs.",
+     "Pendant le multiball, vise les jackpots.",
+     "Un JACKPOT affiche *250 000* points."
+    ]
+   },
+   {
+    "title": "Mode final",
+    "steps": [
+     "Complète toutes les cibles.",
+     "Ouvre le Hideout, puis abats les trois Minion popups [5].",
+     "Fais un multiball.",
+     "Monte toutes les rampes.",
+     "Passe dans les couloirs [1] [2] [3] [4] et valide Collect Lanes quatre fois.",
+     "Tente alors le tir à 50 MILLION."
+    ],
+    "final": "Le tir à 50 MILLION"
+   },
+   {
+    "title": "Autres objectifs",
+    "tips": [
+     [
+      "Hideout",
+      "Son switch te laisse 15 secondes pour entrer. Enchaîne vite."
+     ],
+     [
+      "Cibles",
+      "Les compléter rapporte des points : de 10 000 à 250 000."
+     ],
+     [
+      "Collect Lanes",
+      "Valide-le quatre fois pour entendre les quatre narrations."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Couloirs",
+      "Avec une seule bille en jeu, allume les quatre couloirs [1] [2] [3] [4] : tu gagnes 15 secondes de sauvegarde de bille."
+     ],
+     [
+      "Points",
+      "Chaque couloir vaut 1 000 points, chaque slingshot 500."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

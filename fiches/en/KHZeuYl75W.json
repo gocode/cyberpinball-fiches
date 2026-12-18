@@ -1,0 +1,175 @@
+{
+ "guide": {
+  "id": "killer-klowns",
+  "vps": [
+   "KHZeuYl75W"
+  ],
+  "title": "Killer Klowns",
+  "sub": "Original · 2023",
+  "source": "Written for Cyber Pinball from the rules text stored on the table.",
+  "shots": {
+   "1": {
+    "name": "Hurricane ramp",
+    "el": "sw61",
+    "at": [
+     714,
+     724
+    ]
+   },
+   "2": {
+    "name": "Comet ramp",
+    "el": "sw63",
+    "at": [
+     404,
+     718
+    ]
+   },
+   "3": {
+    "name": "Juggler",
+    "el": [
+     "LeftJuggler",
+     "RightJuggler"
+    ],
+    "at": [
+     488,
+     197
+    ]
+   },
+   "4": {
+    "name": "Ducks (3 drop targets)",
+    "el": [
+     "sw35",
+     "sw34",
+     "sw33"
+    ],
+    "at": [
+     103,
+     1000
+    ]
+   },
+   "5": {
+    "name": "Cats (4 targets)",
+    "el": [
+     "sw42",
+     "sw43",
+     "sw44",
+     "sw45"
+    ],
+    "at": [
+     761,
+     1023
+    ]
+   },
+   "6": {
+    "name": "Dummy",
+    "el": "sw55",
+    "at": [
+     539,
+     812
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "Goal",
+    "all": true,
+    "shots": {
+     "1": "Millions",
+     "2": "Millions",
+     "3": "Jackpot",
+     "4": "Locks",
+     "5": "Mystery",
+     "6": "Bonus X"
+    },
+    "intro": "Light the letters of *PALACE* for the Jackpot, start the *Multiball* and complete the *Clown's Face* for Clown Time.",
+    "note": "Start with the Ducks [4]: they light the locks."
+   },
+   {
+    "title": "Multiball",
+    "paths": [
+     [
+      "r",
+      4
+     ],
+     [
+      "l",
+      3
+     ],
+     [
+      "l",
+      1,
+      2
+     ]
+    ],
+    "steps": [
+     "Clear the Ducks [4] to light the locks. The first time, both light up.",
+     "Lock 2 balls in the Juggler [3], then launch the third.",
+     "Chain the Hurricane ramp [1]: 1M, 2M, 5M, and it starts over.",
+     "Hit the Ferris Wheel lane (far back left) for 750K, then 1M and 2M if you chain the balls quickly.",
+     "Keep it going: with one ball left, scores are multiplied (2x, 3x or 5x) for at least 15 seconds. The Jackpot is not multiplied."
+    ]
+   },
+   {
+    "title": "Clown Time",
+    "steps": [
+     "Light all 6 parts of the Clown's Face: Ferris Wheel, Hurricane [1], Dummy [6], Ducks [4], Cats [5] and the 300K shot from the Comet [2].",
+     "When the face flashes, shoot the Hurricane ramp [1] to start Clown Time.",
+     "For 25 seconds, every target is worth 50K.",
+     "The big shots (Hurricane [1], Comet [2], Ferris Wheel) increase: 500K, 750K, then 1M each time."
+    ]
+   },
+   {
+    "title": "Jackpot and shots",
+    "tips": [
+     [
+      "PALACE",
+      "Earn letters from the skill shot, from the Hurricane ramp's millions [1], or by shooting it right after clearing the Ducks [4] or Cats [5]."
+     ],
+     [
+      "Jackpot",
+      "Full PALACE: you have 30 seconds to shoot the Juggler [3]. It starts at 5M and grows with the ramps."
+     ],
+     [
+      "Hurricane",
+      "Timed shots: 200K, 225K, then 1M at will. Ramp unlit? Complete the Cats [5]."
+     ],
+     [
+      "Comet",
+      "100K, 200K, 300K, then 1M. After your first million, hit something else and the series is broken."
+     ],
+     [
+      "Mystery",
+      "The Cats [5] light it in the Juggler [3]: points, extra ball, multiplied scores or even nothing."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Skill shot",
+      "The launched ball passes through the Hurricane ramp: shoot it back into the ramp [1]. A PALACE letter and 500K, up to 2M."
+     ],
+     [
+      "Ferris Wheel",
+      "Its bonus starts at 250K and climbs with the bumpers and the Ducks [4], up to 1M. The 3 Ducks relight it."
+     ],
+     [
+      "Quick Score",
+      "Shoot the Ferris Wheel right after passing through the right return lane."
+     ],
+     [
+      "Dummy",
+      "After the Ferris Wheel, it stays lit for about 20 seconds and raises the bonus multiplier, which can light the extra ball."
+     ],
+     [
+      "Caution",
+      "Missing the Dummy [6] often costs you the ball: only aim for it if it pays off big."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

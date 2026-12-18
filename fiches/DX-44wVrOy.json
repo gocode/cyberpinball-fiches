@@ -1,0 +1,209 @@
+{
+ "guide": {
+  "id": "killer-instinct",
+  "vps": [
+   "DX-44wVrOy"
+  ],
+  "title": "Killer Instinct",
+  "sub": "Original · 2024",
+  "source": "Rédigée pour Cyber Pinball d’après le texte de règles rangé dans la table, les extraits du script de la table, relevés par la borne.",
+  "shots": {
+   "1": {
+    "name": "Trou de lock",
+    "el": "Lock",
+    "at": [
+     738,
+     690
+    ]
+   },
+   "2": {
+    "name": "Trou de gauche",
+    "el": "JackalHole",
+    "at": [
+     161,
+     591
+    ]
+   },
+   "3": {
+    "name": "Cible des combats",
+    "el": "Target9",
+    "at": [
+     614,
+     677
+    ]
+   },
+   "4": {
+    "name": "Orbite gauche",
+    "el": "sw8",
+    "at": [
+     107,
+     266
+    ]
+   },
+   "5": {
+    "name": "Orbite droite",
+    "el": "sw7",
+    "at": [
+     876,
+     333
+    ]
+   },
+   "6": {
+    "name": "Spinner gauche",
+    "el": "Spinner1",
+    "at": [
+     103,
+     791
+    ]
+   },
+   "7": {
+    "name": "Spinner droit",
+    "el": "Spinner2",
+    "at": [
+     802,
+     960
+    ]
+   },
+   "8": {
+    "name": "Bumpers",
+    "el": [
+     "Bumper1",
+     "Bumper2",
+     "Bumper3"
+    ],
+    "at": [
+     667,
+     490
+    ]
+   },
+   "9": {
+    "name": "Couloir du haut",
+    "el": "sw6",
+    "at": [
+     767,
+     317
+    ]
+   },
+   "10": {
+    "name": "Banc de six cibles",
+    "el": [
+     "Target2",
+     "Target4",
+     "Target5",
+     "Target7",
+     "Target10",
+     "Target8"
+    ],
+    "at": [
+     376,
+     549
+    ]
+   },
+   "11": {
+    "name": "Cible basse gauche",
+    "el": "Target13",
+    "at": [
+     112,
+     1102
+    ]
+   },
+   "12": {
+    "name": "Cible basse droite",
+    "el": "Target1",
+    "at": [
+     810,
+     1245
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {
+     "1": "Lock",
+     "2": "Récompenses",
+     "3": "Combats",
+     "4": "Orbite",
+     "5": "Orbite",
+     "6": "Spinner",
+     "7": "Spinner",
+     "8": "Bumpers",
+     "9": "Skill",
+     "10": "Cibles",
+     "11": "Cible",
+     "12": "Cible"
+    },
+    "intro": "Marque le plus de points en *gagnant des combats* et en lançant le *multiball*. Tu as 3 billes.",
+    "note": "Commence par la cible [3] pour lancer un combat."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Quand le lock est allumé, envoie la bille dans le trou [1].",
+     "Bloque 3 billes pour lancer le grand multiball.",
+     "Jackpots actifs : vise les tirs qui clignotent, comme [1], [2], [4] ou [5].",
+     "Quand la cible [3] clignote pour le Super Jackpot, frappe-la. Les jackpots repartent ensuite."
+    ]
+   },
+   {
+    "title": "Les combats",
+    "tips": [
+     [
+      "Lancer",
+      "Sans combat en cours, frappe la cible [3]."
+     ],
+     [
+      "Spinners",
+      "Selon le combat, fais tourner [6] et [7] : 3 000 points de plus à chaque tour."
+     ],
+     [
+      "Bumpers",
+      "Un combat demande les bumpers [8] : 5 000 points de plus par coup."
+     ],
+     [
+      "Orbites",
+      "Un combat demande les orbites [4] et [5] : 70 000 points par passage."
+     ],
+     [
+      "Cibles",
+      "D'autres combats visent le banc [10], les cibles [11] et [12], ou les tirs qui clignotent."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "paths": [
+     [
+      "plunger",
+      9
+     ]
+    ],
+    "tips": [
+     [
+      "Skill shot",
+      "Au lancement, vise le couloir [9] ou la cible [3]."
+     ],
+     [
+      "Trou de gauche",
+      "Allumé, le trou [2] donne une récompense au hasard. Il peut aussi donner l'Extra Ball."
+     ],
+     [
+      "Multiplicateur",
+      "Quand son voyant est allumé, la cible [3] augmente le multiplicateur de plateau, jusqu'à x5."
+     ],
+     [
+      "Jackpot",
+      "Quand son voyant est allumé, la cible [3] ajoute 50 000 au jackpot."
+     ],
+     [
+      "Couloirs extérieurs",
+      "Ils valent 50 000. S'ils sont allumés, tu gagnes aussi 5 secondes de sauvegarde de bille."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

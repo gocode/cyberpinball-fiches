@@ -1,0 +1,119 @@
+{
+ "guide": {
+  "id": "minions",
+  "vps": [
+   "0shM2rcl"
+  ],
+  "title": "Minions",
+  "sub": "Original · 2017",
+  "source": "Written for Cyber Pinball based on the rulebook text stored in the table, and script excerpts read from the cabinet.",
+  "shots": {
+   "1": {
+    "name": "Outer left lane",
+    "el": "LeftOutLaneTrigger",
+    "at": [
+     46,
+     1556
+    ]
+   },
+   "2": {
+    "name": "Inner left lane",
+    "el": "LeftInLaneTrigger",
+    "at": [
+     116,
+     1560
+    ]
+   },
+   "3": {
+    "name": "Inner right lane",
+    "el": "RightInLaneTrigger",
+    "at": [
+     747,
+     1559
+    ]
+   },
+   "4": {
+    "name": "Outer right lane",
+    "el": "RightOutLaneTrigger",
+    "at": [
+     817,
+     1552
+    ]
+   },
+   "5": {
+    "name": "Minion popups",
+    "at": [
+     428,
+     1115
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "The goal",
+    "all": true,
+    "shots": {
+     "1": "Lane",
+     "2": "Lane",
+     "3": "Lane",
+     "4": "Lane",
+     "5": "Popups"
+    },
+    "intro": "Complete *five objectives* to unlock the *50 MILLION shot*: targets, Hideout and popups, multiball, ramps, lanes.",
+    "note": "Start with the targets and the lanes [1] [2] [3] [4]."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Start a multiball and play it: it counts toward one of the five objectives.",
+     "During multiball, aim for the jackpots.",
+     "A JACKPOT scores *250,000* points."
+    ]
+   },
+   {
+    "title": "Final mode",
+    "steps": [
+     "Complete all the targets.",
+     "Open the Hideout, then knock down the three Minion popups [5].",
+     "Do a multiball.",
+     "Raise all the ramps.",
+     "Go through the lanes [1] [2] [3] [4] and complete Collect Lanes four times.",
+     "Then attempt the 50 MILLION shot."
+    ],
+    "final": "The 50 MILLION shot"
+   },
+   {
+    "title": "Other objectives",
+    "tips": [
+     [
+      "Hideout",
+      "Its switch gives you 15 seconds to enter. Chain it quickly."
+     ],
+     [
+      "Targets",
+      "Completing them scores points: from 10,000 to 250,000."
+     ],
+     [
+      "Collect Lanes",
+      "Complete it four times to hear all four narrations."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Lanes",
+      "With only one ball in play, light all four lanes [1] [2] [3] [4]: you earn 15 seconds of ball save."
+     ],
+     [
+      "Points",
+      "Each lane is worth 1,000 points, each slingshot 500."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

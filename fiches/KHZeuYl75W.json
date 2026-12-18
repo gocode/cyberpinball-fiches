@@ -1,0 +1,175 @@
+{
+ "guide": {
+  "id": "killer-klowns",
+  "vps": [
+   "KHZeuYl75W"
+  ],
+  "title": "Killer Klowns",
+  "sub": "Original · 2023",
+  "source": "Rédigée pour Cyber Pinball d’après le texte de règles rangé dans la table.",
+  "shots": {
+   "1": {
+    "name": "Rampe Hurricane",
+    "el": "sw61",
+    "at": [
+     714,
+     724
+    ]
+   },
+   "2": {
+    "name": "Rampe Comet",
+    "el": "sw63",
+    "at": [
+     404,
+     718
+    ]
+   },
+   "3": {
+    "name": "Juggler",
+    "el": [
+     "LeftJuggler",
+     "RightJuggler"
+    ],
+    "at": [
+     488,
+     197
+    ]
+   },
+   "4": {
+    "name": "Ducks (3 cibles tombantes)",
+    "el": [
+     "sw35",
+     "sw34",
+     "sw33"
+    ],
+    "at": [
+     103,
+     1000
+    ]
+   },
+   "5": {
+    "name": "Cats (4 cibles)",
+    "el": [
+     "sw42",
+     "sw43",
+     "sw44",
+     "sw45"
+    ],
+    "at": [
+     761,
+     1023
+    ]
+   },
+   "6": {
+    "name": "Dummy",
+    "el": "sw55",
+    "at": [
+     539,
+     812
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {
+     "1": "Millions",
+     "2": "Millions",
+     "3": "Jackpot",
+     "4": "Locks",
+     "5": "Mystery",
+     "6": "Bonus X"
+    },
+    "intro": "Allume les lettres de *PALACE* pour le Jackpot, lance le *Multiball* et complète le *Clown's Face* pour le Clown Time.",
+    "note": "Commence par les Ducks [4] : ils allument les locks."
+   },
+   {
+    "title": "Multiball",
+    "paths": [
+     [
+      "r",
+      4
+     ],
+     [
+      "l",
+      3
+     ],
+     [
+      "l",
+      1,
+      2
+     ]
+    ],
+    "steps": [
+     "Abats les Ducks [4] pour allumer les locks. La première fois, les deux s'allument.",
+     "Bloque 2 billes dans le Juggler [3], puis lance la troisième.",
+     "Enchaîne la rampe Hurricane [1] : 1M, 2M, 5M, et ça recommence.",
+     "Le couloir de la Ferris Wheel, au fond à gauche, donne 750K, puis 1M et 2M si tu enchaînes vite les billes.",
+     "Fais durer : quand il te reste une bille, les scores sont multipliés (2x, 3x ou 5x) au moins 15 secondes. Le Jackpot n'est pas multiplié."
+    ]
+   },
+   {
+    "title": "Clown Time",
+    "steps": [
+     "Allume les 6 parties du Clown's Face : Ferris Wheel, Hurricane [1], Dummy [6], Ducks [4], Cats [5] et le tir à 300K de la Comet [2].",
+     "Quand le visage clignote, tire la rampe Hurricane [1] pour lancer le Clown Time.",
+     "Pendant 25 secondes, chaque cible vaut 50K.",
+     "Les gros tirs (Hurricane [1], Comet [2], Ferris Wheel) montent : 500K, 750K, puis 1M à chaque fois."
+    ]
+   },
+   {
+    "title": "Jackpot et tirs",
+    "tips": [
+     [
+      "PALACE",
+      "Gagne des lettres au skill shot, avec les millions de la rampe [1], ou en la tirant juste après avoir fini les Ducks [4] ou les Cats [5]."
+     ],
+     [
+      "Jackpot",
+      "PALACE complet : tu as 30 secondes pour tirer le Juggler [3]. Il part de 5M et grossit avec les rampes."
+     ],
+     [
+      "Hurricane",
+      "Tirs chronométrés : 200K, 225K, puis 1M à volonté. Rampe éteinte ? Complète les Cats [5]."
+     ],
+     [
+      "Comet",
+      "100K, 200K, 300K, puis 1M. Après ton premier million, touche autre chose et la série est coupée."
+     ],
+     [
+      "Mystery",
+      "Les Cats [5] l'allument dans le Juggler [3] : points, extra ball, scores multipliés ou même rien."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Skill shot",
+      "La bille lancée parcourt la rampe Hurricane : renvoie-la dedans [1]. Lettre de PALACE et 500K, jusqu'à 2M."
+     ],
+     [
+      "Ferris Wheel",
+      "Son bonus part de 250K et grimpe avec les bumpers et les Ducks [4], jusqu'à 1M. Les 3 Ducks le rallument."
+     ],
+     [
+      "Quick Score",
+      "Tire la Ferris Wheel juste après un passage dans le couloir de retour droit."
+     ],
+     [
+      "Dummy",
+      "Après la Ferris Wheel, il reste allumé environ 20 secondes et monte le multiplicateur de bonus, qui peut allumer l'extra ball."
+     ],
+     [
+      "Prudence",
+      "Rater le Dummy [6] coûte souvent la bille : ne le vise que s'il rapporte gros."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

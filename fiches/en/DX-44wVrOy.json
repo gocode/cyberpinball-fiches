@@ -1,0 +1,209 @@
+{
+ "guide": {
+  "id": "killer-instinct",
+  "vps": [
+   "DX-44wVrOy"
+  ],
+  "title": "Killer Instinct",
+  "sub": "Original · 2024",
+  "source": "Written for Cyber Pinball from the rule text stored in the table and script extracts read by the cabinet.",
+  "shots": {
+   "1": {
+    "name": "Lock hole",
+    "el": "Lock",
+    "at": [
+     738,
+     690
+    ]
+   },
+   "2": {
+    "name": "Left hole",
+    "el": "JackalHole",
+    "at": [
+     161,
+     591
+    ]
+   },
+   "3": {
+    "name": "Battle target",
+    "el": "Target9",
+    "at": [
+     614,
+     677
+    ]
+   },
+   "4": {
+    "name": "Left orbit",
+    "el": "sw8",
+    "at": [
+     107,
+     266
+    ]
+   },
+   "5": {
+    "name": "Right orbit",
+    "el": "sw7",
+    "at": [
+     876,
+     333
+    ]
+   },
+   "6": {
+    "name": "Left spinner",
+    "el": "Spinner1",
+    "at": [
+     103,
+     791
+    ]
+   },
+   "7": {
+    "name": "Right spinner",
+    "el": "Spinner2",
+    "at": [
+     802,
+     960
+    ]
+   },
+   "8": {
+    "name": "Bumpers",
+    "el": [
+     "Bumper1",
+     "Bumper2",
+     "Bumper3"
+    ],
+    "at": [
+     667,
+     490
+    ]
+   },
+   "9": {
+    "name": "Top lane",
+    "el": "sw6",
+    "at": [
+     767,
+     317
+    ]
+   },
+   "10": {
+    "name": "Six-target bank",
+    "el": [
+     "Target2",
+     "Target4",
+     "Target5",
+     "Target7",
+     "Target10",
+     "Target8"
+    ],
+    "at": [
+     376,
+     549
+    ]
+   },
+   "11": {
+    "name": "Lower left target",
+    "el": "Target13",
+    "at": [
+     112,
+     1102
+    ]
+   },
+   "12": {
+    "name": "Lower right target",
+    "el": "Target1",
+    "at": [
+     810,
+     1245
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "The goal",
+    "all": true,
+    "shots": {
+     "1": "Lock",
+     "2": "Rewards",
+     "3": "Battles",
+     "4": "Orbit",
+     "5": "Orbit",
+     "6": "Spinner",
+     "7": "Spinner",
+     "8": "Bumpers",
+     "9": "Skill",
+     "10": "Targets",
+     "11": "Target",
+     "12": "Target"
+    },
+    "intro": "Score the most points by *winning battles* and starting the *multiball*. You have 3 balls.",
+    "note": "Start by hitting target [3] to launch a battle."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "When the lock is lit, send the ball into hole [1].",
+     "Lock 3 balls to start the grand multiball.",
+     "Active jackpots: aim for the flashing shots, such as [1], [2], [4] or [5].",
+     "When target [3] flashes for the Super Jackpot, hit it. The jackpots then restart."
+    ]
+   },
+   {
+    "title": "Battles",
+    "tips": [
+     [
+      "Launch",
+      "Without a battle in progress, hit target [3]."
+     ],
+     [
+      "Spinners",
+      "Depending on the battle, spin [6] and [7]: 3,000 more points per turn."
+     ],
+     [
+      "Bumpers",
+      "A battle requires bumpers [8]: 5,000 more points per hit."
+     ],
+     [
+      "Orbits",
+      "A battle requires orbits [4] and [5]: 70,000 points per pass."
+     ],
+     [
+      "Targets",
+      "Other battles call for the bank [10], targets [11] and [12], or the flashing shots."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "paths": [
+     [
+      "plunger",
+      9
+     ]
+    ],
+    "tips": [
+     [
+      "Skill shot",
+      "At launch, aim for lane [9] or target [3]."
+     ],
+     [
+      "Left hole",
+      "When lit, hole [2] gives a random reward. It can also give the Extra Ball."
+     ],
+     [
+      "Multiplier",
+      "When its light is on, target [3] raises the playfield multiplier, up to x5."
+     ],
+     [
+      "Jackpot",
+      "When its light is on, target [3] adds 50,000 to the jackpot."
+     ],
+     [
+      "Outer lanes",
+      "They are worth 50,000. If lit, you also earn 5 seconds of ball save."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

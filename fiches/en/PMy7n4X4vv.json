@@ -1,0 +1,168 @@
+{
+ "guide": {
+  "id": "hellraiser",
+  "vps": [
+   "PMy7n4X4vv"
+  ],
+  "title": "Hellraiser",
+  "sub": "Original · 2022",
+  "source": "Written for Cyber Pinball from excerpts of the table script, captured from the cabinet.",
+  "shots": {
+   "1": {
+    "name": "Skill shot target",
+    "el": "Target001",
+    "at": [
+     345,
+     927
+    ]
+   },
+   "2": {
+    "name": "Upper left ramp",
+    "el": "Trigger008",
+    "at": [
+     324,
+     339
+    ]
+   },
+   "3": {
+    "name": "Upper right ramp",
+    "el": "Trigger009",
+    "at": [
+     663,
+     412
+    ]
+   },
+   "4": {
+    "name": "Left side target",
+    "el": "Target003",
+    "at": [
+     54,
+     921
+    ]
+   },
+   "5": {
+    "name": "Bumpers",
+    "el": [
+     "Bumper1",
+     "Bumper2",
+     "Bumper3"
+    ],
+    "at": [
+     176,
+     910
+    ]
+   },
+   "6": {
+    "name": "Right loop",
+    "el": "Trigger005",
+    "at": [
+     899,
+     586
+    ]
+   },
+   "7": {
+    "name": "Lower left target",
+    "el": "Target002",
+    "at": [
+     100,
+     1339
+    ]
+   },
+   "8": {
+    "name": "Left outer lane",
+    "el": "Trigger001",
+    "at": [
+     54,
+     1634
+    ]
+   },
+   "9": {
+    "name": "Left inner lane",
+    "el": "Trigger002",
+    "at": [
+     130,
+     1589
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "The goal",
+    "all": true,
+    "shots": {
+     "1": "Skill",
+     "2": "Treasure",
+     "3": "Ramp",
+     "4": "Target",
+     "5": "Bumpers",
+     "6": "Loop",
+     "7": "Treasure",
+     "8": "Secret",
+     "9": "Secret"
+    },
+    "intro": "Score as many points as you can in *3 balls*: aim for the lit shots, start modes and multiballs.",
+    "note": "Start with the skill shot [1], then work the upper ramps [2] and [3]."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "When the lock is lit, go through [2] or [3]: the ramp raises.",
+     "In the arrow multiball, shoot the lit arrows, such as [3] or [4], for jackpots.",
+     "After 3 arrows are completed, the *super jackpot* lights up."
+    ]
+   },
+   {
+    "title": "Other modes",
+    "tips": [
+     [
+      "Treasure",
+      "Hit [2] 5 times or [7] 5 times to prepare it. Once it is ready, go through [2] to collect it."
+     ],
+     [
+      "BRUJA letters",
+      "Go through [2] or [3] when they are lit to add a letter."
+     ],
+     [
+      "Super bumpers",
+      "Keep hitting the bumpers [5] to light them: each hit goes from 125,000 to 375,000."
+     ],
+     [
+      "Bumpers and targets mode",
+      "In this mode, hit the bumpers [5] and the targets [1], [7] and [4]."
+     ],
+     [
+      "Extra ball",
+      "When the extra ball is in play, aim for the lit ramps, such as [2], [3] or the loop [6]."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Skill shot",
+      "Hit [1]: you earn a BRUJA letter and 5 seconds of ball save."
+     ],
+     [
+      "Secrets",
+      "On the skill shot, [8] is worth 20,000,000, [6] 6,000,000 and [9] 5,000,000. Each adds 10 seconds of ball save and raises the multiplier."
+     ],
+     [
+      "Slingshots",
+      "If the ball hits a slingshot, the skill shot is lost."
+     ],
+     [
+      "Extra ball",
+      "When it is lit, hit [1] to take it."
+     ],
+     [
+      "Ball save",
+      "If the ball drains during the ball save, *SOUL SAVED*: it comes back."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

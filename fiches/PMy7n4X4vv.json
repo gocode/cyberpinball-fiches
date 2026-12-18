@@ -1,0 +1,168 @@
+{
+ "guide": {
+  "id": "hellraiser",
+  "vps": [
+   "PMy7n4X4vv"
+  ],
+  "title": "Hellraiser",
+  "sub": "Original · 2022",
+  "source": "Rédigée pour Cyber Pinball d’après les extraits du script de la table, relevés par la borne.",
+  "shots": {
+   "1": {
+    "name": "Cible du skill shot",
+    "el": "Target001",
+    "at": [
+     345,
+     927
+    ]
+   },
+   "2": {
+    "name": "Passage haut gauche",
+    "el": "Trigger008",
+    "at": [
+     324,
+     339
+    ]
+   },
+   "3": {
+    "name": "Passage haut droit",
+    "el": "Trigger009",
+    "at": [
+     663,
+     412
+    ]
+   },
+   "4": {
+    "name": "Cible du bord gauche",
+    "el": "Target003",
+    "at": [
+     54,
+     921
+    ]
+   },
+   "5": {
+    "name": "Bumpers",
+    "el": [
+     "Bumper1",
+     "Bumper2",
+     "Bumper3"
+    ],
+    "at": [
+     176,
+     910
+    ]
+   },
+   "6": {
+    "name": "Boucle droite",
+    "el": "Trigger005",
+    "at": [
+     899,
+     586
+    ]
+   },
+   "7": {
+    "name": "Cible basse gauche",
+    "el": "Target002",
+    "at": [
+     100,
+     1339
+    ]
+   },
+   "8": {
+    "name": "Couloir extérieur gauche",
+    "el": "Trigger001",
+    "at": [
+     54,
+     1634
+    ]
+   },
+   "9": {
+    "name": "Couloir intérieur gauche",
+    "el": "Trigger002",
+    "at": [
+     130,
+     1589
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {
+     "1": "Skill",
+     "2": "Trésor",
+     "3": "Passage",
+     "4": "Cible",
+     "5": "Bumpers",
+     "6": "Boucle",
+     "7": "Trésor",
+     "8": "Secret",
+     "9": "Secret"
+    },
+    "intro": "Marque un maximum de points en *3 billes* : vise les tirs allumés, lance les modes et les multiballs.",
+    "note": "Commence par le skill shot [1], puis travaille les passages du haut [2] et [3]."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Quand le lock est allumé, passe par [2] ou [3] : la rampe se lève.",
+     "Dans le multiball à flèches, tire les flèches allumées, comme [3] ou [4], pour les jackpots.",
+     "Après 3 flèches réussies, le *super jackpot* s'allume."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Trésor",
+      "Touche 5 fois [2] ou 5 fois [7] pour le préparer. S'il est prêt, passe par [2] pour l'encaisser."
+     ],
+     [
+      "Lettres BRUJA",
+      "Passe par [2] ou [3] quand ils sont allumés pour ajouter une lettre."
+     ],
+     [
+      "Super bumpers",
+      "Insiste sur les bumpers [5] pour les allumer : chaque coup passe de 125 000 à 375 000."
+     ],
+     [
+      "Mode bumpers et cibles",
+      "Dans ce mode, touche les bumpers [5] et les cibles [1], [7] et [4]."
+     ],
+     [
+      "Bille en plus",
+      "Quand l'ajout de bille est en jeu, vise les passages allumés, comme [2], [3] ou la boucle [6]."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Skill shot",
+      "Touche [1] : tu gagnes une lettre BRUJA et 5 secondes de sauvegarde de bille."
+     ],
+     [
+      "Secrets",
+      "Au skill shot, [8] vaut 20 000 000, [6] 6 000 000 et [9] 5 000 000. Chacun ajoute 10 secondes de sauvegarde et monte le multiplicateur."
+     ],
+     [
+      "Slingshots",
+      "Si la bille touche un slingshot, le skill shot est perdu."
+     ],
+     [
+      "Extra ball",
+      "Quand elle est allumée, touche [1] pour la prendre."
+     ],
+     [
+      "Sauvegarde",
+      "Si la bille se vide pendant la sauvegarde, *SOUL SAVED* : elle revient."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}
