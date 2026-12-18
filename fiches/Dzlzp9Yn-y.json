@@ -1,0 +1,132 @@
+{
+ "guide": {
+  "id": "fireworks-mania",
+  "vps": [
+   "Dzlzp9Yn-y"
+  ],
+  "title": "Fireworks Mania ",
+  "sub": "Original · 2026",
+  "source": "Rédigée pour Cyber Pinball d’après le texte de règles rangé dans la table, les extraits du script de la table, relevés par la borne, carte d'instructions (copie de l'atelier).",
+  "shots": {
+   "1": {
+    "name": "Bumpers",
+    "el": [
+     "Bumper1",
+     "Bumper2",
+     "Bumper3",
+     "Bumper4"
+    ],
+    "at": [
+     453,
+     712
+    ]
+   },
+   "2": {
+    "name": "Cibles Firecrackers",
+    "el": [
+     "Target007",
+     "Target009",
+     "Target010",
+     "Target005",
+     "Target008"
+    ],
+    "at": [
+     111,
+     1340
+    ]
+   },
+   "3": {
+    "name": "Cibles Flamingos",
+    "el": [
+     "FlamingoTarget1",
+     "FlamingoTarget2",
+     "FlamingoTarget3",
+     "FlamingoTarget4"
+    ],
+    "at": [
+     743,
+     991
+    ]
+   },
+   "4": {
+    "name": "Kicker",
+    "el": "Kicker001",
+    "at": [
+     118,
+     622
+    ]
+   },
+   "5": {
+    "name": "Spinner",
+    "el": "Spinner",
+    "at": [
+     48,
+     872
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {
+     "1": "Fireworks",
+     "2": "Firecrackers",
+     "3": "Flamingos",
+     "4": "500",
+     "5": "70"
+    },
+    "intro": "Marque le plus de points en faisant monter *trois bonus* : Fireworks, Firecrackers et Flamingos.",
+    "note": "Commence par les bumpers [1] : leur bonus est le plus gros."
+   },
+   {
+    "title": "Les trois bonus",
+    "tips": [
+     [
+      "Fireworks",
+      "Touche 25 fois les bumpers [1] : *10 000 points* de bonus."
+     ],
+     [
+      "Firecrackers",
+      "Fixe toutes les lumières des cibles [2] : *1 000 points* de bonus. Retoucher une cible déjà fixe la remet à clignoter."
+     ],
+     [
+      "Flamingos",
+      "Abats les quatre flamants [3] : *1 000 points* de bonus. Les cibles se relèvent ensuite."
+     ],
+     [
+      "Recommencer",
+      "Chaque bonus peut se refaire : ses lumières montent jusqu'à cinq niveaux."
+     ]
+    ]
+   },
+   {
+    "title": "Points et astuces",
+    "tips": [
+     [
+      "Rampes",
+      "La gauche vaut *750 points*, la droite 450."
+     ],
+     [
+      "Gros coups",
+      "Kicker [4] : 500 points. Bumpers [1] : 150 points par touche."
+     ],
+     [
+      "Petits coups",
+      "Couloirs intérieurs 90, flamant 80, spinner [5] 70, cible Firecrackers 50, haut du plateau 30, slingshot 20."
+     ],
+     [
+      "Shoot Again",
+      "Au lancement de la bille, tu es protégé pendant *15 secondes*."
+     ],
+     [
+      "Match",
+      "En fin de partie, si les deux derniers chiffres du score tombent juste, tu gagnes un crédit."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

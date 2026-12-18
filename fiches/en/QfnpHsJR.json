@@ -1,0 +1,92 @@
+{
+ "guide": {
+  "id": "michael-jackson",
+  "vps": [
+   "QfnpHsJR"
+  ],
+  "title": "Michael Jackson",
+  "sub": "Original · 2020",
+  "source": "Written for Cyber Pinball based on the rules text stored in the table.",
+  "shots": {
+   "1": {
+    "name": "5-target bank",
+    "el": [
+     "sw51",
+     "sw61",
+     "sw71",
+     "sw62",
+     "sw72"
+    ],
+    "at": [
+     368,
+     850
+    ]
+   },
+   "2": {
+    "name": "4-target bank",
+    "el": [
+     "sw40",
+     "sw50",
+     "sw60",
+     "sw70"
+    ],
+    "at": [
+     250,
+     117
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "The goal",
+    "all": true,
+    "shots": {
+     "1": "Bonus",
+     "2": "Special"
+    },
+    "intro": "Score as much as you can by *raising your bonus* and its multiplier. Aim for the extra ball and the Special.",
+    "note": "Start with bank [1] to build your bonus."
+   },
+   {
+    "title": "Double Scoring",
+    "tips": [
+     [
+      "Start",
+      "Pass under the center loop wire arch to light “Double Scoring”."
+     ],
+     [
+      "Duration",
+      "Double scoring lasts only a short time: use it right away."
+     ]
+    ]
+   },
+   {
+    "title": "Bonus and prizes",
+    "tips": [
+     [
+      "Bonus",
+      "A lit target on bank [1] advances the bonus by two steps. A side lane advances it by one step."
+     ],
+     [
+      "Multiplier",
+      "Complete the three upper lanes to increase the bonus multiplier."
+     ],
+     [
+      "Levels",
+      "Knock down the bank [2] targets in order to level up. At level 4, the Special lights up."
+     ],
+     [
+      "Special",
+      "Once lit, complete bank [2] in order again to collect it."
+     ],
+     [
+      "Extra ball",
+      "Finish the “Rock and Roll Lives” sequence, then take the center loop and the left lane when lit."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

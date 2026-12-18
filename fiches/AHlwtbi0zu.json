@@ -1,0 +1,169 @@
+{
+ "guide": {
+  "id": "scream",
+  "vps": [
+   "AHlwtbi0zu"
+  ],
+  "title": "Scream",
+  "sub": "Original · 2025",
+  "source": "Rédigée pour Cyber Pinball d’après le texte de règles rangé dans la table, les extraits du script de la table, relevés par la borne.",
+  "shots": {
+   "1": {
+    "name": "Entrée des modes",
+    "el": "Trigger017",
+    "at": [
+     345,
+     440
+    ]
+   },
+   "2": {
+    "name": "Cible de police",
+    "el": "Target001",
+    "at": [
+     77,
+     1289
+    ]
+   },
+   "3": {
+    "name": "Tir haut gauche",
+    "el": "Trigger016",
+    "at": [
+     154,
+     245
+    ]
+   },
+   "4": {
+    "name": "Tir haut droit",
+    "el": "Trigger015",
+    "at": [
+     659,
+     142
+    ]
+   },
+   "5": {
+    "name": "Tir côté gauche",
+    "el": "Trigger012",
+    "at": [
+     78,
+     1097
+    ]
+   },
+   "6": {
+    "name": "Tir milieu droit",
+    "el": "Trigger013",
+    "at": [
+     715,
+     1015
+    ]
+   },
+   "7": {
+    "name": "Tir centre droit",
+    "el": "Trigger014",
+    "at": [
+     558,
+     419
+    ]
+   },
+   "8": {
+    "name": "Tir extrême droit",
+    "el": "Trigger009",
+    "at": [
+     844,
+     279
+    ]
+   },
+   "9": {
+    "name": "Bumper",
+    "el": "Bumper1",
+    "at": [
+     787,
+     1330
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {
+     "1": "Mode",
+     "2": "Police",
+     "3": "Jackpot",
+     "4": "Jackpot",
+     "5": "Jackpot",
+     "6": "Jackpot",
+     "7": "Jackpot",
+     "8": "Super",
+     "9": "Bumper"
+    },
+    "intro": "Traque et *élimine tous les tueurs Ghostface*, de Woodsboro à New York, à travers les films Scream. Sauve Gale, Dewey et les adjoints.",
+    "note": "Commence par le tir [1] : il lance un mode quand aucun n'est en cours."
+   },
+   {
+    "title": "Multiball",
+    "intro": "Pendant un des multiballs, *les jackpots montent* à chaque retour sur le même tir.",
+    "steps": [
+     "Vise [3], [5], [6], [7] ou [8] : chaque tir paie un Jackpot.",
+     "Un Jackpot part de 1 000 000.",
+     "Refais le même tir : sa valeur grimpe, jusqu'à 5 fois la base."
+    ]
+   },
+   {
+    "title": "Modes et police",
+    "tips": [
+     [
+      "Modes",
+      "Lance-les avec [1]. Certains te demandent de toucher les cibles allumées."
+     ],
+     [
+      "Police",
+      "Touche 5 fois la cible [2] pour appeler la police."
+     ],
+     [
+      "Police Jackpot",
+      "Pendant la police, réussis 3 tirs en [3] ou [4]."
+     ],
+     [
+      "Weapons",
+      "Certains tirs allumés, comme [3], [4], [5], [6] ou [7], comptent pour les armes."
+     ],
+     [
+      "Weapons Super Jackpot",
+      "Quand il est allumé, va le chercher en [8]."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Skill shot",
+      "Au lancement, surveille le tir allumé : un Skill Shot et un Super Skill Shot sont à prendre."
+     ],
+     [
+      "Combo",
+      "Passe par [1] puis enchaîne aussitôt avec [3] ou [4]."
+     ],
+     [
+      "Mystery",
+      "Passe dans les quatre couloirs du bas."
+     ],
+     [
+      "Bumper Jackpot",
+      "Quand le bumper [9] est allumé, frappe-le."
+     ],
+     [
+      "Extra ball",
+      "Quand elle est allumée, tire en [6]."
+     ],
+     [
+      "Ball saver",
+      "Tu as 15 secondes de protection en début de bille."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

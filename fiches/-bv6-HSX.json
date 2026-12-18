@@ -1,0 +1,161 @@
+{
+ "guide": {
+  "id": "deadpool",
+  "vps": [
+   "-bv6-HSX"
+  ],
+  "title": "Deadpool",
+  "sub": "Zen Studios · 2014",
+  "source": "Rédigée pour Cyber Pinball d’après le texte de règles rangé dans la table, les extraits du script de la table, relevés par la borne.",
+  "shots": {
+   "1": {
+    "name": "Couloir extrême gauche",
+    "el": "Trigger010",
+    "at": [
+     56,
+     352
+    ]
+   },
+   "2": {
+    "name": "Tir de gauche",
+    "el": "Trigger012",
+    "at": [
+     207,
+     514
+    ]
+   },
+   "3": {
+    "name": "Tir du centre droit",
+    "el": "Trigger015",
+    "at": [
+     604,
+     562
+    ]
+   },
+   "4": {
+    "name": "Couloir extrême droit",
+    "el": "Trigger005",
+    "at": [
+     896,
+     317
+    ]
+   },
+   "5": {
+    "name": "Passage en haut à gauche",
+    "el": "Trigger013",
+    "at": [
+     159,
+     92
+    ]
+   },
+   "6": {
+    "name": "Cible du haut",
+    "el": "Target014",
+    "at": [
+     453,
+     372
+    ]
+   },
+   "7": {
+    "name": "Couloirs du haut",
+    "el": [
+     "Trigger006",
+     "Trigger007",
+     "Trigger008",
+     "Trigger009"
+    ],
+    "at": [
+     631,
+     218
+    ]
+   },
+   "8": {
+    "name": "Couloirs du bas",
+    "el": [
+     "Trigger001",
+     "Trigger002",
+     "Trigger003",
+     "Trigger004"
+    ],
+    "at": [
+     128,
+     1574
+    ]
+   },
+   "9": {
+    "name": "Second passage du haut",
+    "el": "Trigger014",
+    "at": [
+     299,
+     128
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {
+     "1": "Jackpot",
+     "2": "Katanarama",
+     "3": "Katanarama",
+     "4": "Jackpot",
+     "5": "Super",
+     "6": "Multi",
+     "7": "Bonus",
+     "8": "Extra",
+     "9": "Skill"
+    },
+    "intro": "Marque un maximum de points en 5 billes. Vise *les tirs allumés* et lance *Katanarama*.",
+    "note": "Commence par le skill shot, puis suis les lumières."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Pendant un multiball, surveille les tirs allumés : les jackpots s'y jouent.",
+     "L'un des multiballs donne un Super Jackpot au passage [5].",
+     "Le multiball s'arrête quand il ne te reste qu'une bille."
+    ]
+   },
+   {
+    "title": "Katanarama",
+    "steps": [
+     "Quand leurs lumières clignotent, tire [2] et [3] pour avancer vers Katanarama.",
+     "Une fois le mode lancé, enchaîne [1], [2], [3] et [4] : chacun paie un jackpot.",
+     "Chaque jackpot pris ajoute 250 000 à la valeur du suivant."
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Skill shot",
+      "Au lancement, fais passer la bille dans le couloir qui clignote en [7]."
+     ],
+     [
+      "Super skill shot",
+      "Au lancement, atteins directement [5] ou [9]."
+     ],
+     [
+      "Multiplicateur",
+      "Touche [6] puis enchaîne avec [5] : le multiplicateur du plateau monte, jusqu'à x5."
+     ],
+     [
+      "Bonus",
+      "Allume les couloirs [7] pour faire grimper le multiplicateur de bonus."
+     ],
+     [
+      "Extra ball",
+      "Si sa lumière est allumée, le couloir extérieur gauche en [8] donne une bille en plus. Une seule par bille."
+     ],
+     [
+      "Ball save",
+      "Au début, une bille perdue trop vite t'est rendue. Il dure 20 secondes."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

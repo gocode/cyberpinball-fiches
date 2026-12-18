@@ -1,0 +1,169 @@
+{
+ "guide": {
+  "id": "scream",
+  "vps": [
+   "AHlwtbi0zu"
+  ],
+  "title": "Scream",
+  "sub": "Original · 2025",
+  "source": "Written for Cyber Pinball from the rules text stored in the table, and excerpts from the table script, read off the cabinet.",
+  "shots": {
+   "1": {
+    "name": "Mode entry",
+    "el": "Trigger017",
+    "at": [
+     345,
+     440
+    ]
+   },
+   "2": {
+    "name": "Police target",
+    "el": "Target001",
+    "at": [
+     77,
+     1289
+    ]
+   },
+   "3": {
+    "name": "Upper left shot",
+    "el": "Trigger016",
+    "at": [
+     154,
+     245
+    ]
+   },
+   "4": {
+    "name": "Upper right shot",
+    "el": "Trigger015",
+    "at": [
+     659,
+     142
+    ]
+   },
+   "5": {
+    "name": "Left side shot",
+    "el": "Trigger012",
+    "at": [
+     78,
+     1097
+    ]
+   },
+   "6": {
+    "name": "Middle right shot",
+    "el": "Trigger013",
+    "at": [
+     715,
+     1015
+    ]
+   },
+   "7": {
+    "name": "Center right shot",
+    "el": "Trigger014",
+    "at": [
+     558,
+     419
+    ]
+   },
+   "8": {
+    "name": "Far right shot",
+    "el": "Trigger009",
+    "at": [
+     844,
+     279
+    ]
+   },
+   "9": {
+    "name": "Bumper",
+    "el": "Bumper1",
+    "at": [
+     787,
+     1330
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "The goal",
+    "all": true,
+    "shots": {
+     "1": "Mode",
+     "2": "Police",
+     "3": "Jackpot",
+     "4": "Jackpot",
+     "5": "Jackpot",
+     "6": "Jackpot",
+     "7": "Jackpot",
+     "8": "Super",
+     "9": "Bumper"
+    },
+    "intro": "Hunt down and *eliminate all the Ghostface killers*, from Woodsboro to New York, across the Scream films. Save Gale, Dewey and the deputies.",
+    "note": "Start with shot [1]: it starts a mode when none is running."
+   },
+   {
+    "title": "Multiball",
+    "intro": "During one of the multiballs, *the jackpots rise* each time you hit the same shot again.",
+    "steps": [
+     "Aim for [3], [5], [6], [7] or [8]: each shot pays a Jackpot.",
+     "A Jackpot starts at 1,000,000.",
+     "Repeat the same shot: its value climbs, up to 5 times the base."
+    ]
+   },
+   {
+    "title": "Modes and police",
+    "tips": [
+     [
+      "Modes",
+      "Start them with [1]. Some ask you to hit the lit targets."
+     ],
+     [
+      "Police",
+      "Hit the [2] target 5 times to call the police."
+     ],
+     [
+      "Police Jackpot",
+      "During the police, make 3 hits on [3] or [4]."
+     ],
+     [
+      "Weapons",
+      "Some lit shots, such as [3], [4], [5], [6] or [7], count toward the weapons."
+     ],
+     [
+      "Weapons Super Jackpot",
+      "When it is lit, go get it at [8]."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Skill shot",
+      "At launch, watch the lit shot: a Skill Shot and a Super Skill Shot are up for grabs."
+     ],
+     [
+      "Combo",
+      "Go through [1], then immediately chain into [3] or [4]."
+     ],
+     [
+      "Mystery",
+      "Pass through the four bottom lanes."
+     ],
+     [
+      "Bumper Jackpot",
+      "When the [9] bumper is lit, hit it."
+     ],
+     [
+      "Extra ball",
+      "When it is lit, shoot [6]."
+     ],
+     [
+      "Ball saver",
+      "You get 15 seconds of protection at the start of each ball."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

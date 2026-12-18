@@ -1,0 +1,92 @@
+{
+ "guide": {
+  "id": "michael-jackson",
+  "vps": [
+   "QfnpHsJR"
+  ],
+  "title": "Michael Jackson",
+  "sub": "Original · 2020",
+  "source": "Rédigée pour Cyber Pinball d’après le texte de règles rangé dans la table.",
+  "shots": {
+   "1": {
+    "name": "Banc de 5 cibles",
+    "el": [
+     "sw51",
+     "sw61",
+     "sw71",
+     "sw62",
+     "sw72"
+    ],
+    "at": [
+     368,
+     850
+    ]
+   },
+   "2": {
+    "name": "Banc de 4 cibles",
+    "el": [
+     "sw40",
+     "sw50",
+     "sw60",
+     "sw70"
+    ],
+    "at": [
+     250,
+     117
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {
+     "1": "Bonus",
+     "2": "Special"
+    },
+    "intro": "Marque un maximum en faisant *monter ton bonus* et son multiplicateur. Vise l’extra ball et le Special.",
+    "note": "Commence par le banc [1] pour nourrir ton bonus."
+   },
+   {
+    "title": "Double Scoring",
+    "tips": [
+     [
+      "Lancement",
+      "Passe sous l’arceau de la boucle centrale pour allumer « Double Scoring »."
+     ],
+     [
+      "Durée",
+      "Le score double ne dure qu’un temps : profites-en tout de suite."
+     ]
+    ]
+   },
+   {
+    "title": "Bonus et prix",
+    "tips": [
+     [
+      "Bonus",
+      "Une cible allumée du banc [1] avance le bonus de deux crans. Un couloir latéral l’avance d’un cran."
+     ],
+     [
+      "Multiplicateur",
+      "Complète les trois couloirs du haut pour augmenter le multiplicateur de bonus."
+     ],
+     [
+      "Niveaux",
+      "Fais tomber les cibles du banc [2] dans l’ordre pour monter de niveau. Au niveau 4, le Special s’allume."
+     ],
+     [
+      "Special",
+      "Une fois allumé, termine encore le banc [2] dans l’ordre pour l’empocher."
+     ],
+     [
+      "Extra ball",
+      "Finis la séquence « Rock and Roll Lives », puis prends la boucle centrale et le couloir gauche quand c’est allumé."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

@@ -1,0 +1,161 @@
+{
+ "guide": {
+  "id": "deadpool",
+  "vps": [
+   "-bv6-HSX"
+  ],
+  "title": "Deadpool",
+  "sub": "Zen Studios · 2014",
+  "source": "Written for Cyber Pinball from the rules text stored in the table, and script extracts read from the cabinet.",
+  "shots": {
+   "1": {
+    "name": "Far left lane",
+    "el": "Trigger010",
+    "at": [
+     56,
+     352
+    ]
+   },
+   "2": {
+    "name": "Left shot",
+    "el": "Trigger012",
+    "at": [
+     207,
+     514
+    ]
+   },
+   "3": {
+    "name": "Center-right shot",
+    "el": "Trigger015",
+    "at": [
+     604,
+     562
+    ]
+   },
+   "4": {
+    "name": "Far right lane",
+    "el": "Trigger005",
+    "at": [
+     896,
+     317
+    ]
+   },
+   "5": {
+    "name": "Upper left passage",
+    "el": "Trigger013",
+    "at": [
+     159,
+     92
+    ]
+   },
+   "6": {
+    "name": "Top target",
+    "el": "Target014",
+    "at": [
+     453,
+     372
+    ]
+   },
+   "7": {
+    "name": "Upper lanes",
+    "el": [
+     "Trigger006",
+     "Trigger007",
+     "Trigger008",
+     "Trigger009"
+    ],
+    "at": [
+     631,
+     218
+    ]
+   },
+   "8": {
+    "name": "Lower lanes",
+    "el": [
+     "Trigger001",
+     "Trigger002",
+     "Trigger003",
+     "Trigger004"
+    ],
+    "at": [
+     128,
+     1574
+    ]
+   },
+   "9": {
+    "name": "Second upper passage",
+    "el": "Trigger014",
+    "at": [
+     299,
+     128
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "The goal",
+    "all": true,
+    "shots": {
+     "1": "Jackpot",
+     "2": "Katanarama",
+     "3": "Katanarama",
+     "4": "Jackpot",
+     "5": "Super",
+     "6": "Multi",
+     "7": "Bonus",
+     "8": "Extra",
+     "9": "Skill"
+    },
+    "intro": "Score as many points as you can in 5 balls. Aim for *the lit shots* and start *Katanarama*.",
+    "note": "Start with the skill shot, then follow the lights."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "During a multiball, watch the lit shots: the jackpots are scored there.",
+     "One of the multiballs gives a Super Jackpot at passage [5].",
+     "The multiball ends when only one ball is left."
+    ]
+   },
+   {
+    "title": "Katanarama",
+    "steps": [
+     "When their lights flash, shoot [2] and [3] to advance toward Katanarama.",
+     "Once the mode is started, chain [1], [2], [3] and [4]: each one pays a jackpot.",
+     "Each jackpot collected adds 250,000 to the value of the next one."
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Skill shot",
+      "At launch, send the ball into the lane flashing at [7]."
+     ],
+     [
+      "Super skill shot",
+      "At launch, hit [5] or [9] directly."
+     ],
+     [
+      "Multiplier",
+      "Hit [6], then chain into [5]: the table multiplier goes up, to x5."
+     ],
+     [
+      "Bonus",
+      "Light the [7] lanes to raise the bonus multiplier."
+     ],
+     [
+      "Extra ball",
+      "If its light is on, the outer left lane at [8] gives an extra ball. Only one per ball."
+     ],
+     [
+      "Ball save",
+      "At the start, a ball lost too quickly is returned to you. It lasts 20 seconds."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

@@ -1,0 +1,121 @@
+{
+ "guide": {
+  "id": "the-last-dragon",
+  "vps": [
+   "GGHAgi1N"
+  ],
+  "title": "The Last Dragon",
+  "sub": "Original · 2020",
+  "source": "Written for Cyber Pinball from the rules text stored in the table, and script extracts read from the cabinet.",
+  "shots": {
+   "1": {
+    "name": "Left ramp",
+    "el": "LeftRamp",
+    "at": [
+     164,
+     1161
+    ]
+   },
+   "2": {
+    "name": "High left ramp",
+    "el": "UpperLeftRamp",
+    "at": [
+     232,
+     615
+    ]
+   },
+   "3": {
+    "name": "High center ramp",
+    "el": "UpperMiddleRamp",
+    "at": [
+     548,
+     423
+    ]
+   },
+   "4": {
+    "name": "High right ramp",
+    "el": "UpperRightRamp",
+    "at": [
+     668,
+     487
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "The goal",
+    "all": true,
+    "shots": {
+     "1": "Ramp",
+     "2": "Ramp",
+     "3": "Skill shot",
+     "4": "Ramp"
+    },
+    "intro": "Advance through the modes and aim for the final mode, *Sublime Glow*. Ramps are your key shots.",
+    "note": "At launch, look for the skill shot on ramp [3]."
+   },
+   {
+    "title": "Sho'Nuff Multiball",
+    "steps": [
+     "During this multiball, chain ramps [1], [2] and [3].",
+     "Each completed ramp gives a *Jackpot* of 50,000."
+    ]
+   },
+   {
+    "title": "Sublime Glow",
+    "steps": [
+     "This is the table's final mode.",
+     "Once inside, shoot ramps [1], [2] and [3]: each one gives a *Jackpot*."
+    ]
+   },
+   {
+    "title": "Other modes",
+    "tips": [
+     [
+      "Ramps to hit",
+      "A mode asks for specific ramps. Shoot the ones it requests."
+     ],
+     [
+      "Lit shots",
+      "Another mode counts lit shots. Turn them off one by one, ramps included."
+     ],
+     [
+      "Moving shot",
+      "Hit the active shot before time runs out. It then jumps somewhere else."
+     ],
+     [
+      "PrepWiz",
+      "A combo of 6 shots."
+     ],
+     [
+      "Mode points",
+      "Start: 35,000. Progress: 12,500. Mode complete: 125,000."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Skill shot",
+      "After launch, send the ball through ramp [3]."
+     ],
+     [
+      "Combos",
+      "Chain the ramps: the higher the combo climbs, the more they pay."
+     ],
+     [
+      "Multipliers",
+      "Bonus and playfield go up to x3 at most."
+     ],
+     [
+      "Ball bonus",
+      "Ramps and bumpers: 1,000 each. Orbits: 400. Targets: 300. Spinners: 100. A tilt costs you the bonus."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

@@ -1,0 +1,121 @@
+{
+ "guide": {
+  "id": "the-last-dragon",
+  "vps": [
+   "GGHAgi1N"
+  ],
+  "title": "The Last Dragon",
+  "sub": "Original · 2020",
+  "source": "Rédigée pour Cyber Pinball d’après le texte de règles rangé dans la table, les extraits du script de la table, relevés par la borne.",
+  "shots": {
+   "1": {
+    "name": "Rampe gauche",
+    "el": "LeftRamp",
+    "at": [
+     164,
+     1161
+    ]
+   },
+   "2": {
+    "name": "Rampe haute gauche",
+    "el": "UpperLeftRamp",
+    "at": [
+     232,
+     615
+    ]
+   },
+   "3": {
+    "name": "Rampe haute centrale",
+    "el": "UpperMiddleRamp",
+    "at": [
+     548,
+     423
+    ]
+   },
+   "4": {
+    "name": "Rampe haute droite",
+    "el": "UpperRightRamp",
+    "at": [
+     668,
+     487
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {
+     "1": "Rampe",
+     "2": "Rampe",
+     "3": "Skill shot",
+     "4": "Rampe"
+    },
+    "intro": "Avance dans les modes et vise le mode final, *Sublime Glow*. Les rampes sont tes tirs clés.",
+    "note": "Au lancement, cherche le skill shot sur la rampe [3]."
+   },
+   {
+    "title": "Sho'Nuff Multiball",
+    "steps": [
+     "Pendant ce multiball, enchaîne les rampes [1], [2] et [3].",
+     "Chaque rampe terminée donne un *Jackpot* de 50 000."
+    ]
+   },
+   {
+    "title": "Sublime Glow",
+    "steps": [
+     "C'est le mode final de la table.",
+     "Une fois dedans, tire les rampes [1], [2] et [3] : chacune donne un *Jackpot*."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Rampes à faire",
+      "Un mode te demande des rampes précises. Tire celles qui sont demandées."
+     ],
+     [
+      "Tirs allumés",
+      "Un autre mode compte les tirs allumés. Éteins-les un par un, rampes comprises."
+     ],
+     [
+      "Tir qui se déplace",
+      "Touche le tir actif avant la fin du temps. Il saute ensuite ailleurs."
+     ],
+     [
+      "PrepWiz",
+      "Un combo de 6 tirs."
+     ],
+     [
+      "Points des modes",
+      "Lancement : 35 000. Progrès : 12 500. Mode terminé : 125 000."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Skill shot",
+      "Après le lancement, fais passer la bille par la rampe [3]."
+     ],
+     [
+      "Combos",
+      "Enchaîne les rampes : plus le combo monte, plus elles rapportent."
+     ],
+     [
+      "Multiplicateurs",
+      "Bonus et plateau montent au maximum à x3."
+     ],
+     [
+      "Bonus de bille",
+      "Rampes et bumpers : 1 000 chacun. Orbites : 400. Cibles : 300. Spinners : 100. Un tilt fait perdre le bonus."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}
