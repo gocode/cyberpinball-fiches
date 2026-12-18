@@ -1,0 +1,204 @@
+{
+ "guide": {
+  "id": "one-piece",
+  "vps": [
+   "zFgPN7t0NB"
+  ],
+  "title": "One Piece",
+  "sub": "Original · 2023",
+  "source": "Rédigée pour Cyber Pinball d’après le texte de règles rangé dans la table, les extraits du script de la table, relevés par la borne.",
+  "shots": {
+   "1": {
+    "name": "Rampe gauche",
+    "el": "lramp",
+    "at": [
+     42,
+     436
+    ]
+   },
+   "2": {
+    "name": "Rampe droite",
+    "el": "rramp",
+    "at": [
+     902,
+     423
+    ]
+   },
+   "3": {
+    "name": "Rampe du haut",
+    "el": "tramp",
+    "at": [
+     262,
+     66
+    ]
+   },
+   "4": {
+    "name": "Cinq cibles centrales",
+    "el": [
+     "liup1",
+     "liup2",
+     "liup3",
+     "liup4",
+     "liup5"
+    ],
+    "at": [
+     504,
+     694
+    ]
+   },
+   "5": {
+    "name": "Cibles de droite",
+    "el": [
+     "lmyst",
+     "rmyst"
+    ],
+    "at": [
+     788,
+     1267
+    ]
+   },
+   "6": {
+    "name": "Cibles de gauche",
+    "el": [
+     "leftkb",
+     "rightkb"
+    ],
+    "at": [
+     104,
+     1277
+    ]
+   },
+   "7": {
+    "name": "Cible à la bille",
+    "el": "cball",
+    "at": [
+     149,
+     670
+    ]
+   },
+   "8": {
+    "name": "Tir caché",
+    "el": "Trigger005",
+    "at": [
+     456,
+     472
+    ]
+   },
+   "9": {
+    "name": "Boucle Hurrican",
+    "el": "hurrican",
+    "at": [
+     79,
+     560
+    ]
+   },
+   "10": {
+    "name": "Boucle haute droite",
+    "el": "upperloop4",
+    "at": [
+     762,
+     676
+    ]
+   },
+   "11": {
+    "name": "Boucle haute gauche",
+    "el": "upperloop1",
+    "at": [
+     212,
+     442
+    ]
+   },
+   "12": {
+    "name": "Cibles du haut",
+    "el": [
+     "ztgt",
+     "etgt",
+     "utgt"
+    ],
+    "at": [
+     531,
+     37
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {
+     "1": "Rampe",
+     "2": "Rampe",
+     "3": "Grosse rampe",
+     "4": "Éclairs",
+     "5": "Pandora",
+     "6": "Kickback",
+     "7": "Casse-bille",
+     "8": "Secret",
+     "9": "Boucle",
+     "10": "Boucle",
+     "11": "Boucle",
+     "12": "Modes"
+    },
+    "intro": "Marque le plus de points en *enchaînant les rampes* et en allumant les cibles. Commence par la rampe du haut [3], la plus payante.",
+    "note": "La rampe du haut [3] et les cibles du haut [12] font avancer vers les modes."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Deux multiballs à connaître : Medusa et Zeus.",
+     "Quand les jackpots sont actifs, vise les rampes [1], [2] et [3] pour les encaisser.",
+     "Pendant le multiball Zeus, la rampe du haut [3] donne le *Super Jackpot*.",
+     "Pendant le multiball Medusa, les rampes rapportent deux fois moins hors jackpot."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "God Mode",
+      "Allume les cinq cibles centrales [4] pour avancer vers lui."
+     ],
+     [
+      "Pandora",
+      "Touche les cibles de droite [5] pour la faire progresser."
+     ],
+     [
+      "Kickback",
+      "Les cibles de gauche [6] le font progresser."
+     ],
+     [
+      "Fates",
+      "La rampe gauche [1] le fait avancer. Une fois lancé, chaque passage tire au sort un multiplicateur : 0,5, 1 ou 2."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Multiplicateur",
+      "Chaque troisième passage par le tir caché [8] augmente le multiplicateur du plateau."
+     ],
+     [
+      "Ball Breaker",
+      "Tous les 25 coups sur la cible à la bille [7] : 750 000."
+     ],
+     [
+      "Combos",
+      "Enchaîne les boucles [9], [10] et [11]. Les combos comptent aussi dans le bonus."
+     ],
+     [
+      "Extra ball",
+      "Quand son témoin est allumé, prends la rampe gauche [1]. Pour le Special, c'est la rampe droite [2]."
+     ],
+     [
+      "Sauve-bille",
+      "Attention aux couloirs extérieurs : s'ils sont allumés, ils retirent 10 secondes à ton sauve-bille."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

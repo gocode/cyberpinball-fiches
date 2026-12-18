@@ -1,0 +1,60 @@
+{
+ "guide": {
+  "id": "the-amazing-spider-man",
+  "vps": [
+   "9Uv1Jljw"
+  ],
+  "title": "The Amazing Spider-Man",
+  "sub": "Gottlieb · 1980",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Raise your *bonus* and its *multiplier* up to 5X. Also light up the *extra ball* and *special* chances.",
+    "note": "Start with lanes A and B and the five-target bank on the right."
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Lanes A and B",
+      "Pass through both to light bonus advances and extra ball chances."
+     ],
+     [
+      "Holes 1-2-3",
+      "Get the ball into all three top holes. This lights the center shot, which scores the bonus."
+     ],
+     [
+      "Five targets on the right",
+      "Drop the whole bank to light the spinner and an extra ball chance."
+     ],
+     [
+      "Three targets on the left",
+      "Drop the whole bank. If the extra ball is lit, collect it."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Spinner",
+      "Aim for it when it's lit: each turn scores more. It also raises your bonus."
+     ],
+     [
+      "Bumpers",
+      "Each bumper hit moves the light across the right-hand targets. Check which one is lit before you shoot."
+     ],
+     [
+      "Special and extra ball",
+      "Watch the lights. Hit the lit targets and lanes to earn these rewards."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "public"
+}

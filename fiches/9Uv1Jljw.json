@@ -1,0 +1,60 @@
+{
+ "guide": {
+  "id": "the-amazing-spider-man",
+  "vps": [
+   "9Uv1Jljw"
+  ],
+  "title": "The Amazing Spider-Man",
+  "sub": "Gottlieb · 1980",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Fais grimper ton *bonus* et son *multiplicateur*, jusqu’à 5X. Allume aussi les chances d’*extra ball* et de *special*.",
+    "note": "Commence par les couloirs A et B et le banc de cinq cibles à droite."
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Couloirs A et B",
+      "Passe dans les deux pour allumer des avances de bonus et des chances d’extra ball."
+     ],
+     [
+      "Trous 1-2-3",
+      "Loge la bille dans les trois trous du haut. Tu allumes alors le tir central qui fait marquer le bonus."
+     ],
+     [
+      "Cinq cibles à droite",
+      "Abats tout le banc pour allumer le spinner et une chance d’extra ball."
+     ],
+     [
+      "Trois cibles à gauche",
+      "Abats tout le banc. Si l’extra ball est allumée, tu la ramasses."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Spinner",
+      "Vise-le quand il est allumé : chaque tour rapporte plus. Il fait aussi monter ton bonus."
+     ],
+     [
+      "Bumpers",
+      "Chaque coup de bumper déplace la lumière sur les cibles de droite. Regarde laquelle est allumée avant de tirer."
+     ],
+     [
+      "Special et extra ball",
+      "Surveille les lumières. Touche les cibles et les couloirs allumés pour obtenir ces récompenses."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "public"
+}

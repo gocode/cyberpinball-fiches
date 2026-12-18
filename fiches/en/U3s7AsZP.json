@@ -1,0 +1,52 @@
+{
+ "guide": {
+  "id": "dungeons-dragons",
+  "vps": [
+   "U3s7AsZP"
+  ],
+  "title": "Dungeons & Dragons",
+  "sub": "Bally · 1987",
+  "source": "Written for Cyber Pinball from the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Face the dragon: *extinguish its flame* with your targets, then go grab the bonus in its lair.",
+    "note": "Start with the lit Shield, Sword and Dust targets."
+   },
+   {
+    "title": "Dragon’s Flame",
+    "tips": [
+     [
+      "Extinguish the flame",
+      "Hit the Shield, Sword and Dust targets while they are lit."
+     ],
+     [
+      "Restore the targets",
+      "A target is flashing? Send the ball into the flashing lane: blue, red or yellow."
+     ],
+     [
+      "Collect the bonus",
+      "Enter the Dragon’s Lair, left or right, to take the Dragon’s Flame bonus."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Skill shot",
+      "At launch, adjust the plunger to send the ball all the way to the top of the left ramp."
+     ],
+     [
+      "Teleport",
+      "When the Teleport lanes are flashing, go through them: your ball is transported elsewhere on the table."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "public"
+}

@@ -1,0 +1,204 @@
+{
+ "guide": {
+  "id": "one-piece",
+  "vps": [
+   "zFgPN7t0NB"
+  ],
+  "title": "One Piece",
+  "sub": "Original · 2023",
+  "source": "Written for Cyber Pinball based on the rules text stored in the table, and on excerpts from the table script, read from the cabinet.",
+  "shots": {
+   "1": {
+    "name": "Left ramp",
+    "el": "lramp",
+    "at": [
+     42,
+     436
+    ]
+   },
+   "2": {
+    "name": "Right ramp",
+    "el": "rramp",
+    "at": [
+     902,
+     423
+    ]
+   },
+   "3": {
+    "name": "Top ramp",
+    "el": "tramp",
+    "at": [
+     262,
+     66
+    ]
+   },
+   "4": {
+    "name": "Five center targets",
+    "el": [
+     "liup1",
+     "liup2",
+     "liup3",
+     "liup4",
+     "liup5"
+    ],
+    "at": [
+     504,
+     694
+    ]
+   },
+   "5": {
+    "name": "Right targets",
+    "el": [
+     "lmyst",
+     "rmyst"
+    ],
+    "at": [
+     788,
+     1267
+    ]
+   },
+   "6": {
+    "name": "Left targets",
+    "el": [
+     "leftkb",
+     "rightkb"
+    ],
+    "at": [
+     104,
+     1277
+    ]
+   },
+   "7": {
+    "name": "Ball target",
+    "el": "cball",
+    "at": [
+     149,
+     670
+    ]
+   },
+   "8": {
+    "name": "Hidden shot",
+    "el": "Trigger005",
+    "at": [
+     456,
+     472
+    ]
+   },
+   "9": {
+    "name": "Hurrican loop",
+    "el": "hurrican",
+    "at": [
+     79,
+     560
+    ]
+   },
+   "10": {
+    "name": "Upper right loop",
+    "el": "upperloop4",
+    "at": [
+     762,
+     676
+    ]
+   },
+   "11": {
+    "name": "Upper left loop",
+    "el": "upperloop1",
+    "at": [
+     212,
+     442
+    ]
+   },
+   "12": {
+    "name": "Top targets",
+    "el": [
+     "ztgt",
+     "etgt",
+     "utgt"
+    ],
+    "at": [
+     531,
+     37
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "The goal",
+    "all": true,
+    "shots": {
+     "1": "Ramp",
+     "2": "Ramp",
+     "3": "Big ramp",
+     "4": "Flashes",
+     "5": "Pandora",
+     "6": "Kickback",
+     "7": "Ball breaker",
+     "8": "Secret",
+     "9": "Loop",
+     "10": "Loop",
+     "11": "Loop",
+     "12": "Modes"
+    },
+    "intro": "Score as many points as you can by *chaining ramps* and lighting targets. Start with the top ramp [3], the most rewarding one.",
+    "note": "The top ramp [3] and the top targets [12] advance you toward the modes."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Two multiballs to know: Medusa and Zeus.",
+     "When the jackpots are active, aim for ramps [1], [2] and [3] to collect them.",
+     "During Zeus multiball, the top ramp [3] gives the *Super Jackpot*.",
+     "During Medusa multiball, ramps are worth half as much when not collecting jackpots."
+    ]
+   },
+   {
+    "title": "Other modes",
+    "tips": [
+     [
+      "God Mode",
+      "Light the five center targets [4] to advance toward it."
+     ],
+     [
+      "Pandora",
+      "Hit the right targets [5] to advance it."
+     ],
+     [
+      "Kickback",
+      "The left targets [6] advance it."
+     ],
+     [
+      "Fates",
+      "The left ramp [1] advances it. Once started, each pass draws a random multiplier: 0.5, 1 or 2."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Multiplier",
+      "Every third pass through the hidden shot [8] increases the playfield multiplier."
+     ],
+     [
+      "Ball Breaker",
+      "Every 25 hits on the ball target [7]: 750,000."
+     ],
+     [
+      "Combos",
+      "Chain the loops [9], [10] and [11]. Combos also count toward the bonus."
+     ],
+     [
+      "Extra ball",
+      "When its light is on, take the left ramp [1]. For the Special, it's the right ramp [2]."
+     ],
+     [
+      "Ball saver",
+      "Watch out for the outer lanes: if they are lit, they remove 10 seconds from your ball saver."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

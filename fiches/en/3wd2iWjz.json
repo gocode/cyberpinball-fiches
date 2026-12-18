@@ -1,0 +1,68 @@
+{
+ "guide": {
+  "id": "quicksilver",
+  "vps": [
+   "3wd2iWjz"
+  ],
+  "title": "Quicksilver",
+  "sub": "Stern · 1980",
+  "source": "Written for Cyber Pinball based on the workshop's instruction card (shop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Light up all the letters in *QUICKSILVER*. This activates the Special at the top and in the outer lanes.",
+    "note": "Start with the Q-U-I-C-K letter targets: they lead to the extra ball."
+   },
+   {
+    "title": "Letters and Rewards",
+    "tips": [
+     [
+      "Extra Ball",
+      "Get the Q-U-I-C-K letters, then hit the flashing target."
+     ],
+     [
+      "Special",
+      "Light up all the letters in QUICKSILVER, then go for the Special at the top or in an outer lane."
+     ],
+     [
+      "Central Bank",
+      "Knock down all its targets: the next letter is awarded to you."
+     ],
+     [
+      "Center Value",
+      "Each center target is worth 1,000 points, plus the lit value. The kickout raises this value and scores 5,000 points."
+     ]
+    ]
+   },
+   {
+    "title": "Bonus and Spinners",
+    "tips": [
+     [
+      "Advancing the Bonus",
+      "A letter target only advances the bonus if it is not yet lit."
+     ],
+     [
+      "Multiplier",
+      "Knock down the right bank's targets to raise it."
+     ],
+     [
+      "Bonus 75,000",
+      "It lights up after the 20,000 level. The multiplier does not apply to it."
+     ],
+     [
+      "Spinners",
+      "Pass through the return lane on the opposite side to raise a spinner's value. After you hit it, start over to light it again."
+     ],
+     [
+      "Bumpers and Tilt",
+      "Each bumper is worth 1,000 points. A tilt only penalizes the ball in play."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "public"
+}

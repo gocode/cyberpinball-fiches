@@ -1,0 +1,52 @@
+{
+ "guide": {
+  "id": "dungeons-dragons",
+  "vps": [
+   "U3s7AsZP"
+  ],
+  "title": "Dungeons & Dragons",
+  "sub": "Bally · 1987",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Affronte le dragon : *éteins sa flamme* avec tes cibles, puis va chercher le bonus dans son antre.",
+    "note": "Commence par les cibles allumées Shield, Sword et Dust."
+   },
+   {
+    "title": "Dragon’s Flame",
+    "tips": [
+     [
+      "Éteindre la flamme",
+      "Touche les cibles Shield, Sword et Dust quand elles sont allumées."
+     ],
+     [
+      "Restaurer les cibles",
+      "Une cible clignote ? Envoie la bille dans le couloir qui clignote : bleu, rouge ou jaune."
+     ],
+     [
+      "Encaisser le bonus",
+      "Entre dans le Dragon’s Lair, à gauche ou à droite, pour prendre le Dragon’s Flame bonus."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Skill shot",
+      "Au lancement, dose le lanceur pour envoyer la bille tout en haut de la rampe gauche."
+     ],
+     [
+      "Teleport",
+      "Quand les couloirs Teleport clignotent, passes-y : ta bille est transportée ailleurs sur la table."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "public"
+}

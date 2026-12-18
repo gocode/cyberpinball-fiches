@@ -1,0 +1,68 @@
+{
+ "guide": {
+  "id": "quicksilver",
+  "vps": [
+   "3wd2iWjz"
+  ],
+  "title": "Quicksilver",
+  "sub": "Stern · 1980",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Allume toutes les lettres de *QUICKSILVER*. Tu actives ainsi le Special en haut et dans les couloirs extérieurs.",
+    "note": "Commence par les cibles des lettres Q-U-I-C-K : elles mènent à l’extra ball."
+   },
+   {
+    "title": "Lettres et récompenses",
+    "tips": [
+     [
+      "Extra ball",
+      "Obtiens les lettres Q-U-I-C-K, puis touche la cible qui clignote."
+     ],
+     [
+      "Special",
+      "Allume toutes les lettres de QUICKSILVER, puis va chercher le Special en haut ou dans un couloir extérieur."
+     ],
+     [
+      "Banque centrale",
+      "Abats toutes ses cibles : la lettre suivante t’est donnée."
+     ],
+     [
+      "Valeur du centre",
+      "Chaque cible centrale vaut 1 000 points, plus la valeur allumée. Le kickout fait monter cette valeur et rapporte 5 000 points."
+     ]
+    ]
+   },
+   {
+    "title": "Bonus et spinners",
+    "tips": [
+     [
+      "Avancer le bonus",
+      "Une cible de lettre ne fait monter le bonus que si elle n’est pas encore allumée."
+     ],
+     [
+      "Multiplicateur",
+      "Abats les cibles de la banque de droite pour l’augmenter."
+     ],
+     [
+      "Bonus 75 000",
+      "Il s’allume après le palier de 20 000. Le multiplicateur ne s’applique pas à lui."
+     ],
+     [
+      "Spinners",
+      "Passe dans le couloir de retour du côté opposé pour augmenter la valeur d’un spinner. Après l’avoir touché, recommence pour la rallumer."
+     ],
+     [
+      "Bumpers et tilt",
+      "Chaque bumper vaut 1 000 points. Un tilt ne pénalise que la bille en jeu."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "public"
+}

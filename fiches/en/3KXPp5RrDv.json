@@ -1,0 +1,165 @@
+{
+ "guide": {
+  "id": "champions-league-season-2023",
+  "vps": [
+   "3KXPp5RrDv"
+  ],
+  "title": "Champions League - Season 2023",
+  "sub": "Original · 2023",
+  "source": "Written for Cyber Pinball from the rulebook text stored in the table, and script extracts read from the machine.",
+  "shots": {
+   "1": {
+    "name": "Left orbit",
+    "el": "Spinner2",
+    "at": [
+     56,
+     596
+    ]
+   },
+   "2": {
+    "name": "Right hole",
+    "el": "RightHole",
+    "at": [
+     810,
+     520
+    ]
+   },
+   "3": {
+    "name": "Defenders",
+    "at": [
+     437,
+     479
+    ]
+   },
+   "4": {
+    "name": "Goal",
+    "el": [
+     "goal1",
+     "goal2",
+     "goal3",
+     "goal4",
+     "goal5",
+     "goal6",
+     "goal7"
+    ],
+    "at": [
+     435,
+     258
+    ]
+   },
+   "5": {
+    "name": "Left inlane",
+    "el": "LeftInLane",
+    "at": [
+     109,
+     1524
+    ]
+   },
+   "6": {
+    "name": "Right inlane",
+    "el": "RightInLane",
+    "at": [
+     754,
+     1524
+    ]
+   },
+   "7": {
+    "name": "Top lanes",
+    "el": [
+     "swlx1",
+     "swlx2"
+    ],
+    "at": [
+     744,
+     176
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "The goal",
+    "all": true,
+    "shots": {
+     "1": "Light",
+     "2": "Multiball",
+     "3": "Dribble",
+     "4": "Score",
+     "5": "Free Kick",
+     "6": "Free Kick",
+     "7": "Skill shot"
+    },
+    "intro": "Complete the five main modes to become *MVP* and win the *Balon d'Or*.",
+    "note": "Start with the left orbit [1]: three passes prepare the Skill Multiball."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "*Skill Multiball*: pass through the left orbit [1] three times to light it.",
+     "Shoot the ball into the right hole [2].",
+     "Hit 3 jackpots: the super jackpot lights up.",
+     "Return to the hole [2] to collect the super jackpot and complete the mode.",
+     "*Mister Multiball*: same principle, with 3 balls.",
+     "*Ticket Multiball*: it also looks like the Skill Multiball."
+    ]
+   },
+   {
+    "title": "Champions League and Free Kick",
+    "steps": [
+     "*Champions League*: hit the defenders [3] to get past them.",
+     "Then score at the goal [4]. You need 3 goals to advance.",
+     "Beat 6 teams to finish the mode. The defenders require 3 shots for the first match, then more and more.",
+     "*Free Kick*: light both inlanes [5] and [6] to take the shot.",
+     "Score 5 free kicks to finish the mode."
+    ]
+   },
+   {
+    "title": "Other modes",
+    "tips": [
+     [
+      "Bombers",
+      "Hit the 4 shoe targets to raise them. Hit each one 3 times to open the Snack Bar."
+     ],
+     [
+      "Snack Bar",
+      "Shoot into it to aim for an extra ball, or play the GK mode or the Videomode."
+     ],
+     [
+      "Break Spin",
+      "Hit the 3 food targets: the Snack Bar opens and the Break Spin award starts."
+     ],
+     [
+      "GK mode",
+      "You control the goalkeeper. Save 5 shots from the opposing flippers to win an extra ball."
+     ],
+     [
+      "Videomode",
+      "Complete 20 juggles to win an extra ball."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Skill shot",
+      "On launch, aim for the flashing top lane [7]: 150,000 times the ball number."
+     ],
+     [
+      "Third skill shot",
+      "Your third successful skill shot is worth 1 million."
+     ],
+     [
+      "Bumpers",
+      "Outside of the skill shot, light both top lanes [7] to raise the bumper multiplier."
+     ],
+     [
+      "Levels",
+      "Every 100 bumper hits, the bumpers move up to the next level."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}
