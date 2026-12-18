@@ -1,0 +1,158 @@
+{
+ "guide": {
+  "id": "mission-impossible",
+  "vps": [
+   "vRHOHm-I0T"
+  ],
+  "title": "Mission Impossible",
+  "sub": "Original · 2022",
+  "source": "Written for Cyber Pinball from the rulebook text stored in the table and script excerpts captured by the cabinet.",
+  "shots": {
+   "1": {
+    "name": "Upper left shot",
+    "el": "Trigger014",
+    "at": [
+     153,
+     468
+    ]
+   },
+   "2": {
+    "name": "Lock shot",
+    "el": "Trigger011",
+    "at": [
+     251,
+     491
+    ]
+   },
+   "3": {
+    "name": "Center target",
+    "el": "Trigger012",
+    "at": [
+     438,
+     715
+    ]
+   },
+   "4": {
+    "name": "Upper right shot",
+    "el": "Trigger009",
+    "at": [
+     737,
+     331
+    ]
+   },
+   "5": {
+    "name": "Right shot",
+    "el": "Trigger013",
+    "at": [
+     835,
+     584
+    ]
+   },
+   "6": {
+    "name": "Lower right shot",
+    "el": "Trigger015",
+    "at": [
+     774,
+     888
+    ]
+   },
+   "7": {
+    "name": "Far right shot",
+    "el": "Trigger016",
+    "at": [
+     887,
+     285
+    ]
+   },
+   "8": {
+    "name": "Top passage",
+    "el": "Trigger008",
+    "at": [
+     368,
+     208
+    ]
+   },
+   "9": {
+    "name": "Right edge lane",
+    "el": "Trigger005",
+    "at": [
+     906,
+     904
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "The goal",
+    "all": true,
+    "shots": {
+     "1": "Jackpot",
+     "2": "Lock",
+     "3": "Jackpot",
+     "4": "Jackpot",
+     "5": "Jackpot",
+     "6": "Combo",
+     "7": "Jackpot",
+     "8": "Loop",
+     "9": "Super"
+    },
+    "intro": "Score as much as you can in 5 balls. Big points come from *Jackpots in multiball*, modes and combos.",
+    "note": "Start with shot [2] to light the lock."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Shoot into shot [2]: the screen announces that the lock is lit.",
+     "In one of the multiballs, aim for [1], [2], [3], [4], [5] and [7] for Jackpots.",
+     "There, each Jackpot collected at the same spot goes up by 1,000,000, up to 5,000,000.",
+     "In another multiball, [3] pays a 1,000,000 Jackpot.",
+     "In that same multiball, take the Super Jackpot at [9] when it is lit."
+    ]
+   },
+   {
+    "title": "Other modes",
+    "tips": [
+     [
+      "Ramps",
+      "One of the modes requires 3 passes through [6] or [7] to award its jackpot."
+     ],
+     [
+      "Loop",
+      "Pass through [8], then chain into [4] or [1]."
+     ],
+     [
+      "Bumpers",
+      "A lit bumper pays 100,000 plus about 10% of your score."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Skill shot",
+      "At launch, a Skill Shot and a Super Skill Shot are available at the top of the playfield."
+     ],
+     [
+      "Ball save",
+      "It lasts 25 seconds at the start: attack without waiting."
+     ],
+     [
+      "Combos",
+      "Chain right-side shots to pull off combos."
+     ],
+     [
+      "Multipliers",
+      "The game multiplier and the bonus multiplier go up to x5."
+     ],
+     [
+      "Tilt",
+      "A tilt costs you the end-of-ball bonus."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

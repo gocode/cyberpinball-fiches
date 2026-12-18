@@ -1,0 +1,166 @@
+{
+ "guide": {
+  "id": "canada-dry",
+  "vps": [
+   "JWCC6GSx"
+  ],
+  "title": "Canada Dry",
+  "sub": "Gottlieb · 1976",
+  "source": "Written for Cyber Pinball from excerpts of the table script, read off the cabinet.",
+  "shots": {
+   "1": {
+    "name": "Ten top drop targets",
+    "el": [
+     "TopTarget1",
+     "TopTarget2",
+     "TopTarget3",
+     "TopTarget4",
+     "TopTarget5",
+     "TopTarget6",
+     "TopTarget7",
+     "TopTarget8",
+     "TopTarget9",
+     "TopTarget10"
+    ],
+    "at": [
+     327,
+     164
+    ]
+   },
+   "2": {
+    "name": "Five right drop targets",
+    "el": [
+     "LowerTarget1",
+     "LowerTarget2",
+     "LowerTarget3",
+     "LowerTarget4",
+     "LowerTarget5"
+    ],
+    "at": [
+     645,
+     886
+    ]
+   },
+   "3": {
+    "name": "Left passage",
+    "el": "TriggerLowerLeftRollover",
+    "at": [
+     58,
+     698
+    ]
+   },
+   "4": {
+    "name": "Right passage",
+    "el": "TriggerLowerRightRollover1",
+    "at": [
+     711,
+     742
+    ]
+   },
+   "5": {
+    "name": "Bumpers",
+    "el": [
+     "Bumper1",
+     "Bumper2"
+    ],
+    "at": [
+     655,
+     494
+    ]
+   },
+   "6": {
+    "name": "Left targets",
+    "el": [
+     "TargetLowerLeft1",
+     "TargetLowerLeft2"
+    ],
+    "at": [
+     153,
+     774
+    ]
+   },
+   "7": {
+    "name": "Inner lanes",
+    "el": [
+     "TriggerLeftInlane",
+     "TriggerRightInlane"
+    ],
+    "at": [
+     121,
+     1313
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "Objective",
+    "all": true,
+    "shots": {
+     "1": "Extra ball right",
+     "2": "Extra ball left",
+     "3": "500",
+     "4": "500",
+     "5": "100",
+     "6": "Points",
+     "7": "1000"
+    },
+    "intro": "Score as many points as you can. *Clear the target banks* to light extra balls.",
+    "note": "Start with the five right targets [2]: the bank is shorter."
+   },
+   {
+    "title": "Extra balls",
+    "steps": [
+     "Clear the five targets [2]: the left passage [3] lights up.",
+     "Shoot [3] while it is lit to earn an extra ball.",
+     "Clear the ten top targets [1]: the extra ball lights up on the right.",
+     "Shoot [4] when it is lit to take it.",
+     "Be quick: at the next ball, the targets reset and the lamps go out."
+    ]
+   },
+   {
+    "title": "Points and bonus",
+    "tips": [
+     [
+      "Top targets",
+      "Each one is worth 2000 in a 3-ball game, 300 in 5-ball."
+     ],
+     [
+      "Right targets",
+      "Base value: 2000 in 3-ball, 300 in 5-ball."
+     ],
+     [
+      "Left targets",
+      "[6] scores 1000 in 3-ball, 100 in 5-ball."
+     ],
+     [
+      "Bonus",
+      "At end of ball, each lit bonus lamp pays 1000. Drop targets count toward this bonus."
+     ],
+     [
+      "Double Bonus",
+      "On the last ball, the bonus counts double."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Bumpers",
+      "They are worth 100 and make lamps alternate, including those of the outer lanes."
+     ],
+     [
+      "Tilt",
+      "Nudge with restraint: a tilt turns off the bonus."
+     ],
+     [
+      "Match",
+      "At end of game, if the last two digits of your score come up on the match, you win a credit."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

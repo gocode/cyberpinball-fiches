@@ -1,0 +1,230 @@
+{
+ "guide": {
+  "id": "pokemon-pinball",
+  "vps": [
+   "HslCcg7G"
+  ],
+  "title": "Pokemon Pinball",
+  "sub": "Original · 2021",
+  "source": "Written for Cyber Pinball based on the rules text stored in the table, and excerpts from the table script, read from the cabinet.",
+  "shots": {
+   "1": {
+    "name": "Left loop",
+    "el": "LeftLoopTrigger",
+    "at": [
+     61,
+     418
+    ]
+   },
+   "2": {
+    "name": "Right loop",
+    "el": "RightLoopTrigger",
+    "at": [
+     865,
+     285
+    ]
+   },
+   "3": {
+    "name": "Center hole",
+    "el": "CatchHole",
+    "at": [
+     317,
+     1051
+    ]
+   },
+   "4": {
+    "name": "Venusaur",
+    "el": "VenusaurHole",
+    "at": [
+     695,
+     275
+    ]
+   },
+   "5": {
+    "name": "Lock targets",
+    "el": [
+     "VenusaurLock1",
+     "VenusaurLock2"
+    ],
+    "at": [
+     608,
+     735
+    ]
+   },
+   "6": {
+    "name": "Egg targets",
+    "el": [
+     "EggTarget1",
+     "EggTarget2",
+     "EggTarget3",
+     "EggTarget4"
+    ],
+    "at": [
+     228,
+     292
+    ]
+   },
+   "7": {
+    "name": "Egg hole",
+    "el": "EggHole",
+    "at": [
+     403,
+     268
+    ]
+   },
+   "8": {
+    "name": "Spinner",
+    "el": "Spinner",
+    "at": [
+     896,
+     549
+    ]
+   },
+   "9": {
+    "name": "Pokemon Center",
+    "el": "PokemonCenter",
+    "at": [
+     279,
+     37
+    ]
+   },
+   "10": {
+    "name": "Left Pikachu targets",
+    "el": [
+     "PikaTarget1",
+     "PikaTarget2",
+     "PikaTarget3",
+     "PikaTarget4"
+    ],
+    "at": [
+     103,
+     1200
+    ]
+   },
+   "11": {
+    "name": "Right Pikachu targets",
+    "el": [
+     "PikaTarget5",
+     "PikaTarget6",
+     "PikaTarget7"
+    ],
+    "at": [
+     821,
+     1209
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "The goal",
+    "all": true,
+    "shots": {
+     "1": "Change",
+     "2": "Level",
+     "3": "Capture",
+     "4": "Lock",
+     "5": "Lock",
+     "6": "Egg",
+     "7": "Hatch",
+     "8": "Coins",
+     "9": "Upgrade",
+     "10": "Pikachu",
+     "11": "Pikachu"
+    },
+    "intro": "Score as many points as you can. *Hatch eggs and catch Pokémon*: that's what scores the most.",
+    "note": "Start with the right loop [2] to raise the level, then aim for the center hole [3]."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Hit the lock targets [5]: 20,000 each.",
+     "Lock 3 balls in Venusaur [4] to start Venusaur multiball. The slot machine can also award it.",
+     "During multiball, shoot the ramps: jackpot at 250,000, then +100,000 each time.",
+     "The super jackpot is worth the jackpot multiplied by the Pokémon's level.",
+     "With several players, you can steal the balls locked by other players."
+    ]
+   },
+   {
+    "title": "Captures and eggs",
+    "tips": [
+     [
+      "Level",
+      "The right loop [2] raises it, up to 4. The left loop [1] changes the Pokémon."
+     ],
+     [
+      "Catch'em",
+      "With at least 2 level lamps lit, shoot the center hole [3]. You have 2 minutes. Aim for the capture lamps."
+     ],
+     [
+      "Capture points",
+      "10,000 × level per lamp hit, then 250,000 × level on capture. Losing the ball ends the mode."
+     ],
+     [
+      "Egg Mode",
+      "Egg targets [6]: 20,000 each, 200,000 for all four. Finish in the hole [7]: 3,000,000."
+     ],
+     [
+      "Slot machine",
+      "With fewer than 2 level lamps lit, the center hole [3] launches it: prizes and modes to win."
+     ]
+    ]
+   },
+   {
+    "title": "Timed modes",
+    "tips": [
+     [
+      "Charizard",
+      "Hatch 3 eggs, or go through the slot machine. 2 minutes: each shot at the entrance is worth 500,000."
+     ],
+     [
+      "Pikachu",
+      "2 minutes: the 7 targets [10] [11] flash and are worth triple."
+     ],
+     [
+      "Coin frenzy",
+      "3 center ramps or the slot machine. 2 minutes: aim for the \"collect\" lamps, 50 coins each."
+     ],
+     [
+      "Loop Bonus",
+      "Through the slot machine only. 2 minutes: a jackpot on each loop [1] [2]."
+     ],
+     [
+      "Ramp Bonus",
+      "Through the slot machine only. 2 minutes: a jackpot on each successful ramp."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Coins",
+      "Spinner [8] and lanes give them. At 250, go to the Pokemon Center [9] when it lights up to upgrade your ball."
+     ],
+     [
+      "Extra Ball",
+      "Capture 5 Pokémon, or try the slot machine."
+     ],
+     [
+      "Multiplier",
+      "Light all the bottom lanes: the bonus goes up, with no limit."
+     ],
+     [
+      "Combos",
+      "Inner left lane, then right loop [2]: 20,000. Right lane, then targets [10]: 10,000."
+     ],
+     [
+      "Bumpers",
+      "100 bumper hits give 100,000."
+     ],
+     [
+      "Last ball",
+      "Each coin you have left adds 1,000 points to the final score."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

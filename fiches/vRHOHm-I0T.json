@@ -1,0 +1,158 @@
+{
+ "guide": {
+  "id": "mission-impossible",
+  "vps": [
+   "vRHOHm-I0T"
+  ],
+  "title": "Mission Impossible",
+  "sub": "Original · 2022",
+  "source": "Rédigée pour Cyber Pinball d’après le texte de règles rangé dans la table, les extraits du script de la table, relevés par la borne.",
+  "shots": {
+   "1": {
+    "name": "Tir haut gauche",
+    "el": "Trigger014",
+    "at": [
+     153,
+     468
+    ]
+   },
+   "2": {
+    "name": "Tir du lock",
+    "el": "Trigger011",
+    "at": [
+     251,
+     491
+    ]
+   },
+   "3": {
+    "name": "Cible centrale",
+    "el": "Trigger012",
+    "at": [
+     438,
+     715
+    ]
+   },
+   "4": {
+    "name": "Tir haut droit",
+    "el": "Trigger009",
+    "at": [
+     737,
+     331
+    ]
+   },
+   "5": {
+    "name": "Tir droit",
+    "el": "Trigger013",
+    "at": [
+     835,
+     584
+    ]
+   },
+   "6": {
+    "name": "Tir droit bas",
+    "el": "Trigger015",
+    "at": [
+     774,
+     888
+    ]
+   },
+   "7": {
+    "name": "Tir extrême droit",
+    "el": "Trigger016",
+    "at": [
+     887,
+     285
+    ]
+   },
+   "8": {
+    "name": "Passage du sommet",
+    "el": "Trigger008",
+    "at": [
+     368,
+     208
+    ]
+   },
+   "9": {
+    "name": "Couloir du bord droit",
+    "el": "Trigger005",
+    "at": [
+     906,
+     904
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {
+     "1": "Jackpot",
+     "2": "Lock",
+     "3": "Jackpot",
+     "4": "Jackpot",
+     "5": "Jackpot",
+     "6": "Combo",
+     "7": "Jackpot",
+     "8": "Loop",
+     "9": "Super"
+    },
+    "intro": "Marque un maximum en 5 billes. Les gros points viennent des *Jackpots en multiball*, des modes et des enchaînements.",
+    "note": "Commence par le tir [2] pour allumer le lock."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Monte dans le tir [2] : l'écran annonce que le lock est allumé.",
+     "Dans l'un des multiballs, vise [1], [2], [3], [4], [5] et [7] pour les Jackpots.",
+     "Là, chaque Jackpot repris au même endroit monte de 1 000 000, jusqu'à 5 000 000.",
+     "Dans un autre multiball, [3] paie un Jackpot de 1 000 000.",
+     "Dans ce même multiball, prends le Super Jackpot au [9] quand il est allumé."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Rampes",
+      "Un des modes demande 3 passages par [6] ou [7] pour donner son jackpot."
+     ],
+     [
+      "Loop",
+      "Passe par [8] puis enchaîne avec [4] ou [1]."
+     ],
+     [
+      "Bumpers",
+      "Un bumper allumé paie 100 000 plus environ 10 % de ton score."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Skill shot",
+      "Au lancement, un Skill Shot et un Super Skill Shot sont à prendre en haut du plateau."
+     ],
+     [
+      "Ball save",
+      "Il dure 25 secondes au départ : attaque sans attendre."
+     ],
+     [
+      "Combos",
+      "Enchaîne les tirs de droite pour décrocher des combos."
+     ],
+     [
+      "Multiplicateurs",
+      "Le multiplicateur de jeu et celui du bonus montent jusqu'à x5."
+     ],
+     [
+      "Tilt",
+      "Un tilt te prive du bonus de fin de bille."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

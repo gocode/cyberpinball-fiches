@@ -1,0 +1,55 @@
+{
+ "guide": {
+  "id": "golden-cue",
+  "vps": [
+   "I_hPHP6Kta"
+  ],
+  "title": "Golden Cue",
+  "sub": "Sega · 1998",
+  "source": "Rédigée pour Cyber Pinball d’après le texte de règles rangé dans la table.",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Réussis les *six objectifs* affichés sur l’apron, puis encaisse ton bonus au *CORNER POCKET*.",
+    "note": "Commence par lire l’apron. Chaque objectif terminé y allume sa coche."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Vise le CORNER POCKET pour bloquer des billes et lancer le Multiball.",
+     "Pas encore joué de Multiball à ta dernière bille ? « Multiball Ready » s’allume tout seul.",
+     "Attention : chaque tir « Lock » que tu laisses passer te fait perdre 1 000 000 de points."
+    ]
+   },
+   {
+    "title": "Collect Bonus",
+    "steps": [
+     "Coche les six objectifs : « Collect Bonus » devient accessible au CORNER POCKET.",
+     "Quand il est allumé, tire au CORNER POCKET.",
+     "Le Time Bonus restant s’ajoute à ton score et *la partie se termine*."
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Poteaux latéraux",
+      "Chaque bouton Post-Save, sous un bouton de flipper, lève le poteau de son côté."
+     ],
+     [
+      "Poteau central",
+      "Appuie sur les deux boutons Post-Save en même temps pour le lever."
+     ],
+     [
+      "Fin de partie",
+      "La partie s’arrête après la dernière bille, ou dès que tu encaisses le bonus."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

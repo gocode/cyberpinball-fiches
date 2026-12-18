@@ -1,0 +1,180 @@
+{
+ "guide": {
+  "id": "spinning-wheel",
+  "vps": [
+   "QPXHSssh"
+  ],
+  "title": "Spinning Wheel",
+  "sub": "Automaticos · 1970",
+  "source": "Written for Cyber Pinball from the rules text stored in the table, and from excerpts of the table script read off the cabinet.",
+  "shots": {
+   "1": {
+    "name": "Outer left lane",
+    "el": "Trigger001",
+    "at": [
+     50,
+     1509
+    ]
+   },
+   "2": {
+    "name": "Outer right lane",
+    "el": "Trigger002",
+    "at": [
+     816,
+     1503
+    ]
+   },
+   "3": {
+    "name": "Left side hole",
+    "el": "Kicker2",
+    "at": [
+     75,
+     1040
+    ]
+   },
+   "4": {
+    "name": "Right side hole",
+    "el": "Kicker3",
+    "at": [
+     792,
+     1039
+    ]
+   },
+   "5": {
+    "name": "Upper left lane",
+    "el": "Trigger005",
+    "at": [
+     244,
+     333
+    ]
+   },
+   "6": {
+    "name": "Upper right lane",
+    "el": "Trigger004",
+    "at": [
+     635,
+     336
+    ]
+   },
+   "7": {
+    "name": "Left side lane",
+    "el": "Trigger006",
+    "at": [
+     136,
+     628
+    ]
+   },
+   "8": {
+    "name": "Right side lane",
+    "el": "Trigger003",
+    "at": [
+     811,
+     578
+    ]
+   },
+   "9": {
+    "name": "Bumpers",
+    "el": [
+     "Bumper001",
+     "Bumper002",
+     "Bumper003"
+    ],
+    "at": [
+     435,
+     647
+    ]
+   },
+   "10": {
+    "name": "Targets",
+    "el": [
+     "Target001",
+     "Target002",
+     "Target003",
+     "Target004"
+    ],
+    "at": [
+     191,
+     417
+    ]
+   },
+   "11": {
+    "name": "Top hole",
+    "el": "Kicker1",
+    "at": [
+     438,
+     351
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "The goal",
+    "all": true,
+    "shots": {
+     "1": "Wheel",
+     "2": "Wheel",
+     "3": "Wheel",
+     "4": "Wheel",
+     "5": "Bonus",
+     "6": "Bonus",
+     "7": "Gate",
+     "8": "Gate",
+     "9": "Lights",
+     "10": "Flippers",
+     "11": "50"
+    },
+    "intro": "The wheel spins throughout the game. *Mark its value* and light the bonus to win a free game.",
+    "note": "Start with the bumpers [9], then aim for the upper lanes [5] and [6]."
+   },
+   {
+    "title": "The wheel and the bonus",
+    "steps": [
+     "Pass through both upper lanes [5] and [6] to light the bonus.",
+     "Bonus lit: the wheel is worth ten times more and the free game is in play.",
+     "Enter a side hole [3] [4] or pass through an outer lane [1] [2]: you mark the wheel's value.",
+     "Do this when the wheel lands on the free game, with the bonus lit: you win it and the bonus goes out."
+    ]
+   },
+   {
+    "title": "The playfield",
+    "tips": [
+     [
+      "Bumpers",
+      "They light the upper lights. A lit bumper [9] is worth 10 points instead of 1."
+     ],
+     [
+      "Upper lanes",
+      "[5] and [6] score 10 points, or 100 when their light is lit."
+     ],
+     [
+      "Targets",
+      "Targets [10] are worth 10 points. They light the bumpers and open or close the flippers."
+     ],
+     [
+      "The small gate",
+      "The side lanes [7] [8] score 50 points and open it. The outer right lane [2] closes it."
+     ]
+    ]
+   },
+   {
+    "title": "Free games",
+    "tips": [
+     [
+      "By score",
+      "Reach 3200, 4000, then 5400 points: each milestone awards a game."
+     ],
+     [
+      "Lottery",
+      "At the end of the game, if the last digit of your score matches the number drawn, you win a game."
+     ],
+     [
+      "Tilt",
+      "Nudge with care: tilt penalizes you and shuts down the table."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

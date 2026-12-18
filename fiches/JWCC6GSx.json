@@ -1,0 +1,166 @@
+{
+ "guide": {
+  "id": "canada-dry",
+  "vps": [
+   "JWCC6GSx"
+  ],
+  "title": "Canada Dry",
+  "sub": "Gottlieb · 1976",
+  "source": "Rédigée pour Cyber Pinball d’après les extraits du script de la table, relevés par la borne.",
+  "shots": {
+   "1": {
+    "name": "Dix cibles tombantes du haut",
+    "el": [
+     "TopTarget1",
+     "TopTarget2",
+     "TopTarget3",
+     "TopTarget4",
+     "TopTarget5",
+     "TopTarget6",
+     "TopTarget7",
+     "TopTarget8",
+     "TopTarget9",
+     "TopTarget10"
+    ],
+    "at": [
+     327,
+     164
+    ]
+   },
+   "2": {
+    "name": "Cinq cibles tombantes de droite",
+    "el": [
+     "LowerTarget1",
+     "LowerTarget2",
+     "LowerTarget3",
+     "LowerTarget4",
+     "LowerTarget5"
+    ],
+    "at": [
+     645,
+     886
+    ]
+   },
+   "3": {
+    "name": "Passage de gauche",
+    "el": "TriggerLowerLeftRollover",
+    "at": [
+     58,
+     698
+    ]
+   },
+   "4": {
+    "name": "Passage de droite",
+    "el": "TriggerLowerRightRollover1",
+    "at": [
+     711,
+     742
+    ]
+   },
+   "5": {
+    "name": "Bumpers",
+    "el": [
+     "Bumper1",
+     "Bumper2"
+    ],
+    "at": [
+     655,
+     494
+    ]
+   },
+   "6": {
+    "name": "Cibles de gauche",
+    "el": [
+     "TargetLowerLeft1",
+     "TargetLowerLeft2"
+    ],
+    "at": [
+     153,
+     774
+    ]
+   },
+   "7": {
+    "name": "Couloirs intérieurs",
+    "el": [
+     "TriggerLeftInlane",
+     "TriggerRightInlane"
+    ],
+    "at": [
+     121,
+     1313
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {
+     "1": "Extra ball à droite",
+     "2": "Extra ball à gauche",
+     "3": "500",
+     "4": "500",
+     "5": "100",
+     "6": "Points",
+     "7": "1000"
+    },
+    "intro": "Marque un maximum de points. *Abats les séries de cibles* pour allumer les extra balls.",
+    "note": "Commence par les cinq cibles de droite [2] : la série est plus courte."
+   },
+   {
+    "title": "Extra balls",
+    "steps": [
+     "Abats les cinq cibles [2] : le passage de gauche [3] s’allume.",
+     "Passe en [3] allumé pour gagner une extra ball.",
+     "Abats les dix cibles du haut [1] : l’extra ball s’allume à droite.",
+     "Passe en [4] quand il est allumé pour la prendre.",
+     "Fais vite : à la nouvelle bille, les cibles se relèvent et les lampes s’éteignent."
+    ]
+   },
+   {
+    "title": "Points et bonus",
+    "tips": [
+     [
+      "Cibles du haut",
+      "Chacune vaut 2000 en partie à 3 billes, 300 à 5 billes."
+     ],
+     [
+      "Cibles de droite",
+      "Valeur de base : 2000 à 3 billes, 300 à 5 billes."
+     ],
+     [
+      "Cibles de gauche",
+      "[6] rapporte 1000 à 3 billes, 100 à 5 billes."
+     ],
+     [
+      "Bonus",
+      "En fin de bille, chaque lampe de bonus allumée paie 1000. Les cibles tombantes comptent pour ce bonus."
+     ],
+     [
+      "Double Bonus",
+      "Sur la dernière bille, le bonus compte double."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Bumpers",
+      "Ils valent 100 et font alterner des lampes, dont celles des couloirs extérieurs."
+     ],
+     [
+      "Tilt",
+      "Secoue avec retenue : un tilt éteint le bonus."
+     ],
+     [
+      "Match",
+      "En fin de partie, si les deux derniers chiffres de ton score sortent au tirage, tu gagnes un crédit."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

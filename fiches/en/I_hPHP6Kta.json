@@ -1,0 +1,55 @@
+{
+ "guide": {
+  "id": "golden-cue",
+  "vps": [
+   "I_hPHP6Kta"
+  ],
+  "title": "Golden Cue",
+  "sub": "Sega · 1998",
+  "source": "Written for Cyber Pinball based on the rules text stored in the table.",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Complete the *six objectives* shown on the apron, then collect your bonus at the *CORNER POCKET*.",
+    "note": "Start by reading the apron. Each completed objective lights its checkmark there."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Aim for the CORNER POCKET to lock balls and start Multiball.",
+     "No Multiball played yet on your last ball? \"Multiball Ready\" lights up on its own.",
+     "Warning: every \"Lock\" shot you miss costs you 1,000,000 points."
+    ]
+   },
+   {
+    "title": "Collect Bonus",
+    "steps": [
+     "Check off all six objectives: \"Collect Bonus\" becomes available at the CORNER POCKET.",
+     "When it is lit, shoot the CORNER POCKET.",
+     "The remaining Time Bonus is added to your score and *the game ends*."
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Side posts",
+      "Each Post-Save button, under a flipper button, raises the post on its side."
+     ],
+     [
+      "Center post",
+      "Press both Post-Save buttons at the same time to raise it."
+     ],
+     [
+      "End of game",
+      "The game stops after the last ball, or as soon as you collect the bonus."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

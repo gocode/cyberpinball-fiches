@@ -1,0 +1,180 @@
+{
+ "guide": {
+  "id": "spinning-wheel",
+  "vps": [
+   "QPXHSssh"
+  ],
+  "title": "Spinning Wheel",
+  "sub": "Automaticos · 1970",
+  "source": "Rédigée pour Cyber Pinball d’après le texte de règles rangé dans la table, les extraits du script de la table, relevés par la borne.",
+  "shots": {
+   "1": {
+    "name": "Couloir extérieur gauche",
+    "el": "Trigger001",
+    "at": [
+     50,
+     1509
+    ]
+   },
+   "2": {
+    "name": "Couloir extérieur droit",
+    "el": "Trigger002",
+    "at": [
+     816,
+     1503
+    ]
+   },
+   "3": {
+    "name": "Trou latéral gauche",
+    "el": "Kicker2",
+    "at": [
+     75,
+     1040
+    ]
+   },
+   "4": {
+    "name": "Trou latéral droit",
+    "el": "Kicker3",
+    "at": [
+     792,
+     1039
+    ]
+   },
+   "5": {
+    "name": "Couloir haut gauche",
+    "el": "Trigger005",
+    "at": [
+     244,
+     333
+    ]
+   },
+   "6": {
+    "name": "Couloir haut droit",
+    "el": "Trigger004",
+    "at": [
+     635,
+     336
+    ]
+   },
+   "7": {
+    "name": "Couloir latéral gauche",
+    "el": "Trigger006",
+    "at": [
+     136,
+     628
+    ]
+   },
+   "8": {
+    "name": "Couloir latéral droit",
+    "el": "Trigger003",
+    "at": [
+     811,
+     578
+    ]
+   },
+   "9": {
+    "name": "Bumpers",
+    "el": [
+     "Bumper001",
+     "Bumper002",
+     "Bumper003"
+    ],
+    "at": [
+     435,
+     647
+    ]
+   },
+   "10": {
+    "name": "Cibles",
+    "el": [
+     "Target001",
+     "Target002",
+     "Target003",
+     "Target004"
+    ],
+    "at": [
+     191,
+     417
+    ]
+   },
+   "11": {
+    "name": "Trou du haut",
+    "el": "Kicker1",
+    "at": [
+     438,
+     351
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {
+     "1": "Roue",
+     "2": "Roue",
+     "3": "Roue",
+     "4": "Roue",
+     "5": "Bonus",
+     "6": "Bonus",
+     "7": "Porte",
+     "8": "Porte",
+     "9": "Lumières",
+     "10": "Flippers",
+     "11": "50"
+    },
+    "intro": "La roue tourne pendant toute la partie. *Marque sa valeur* et allume le bonus pour décrocher une partie gratuite.",
+    "note": "Commence par les bumpers [9], puis vise les couloirs du haut [5] et [6]."
+   },
+   {
+    "title": "La roue et le bonus",
+    "steps": [
+     "Passe par les deux couloirs du haut [5] et [6] pour allumer le bonus.",
+     "Bonus allumé : la roue vaut dix fois plus et la partie gratuite est en jeu.",
+     "Entre dans un trou latéral [3] [4] ou passe par un couloir extérieur [1] [2] : tu marques la valeur de la roue.",
+     "Fais-le quand la roue désigne la partie gratuite, bonus allumé : tu la gagnes et le bonus s'éteint."
+    ]
+   },
+   {
+    "title": "Le plateau",
+    "tips": [
+     [
+      "Bumpers",
+      "Ils allument les lumières du haut. Un bumper [9] allumé vaut 10 points au lieu de 1."
+     ],
+     [
+      "Couloirs du haut",
+      "[5] et [6] rapportent 10 points, ou 100 quand leur lumière est allumée."
+     ],
+     [
+      "Cibles",
+      "Les cibles [10] valent 10 points. Elles allument les bumpers et ouvrent ou ferment les flippers."
+     ],
+     [
+      "La petite porte",
+      "Les couloirs latéraux [7] [8] donnent 50 points et l'ouvrent. Le couloir extérieur droit [2] la referme."
+     ]
+    ]
+   },
+   {
+    "title": "Parties gratuites",
+    "tips": [
+     [
+      "Au score",
+      "Atteins 3200, 4000 puis 5400 points : chaque palier offre une partie."
+     ],
+     [
+      "Loterie",
+      "En fin de partie, si le dernier chiffre de ton score correspond au numéro tiré, tu gagnes une partie."
+     ],
+     [
+      "Tilt",
+      "Secoue avec mesure : le tilt te pénalise et coupe la table."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}
