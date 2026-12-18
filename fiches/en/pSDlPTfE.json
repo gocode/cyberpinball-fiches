@@ -1,0 +1,56 @@
+{
+ "guide": {
+  "id": "lawman",
+  "vps": [
+   "pSDlPTfE"
+  ],
+  "title": "Lawman",
+  "sub": "Gottlieb · 1971",
+  "source": "Written for Cyber Pinball based on the table script (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Score as many points as you can and *raise your bonus*. A game is played with 5 or 3 balls, depending on the setting.",
+    "note": "Start with the bumpers and the right-hand targets: each hit is worth 100 points."
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Bonus",
+      "It climbs up to 15 steps. At the count, each step is worth 1,000 points."
+     ],
+     [
+      "Double Bonus",
+      "On the last ball, each bonus step is worth 2,000 points. Take good care of it."
+     ],
+     [
+      "The Door",
+      "Three targets are on the right. One of them opens a door, the other two close it."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Small Points",
+      "Slingshots give 10 points."
+     ],
+     [
+      "Tilt",
+      "Nudge with restraint. Three hard nudges in a row cause a tilt: you stop scoring and the flippers drop."
+     ],
+     [
+      "Match",
+      "At the end of the game, a random number is drawn. If it matches the last two digits of your score, you win a credit."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "public"
+}

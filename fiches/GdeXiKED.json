@@ -1,0 +1,43 @@
+{
+ "guide": {
+  "id": "black-reed",
+  "vps": [
+   "GdeXiKED"
+  ],
+  "title": "Black & Reed",
+  "sub": "Inder · 1975",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Fais monter ton bonus, puis encaisse-le. Pour décrocher le *Special*, éteins les *6 as*.",
+    "note": "Commence par les couloirs du haut allumés : ils préparent le double et le triple bonus."
+   },
+   {
+    "title": "Bonus et Special",
+    "tips": [
+     [
+      "Double et triple bonus",
+      "Passe dans les *couloirs du haut* quand ils sont allumés pour préparer le bonus doublé ou triplé."
+     ],
+     [
+      "Encaisser le bonus",
+      "Envoie la bille dans le *trou* pour marquer ton bonus."
+     ],
+     [
+      "Bonus de fin",
+      "À la fin du jeu, tu reçois aussi les points affichés par le bonus."
+     ],
+     [
+      "Special",
+      "Éteins les *6 as* sur la cible centrale pour obtenir le *Special*."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "public"
+}

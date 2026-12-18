@@ -1,0 +1,72 @@
+{
+ "guide": {
+  "id": "bumper",
+  "vps": [
+   "W7ZGo_9t"
+  ],
+  "title": "Bumper",
+  "sub": "Bill Port · 1977",
+  "source": "Rédigée pour Cyber Pinball d’après script de la table (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Marque le plus de points possible en *5 billes*. Allume les bumpers, fais monter le bonus et va chercher les parties gratuites.",
+    "note": "Commence par les couloirs qui allument les bumpers et remplissent le bonus."
+   },
+   {
+    "title": "Bumpers et bonus",
+    "tips": [
+     [
+      "Bumpers allumés",
+      "Un bumper vaut 100 points éteint et 1 000 allumé. Certains couloirs et cibles les allument."
+     ],
+     [
+      "Bonus",
+      "Certains couloirs ajoutent un cran de bonus et 10 000 points. Tu peux monter jusqu'à 10 crans."
+     ],
+     [
+      "Multiplicateur",
+      "Un couloir précis fait passer le bonus en 2X puis 3X. Il revient à 1X à chaque nouvelle bille."
+     ],
+     [
+      "Fin de bille",
+      "Chaque cran de bonus paie 10 000 points, fois le multiplicateur. Au mieux : 300 000 points."
+     ]
+    ]
+   },
+   {
+    "title": "Extra ball et Special",
+    "tips": [
+     [
+      "Extra ball",
+      "Monte le bonus à 8 ou 9 crans, puis touche la cible d'extra ball."
+     ],
+     [
+      "Bille captive",
+      "Elle vaut 5 000 points. Quand son Special est allumé, touche-la pour gagner un crédit."
+     ],
+     [
+      "Couloirs Special",
+      "Deux passages donnent un crédit quand leur lampe Special est allumée."
+     ],
+     [
+      "Scores à atteindre",
+      "Vise 520 000, 780 000 et 990 000 points pour des parties gratuites."
+     ],
+     [
+      "Loterie",
+      "Si les deux derniers chiffres de ton score tombent sur le numéro du Match, tu gagnes un crédit."
+     ],
+     [
+      "Tilt",
+      "Secoue avec mesure : trop de coups coupent la table."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "public"
+}

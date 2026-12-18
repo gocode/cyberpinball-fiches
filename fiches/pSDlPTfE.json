@@ -1,0 +1,56 @@
+{
+ "guide": {
+  "id": "lawman",
+  "vps": [
+   "pSDlPTfE"
+  ],
+  "title": "Lawman",
+  "sub": "Gottlieb · 1971",
+  "source": "Rédigée pour Cyber Pinball d’après script de la table (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Marque le plus de points possible et *fais monter ton bonus*. La partie se joue en 5 ou 3 billes, selon le réglage.",
+    "note": "Commence par les bumpers et les cibles de droite : chaque touche y vaut 100 points."
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Bonus",
+      "Il monte jusqu'à 15 crans. Au décompte, chaque cran rapporte 1 000 points."
+     ],
+     [
+      "Double Bonus",
+      "Sur la dernière bille, chaque cran du bonus vaut 2 000 points. Soigne-la."
+     ],
+     [
+      "La porte",
+      "Trois cibles sont à droite. L'une d'elles ouvre une porte, les deux autres la referment."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Petits points",
+      "Les slingshots donnent 10 points."
+     ],
+     [
+      "Tilt",
+      "Secoue avec retenue. Trois coups rapprochés font tilt : tu ne marques plus et les flippers retombent."
+     ],
+     [
+      "Match",
+      "En fin de partie, un nombre est tiré au hasard. S'il égale les deux derniers chiffres de ton score, tu gagnes un crédit."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "public"
+}

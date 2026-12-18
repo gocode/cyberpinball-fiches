@@ -1,0 +1,43 @@
+{
+ "guide": {
+  "id": "black-reed",
+  "vps": [
+   "GdeXiKED"
+  ],
+  "title": "Black & Reed",
+  "sub": "Inder · 1975",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Build up your bonus, then collect it. To unlock the *Special*, turn off the *6 aces*.",
+    "note": "Start with the upper lanes lit: they prepare the double and triple bonus."
+   },
+   {
+    "title": "Bonus and Special",
+    "tips": [
+     [
+      "Double and triple bonus",
+      "Pass through the *upper lanes* when they are lit to prepare the doubled or tripled bonus."
+     ],
+     [
+      "Collecting the bonus",
+      "Send the ball into the *hole* to score your bonus."
+     ],
+     [
+      "End-of-game bonus",
+      "At the end of the game, you also receive the points shown by the bonus."
+     ],
+     [
+      "Special",
+      "Turn off the *6 aces* on the center target to earn the *Special*."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "public"
+}
