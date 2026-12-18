@@ -1,0 +1,120 @@
+{
+ "guide": {
+  "id": "disney-encanto",
+  "vps": [
+   "CuAXeRZA"
+  ],
+  "title": "Disney Encanto",
+  "sub": "Original · 2022",
+  "source": "Written for Cyber Pinball based on the rulebook text stored in the table.",
+  "shots": {
+   "1": {
+    "name": "Top hole",
+    "el": "Kicker1",
+    "at": [
+     431,
+     316
+    ]
+   },
+   "2": {
+    "name": "Bonus hole",
+    "el": "Kicker2",
+    "at": [
+     67,
+     467
+    ]
+   },
+   "3": {
+    "name": "Center bumper",
+    "el": "Bumper3",
+    "at": [
+     429,
+     769
+    ]
+   },
+   "4": {
+    "name": "Spinner",
+    "el": "sw25",
+    "at": [
+     765,
+     697
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "The goal",
+    "all": true,
+    "shots": {
+     "1": "Light",
+     "2": "Bonus",
+     "3": "Points",
+     "4": "Points"
+    },
+    "intro": "Score as many points as you can: complete *A-B-C-D-E-F*, clear *all targets* and collect your bonuses.",
+    "note": "Start with the top hole [1]."
+   },
+   {
+    "title": "Holes and bonuses",
+    "steps": [
+     "Drop the ball into the top hole [1].",
+     "It lights the arrows for the bonus hole [2], as well as the center bumper [3] and the spinner [4] at 1,000 points.",
+     "With the arrows lit, aim for the bonus hole [2]: 3,000 points, plus the left or right bonus.",
+     "This bonus stays earned after it has been counted."
+    ]
+   },
+   {
+    "title": "Letters and targets",
+    "tips": [
+     [
+      "A-B-C-D-E-F, 1st time",
+      "The complete sequence lights the Super Bonus."
+     ],
+     [
+      "A-B-C-D-E-F, 2nd time",
+      "It lights the Nitro Bonus and the Special."
+     ],
+     [
+      "A-B-C-D-E-F, after that",
+      "Each new complete sequence gives a Special."
+     ],
+     [
+      "Targets, 1st time",
+      "Clearing them all is worth 5,000 points."
+     ],
+     [
+      "Targets, 2nd time",
+      "You earn an Extra Ball."
+     ],
+     [
+      "Targets, after that",
+      "Each new complete set gives a Special."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Outer lanes",
+      "Raise the left and right bonuses to 15,000 to light the Special there."
+     ],
+     [
+      "Super and Nitro Bonus",
+      "They are only counted when the ball drains."
+     ],
+     [
+      "Extra Ball",
+      "At most one per ball in play."
+     ],
+     [
+      "Tilt",
+      "Nudge with care: a tilt costs you the current ball."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

@@ -1,0 +1,120 @@
+{
+ "guide": {
+  "id": "disney-encanto",
+  "vps": [
+   "CuAXeRZA"
+  ],
+  "title": "Disney Encanto",
+  "sub": "Original · 2022",
+  "source": "Rédigée pour Cyber Pinball d’après le texte de règles rangé dans la table.",
+  "shots": {
+   "1": {
+    "name": "Trou du haut",
+    "el": "Kicker1",
+    "at": [
+     431,
+     316
+    ]
+   },
+   "2": {
+    "name": "Trou bonus",
+    "el": "Kicker2",
+    "at": [
+     67,
+     467
+    ]
+   },
+   "3": {
+    "name": "Bumper central",
+    "el": "Bumper3",
+    "at": [
+     429,
+     769
+    ]
+   },
+   "4": {
+    "name": "Spinner",
+    "el": "sw25",
+    "at": [
+     765,
+     697
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {
+     "1": "Allumer",
+     "2": "Bonus",
+     "3": "Points",
+     "4": "Points"
+    },
+    "intro": "Marque un maximum de points : complète *A-B-C-D-E-F*, abats *toutes les cibles* et encaisse tes bonus.",
+    "note": "Commence par le trou du haut [1]."
+   },
+   {
+    "title": "Trous et bonus",
+    "steps": [
+     "Loge la bille dans le trou du haut [1].",
+     "Il allume les flèches du trou bonus [2], ainsi que le bumper central [3] et le spinner [4] à 1 000 points.",
+     "Flèches allumées, vise le trou bonus [2] : 3 000 points, plus le bonus gauche ou droit.",
+     "Ce bonus reste acquis après avoir été compté."
+    ]
+   },
+   {
+    "title": "Lettres et cibles",
+    "tips": [
+     [
+      "A-B-C-D-E-F, 1re fois",
+      "La suite complète allume le Super Bonus."
+     ],
+     [
+      "A-B-C-D-E-F, 2e fois",
+      "Elle allume le Nitro Bonus et le Special."
+     ],
+     [
+      "A-B-C-D-E-F, ensuite",
+      "Chaque nouvelle suite complète donne un Special."
+     ],
+     [
+      "Cibles, 1re fois",
+      "Toutes les abattre rapporte 5 000 points."
+     ],
+     [
+      "Cibles, 2e fois",
+      "Tu gagnes une Extra Ball."
+     ],
+     [
+      "Cibles, ensuite",
+      "Chaque nouvelle série complète donne un Special."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Couloirs extérieurs",
+      "Monte les bonus gauche et droit à 15 000 pour y allumer le Special."
+     ],
+     [
+      "Super et Nitro Bonus",
+      "Ils ne sont comptés qu'au moment où la bille se perd au drain."
+     ],
+     [
+      "Extra Ball",
+      "Une seule au maximum par bille en jeu."
+     ],
+     [
+      "Tilt",
+      "Secoue avec retenue : un tilt te coûte la bille en cours."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

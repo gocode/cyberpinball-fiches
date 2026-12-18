@@ -1,0 +1,215 @@
+{
+ "guide": {
+  "id": "michael",
+  "vps": [
+   "hEll8TKHQN"
+  ],
+  "title": "Michael",
+  "sub": "Original · 2026",
+  "source": "Written for Cyber Pinball from the rulebook text stored in the table, script excerpts read from the machine, and the workshop copy of the instruction card.",
+  "shots": {
+   "1": {
+    "name": "Left ramp",
+    "el": "LeftRampDone",
+    "at": [
+     324,
+     54
+    ]
+   },
+   "2": {
+    "name": "Right ramp",
+    "el": "RightRampDone",
+    "at": [
+     782,
+     444
+    ]
+   },
+   "3": {
+    "name": "Captive ball",
+    "el": "CapTrigger1",
+    "at": [
+     432,
+     550
+    ]
+   },
+   "4": {
+    "name": "Lock",
+    "el": "lock",
+    "at": [
+     327,
+     501
+    ]
+   },
+   "5": {
+    "name": "MICHAEL target",
+    "el": "TargetMichael",
+    "at": [
+     135,
+     1193
+    ]
+   },
+   "6": {
+    "name": "MJ kicker",
+    "el": "KenterMJ",
+    "at": [
+     465,
+     133
+    ]
+   },
+   "7": {
+    "name": "KING target",
+    "el": "Tking",
+    "at": [
+     451,
+     976
+    ]
+   },
+   "8": {
+    "name": "5-target bank",
+    "el": [
+     "Target1",
+     "Target2",
+     "Target3",
+     "Target04",
+     "Target11"
+    ],
+    "at": [
+     803,
+     1243
+    ]
+   },
+   "9": {
+    "name": "Spinners",
+    "el": [
+     "Spinner2",
+     "Spinner1"
+    ],
+    "at": [
+     145,
+     795
+    ]
+   },
+   "10": {
+    "name": "Bumpers",
+    "el": [
+     "Bumper1",
+     "Bumper2",
+     "Bumper3"
+    ],
+    "at": [
+     651,
+     477
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "The goal",
+    "all": true,
+    "shots": {
+     "1": "Jackpot",
+     "2": "Jackpot",
+     "3": "Bonus",
+     "4": "Lock",
+     "5": "Michael",
+     "6": "Gangsters",
+     "7": "King",
+     "8": "Mystery",
+     "9": "Missions",
+     "10": "Missions"
+    },
+    "intro": "*Win the musical missions* to open the sorcerer modes, then the final battle. Along the way, start the multiballs.",
+    "note": "Start at the mission launch saucer: it starts the flashing mission."
+   },
+   {
+    "title": "Multiball",
+    "paths": [
+     [
+      "r",
+      1
+     ],
+     [
+      "l",
+      2
+     ]
+    ],
+    "steps": [
+     "Complete the 2 lock targets to light the lock [4] (20,000).",
+     "Lock 3 balls: the 3-ball multiball starts.",
+     "Take the jackpots on ramps [1] [2], starting at 100,000.",
+     "Hit the lock targets again, then hit the captive ball [3]: the jackpot goes up by 50,000.",
+     "Collect all the jackpots to light the Super Jackpot, which is worth 4 times more."
+    ]
+   },
+   {
+    "title": "Final mode",
+    "steps": [
+     "Win 4 missions: *The Girl Is Mine*, 2-ball multiball. Follow the lights for the jackpots.",
+     "Win 8 missions: *Human Nature*, another sorcerer mode with 2 balls.",
+     "Finish all the missions to reach the final battle."
+    ],
+    "final": "Off The Wall: 3-ball multiball, all jackpots light up."
+   },
+   {
+    "title": "Other modes",
+    "tips": [
+     [
+      "Michael mode",
+      "Hit target [5] 7 times, then aim for kicker [6]. On the upper playfield, defeat the 5 gangsters in 2 minutes (100,000 each) for the Michael Multiball."
+     ],
+     [
+      "King Multiball",
+      "Hit target [7] 12 times to light the 12 lamps: 2 balls are added."
+     ],
+     [
+      "Spinners, bumpers, captive",
+      "The Way You Make Me Feel: 50 spins [9]. Beat It: 25 bumpers [10]. Who Is It: 5 hits on the captive ball [3]."
+     ],
+     [
+      "Ramps and orbits",
+      "Rock With You: 6 ramps. Wanna Be Startin' Somethin': 6 orbits. Liberian Girl: 6 ramps or orbits. Smooth Criminal: 5 loops in the dark."
+     ],
+     [
+      "Target missions",
+      "Earth Song: 20 targets. Bad: 10 lit targets. Thriller: 10 blue targets."
+     ],
+     [
+      "Lights to follow",
+      "Don't Stop 'Til You Get Enough: make 7 lit shots. Billie Jean: chase the target that lights up."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Skill shot",
+      "At launch, aim for the lit lane: 250,000, and the value goes up by 250,000. The Super Skill Shot starts at 500,000."
+     ],
+     [
+      "Extra ball",
+      "Light the 4 EXTRA lamps to win one more ball."
+     ],
+     [
+      "Bonus X and Mystery",
+      "Complete the 5 lanes to raise the bonus, up to 5x. The flippers move their lights. The bank [8] lights the Mystery."
+     ],
+     [
+      "Multiplier",
+      "Every 30 bumper [10] hits, their value goes up and the captive ball [3] offers the multiplier: up to 5x, for 30 seconds."
+     ],
+     [
+      "Song Jackpot",
+      "Make 10 lit shots on ramp [1] to light it on ramp [2]."
+     ],
+     [
+      "Outlanes",
+      "The slingshots move the light. Exiting through the lit lane gives 5 seconds of ball save."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

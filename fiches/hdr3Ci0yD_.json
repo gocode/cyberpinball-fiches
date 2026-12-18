@@ -1,0 +1,195 @@
+{
+ "guide": {
+  "id": "star-fox-battle-for-lylat",
+  "vps": [
+   "hdr3Ci0yD_"
+  ],
+  "title": "STAR FOX – BATTLE FOR LYLAT",
+  "sub": "Original · 2026",
+  "source": "Rédigée pour Cyber Pinball d’après les extraits du script de la table, relevés par la borne.",
+  "shots": {
+   "1": {
+    "name": "Cible de mission",
+    "el": "Target9",
+    "at": [
+     608,
+     707
+    ]
+   },
+   "2": {
+    "name": "Trou de blocage",
+    "el": "Lock",
+    "at": [
+     440,
+     266
+    ]
+   },
+   "3": {
+    "name": "Rampe gauche",
+    "el": "LeftRampStart",
+    "at": [
+     287,
+     510
+    ]
+   },
+   "4": {
+    "name": "Orbite gauche",
+    "el": "sw8",
+    "at": [
+     107,
+     266
+    ]
+   },
+   "5": {
+    "name": "Orbite droite",
+    "el": "sw7",
+    "at": [
+     876,
+     333
+    ]
+   },
+   "6": {
+    "name": "Trou de gauche",
+    "el": "JackalHole",
+    "at": [
+     153,
+     572
+    ]
+   },
+   "7": {
+    "name": "Spinners",
+    "el": [
+     "Spinner1",
+     "Spinner2"
+    ],
+    "at": [
+     94,
+     782
+    ]
+   },
+   "8": {
+    "name": "Bumpers",
+    "el": [
+     "Bumper1",
+     "Bumper2",
+     "Bumper3"
+    ],
+    "at": [
+     667,
+     490
+    ]
+   },
+   "9": {
+    "name": "Série de six cibles",
+    "el": [
+     "Target2",
+     "Target4",
+     "Target5",
+     "Target7",
+     "Target10",
+     "Target8"
+    ],
+    "at": [
+     376,
+     549
+    ]
+   },
+   "10": {
+    "name": "Paire de cibles",
+    "el": [
+     "target13",
+     "Target1"
+    ],
+    "at": [
+     112,
+     1102
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {
+     "1": "Mission",
+     "2": "Blocage",
+     "3": "Rampe",
+     "4": "Orbite",
+     "5": "Orbite",
+     "6": "Récompense",
+     "7": "Spinners",
+     "8": "Bumpers",
+     "9": "Cibles",
+     "10": "Cibles"
+    },
+    "intro": "Lance des *missions*, bloque *trois billes* pour le multiball et ramasse les jackpots.",
+    "note": "Commence par la cible [1] : hors mission, elle en sélectionne une."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Quand le blocage est allumé, envoie la bille dans le trou [2].",
+     "Bloque trois billes pour lancer le multiball.",
+     "Vise les jackpots allumés : [2], [3], [4], [5] et [6].",
+     "Quand la cible [1] clignote, frappe-la pour le *Super Jackpot*. Les jackpots repartent ensuite."
+    ]
+   },
+   {
+    "title": "Les missions",
+    "tips": [
+     [
+      "Spinners",
+      "Fais tourner les spinners [7] : chaque tour ajoute 3 000 points."
+     ],
+     [
+      "Bumpers",
+      "Fais travailler les bumpers [8] : 5 000 points de plus par coup."
+     ],
+     [
+      "Rampe",
+      "Enchaîne la rampe gauche [3] : 100 000 points à chaque passage."
+     ],
+     [
+      "Orbites",
+      "Passe par les orbites [4] et [5] : 70 000 points par passage."
+     ],
+     [
+      "Cibles",
+      "Selon la mission, frappe les six cibles [9] ou la paire [10]."
+     ],
+     [
+      "Tirs allumés",
+      "Certaines missions demandent de suivre les lumières entre orbites, rampe et autres tirs."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Skill shot",
+      "Au lancement, surveille les couloirs du haut et la cible [1] pour le décrocher."
+     ],
+     [
+      "Trou de gauche",
+      "Allumé, le trou [6] donne une récompense au hasard ou une *extra ball*."
+     ],
+     [
+      "Multiplicateur",
+      "Quand sa lumière est allumée, la cible [1] augmente le multiplicateur du plateau, jusqu'à 5x."
+     ],
+     [
+      "Jackpot",
+      "La cible [1] peut aussi faire monter le jackpot de 50 000, quand c'est allumé."
+     ],
+     [
+      "Couloirs extérieurs",
+      "Un couloir extérieur allumé rapporte une courte protection de bille de 5 secondes."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

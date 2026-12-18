@@ -1,0 +1,195 @@
+{
+ "guide": {
+  "id": "star-fox-battle-for-lylat",
+  "vps": [
+   "hdr3Ci0yD_"
+  ],
+  "title": "STAR FOX – BATTLE FOR LYLAT",
+  "sub": "Original · 2026",
+  "source": "Written for Cyber Pinball based on script excerpts from the table, read off the cabinet.",
+  "shots": {
+   "1": {
+    "name": "Mission target",
+    "el": "Target9",
+    "at": [
+     608,
+     707
+    ]
+   },
+   "2": {
+    "name": "Lock hole",
+    "el": "Lock",
+    "at": [
+     440,
+     266
+    ]
+   },
+   "3": {
+    "name": "Left ramp",
+    "el": "LeftRampStart",
+    "at": [
+     287,
+     510
+    ]
+   },
+   "4": {
+    "name": "Left orbit",
+    "el": "sw8",
+    "at": [
+     107,
+     266
+    ]
+   },
+   "5": {
+    "name": "Right orbit",
+    "el": "sw7",
+    "at": [
+     876,
+     333
+    ]
+   },
+   "6": {
+    "name": "Left hole",
+    "el": "JackalHole",
+    "at": [
+     153,
+     572
+    ]
+   },
+   "7": {
+    "name": "Spinners",
+    "el": [
+     "Spinner1",
+     "Spinner2"
+    ],
+    "at": [
+     94,
+     782
+    ]
+   },
+   "8": {
+    "name": "Bumpers",
+    "el": [
+     "Bumper1",
+     "Bumper2",
+     "Bumper3"
+    ],
+    "at": [
+     667,
+     490
+    ]
+   },
+   "9": {
+    "name": "Six-target bank",
+    "el": [
+     "Target2",
+     "Target4",
+     "Target5",
+     "Target7",
+     "Target10",
+     "Target8"
+    ],
+    "at": [
+     376,
+     549
+    ]
+   },
+   "10": {
+    "name": "Target pair",
+    "el": [
+     "target13",
+     "Target1"
+    ],
+    "at": [
+     112,
+     1102
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "The goal",
+    "all": true,
+    "shots": {
+     "1": "Mission",
+     "2": "Lock",
+     "3": "Ramp",
+     "4": "Orbit",
+     "5": "Orbit",
+     "6": "Reward",
+     "7": "Spinners",
+     "8": "Bumpers",
+     "9": "Targets",
+     "10": "Targets"
+    },
+    "intro": "Start *missions*, lock *three balls* for multiball, and collect the jackpots.",
+    "note": "Start with target [1]: outside a mission, it selects one."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "When the lock is lit, send the ball into hole [2].",
+     "Lock three balls to start multiball.",
+     "Aim for the lit jackpots: [2], [3], [4], [5] and [6].",
+     "When target [1] flashes, hit it for the *Super Jackpot*. The jackpots then restart."
+    ]
+   },
+   {
+    "title": "The missions",
+    "tips": [
+     [
+      "Spinners",
+      "Spin the spinners [7]: each turn adds 3,000 points."
+     ],
+     [
+      "Bumpers",
+      "Work the bumpers [8]: 5,000 extra points per hit."
+     ],
+     [
+      "Ramp",
+      "Chain the left ramp [3]: 100,000 points each time you pass through."
+     ],
+     [
+      "Orbits",
+      "Go through orbits [4] and [5]: 70,000 points per pass."
+     ],
+     [
+      "Targets",
+      "Depending on the mission, hit the six targets [9] or the pair [10]."
+     ],
+     [
+      "Lit shots",
+      "Some missions ask you to follow the lights between orbits, ramp and other shots."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Skill shot",
+      "At launch, watch the upper lanes and target [1] to knock it down."
+     ],
+     [
+      "Left hole",
+      "When lit, hole [6] gives a random reward or an *extra ball*."
+     ],
+     [
+      "Multiplier",
+      "When its light is on, target [1] raises the playfield multiplier, up to 5x."
+     ],
+     [
+      "Jackpot",
+      "Target [1] can also raise the jackpot by 50,000 when it is lit."
+     ],
+     [
+      "Outer lanes",
+      "A lit outer lane gives a short 5-second ball save."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

@@ -1,0 +1,215 @@
+{
+ "guide": {
+  "id": "michael",
+  "vps": [
+   "hEll8TKHQN"
+  ],
+  "title": "Michael",
+  "sub": "Original · 2026",
+  "source": "Rédigée pour Cyber Pinball d’après le texte de règles rangé dans la table, les extraits du script de la table, relevés par la borne, carte d'instructions (copie de l'atelier).",
+  "shots": {
+   "1": {
+    "name": "Rampe gauche",
+    "el": "LeftRampDone",
+    "at": [
+     324,
+     54
+    ]
+   },
+   "2": {
+    "name": "Rampe droite",
+    "el": "RightRampDone",
+    "at": [
+     782,
+     444
+    ]
+   },
+   "3": {
+    "name": "Boule captive",
+    "el": "CapTrigger1",
+    "at": [
+     432,
+     550
+    ]
+   },
+   "4": {
+    "name": "Verrou",
+    "el": "lock",
+    "at": [
+     327,
+     501
+    ]
+   },
+   "5": {
+    "name": "Cible MICHAEL",
+    "el": "TargetMichael",
+    "at": [
+     135,
+     1193
+    ]
+   },
+   "6": {
+    "name": "Kicker MJ",
+    "el": "KenterMJ",
+    "at": [
+     465,
+     133
+    ]
+   },
+   "7": {
+    "name": "Cible ROI",
+    "el": "Tking",
+    "at": [
+     451,
+     976
+    ]
+   },
+   "8": {
+    "name": "Banque de 5 cibles",
+    "el": [
+     "Target1",
+     "Target2",
+     "Target3",
+     "Target04",
+     "Target11"
+    ],
+    "at": [
+     803,
+     1243
+    ]
+   },
+   "9": {
+    "name": "Spinners",
+    "el": [
+     "Spinner2",
+     "Spinner1"
+    ],
+    "at": [
+     145,
+     795
+    ]
+   },
+   "10": {
+    "name": "Bumpers",
+    "el": [
+     "Bumper1",
+     "Bumper2",
+     "Bumper3"
+    ],
+    "at": [
+     651,
+     477
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {
+     "1": "Jackpot",
+     "2": "Jackpot",
+     "3": "Bonus",
+     "4": "Lock",
+     "5": "Michael",
+     "6": "Gangsters",
+     "7": "Roi",
+     "8": "Mystère",
+     "9": "Missions",
+     "10": "Missions"
+    },
+    "intro": "*Gagne les missions musicales* pour ouvrir les modes sorciers, puis le combat final. En chemin, lance les multiballs.",
+    "note": "Commence à la soucoupe de départ de mission : elle démarre la mission qui clignote."
+   },
+   {
+    "title": "Multiball",
+    "paths": [
+     [
+      "r",
+      1
+     ],
+     [
+      "l",
+      2
+     ]
+    ],
+    "steps": [
+     "Complète les 2 cibles de verrou pour allumer le lock [4] (20 000).",
+     "Verrouille 3 billes : le multiball à 3 billes démarre.",
+     "Prends les jackpots sur les rampes [1] [2], à partir de 100 000.",
+     "Refais les cibles de verrou, puis touche la boule captive [3] : le jackpot monte de 50 000.",
+     "Ramasse tous les jackpots pour allumer le Super Jackpot, qui vaut 4 fois plus."
+    ]
+   },
+   {
+    "title": "Mode final",
+    "steps": [
+     "Gagne 4 missions : *The Girl Is Mine*, multiball à 2 billes. Suis les lumières pour les jackpots.",
+     "Gagne 8 missions : *Human Nature*, un autre mode sorcier à 2 billes.",
+     "Termine toutes les missions pour atteindre le combat final."
+    ],
+    "final": "Off The Wall : multiball à 3 billes, tous les jackpots s’allument."
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Mode Michael",
+      "Touche 7 fois la cible [5], puis vise le kicker [6]. Sur le plateau du haut, abats les 5 gangsters en 2 minutes (100 000 chacun) pour le Michael Multiball."
+     ],
+     [
+      "Roi Multiball",
+      "Touche 12 fois la cible [7] pour allumer les 12 lampes : 2 billes s’ajoutent."
+     ],
+     [
+      "Spinners, bumpers, captive",
+      "The Way You Make Me Feel : 50 tours [9]. Beat It : 25 bumpers [10]. Who Is It : 5 coups sur la captive [3]."
+     ],
+     [
+      "Rampes et orbites",
+      "Rock With You : 6 rampes. Wanna Be Startin’ Somethin’ : 6 orbites. Liberian Girl : 6 rampes ou orbites. Smooth Criminal : 5 boucles dans le noir."
+     ],
+     [
+      "Missions à cibles",
+      "Earth Song : 20 cibles. Bad : 10 cibles allumées. Thriller : 10 cibles bleues."
+     ],
+     [
+      "Lumières à suivre",
+      "Don’t Stop ’Til You Get Enough : réussis 7 tirs allumés. Billie Jean : poursuis la cible qui s’allume."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Skill shot",
+      "Au lancement, vise le couloir allumé : 250 000, et la valeur grimpe de 250 000. Le Super Skill Shot part de 500 000."
+     ],
+     [
+      "Extra ball",
+      "Allume les 4 lampes EXTRA pour gagner une bille de plus."
+     ],
+     [
+      "Bonus X et Mystère",
+      "Complète les 5 couloirs pour monter le bonus, jusqu’à 5x. Les flippers déplacent leurs lumières. La banque [8] allume le Mystère."
+     ],
+     [
+      "Multiplicateur",
+      "Tous les 30 coups de bumpers [10], leur valeur monte et la captive [3] propose le multiplicateur : jusqu’à 5x, pendant 30 secondes."
+     ],
+     [
+      "Song Jackpot",
+      "Réussis 10 tirs allumés sur la rampe [1] pour l’allumer sur la rampe [2]."
+     ],
+     [
+      "Couloirs extérieurs",
+      "Les slingshots déplacent la lumière. Sortir par le couloir allumé donne 5 secondes de sauvegarde."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

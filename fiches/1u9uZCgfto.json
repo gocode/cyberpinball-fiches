@@ -1,0 +1,141 @@
+{
+ "guide": {
+  "id": "crystal-palace-hotel",
+  "vps": [
+   "1u9uZCgfto"
+  ],
+  "title": "Crystal Palace Hotel",
+  "sub": "Original · 2026",
+  "source": "Rédigée pour Cyber Pinball d’après les extraits du script de la table, relevés par la borne.",
+  "shots": {
+   "1": {
+    "name": "Cibles du milieu",
+    "el": [
+     "sw20",
+     "sw21",
+     "sw22",
+     "sw23",
+     "sw24",
+     "sw25",
+     "sw26",
+     "sw27"
+    ],
+    "at": [
+     397,
+     939
+    ]
+   },
+   "2": {
+    "name": "Cibles hautes gauches",
+    "el": [
+     "sw30",
+     "sw31"
+    ],
+    "at": [
+     264,
+     524
+    ]
+   },
+   "3": {
+    "name": "Bumpers",
+    "el": [
+     "Bumper1",
+     "Bumper2",
+     "Bumper3"
+    ],
+    "at": [
+     452,
+     487
+    ]
+   },
+   "4": {
+    "name": "Spinners",
+    "el": [
+     "Spinnerleft",
+     "Spinnercenter",
+     "Spinnerright"
+    ],
+    "at": [
+     447,
+     870
+    ]
+   },
+   "5": {
+    "name": "Passage d’étage",
+    "el": "triggerNewFloor",
+    "at": [
+     729,
+     148
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {
+     "1": "Ascenseur",
+     "2": "Secret Room",
+     "3": "250 points",
+     "4": "110 par tour",
+     "5": "Étages"
+    },
+    "intro": "Fais vivre le Crystal Palace Hotel : *réussis ses missions* et fais grimper ton score.",
+    "note": "Hors mission, vise les cibles [1] pour l’ascenseur et les cibles [2] pour la Secret Room."
+   },
+   {
+    "title": "Les missions",
+    "tips": [
+     [
+      "Happy Hour",
+      "Ramasse des shakers aux bumpers [3], des jiggers aux spinners [4] (cinq tours pour un) et des cocktails aux cibles [2]."
+     ],
+     [
+      "Lost Diamonds",
+      "Cherche les diamants en touchant les bumpers [3] et les cibles [1] et [2]."
+     ],
+     [
+      "Luggage Express",
+      "Récupère les bagages sur les cibles demandées, parmi [1] et [2]."
+     ],
+     [
+      "Hotel Blackout",
+      "Relance les générateurs avec les cibles [1]. Les bumpers et les spinners ne rapportent alors rien."
+     ]
+    ]
+   },
+   {
+    "title": "Suite 501",
+    "tips": [
+     [
+      "Changer d’étage",
+      "Au passage [5], une bille qui va vers la droite monte d’un étage. Vers la gauche, elle descend. Les étages vont de 0 à 10."
+     ],
+     [
+      "Le fantôme",
+      "Quand il entre en jeu, repasse en [5] dans le sens de l’escalier allumé, montée ou descente, pour toucher la récompense."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Ball saver",
+      "Tu as 15 secondes de sauvegarde de bille en début de jeu."
+     ],
+     [
+      "Rooftop Party",
+      "Pendant la fête, chaque cible [1] vaut 10 000 points. Les cibles [2] aussi."
+     ],
+     [
+      "Combo",
+      "Hors mission et hors multiball, le retour de rampe en bas à gauche lance un combo."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}
