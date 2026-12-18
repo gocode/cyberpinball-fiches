@@ -1,0 +1,120 @@
+{
+ "guide": {
+  "id": "les-mysterieuses-cites-d-or",
+  "vps": [
+   "Hnuk4g86"
+  ],
+  "title": "Les Mystérieuses Cités d'or",
+  "sub": "Original · 2022",
+  "source": "Rédigée pour Cyber Pinball d’après le texte de règles rangé dans la table.",
+  "shots": {
+   "1": {
+    "name": "Couloirs 1 à 5",
+    "el": [
+     "sw22",
+     "sw19",
+     "sw21",
+     "sw18",
+     "sw20"
+    ],
+    "at": [
+     421,
+     405
+    ]
+   },
+   "2": {
+    "name": "Cibles 1 à 5",
+    "el": [
+     "sw1",
+     "sw2",
+     "sw3",
+     "sw4",
+     "sw5"
+    ],
+    "at": [
+     159,
+     927
+    ]
+   },
+   "3": {
+    "name": "Spinner",
+    "el": "sw17",
+    "at": [
+     741,
+     786
+    ]
+   },
+   "4": {
+    "name": "Outlane gauche",
+    "el": "sw15",
+    "at": [
+     56,
+     1427
+    ]
+   },
+   "5": {
+    "name": "Outlane droit",
+    "el": "sw14",
+    "at": [
+     816,
+     1424
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {
+     "1": "Série 1-5",
+     "2": "Série 1-5",
+     "3": "À guetter",
+     "4": "Special",
+     "5": "Special"
+    },
+    "intro": "Complète la série *1-2-3-4-5*, encore et encore. Chaque série réussie allume de nouvelles récompenses.",
+    "note": "Commence par les couloirs [1] et les cibles [2]."
+   },
+   {
+    "title": "La série 1-2-3-4-5",
+    "steps": [
+     "1re série : les boutons de l'étoile centrale s'allument et font monter le bonus.",
+     "2e série : au tour des boutons Jet Stream de faire monter le bonus.",
+     "3e série : les couloirs [1] et les cibles [2] valent 3 000 points. Le Special s'allume aux outlanes [4] [5].",
+     "4e série et suivantes : replay, extra ball ou 25 000 points. L'étoile centrale et Jet Stream s'allument à 1 000 points."
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Special",
+      "Passe dans un outlane allumé [4] [5] : replay, extra ball ou 25 000 points."
+     ],
+     [
+      "Toutes les cibles",
+      "La 2e fois que tu les abats toutes : replay et/ou extra ball, ou 25 000 points."
+     ],
+     [
+      "Cibles, la suite",
+      "Dès la 3e fois : replay ou 25 000 points à chaque fois."
+     ],
+     [
+      "Spinner",
+      "Il s'allume [3] quand la porte de retour de bille est ouverte."
+     ],
+     [
+      "Limite",
+      "Une seule extra ball au maximum par bille jouée."
+     ],
+     [
+      "Tilt",
+      "Si tu fais tilt, tu perds la bille en cours."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

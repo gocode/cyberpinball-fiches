@@ -1,0 +1,104 @@
+{
+ "guide": {
+  "id": "buzz-off",
+  "vps": [
+   "6-aRb5RMco"
+  ],
+  "title": "Buzz Off!",
+  "sub": "Original · 2026",
+  "source": "Rédigée pour Cyber Pinball d’après le texte de règles rangé dans la table.",
+  "shots": {
+   "1": {
+    "name": "Kicker Multi-fly",
+    "el": "sw2",
+    "at": [
+     566,
+     197
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {
+     "1": "Multi-fly"
+    },
+    "intro": "*Abats les drapeaux* et fais grimper le Super Bonus. La Pocket paie chaque drapeau tombé, et ajoute ce bonus.",
+    "note": "Commence par les passages BUZZ : ils font monter tes bonus."
+   },
+   {
+    "title": "Multi-fly",
+    "steps": [
+     "Envoie la bille dans le kicker [1], derrière la cible 8 : le mode *Multi-fly* démarre.",
+     "Reste vigilant : pendant ce mode, aucune sauvegarde de bille ne te protège."
+    ]
+   },
+   {
+    "title": "BUZZ et mouches",
+    "tips": [
+     [
+      "BUZZ",
+      "Chaque passage BUZZ fait avancer le bonus."
+     ],
+     [
+      "Les 4 BUZZ",
+      "Complète-les : le Super Bonus monte, un drapeau tombe et le couloir droit progresse."
+     ],
+     [
+      "Swat the Fly",
+      "Écrase une mouche : points en plus et sauvegarde de bille pour un court moment."
+     ],
+     [
+      "Multiplicateur",
+      "Progresse dans le couloir des cibles pour le multiplicateur de bonus et les points affichés."
+     ],
+     [
+      "Couloir gauche",
+      "Il paie la valeur indiquée, puis cette valeur augmente. L'Extra Ball s'y prend quand elle est allumée."
+     ]
+    ]
+   },
+   {
+    "title": "Special",
+    "tips": [
+     [
+      "Couloir gauche",
+      "Fais-le progresser jusqu'au bout."
+     ],
+     [
+      "Couloir droit",
+      "Complète BUZZ pour avancer. Le Special se gagne à la cible 8."
+     ],
+     [
+      "Couloir des cibles",
+      "Mène-le deux fois jusqu'au bout."
+     ],
+     [
+      "Séries de cibles",
+      "Abats toutes les séries, touche la cible 8 et vide toutes les cibles. Recommence : la dernière donne le Special."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Nouvelle bille",
+      "Au début de chaque bille, un passage reste allumé un moment. Si tu sors par là, la bille t'est rendue."
+     ],
+     [
+      "Nettoyage",
+      "Bille au lanceur, appuie sur le MagnaSave droit pour nettoyer le plateau."
+     ],
+     [
+      "Trop de mouches",
+      "Si tu en écrases beaucoup, le plateau se nettoie tout seul."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

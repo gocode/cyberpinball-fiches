@@ -1,0 +1,150 @@
+{
+ "guide": {
+  "id": "mickey-mouse-in-steamboat-willie",
+  "vps": [
+   "OUkF84KSUG"
+  ],
+  "title": "Mickey Mouse in Steamboat Willie",
+  "sub": "Original · 2022",
+  "source": "Written for Cyber Pinball based on the rules text stored in the table, and on excerpts from the table script, read from the cabinet.",
+  "shots": {
+   "1": {
+    "name": "Left target",
+    "el": "Target1",
+    "at": [
+     111,
+     1041
+    ]
+   },
+   "2": {
+    "name": "Right target",
+    "el": "Target2",
+    "at": [
+     715,
+     1120
+    ]
+   },
+   "3": {
+    "name": "Three targets top right",
+    "el": [
+     "Target3",
+     "Target4",
+     "Target5"
+    ],
+    "at": [
+     692,
+     536
+    ]
+   },
+   "4": {
+    "name": "Top left lane",
+    "el": "Trigger4",
+    "at": [
+     335,
+     349
+    ]
+   },
+   "5": {
+    "name": "Top center lane",
+    "el": "Trigger5",
+    "at": [
+     430,
+     349
+    ]
+   },
+   "6": {
+    "name": "Top right lane",
+    "el": "Trigger6",
+    "at": [
+     526,
+     348
+    ]
+   },
+   "7": {
+    "name": "Right lane, mid-table",
+    "el": "Trigger7",
+    "at": [
+     806,
+     1081
+    ]
+   },
+   "8": {
+    "name": "Spinner",
+    "el": "Spinner1",
+    "at": [
+     215,
+     971
+    ]
+   },
+   "9": {
+    "name": "Bumper",
+    "el": "Bumper1",
+    "at": [
+     393,
+     720
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "The goal",
+    "all": true,
+    "shots": {
+     "1": "Multi",
+     "2": "Multi",
+     "3": "Multi",
+     "4": "Lit",
+     "5": "Double",
+     "6": "Lit",
+     "7": "Triple",
+     "8": "Bonus",
+     "9": "1000"
+    },
+    "intro": "Score as many points as possible in 5 balls. Start with *the five targets*: they multiply almost everything you hit afterward.",
+    "note": "Aim for targets [1], [2] and [3] first."
+   },
+   {
+    "title": "Score multiplier",
+    "steps": [
+     "Light all five targets, in any order you like: [1], [2], and the three at [3].",
+     "Each lit target raises the multiplier: x2, x5, x10, x20, then x40.",
+     "Once it has risen, go for the lanes and the spinner [8] to make the most of it.",
+     "The bumper [9] does not change: it is still worth 1000 points.",
+     "With each new ball, the multiplier starts again from zero."
+    ]
+   },
+   {
+    "title": "Double and Triple Bonus",
+    "steps": [
+     "Go through lane [4] or [6] to light the Double Bonus.",
+     "Then go through the center lane [5] to collect it.",
+     "The Triple Bonus then lights up: go for it at lane [7].",
+     "Your bonus is counted at the end of the ball, doubled or tripled."
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Bonus",
+      "Each bonus unit is worth 1000 points at the end of the ball, before multiplication."
+     ],
+     [
+      "Targets",
+      "Each one also adds one bonus unit."
+     ],
+     [
+      "Spinner",
+      "Each turn scores points and adds half a bonus unit."
+     ],
+     [
+      "Tilt",
+      "Don't shake the table too much: on tilt, points and bonus are locked."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

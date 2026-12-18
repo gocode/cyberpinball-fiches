@@ -1,0 +1,182 @@
+{
+ "guide": {
+  "id": "champions-league-2021",
+  "vps": [
+   "mlc_AlTX"
+  ],
+  "title": "Champions League 2021",
+  "sub": "Original · 2020",
+  "source": "Written for Cyber Pinball based on the rules text stored in the table and excerpts from the table script, read from the cabinet.",
+  "shots": {
+   "1": {
+    "name": "Left orbit",
+    "el": "Spinner2",
+    "at": [
+     56,
+     596
+    ]
+   },
+   "2": {
+    "name": "Right hole",
+    "el": "RightHole",
+    "at": [
+     810,
+     520
+    ]
+   },
+   "3": {
+    "name": "Defenders",
+    "at": [
+     437,
+     479
+    ]
+   },
+   "4": {
+    "name": "Left inlane",
+    "el": "LeftInLane",
+    "at": [
+     109,
+     1524
+    ]
+   },
+   "5": {
+    "name": "Right inlane",
+    "el": "RightInLane",
+    "at": [
+     754,
+     1524
+    ]
+   },
+   "6": {
+    "name": "Food targets",
+    "el": [
+     "targ1",
+     "Targ2",
+     "Targ3"
+    ],
+    "at": [
+     776,
+     1205
+    ]
+   },
+   "7": {
+    "name": "Upper lanes",
+    "el": [
+     "swlx1",
+     "swlx2"
+    ],
+    "at": [
+     743,
+     176
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "The goal",
+    "all": true,
+    "shots": {
+     "1": "Skill",
+     "2": "Start",
+     "3": "Matches",
+     "4": "Free Kick",
+     "5": "Free Kick",
+     "6": "Snack",
+     "7": "Bonus"
+    },
+    "intro": "Complete the main modes to become *MVP* and win the *Ballon d'Or*: the three multiballs, Champions League and Free Kick.",
+    "note": "Start by hitting the left orbit [1] three times, then the right hole [2]."
+   },
+   {
+    "title": "Multiball",
+    "paths": [
+     [
+      "r",
+      1
+     ],
+     [
+      "l",
+      2,
+      2
+     ]
+    ],
+    "steps": [
+     "*Skill Multiball*: pass through the left orbit [1] three times to light it.",
+     "Shoot it into the right hole [2].",
+     "Make 3 jackpots to light the super jackpot.",
+     "Return to the hole [2]: super jackpot, and the mode is over.",
+     "*Mister Multiball*: same idea, but with 3 balls.",
+     "*Ticket Multiball*: it looks like Skill Multiball."
+    ]
+   },
+   {
+    "title": "Matches and free kicks",
+    "paths": [
+     [
+      "l",
+      3
+     ]
+    ],
+    "steps": [
+     "*Champions League*: hit the defenders [3] to eliminate them, and score 3 goals to advance toward the final.",
+     "You must beat 6 teams to finish the mode.",
+     "The defense gets tougher: 3 shots in the first match, then 6, then 18, and so on.",
+     "*Free Kick*: light both inlanes [4] [5] to launch it.",
+     "Score 5 free kicks to finish this mode."
+    ]
+   },
+   {
+    "title": "Extra balls",
+    "tips": [
+     [
+      "Bombers",
+      "Hit the 4 shoe targets, then shoot each Bomber that appears 3 times. The Snack Bar opens."
+     ],
+     [
+      "Snack Bar",
+      "Shoot into it to aim for an extra ball, or play the goalkeeper mode or the video mode."
+     ],
+     [
+      "Goalkeeper mode",
+      "You control the goalkeeper. Stop 5 shots to win an extra ball."
+     ],
+     [
+      "Video mode",
+      "Complete 20 juggles to win an extra ball."
+     ],
+     [
+      "Break Spin",
+      "Hit the 3 food targets [6]: the Snack Bar opens and the Break Spin Award starts."
+     ],
+     [
+      "Semi-final",
+      "Reaching the Champions League semi-final also earns an extra ball."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Skill shot",
+      "At launch, aim for the flashing upper lane [7]. It is worth 150,000 times the ball number."
+     ],
+     [
+      "Third skill shot",
+      "Your third successful skill shot shows 1 million."
+     ],
+     [
+      "Multiplier",
+      "Light both upper lanes [7] to increase the bumper multiplier."
+     ],
+     [
+      "Bumpers",
+      "Every 100 bumper hits, their level goes up."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

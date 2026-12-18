@@ -1,0 +1,120 @@
+{
+ "guide": {
+  "id": "les-mysterieuses-cites-d-or",
+  "vps": [
+   "Hnuk4g86"
+  ],
+  "title": "Les Mystérieuses Cités d'or",
+  "sub": "Original · 2022",
+  "source": "Written for Cyber Pinball based on the rules text stored in the table.",
+  "shots": {
+   "1": {
+    "name": "Lanes 1 to 5",
+    "el": [
+     "sw22",
+     "sw19",
+     "sw21",
+     "sw18",
+     "sw20"
+    ],
+    "at": [
+     421,
+     405
+    ]
+   },
+   "2": {
+    "name": "Targets 1 to 5",
+    "el": [
+     "sw1",
+     "sw2",
+     "sw3",
+     "sw4",
+     "sw5"
+    ],
+    "at": [
+     159,
+     927
+    ]
+   },
+   "3": {
+    "name": "Spinner",
+    "el": "sw17",
+    "at": [
+     741,
+     786
+    ]
+   },
+   "4": {
+    "name": "Left outlane",
+    "el": "sw15",
+    "at": [
+     56,
+     1427
+    ]
+   },
+   "5": {
+    "name": "Right outlane",
+    "el": "sw14",
+    "at": [
+     816,
+     1424
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "The goal",
+    "all": true,
+    "shots": {
+     "1": "Sequence 1-5",
+     "2": "Sequence 1-5",
+     "3": "Watch for it",
+     "4": "Special",
+     "5": "Special"
+    },
+    "intro": "Complete the *1-2-3-4-5* sequence, again and again. Each completed sequence lights new rewards.",
+    "note": "Start with the [1] lanes and the [2] targets."
+   },
+   {
+    "title": "The 1-2-3-4-5 sequence",
+    "steps": [
+     "1st sequence: the center star buttons light up and raise the bonus.",
+     "2nd sequence: the Jet Stream buttons take over and raise the bonus.",
+     "3rd sequence: the [1] lanes and [2] targets are worth 3,000 points. The Special lights at the [4] [5] outlanes.",
+     "4th sequence and beyond: replay, extra ball, or 25,000 points. The center star and Jet Stream light at 1,000 points."
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Special",
+      "Pass through a lit [4] [5] outlane: replay, extra ball, or 25,000 points."
+     ],
+     [
+      "All targets",
+      "The 2nd time you knock down all of them: replay and/or extra ball, or 25,000 points."
+     ],
+     [
+      "Targets, continued",
+      "From the 3rd time on: replay or 25,000 points each time."
+     ],
+     [
+      "Spinner",
+      "It lights [3] when the ball return gate is open."
+     ],
+     [
+      "Limit",
+      "No more than one extra ball per ball played."
+     ],
+     [
+      "Tilt",
+      "If you tilt, you lose the current ball."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

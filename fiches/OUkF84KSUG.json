@@ -1,0 +1,150 @@
+{
+ "guide": {
+  "id": "mickey-mouse-in-steamboat-willie",
+  "vps": [
+   "OUkF84KSUG"
+  ],
+  "title": "Mickey Mouse in Steamboat Willie",
+  "sub": "Original · 2022",
+  "source": "Rédigée pour Cyber Pinball d’après le texte de règles rangé dans la table, les extraits du script de la table, relevés par la borne.",
+  "shots": {
+   "1": {
+    "name": "Cible gauche",
+    "el": "Target1",
+    "at": [
+     111,
+     1041
+    ]
+   },
+   "2": {
+    "name": "Cible droite",
+    "el": "Target2",
+    "at": [
+     715,
+     1120
+    ]
+   },
+   "3": {
+    "name": "Trois cibles en haut à droite",
+    "el": [
+     "Target3",
+     "Target4",
+     "Target5"
+    ],
+    "at": [
+     692,
+     536
+    ]
+   },
+   "4": {
+    "name": "Couloir haut gauche",
+    "el": "Trigger4",
+    "at": [
+     335,
+     349
+    ]
+   },
+   "5": {
+    "name": "Couloir haut central",
+    "el": "Trigger5",
+    "at": [
+     430,
+     349
+    ]
+   },
+   "6": {
+    "name": "Couloir haut droit",
+    "el": "Trigger6",
+    "at": [
+     526,
+     348
+    ]
+   },
+   "7": {
+    "name": "Couloir de droite, à mi-table",
+    "el": "Trigger7",
+    "at": [
+     806,
+     1081
+    ]
+   },
+   "8": {
+    "name": "Spinner",
+    "el": "Spinner1",
+    "at": [
+     215,
+     971
+    ]
+   },
+   "9": {
+    "name": "Bumper",
+    "el": "Bumper1",
+    "at": [
+     393,
+     720
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {
+     "1": "Multi",
+     "2": "Multi",
+     "3": "Multi",
+     "4": "Allume",
+     "5": "Double",
+     "6": "Allume",
+     "7": "Triple",
+     "8": "Bonus",
+     "9": "1000"
+    },
+    "intro": "Marque le plus de points possible en 5 billes. Commence par *les cinq cibles* : elles multiplient presque tout ce que tu touches ensuite.",
+    "note": "Vise d'abord les cibles [1], [2] et [3]."
+   },
+   {
+    "title": "Multiplicateur de score",
+    "steps": [
+     "Allume les cinq cibles, dans l'ordre que tu veux : [1], [2] et les trois en [3].",
+     "Chaque cible allumée fait monter le multiplicateur : x2, x5, x10, x20, puis x40.",
+     "Une fois monté, va chercher les couloirs et le spinner [8] pour en profiter.",
+     "Le bumper [9] ne change pas : il vaut toujours 1000 points.",
+     "À chaque nouvelle bille, le multiplicateur repart de zéro."
+    ]
+   },
+   {
+    "title": "Double et Triple Bonus",
+    "steps": [
+     "Passe par le couloir [4] ou [6] pour allumer le Double Bonus.",
+     "Passe ensuite par le couloir central [5] pour le prendre.",
+     "Le Triple Bonus s'allume alors : va le chercher au couloir [7].",
+     "Ton bonus est compté à la fin de la bille, doublé ou triplé."
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Bonus",
+      "Chaque unité de bonus vaut 1000 points en fin de bille, avant multiplication."
+     ],
+     [
+      "Cibles",
+      "Chacune ajoute aussi une unité de bonus."
+     ],
+     [
+      "Spinner",
+      "Chaque tour marque des points et ajoute une demi-unité de bonus."
+     ],
+     [
+      "Tilt",
+      "Ne secoue pas trop la table : en cas de tilt, les points et le bonus se bloquent."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

@@ -1,0 +1,166 @@
+{
+ "guide": {
+  "id": "pink-floyd-the-wall",
+  "vps": [
+   "_Z3NFfmE"
+  ],
+  "title": "Pink Floyd - The Wall",
+  "sub": "Original · 2020",
+  "source": "Rédigée pour Cyber Pinball d’après le texte de règles rangé dans la table, les extraits du script de la table, relevés par la borne.",
+  "shots": {
+   "1": {
+    "name": "Trou central haut",
+    "el": "Kicker004",
+    "at": [
+     485,
+     475
+    ]
+   },
+   "2": {
+    "name": "Couloir haut extrême gauche",
+    "el": "TriggerArrow2",
+    "at": [
+     72,
+     403
+    ]
+   },
+   "3": {
+    "name": "Couloir haut gauche",
+    "el": "TriggerArrow3",
+    "at": [
+     130,
+     430
+    ]
+   },
+   "4": {
+    "name": "Trou de blocage à droite",
+    "el": "FallThrough2",
+    "at": [
+     712,
+     490
+    ]
+   },
+   "5": {
+    "name": "Cinq cibles du haut",
+    "el": [
+     "Target11",
+     "Target12",
+     "Target13",
+     "Target14",
+     "Target15"
+    ],
+    "at": [
+     352,
+     655
+    ]
+   },
+   "6": {
+    "name": "Trou haut gauche",
+    "el": "FallThrough1",
+    "at": [
+     307,
+     476
+    ]
+   },
+   "7": {
+    "name": "Passage bas à droite",
+    "el": "Trigger001",
+    "at": [
+     754,
+     1388
+    ]
+   },
+   "8": {
+    "name": "Trois cibles de droite",
+    "el": [
+     "Target5",
+     "Target6",
+     "Target7"
+    ],
+    "at": [
+     667,
+     1289
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {
+     "1": "Récompense",
+     "2": "Combo",
+     "3": "Combo",
+     "4": "Blocage",
+     "5": "Modes",
+     "6": "Raccourci",
+     "7": "Marteau",
+     "8": "Kickback"
+    },
+    "intro": "Réunis les *4 membres du groupe* pour lancer le *Wall Mode*.",
+    "note": "Quatre objectifs, un membre chacun : un multiball, tous les albums, le mode Spinning Logo et au moins 5 combos."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Envoie la bille dans le trou [4] pour la bloquer : Ball 1, puis Ball 2.",
+     "Autre voie : l’Instant Multiball, une des récompenses liées aux cibles [5].",
+     "Réussir un multiball te donne un membre du groupe."
+    ]
+   },
+   {
+    "title": "Wall Mode",
+    "steps": [
+     "Obtiens d’abord les *4 membres du groupe*.",
+     "Tant que le mur tient, une bille perdue t’est rendue.",
+     "Vise les cibles : elles marquent des points propres à ce mode.",
+     "Une fois le mur tombé, une phase spéciale de perte de bille commence."
+    ]
+   },
+   {
+    "title": "Modes et albums",
+    "tips": [
+     [
+      "Choix du mode",
+      "Touche chacune des cibles [5] deux fois : la lampe clignote, puis reste fixe. Va ensuite chercher ta récompense au trou [1]."
+     ],
+     [
+      "Récompenses",
+      "Extra Ball, Instant Multiball ou le logo Pink Floyd."
+     ],
+     [
+      "Raccourci",
+      "Le trou [6] allume d’un coup les cinq cibles [5]."
+     ],
+     [
+      "Albums",
+      "Quand un marteau clignote, réussis son tir pour le prendre : [1], [2], [3], [4] ou [7], par exemple. Réunis tous les albums pour un membre."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Combos",
+      "Tire la flèche qui clignote en [1], [2], [3] ou [4]. Au moins 5 combos donnent un membre."
+     ],
+     [
+      "Couloirs du bas",
+      "Repasser dans un couloir déjà allumé relance une flèche de combo."
+     ],
+     [
+      "Kickback",
+      "Complète les cibles [8] pour armer le renvoi du couloir perdu gauche."
+     ],
+     [
+      "Ball saver",
+      "Au début de la bille, tu es protégé pendant 15 secondes."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

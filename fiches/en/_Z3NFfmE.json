@@ -1,0 +1,166 @@
+{
+ "guide": {
+  "id": "pink-floyd-the-wall",
+  "vps": [
+   "_Z3NFfmE"
+  ],
+  "title": "Pink Floyd - The Wall",
+  "sub": "Original · 2020",
+  "source": "Written for Cyber Pinball based on the rulebook text stored in the table, and script excerpts read from the cabinet.",
+  "shots": {
+   "1": {
+    "name": "Center top hole",
+    "el": "Kicker004",
+    "at": [
+     485,
+     475
+    ]
+   },
+   "2": {
+    "name": "Far-left top lane",
+    "el": "TriggerArrow2",
+    "at": [
+     72,
+     403
+    ]
+   },
+   "3": {
+    "name": "Upper left lane",
+    "el": "TriggerArrow3",
+    "at": [
+     130,
+     430
+    ]
+   },
+   "4": {
+    "name": "Right-side lock hole",
+    "el": "FallThrough2",
+    "at": [
+     712,
+     490
+    ]
+   },
+   "5": {
+    "name": "Five top targets",
+    "el": [
+     "Target11",
+     "Target12",
+     "Target13",
+     "Target14",
+     "Target15"
+    ],
+    "at": [
+     352,
+     655
+    ]
+   },
+   "6": {
+    "name": "Top left hole",
+    "el": "FallThrough1",
+    "at": [
+     307,
+     476
+    ]
+   },
+   "7": {
+    "name": "Lower right passage",
+    "el": "Trigger001",
+    "at": [
+     754,
+     1388
+    ]
+   },
+   "8": {
+    "name": "Three right targets",
+    "el": [
+     "Target5",
+     "Target6",
+     "Target7"
+    ],
+    "at": [
+     667,
+     1289
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "The goal",
+    "all": true,
+    "shots": {
+     "1": "Reward",
+     "2": "Combo",
+     "3": "Combo",
+     "4": "Lock",
+     "5": "Modes",
+     "6": "Shortcut",
+     "7": "Hammer",
+     "8": "Kickback"
+    },
+    "intro": "Gather the *4 band members* to start the *Wall Mode*.",
+    "note": "Four objectives, one member each: a multiball, all albums, Spinning Logo mode, and at least 5 combos."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Send the ball into hole [4] to lock it: Ball 1, then Ball 2.",
+     "Other route: Instant Multiball, one of the rewards linked to targets [5].",
+     "Completing a multiball earns you a band member."
+    ]
+   },
+   {
+    "title": "Wall Mode",
+    "steps": [
+     "First, get the *4 band members*.",
+     "As long as the wall holds, a lost ball is given back to you.",
+     "Hit the targets: they score points specific to this mode.",
+     "Once the wall falls, a special ball-loss phase begins."
+    ]
+   },
+   {
+    "title": "Modes and albums",
+    "tips": [
+     [
+      "Choosing a mode",
+      "Hit each of the targets [5] twice: the lamp flashes, then stays lit. Then go collect your reward at hole [1]."
+     ],
+     [
+      "Rewards",
+      "Extra Ball, Instant Multiball, or the Pink Floyd logo."
+     ],
+     [
+      "Shortcut",
+      "Hole [6] lights all five targets [5] at once."
+     ],
+     [
+      "Albums",
+      "When a hammer flashes, hit it to take it: [1], [2], [3], [4] or [7], for example. Collect all albums for a member."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Combos",
+      "Shoot the flashing arrow at [1], [2], [3] or [4]. At least 5 combos earn a member."
+     ],
+     [
+      "Lower lanes",
+      "Going back through a lane already lit relaunches a combo arrow."
+     ],
+     [
+      "Kickback",
+      "Complete the [8] targets to arm the return for the lost left lane."
+     ],
+     [
+      "Ball saver",
+      "At the start of the ball, you are protected for 15 seconds."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

@@ -1,0 +1,182 @@
+{
+ "guide": {
+  "id": "champions-league-2021",
+  "vps": [
+   "mlc_AlTX"
+  ],
+  "title": "Champions League 2021",
+  "sub": "Original · 2020",
+  "source": "Rédigée pour Cyber Pinball d’après le texte de règles rangé dans la table, les extraits du script de la table, relevés par la borne.",
+  "shots": {
+   "1": {
+    "name": "Orbite gauche",
+    "el": "Spinner2",
+    "at": [
+     56,
+     596
+    ]
+   },
+   "2": {
+    "name": "Trou de droite",
+    "el": "RightHole",
+    "at": [
+     810,
+     520
+    ]
+   },
+   "3": {
+    "name": "Défenseurs",
+    "at": [
+     437,
+     479
+    ]
+   },
+   "4": {
+    "name": "Inlane gauche",
+    "el": "LeftInLane",
+    "at": [
+     109,
+     1524
+    ]
+   },
+   "5": {
+    "name": "Inlane droite",
+    "el": "RightInLane",
+    "at": [
+     754,
+     1524
+    ]
+   },
+   "6": {
+    "name": "Cibles nourriture",
+    "el": [
+     "targ1",
+     "Targ2",
+     "Targ3"
+    ],
+    "at": [
+     776,
+     1205
+    ]
+   },
+   "7": {
+    "name": "Couloirs du haut",
+    "el": [
+     "swlx1",
+     "swlx2"
+    ],
+    "at": [
+     743,
+     176
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {
+     "1": "Skill",
+     "2": "Départ",
+     "3": "Matchs",
+     "4": "Free Kick",
+     "5": "Free Kick",
+     "6": "Snack",
+     "7": "Bonus"
+    },
+    "intro": "Termine les modes principaux pour devenir *MVP* et gagner le *Ballon d'Or* : les trois multiballs, Champions League et Free Kick.",
+    "note": "Commence par viser trois fois l'orbite gauche [1], puis le trou de droite [2]."
+   },
+   {
+    "title": "Multiball",
+    "paths": [
+     [
+      "r",
+      1
+     ],
+     [
+      "l",
+      2,
+      2
+     ]
+    ],
+    "steps": [
+     "*Skill Multiball* : passe 3 fois par l'orbite gauche [1] pour l'allumer.",
+     "Lance-le dans le trou de droite [2].",
+     "Réussis 3 jackpots pour allumer le super jackpot.",
+     "Retourne dans le trou [2] : super jackpot, et le mode est terminé.",
+     "*Mister Multiball* : même principe, mais à 3 billes.",
+     "*Ticket Multiball* : il ressemble au Skill Multiball."
+    ]
+   },
+   {
+    "title": "Matchs et coups francs",
+    "paths": [
+     [
+      "l",
+      3
+     ]
+    ],
+    "steps": [
+     "*Champions League* : frappe les défenseurs [3] pour les éliminer, et marque 3 buts pour avancer vers la finale.",
+     "Il faut battre 6 équipes pour finir le mode.",
+     "La défense résiste de plus en plus : 3 tirs au premier match, puis 6, puis 18, et ainsi de suite.",
+     "*Free Kick* : allume les deux inlanes [4] [5] pour le lancer.",
+     "Marque 5 coups francs pour terminer ce mode."
+    ]
+   },
+   {
+    "title": "Extra balls",
+    "tips": [
+     [
+      "Bombers",
+      "Touche les 4 cibles chaussures, puis frappe 3 fois chaque Bomber qui apparaît. Le Snack Bar s'ouvre."
+     ],
+     [
+      "Snack Bar",
+      "Tire dedans pour viser une extra ball, ou jouer le mode gardien ou le mode vidéo."
+     ],
+     [
+      "Mode gardien",
+      "Tu diriges le gardien. Arrête 5 tirs pour gagner une extra ball."
+     ],
+     [
+      "Mode vidéo",
+      "Réussis 20 jongles pour gagner une extra ball."
+     ],
+     [
+      "Break Spin",
+      "Touche les 3 cibles nourriture [6] : le Snack Bar s'ouvre et le Break Spin Award démarre."
+     ],
+     [
+      "Demi-finale",
+      "Atteindre la demi-finale de Champions League rapporte aussi une extra ball."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Skill shot",
+      "Au lancement, vise le couloir du haut qui clignote [7]. Il vaut 150 000 fois le numéro de la bille."
+     ],
+     [
+      "Troisième skill shot",
+      "Ton troisième skill shot réussi affiche 1 million."
+     ],
+     [
+      "Multiplicateur",
+      "Allume les deux couloirs du haut [7] pour augmenter le multiplicateur des bumpers."
+     ],
+     [
+      "Bumpers",
+      "Tous les 100 coups de bumper, leur niveau monte."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

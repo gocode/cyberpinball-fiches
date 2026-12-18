@@ -1,0 +1,104 @@
+{
+ "guide": {
+  "id": "buzz-off",
+  "vps": [
+   "6-aRb5RMco"
+  ],
+  "title": "Buzz Off!",
+  "sub": "Original · 2026",
+  "source": "Written for Cyber Pinball based on the rules text stored in the table.",
+  "shots": {
+   "1": {
+    "name": "Kicker Multi-fly",
+    "el": "sw2",
+    "at": [
+     566,
+     197
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "The goal",
+    "all": true,
+    "shots": {
+     "1": "Multi-fly"
+    },
+    "intro": "*Knock down the flags* and raise the Super Bonus. The Pocket pays out for each fallen flag and adds this bonus.",
+    "note": "Start with the BUZZ passes: they raise your bonuses."
+   },
+   {
+    "title": "Multi-fly",
+    "steps": [
+     "Send the ball into the kicker [1], behind target 8: the *Multi-fly* mode starts.",
+     "Stay alert: during this mode, no ball save protects you."
+    ]
+   },
+   {
+    "title": "BUZZ and flies",
+    "tips": [
+     [
+      "BUZZ",
+      "Each BUZZ pass advances the bonus."
+     ],
+     [
+      "The 4 BUZZ",
+      "Complete them: the Super Bonus rises, a flag falls and the right lane advances."
+     ],
+     [
+      "Swat the Fly",
+      "Squash a fly: extra points and a ball save for a short time."
+     ],
+     [
+      "Multiplier",
+      "Advance through the target lane for the bonus multiplier and the displayed points."
+     ],
+     [
+      "Left lane",
+      "It pays the indicated value, then that value increases. The Extra Ball is taken there when it is lit."
+     ]
+    ]
+   },
+   {
+    "title": "Special",
+    "tips": [
+     [
+      "Left lane",
+      "Advance it all the way through."
+     ],
+     [
+      "Right lane",
+      "Complete BUZZ to advance. The Special is earned at target 8."
+     ],
+     [
+      "Target lane",
+      "Take it all the way through twice."
+     ],
+     [
+      "Target banks",
+      "Knock down all the banks, hit target 8 and clear all the targets. Start over: the last one gives the Special."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "New ball",
+      "At the start of each ball, a pass stays lit for a while. If you drain through it, the ball is returned to you."
+     ],
+     [
+      "Cleaning",
+      "Ball in the shooter lane, press the right MagnaSave to clean the playfield."
+     ],
+     [
+      "Too many flies",
+      "If you squash a lot of them, the playfield cleans itself."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}
