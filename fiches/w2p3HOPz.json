@@ -1,0 +1,60 @@
+{
+ "guide": {
+  "id": "jp-s-papa-smurf",
+  "vps": [
+   "w2p3HOPz"
+  ],
+  "title": "JP's Papa Smurf",
+  "sub": "Original · 2015",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Marque un maximum de points avec Papa Smurf. Commence par *les 5 boutons de passage* : ils font monter la valeur du trou et allument un atout sur les côtés.",
+    "note": "De 1 à 4 joueurs, en 3 ou 5 billes."
+   },
+   {
+    "title": "Boutons et couloirs",
+    "tips": [
+     [
+      "5 boutons",
+      "Roule dessus : chacun donne 100 points et augmente la valeur du trou. Complète les 5 pour allumer la fonction des passages latéraux."
+     ],
+     [
+      "Bonus doublé",
+      "Passe par l’un des deux passages latéraux quand il est allumé. Sur la dernière bille, le bonus est doublé d’office."
+     ],
+     [
+      "Bonus triplé",
+      "Si le double est déjà allumé, un passage latéral triple le bonus."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Extra ball",
+      "Touche le Special quand il est allumé pour gagner une bille. Tu en gagnes une au plus par bille jouée."
+     ],
+     [
+      "Bumpers",
+      "Chaque coup de bumper rapporte 100 points."
+     ],
+     [
+      "Fin de bille",
+      "Le bonus est compté, puis les atouts repartent à zéro. Recommence à les allumer à chaque bille."
+     ],
+     [
+      "Tilt",
+      "Un tilt ne t’élimine pas de la partie."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "public"
+}

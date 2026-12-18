@@ -1,0 +1,82 @@
+{
+ "guide": {
+  "id": "jp-s-terminator-3",
+  "vps": [
+   "j9F71ZEC"
+  ],
+  "title": "JP's Terminator 3",
+  "sub": "Stern · 2003",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Réussis les exigences de plusieurs épreuves pour allumer la *Final Battle*. Le Terminator te souffle à voix haute le meilleur tir à tenter : écoute-le.",
+    "note": "Pour commencer, vise la cible tombante puis le T-X afin de verrouiller tes billes."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Touche la cible tombante.",
+     "Envoie ensuite la bille dans le T-X pour la verrouiller.",
+     "Verrouille *3 billes* pour lancer le Multiball."
+    ]
+   },
+   {
+    "title": "Final Battle",
+    "steps": [
+     "Remplis les conditions du *Super Jackpot*.",
+     "Fais de même pour *Escape* et pour *Assault*.",
+     "Termine aussi celles de *Payback Time*.",
+     "N’oublie pas celles du *RPG*.",
+     "Une fois tout réuni, la *Final Battle* s’allume."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "RPG",
+      "Complète les cibles de droite pour l’allumer, puis lance-le par l’orbite droite."
+     ],
+     [
+      "RED",
+      "Tape la bille captive pour démarrer. Termine le mode en visant les tirs qui clignotent."
+     ],
+     [
+      "Orbite gauche",
+      "Elle sert à obtenir Weapon, Security Level et Assault. Elle donne aussi accès au Video Mode, au Hurry Up et à une extra ball."
+     ],
+     [
+      "Rampe centrale",
+      "Vise-la pour les Weapons, le Mystery et le Hurry Up. Le Special et l’extra ball Bullet Hole passent aussi par là."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Assault",
+      "Réunis la série de *5 Weapons* pour multiplier les valeurs d’Assault."
+     ],
+     [
+      "Special",
+      "Démarre RED *5 fois* pour allumer le Special."
+     ],
+     [
+      "Kickback",
+      "Complète les cibles de gauche pour l’allumer."
+     ],
+     [
+      "Command Centre",
+      "Complète les couloirs pour le faire progresser."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "public"
+}

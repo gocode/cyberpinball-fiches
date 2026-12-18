@@ -1,0 +1,88 @@
+{
+ "guide": {
+  "id": "ac-dc-luci-vault-edition",
+  "vps": [
+   "nLHAKmO3qn"
+  ],
+  "title": "AC/DC (LUCI Vault Edition)",
+  "sub": "Stern · 2018",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Choisis ta chanson, lance les multiballs avec le canon et *joue toutes les chansons* pour atteindre Encore.",
+    "note": "Au juke-box, change de chanson avec les boutons de flippers et valide avec FIRE. Ensuite, vise la rampe droite : elle charge le canon."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "*Jam Multiball* : allume-le avec la rampe gauche et la rampe droite.",
+     "*Album Multiball* : allume-le en tirant sur AC/DC, T.N.T. ou ROCK.",
+     "*Tour Multiball* : allume-le avec la boucle gauche (spinner) ou la boucle droite (juke-box).",
+     "Une fois le multiball allumé, tire dans la rampe droite pour charger le canon et le démarrer."
+    ]
+   },
+   {
+    "title": "Encore",
+    "steps": [
+     "Joue toutes les chansons pour démarrer *Encore*.",
+     "Va au bout d'Encore pour empocher son jackpot progressif."
+    ]
+   },
+   {
+    "title": "Chansons et modes",
+    "tips": [
+     [
+      "Pop bumpers et AC/DC",
+      "You Shook Me All Night Long fait monter les points des pop bumpers. Back in Black, ceux d'AC/DC."
+     ],
+     [
+      "Rampes",
+      "Highway to Hell favorise la rampe droite. Rock N Roll Train, la rampe gauche."
+     ],
+     [
+      "Boucles",
+      "War Machine favorise la boucle gauche et son spinner. Hell Ain't a Bad Place to Be, la boucle droite."
+     ],
+     [
+      "Canon, cloche, éclairs",
+      "For Those About to Rock favorise FIRE et le canon. Hells Bells, la cloche. Thunderstruck, les éclairs."
+     ],
+     [
+      "Lettres",
+      "Whole Lotta Rosie favorise AXE. T.N.T. favorise T.N.T. Let There Be Rock favorise ROCK."
+     ],
+     [
+      "Super Features",
+      "Pendant une chanson, vise les notes de musique clignotantes. Tu lances un bonus sur les cibles, les couloirs, les boucles ou les combos."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Canon",
+      "Épelle FIRE pour préparer Cannon Fodder, Cannon Volley ou Cannon Chaos. Puis tire dans la rampe droite pour charger et faire feu."
+     ],
+     [
+      "Extra Ball",
+      "Complète AC/DC, T.N.T. et ROCK, puis va la chercher à la boucle droite."
+     ],
+     [
+      "Special",
+      "Complète AC/DC, T.N.T. et ROCK pour l'allumer. Complète-les encore une fois pour le prendre."
+     ],
+     [
+      "Plateau inférieur",
+      "Complète les cornes de diable qui clignotent, puis passe par le juke-box pour y accéder."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "public"
+}

@@ -1,0 +1,64 @@
+{
+ "guide": {
+  "id": "black-pyramid",
+  "vps": [
+   "QocAwukf"
+  ],
+  "title": "Black Pyramid",
+  "sub": "Bally · 1984",
+  "source": "Written for Cyber Pinball from the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Finish *Black Pyramid* and *200,000*, and watch the *left lane*: that's where the rewards are earned.",
+    "note": "Start by lighting 2 stars: the Special arrow lights up."
+   },
+   {
+    "title": "Special and Extra Ball",
+    "tips": [
+     [
+      "Special arrow",
+      "Light 2 stars. Then finish *200,000* while the arrow is lit to hit the Special."
+     ],
+     [
+      "Black Pyramid",
+      "When the Special is lit, finish *Black Pyramid* to collect it."
+     ],
+     [
+      "Left lane: Special",
+      "Send the ball through this lane when the Special is lit there."
+     ],
+     [
+      "Left lane: Extra ball",
+      "Go back through here when the Extra ball is lit to collect it."
+     ]
+    ]
+   },
+   {
+    "title": "What You Win",
+    "tips": [
+     [
+      "Depending on setting",
+      "The Special is worth a free game, an extra ball, or 50,000 points."
+     ],
+     [
+      "Extra ball",
+      "Depending on setting, you get one extra ball or 25,000 points."
+     ],
+     [
+      "Limit",
+      "Only one extra ball award per ball in play."
+     ],
+     [
+      "Tilt",
+      "If you tilt, you lose the current ball."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "public"
+}

@@ -1,0 +1,82 @@
+{
+ "guide": {
+  "id": "jp-s-terminator-3",
+  "vps": [
+   "j9F71ZEC"
+  ],
+  "title": "JP's Terminator 3",
+  "sub": "Stern · 2003",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Meet the requirements of several challenges to light up *Final Battle*. The Terminator will call out the best shot to try: listen to him.",
+    "note": "To start, aim for the drop target, then the T-X to lock your balls."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Hit the drop target.",
+     "Then send the ball into the T-X to lock it.",
+     "Lock *3 balls* to start Multiball."
+    ]
+   },
+   {
+    "title": "Final Battle",
+    "steps": [
+     "Complete the conditions for the *Super Jackpot*.",
+     "Do the same for *Escape* and *Assault*.",
+     "Also finish those for *Payback Time*.",
+     "Don't forget those for the *RPG*.",
+     "Once everything is gathered, *Final Battle* lights up."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "RPG",
+      "Complete the right-side targets to light it, then start it through the right orbit."
+     ],
+     [
+      "RED",
+      "Hit the captive ball to start. Finish the mode by aiming at the flashing shots."
+     ],
+     [
+      "Left orbit",
+      "It is used to earn Weapon, Security Level and Assault. It also gives access to Video Mode, Hurry Up and an extra ball."
+     ],
+     [
+      "Center ramp",
+      "Aim for it for Weapons, Mystery and Hurry Up. The Special and the Bullet Hole extra ball also go through it."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Assault",
+      "Collect the series of *5 Weapons* to multiply the Assault values."
+     ],
+     [
+      "Special",
+      "Start RED *5 times* to light the Special."
+     ],
+     [
+      "Kickback",
+      "Complete the left-side targets to light it."
+     ],
+     [
+      "Command Centre",
+      "Complete the lanes to advance it."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "public"
+}

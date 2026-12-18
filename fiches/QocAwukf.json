@@ -1,0 +1,64 @@
+{
+ "guide": {
+  "id": "black-pyramid",
+  "vps": [
+   "QocAwukf"
+  ],
+  "title": "Black Pyramid",
+  "sub": "Bally · 1984",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Termine *Black Pyramid* et *200,000*, et surveille le *couloir de gauche* : c’est là que se jouent les récompenses.",
+    "note": "Commence par allumer 2 étoiles : la flèche Special s’allume."
+   },
+   {
+    "title": "Special et extra ball",
+    "tips": [
+     [
+      "Flèche Special",
+      "Allume 2 étoiles. Termine ensuite *200,000* pendant que la flèche est allumée pour toucher le Special."
+     ],
+     [
+      "Black Pyramid",
+      "Quand le Special est allumé, termine *Black Pyramid* pour le décrocher."
+     ],
+     [
+      "Couloir de gauche : Special",
+      "Fais passer la bille dans ce couloir quand le Special y est allumé."
+     ],
+     [
+      "Couloir de gauche : extra ball",
+      "Repasse par là quand l’extra ball est allumée pour la prendre."
+     ]
+    ]
+   },
+   {
+    "title": "Ce que ça rapporte",
+    "tips": [
+     [
+      "Selon le réglage",
+      "Le Special vaut une partie gratuite, une extra ball ou 50 000 points."
+     ],
+     [
+      "Extra ball",
+      "Selon le réglage, tu gagnes une bille en plus ou 25 000 points."
+     ],
+     [
+      "Limite",
+      "Une seule récompense d’extra ball par bille en jeu."
+     ],
+     [
+      "Tilt",
+      "Si tu fais tilt, tu perds la bille en cours."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "public"
+}

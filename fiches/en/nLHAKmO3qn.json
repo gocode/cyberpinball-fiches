@@ -1,0 +1,88 @@
+{
+ "guide": {
+  "id": "ac-dc-luci-vault-edition",
+  "vps": [
+   "nLHAKmO3qn"
+  ],
+  "title": "AC/DC (LUCI Vault Edition)",
+  "sub": "Stern · 2018",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Choose your song, start multiballs with the cannon, and *play all the songs* to reach Encore.",
+    "note": "At the jukebox, change songs with the flipper buttons and confirm with FIRE. Then aim for the right ramp: it loads the cannon."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "*Jam Multiball*: light it with the left ramp and the right ramp.",
+     "*Album Multiball*: light it by hitting AC/DC, T.N.T. or ROCK.",
+     "*Tour Multiball*: light it with the left loop (spinner) or the right loop (jukebox).",
+     "Once the multiball is lit, shoot the right ramp to load the cannon and start it."
+    ]
+   },
+   {
+    "title": "Encore",
+    "steps": [
+     "Play all the songs to start *Encore*.",
+     "Go all the way through Encore to win its progressive jackpot."
+    ]
+   },
+   {
+    "title": "Songs and Modes",
+    "tips": [
+     [
+      "Pop bumpers and AC/DC",
+      "You Shook Me All Night Long raises pop bumper points. Back in Black, the AC/DC ones."
+     ],
+     [
+      "Ramps",
+      "Highway to Hell favors the right ramp. Rock N Roll Train, the left ramp."
+     ],
+     [
+      "Loops",
+      "War Machine favors the left loop and its spinner. Hell Ain't a Bad Place to Be, the right loop."
+     ],
+     [
+      "Cannon, bell, lightning",
+      "For Those About to Rock favors FIRE and the cannon. Hells Bells, the bell. Thunderstruck, the lightning."
+     ],
+     [
+      "Letters",
+      "Whole Lotta Rosie favors AXE. T.N.T. favors T.N.T. Let There Be Rock favors ROCK."
+     ],
+     [
+      "Super Features",
+      "During a song, aim for the flashing music notes. You light a bonus on the targets, lanes, loops or combos."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Cannon",
+      "Spell FIRE to prepare Cannon Fodder, Cannon Volley or Cannon Chaos. Then shoot the right ramp to load and fire."
+     ],
+     [
+      "Extra Ball",
+      "Complete AC/DC, T.N.T. and ROCK, then go get it at the right loop."
+     ],
+     [
+      "Special",
+      "Complete AC/DC, T.N.T. and ROCK to light it. Complete them once more to collect it."
+     ],
+     [
+      "Lower playfield",
+      "Complete the flashing devil horns, then go through the jukebox to access it."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "public"
+}

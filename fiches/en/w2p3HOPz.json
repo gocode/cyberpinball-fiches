@@ -1,0 +1,60 @@
+{
+ "guide": {
+  "id": "jp-s-papa-smurf",
+  "vps": [
+   "w2p3HOPz"
+  ],
+  "title": "JP's Papa Smurf",
+  "sub": "Original · 2015",
+  "source": "Written for Cyber Pinball from an instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The goal",
+    "all": true,
+    "intro": "Score as many points as you can with Papa Smurf. Start with *the 5 passage buttons*: they raise the hole value and light a power-up on the sides.",
+    "note": "For 1 to 4 players, with 3 or 5 balls."
+   },
+   {
+    "title": "Buttons and lanes",
+    "tips": [
+     [
+      "5 buttons",
+      "Roll over them: each one gives 100 points and raises the hole value. Complete all 5 to light the side lane feature."
+     ],
+     [
+      "Double bonus",
+      "Go through either side lane when it is lit. On the last ball, the bonus is automatically doubled."
+     ],
+     [
+      "Triple bonus",
+      "If the double is already lit, a side lane triples the bonus."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Extra ball",
+      "Hit the Special when it is lit to win a ball. You can win one at most per ball played."
+     ],
+     [
+      "Bumpers",
+      "Each bumper hit scores 100 points."
+     ],
+     [
+      "End of ball",
+      "The bonus is counted, then the power-ups reset to zero. Light them again on every ball."
+     ],
+     [
+      "Tilt",
+      "A tilt does not eliminate you from the game."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "public"
+}
