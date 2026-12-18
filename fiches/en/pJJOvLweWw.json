@@ -1,0 +1,88 @@
+{
+ "guide": {
+  "id": "ac-dc-pro-vault-edition",
+  "vps": [
+   "pJJOvLweWw"
+  ],
+  "title": "AC/DC (Pro Vault Edition)",
+  "sub": "Stern · 2017",
+  "source": "Written for Cyber Pinball from the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Choose your song, start *multiballs* and play every track to reach *Encore*.",
+    "note": "At the jukebox, change track with the flipper buttons and confirm with FIRE. Each song raises points in a specific zone: aim for it."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "*Jam*: shoot the left and right ramps to light it.",
+     "*Album*: shoot AC/DC, T.N.T. or ROCK to light it.",
+     "*Tour*: shoot the left loop (spinner) or the right loop (jukebox) to light it.",
+     "Once the multiball is lit, send the ball up the right ramp: it charges the cannon and starts the game."
+    ]
+   },
+   {
+    "title": "Final Mode",
+    "steps": [
+     "Play all the songs to start *Encore*.",
+     "Finish Encore to win its *progressive jackpot*."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Cannon",
+      "Spell FIRE to prepare Cannon Fodder, Cannon Volley or Cannon Chaos. The right ramp charges the cannon and lets you fire."
+     ],
+     [
+      "Super Features",
+      "During a song, aim for the flashing music notes to launch one of four."
+     ],
+     [
+      "The Four Bonuses",
+      "Super Targets, Super Lanes, Super Loops and Super Combos boost the points of targets, lanes, loops or combos."
+     ],
+     [
+      "Extra Ball",
+      "Complete AC/DC, T.N.T. and ROCK, then go get it at the right loop."
+     ],
+     [
+      "Special",
+      "Complete AC/DC, T.N.T. and ROCK to light it, then complete them again to take it."
+     ]
+    ]
+   },
+   {
+    "title": "Which Song to Aim For",
+    "tips": [
+     [
+      "Ramps",
+      "Highway to Hell pays on the right ramp, Rock n Roll Train on the left."
+     ],
+     [
+      "Loop and Bumpers",
+      "War Machine pays on the left loop and its spinner, You Shook Me All Night Long on the bumpers."
+     ],
+     [
+      "Letters",
+      "Back in Black pays on AC/DC, T.N.T. on T.N.T., Let There Be Rock on ROCK."
+     ],
+     [
+      "Cannon and Axe",
+      "For Those About to Rock pays on FIRE and the cannon, Whole Lotta Rosie on AXE."
+     ],
+     [
+      "Bell and Lightning",
+      "Hells Bells pays on the bell, Thunderstruck on the lightning."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "public"
+}

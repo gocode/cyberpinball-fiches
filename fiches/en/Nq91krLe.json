@@ -1,0 +1,52 @@
+{
+ "guide": {
+  "id": "bone-busters-inc",
+  "vps": [
+   "Nq91krLe"
+  ],
+  "title": "Bone Busters Inc.",
+  "sub": "Gottlieb · 1989",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Score points by going after *the city bonuses* and aim for the extra ball or the special. A game is played with 3 or 5 balls, depending on the setting.",
+    "note": "Start by spotting what is lit, then shoot at it."
+   },
+   {
+    "title": "The Bonuses",
+    "tips": [
+     [
+      "Jogging Path Bonus",
+      "Hit the captive ball to collect it."
+     ],
+     [
+      "Water Tower Bonus",
+      "Shoot into the fountain, in the center, to pick it up."
+     ],
+     [
+      "Liz's Surprise",
+      "It is worth 100,000 points multiplied by the lit value of the Jogging Path."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Extra Ball and Special",
+      "Shoot into Lower Wacker Drive: you take the lit reward and raise the reward level."
+     ],
+     [
+      "Bonus Ball",
+      "Pass through the exit lane when it is lit: you add time for the Bonus Ball."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "public"
+}

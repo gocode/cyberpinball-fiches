@@ -1,0 +1,52 @@
+{
+ "guide": {
+  "id": "bone-busters-inc",
+  "vps": [
+   "Nq91krLe"
+  ],
+  "title": "Bone Busters Inc.",
+  "sub": "Gottlieb · 1989",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Marque des points en allant chercher *les bonus de la ville* et vise l’extra ball ou le special. La partie se joue en 3 ou 5 billes, selon le réglage.",
+    "note": "Commence par repérer ce qui est allumé, puis tire dessus."
+   },
+   {
+    "title": "Les bonus",
+    "tips": [
+     [
+      "Jogging Path Bonus",
+      "Frappe la bille captive pour l’encaisser."
+     ],
+     [
+      "Water Tower Bonus",
+      "Tire dans la fontaine, au centre, pour le ramasser."
+     ],
+     [
+      "Liz’s Surprise",
+      "Elle vaut 100 000 points multipliés par la valeur allumée du Jogging Path."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Extra ball et special",
+      "Tire dans Lower Wacker Drive : tu prends la récompense allumée et tu fais monter le niveau de récompense."
+     ],
+     [
+      "Bonus Ball",
+      "Passe sur le couloir de sortie quand il est allumé : tu ajoutes du temps pour la Bonus Ball."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "public"
+}

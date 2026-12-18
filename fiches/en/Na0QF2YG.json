@@ -1,0 +1,48 @@
+{
+ "guide": {
+  "id": "the-six-million-dollar-man",
+  "vps": [
+   "Na0QF2YG"
+  ],
+  "title": "The Six Million Dollar Man",
+  "sub": "Bally · 1978",
+  "source": "Written for Cyber Pinball from the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Raise the *Bionic Bonus* with targets 1 to 5, then multiply it. It is counted for you at the end of the ball.",
+    "note": "Start with targets 1 to 5 lit."
+   },
+   {
+    "title": "Bonus and Multiplier",
+    "tips": [
+     [
+      "Bionic Bonus",
+      "Hit targets 1 to 5 while they are lit to advance the bonus, up to 25,000."
+     ],
+     [
+      "Multiplier",
+      "Send the ball into the eject hole at the top right. The bonus goes to 2X, 3X, then 5X."
+     ]
+    ]
+   },
+   {
+    "title": "Extra Ball and Special",
+    "tips": [
+     [
+      "Extra Ball",
+      "Complete lanes A, B and C at the top of the playfield. Extra Ball then lights at the saucer."
+     ],
+     [
+      "Special",
+      "Knock down all drop targets 1 to 5 to light the Special."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "public"
+}

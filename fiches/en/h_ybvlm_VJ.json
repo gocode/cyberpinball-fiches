@@ -1,0 +1,65 @@
+{
+ "guide": {
+  "id": "a-charlie-brown-christmas",
+  "vps": [
+   "h_ybvlm_VJ"
+  ],
+  "title": "A Charlie Brown Christmas",
+  "sub": "Original · 2023",
+  "source": "Written for Cyber Pinball from the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "shots": {},
+    "intro": "Hit the symbol targets to *light the Specials*, then go for them on the captive ball target. Also raise your bonus.",
+    "note": "Start with the symbol targets."
+   },
+   {
+    "title": "Specials and Bonus",
+    "tips": [
+     [
+      "Symbols",
+      "Aim for the red lightning, yellow star, blue gear and green diamond targets. They light the Specials."
+     ],
+     [
+      "Special",
+      "Once a Special is lit, hit the captive ball target to collect it."
+     ],
+     [
+      "ADV BONUS",
+      "Take the right lane marked ADV BONUS to advance your bonus."
+     ],
+     [
+      "Bonus level",
+      "The SINGLE, DOUBLE and TRIPLE lamps show where your bonus stands."
+     ],
+     [
+      "RECOUNT BONUS",
+      "Keep an eye on this feature: collect it when it is lit."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Bumpers",
+      "Keep the ball up top, in the bumper area. A lit bumper is worth 1000 points."
+     ],
+     [
+      "Lamps",
+      "Follow the lit points on the playfield to know what to aim for."
+     ],
+     [
+      "Jukebox",
+      "When this mode is on, the right Magna Save skips to the next track. The left one goes back to the previous track or stops the music."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "public"
+}

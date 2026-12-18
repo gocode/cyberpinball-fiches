@@ -1,0 +1,65 @@
+{
+ "guide": {
+  "id": "a-charlie-brown-christmas",
+  "vps": [
+   "h_ybvlm_VJ"
+  ],
+  "title": "A Charlie Brown Christmas",
+  "sub": "Original · 2023",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {},
+    "intro": "Touche les cibles à symboles pour *allumer les Specials*, puis va les chercher sur la cible à bille captive. Fais aussi monter ton bonus.",
+    "note": "Commence par les cibles à symboles."
+   },
+   {
+    "title": "Specials et bonus",
+    "tips": [
+     [
+      "Les symboles",
+      "Vise les cibles éclair rouge, étoile jaune, engrenage bleu et losange vert. Elles servent à allumer les Specials."
+     ],
+     [
+      "Special",
+      "Une fois un Special allumé, frappe la cible à bille captive pour l'encaisser."
+     ],
+     [
+      "ADV BONUS",
+      "Passe par le couloir de droite qui porte ce nom pour faire avancer ton bonus."
+     ],
+     [
+      "Niveau de bonus",
+      "Les lampes SINGLE, DOUBLE et TRIPLE t'indiquent où en est ton bonus."
+     ],
+     [
+      "RECOUNT BONUS",
+      "Surveille cette fonction : elle est à saisir quand elle est allumée."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Bumpers",
+      "Garde la bille en haut, dans la zone des bumpers. Un bumper allumé vaut 1000 points."
+     ],
+     [
+      "Lampes",
+      "Suis les points allumés sur le plateau pour savoir quoi viser."
+     ],
+     [
+      "Jukebox",
+      "Si ce mode est activé, le Magna Save droit passe au morceau suivant. Le gauche revient au précédent ou coupe la musique."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "public"
+}

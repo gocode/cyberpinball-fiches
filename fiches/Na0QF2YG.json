@@ -1,0 +1,48 @@
+{
+ "guide": {
+  "id": "the-six-million-dollar-man",
+  "vps": [
+   "Na0QF2YG"
+  ],
+  "title": "The Six Million Dollar Man",
+  "sub": "Bally · 1978",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Fais monter le *Bionic Bonus* avec les cibles 1 à 5, puis multiplie-le. Il t’est compté à la fin de la bille.",
+    "note": "Commence par les cibles 1 à 5 allumées."
+   },
+   {
+    "title": "Bonus et multiplicateur",
+    "tips": [
+     [
+      "Bionic Bonus",
+      "Touche les cibles 1 à 5 allumées pour faire avancer le bonus, jusqu’à 25 000."
+     ],
+     [
+      "Multiplicateur",
+      "Envoie la bille dans le trou éjecteur en haut à droite. Le bonus passe à 2X, 3X puis 5X."
+     ]
+    ]
+   },
+   {
+    "title": "Extra Ball et Special",
+    "tips": [
+     [
+      "Extra Ball",
+      "Complète les couloirs A, B et C en haut du plateau. L’Extra Ball s’allume alors à la soucoupe."
+     ],
+     [
+      "Special",
+      "Abats toutes les cibles tombantes 1 à 5 pour allumer le Special."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "public"
+}

@@ -1,0 +1,56 @@
+{
+ "guide": {
+  "id": "amazon-hunt",
+  "vps": [
+   "akXwGqgk"
+  ],
+  "title": "Amazon Hunt",
+  "sub": "Gottlieb · 1983",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The goal",
+    "all": true,
+    "intro": "Complete *A-B-C*: you raise the bonus multiplier and light the Extra Ball. Add a series of targets to aim for *Special*.",
+    "note": "Start with A-B-C."
+   },
+   {
+    "title": "Extra Ball and Special",
+    "tips": [
+     [
+      "Extra Ball",
+      "Complete A-B-C, then shoot the top center lane when it is lit."
+     ],
+     [
+      "Special on left",
+      "Complete A-B-C and the left target series. Then send the ball into the lit left hole."
+     ],
+     [
+      "Special on right",
+      "Complete A-B-C and the right target series. Then send the ball into the lit right hole."
+     ]
+    ]
+   },
+   {
+    "title": "Bonus",
+    "tips": [
+     [
+      "Raise the bonus",
+      "Hit the standup targets, drop targets and lanes when they are lit."
+     ],
+     [
+      "Multiplier",
+      "Each completed A-B-C series advances it."
+     ],
+     [
+      "Last ball",
+      "2x lights up automatically. Complete A-B-C to advance to 3x."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "public"
+}
