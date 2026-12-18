@@ -1,0 +1,160 @@
+{
+ "guide": {
+  "id": "medieval-castle",
+  "vps": [
+   "tTOMTth0p8"
+  ],
+  "title": "Medieval Castle",
+  "sub": "Original · 2006",
+  "source": "Written for Cyber Pinball from excerpts of the table script, read off the cabinet.",
+  "shots": {
+   "1": {
+    "name": "Upper-left hole",
+    "el": "Kicker1",
+    "at": [
+     312,
+     364
+    ]
+   },
+   "2": {
+    "name": "Ganondorf target",
+    "el": "TargetG1",
+    "at": [
+     526,
+     524
+    ]
+   },
+   "3": {
+    "name": "Captive ball (flags)",
+    "el": "cbTarget",
+    "at": [
+     167,
+     331
+    ]
+   },
+   "4": {
+    "name": "Bow, Sword, Shield targets",
+    "el": [
+     "TargetR1",
+     "TargetR2",
+     "TargetR3"
+    ],
+    "at": [
+     298,
+     1187
+    ]
+   },
+   "5": {
+    "name": "Deku Baba target",
+    "el": "DropA2",
+    "at": [
+     87,
+     1040
+    ]
+   },
+   "6": {
+    "name": "Deku Scrub target",
+    "el": "DropA1",
+    "at": [
+     102,
+     1103
+    ]
+   },
+   "7": {
+    "name": "Epona lane",
+    "el": "TriggerP4",
+    "at": [
+     72,
+     906
+    ]
+   },
+   "8": {
+    "name": "Spinner",
+    "el": "Spinner1",
+    "at": [
+     904,
+     699
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "The goal",
+    "all": true,
+    "shots": {
+     "1": "Multiball",
+     "2": "Ganondorf",
+     "3": "Flags",
+     "4": "Weapons",
+     "5": "Jackpot",
+     "6": "Extra ball",
+     "7": "Epona",
+     "8": "Points"
+    },
+    "intro": "Defeat Ganondorf, take the Triforce and *save Zelda*. You play with 3 balls.",
+    "note": "Start with the weapons [4] and the flags [3], and aim for the hole [1] as soon as it's ready."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Light up the four multiplier lights.",
+     "Send the ball into hole [1]: *4 balls* are added, with 8,000 points.",
+     "You get a 20-second ball save.",
+     "During multiball, return to [1]: 30,000 points each time."
+    ]
+   },
+   {
+    "title": "Ganondorf and flags",
+    "tips": [
+     [
+      "Ganondorf",
+      "Hit target [2]: Ganondorf falls, the doors open and you score 5,000 points."
+     ],
+     [
+      "Flags",
+      "Hit the captive ball [3]. The first three hits each give a flag and 1,000 points."
+     ],
+     [
+      "4th hit",
+      "It lights the Special and raises targets [5] and [6]."
+     ],
+     [
+      "Deku Baba",
+      "If its light is flashing, target [5] pays a *100,000* jackpot. Otherwise, 1,000."
+     ],
+     [
+      "Deku Scrub",
+      "If its light is flashing, target [6] gives an *extra ball*."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Mystery",
+      "Hole [1] with Mystery lit, outside multiball: from 5,000 to 50,000 points."
+     ],
+     [
+      "Weapons",
+      "Each target [4] is worth 5,000 points."
+     ],
+     [
+      "Epona",
+      "Pass through [7] again: 1,000, then 2,000, then 3,000. On the 4th pass, the screen announces the attack."
+     ],
+     [
+      "Spinner",
+      "Spinner [8] scores 1,000 per turn when lit, 100 otherwise."
+     ],
+     [
+      "Save Ball",
+      "When its light is on, the ball lost in the left outer lane is put back in play."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

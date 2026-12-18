@@ -1,0 +1,48 @@
+{
+ "guide": {
+  "id": "airwolf",
+  "vps": [
+   "WPTZiSd0"
+  ],
+  "title": "Airwolf",
+  "sub": "Original · 2020",
+  "source": "Written for Cyber Pinball based on the rules text stored in the table.",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Complete the word *COSMIC* and advance the *planets* to reach the extra ball or the special.",
+    "note": "Start with the letters of COSMIC: they then light up the number lane."
+   },
+   {
+    "title": "COSMIC and Planets",
+    "tips": [
+     [
+      "COSMIC",
+      "Light all the letters of the word. The number lane then lights up, and the letters reset to zero."
+     ],
+     [
+      "Number Lane",
+      "Go through it when it flashes to get the special or the extra ball."
+     ],
+     [
+      "Planets",
+      "Knock down the whole row of targets, or hit the target that matches the planet. It advances toward the extra ball or the special."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Moving Letters",
+      "Use the flipper buttons to move the lit letter of COSMIC."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

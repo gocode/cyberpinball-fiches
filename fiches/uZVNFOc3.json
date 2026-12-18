@@ -1,0 +1,69 @@
+{
+ "guide": {
+  "id": "harley-quinn",
+  "vps": [
+   "uZVNFOc3"
+  ],
+  "title": "Harley Quinn",
+  "sub": "Original · 2017",
+  "source": "Rédigée pour Cyber Pinball d’après le texte de règles rangé dans la table.",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Marque un maximum en complétant les *Diamonds*, les *Spades* et le *Royal Flush*.",
+    "note": "Commence par les Diamonds : ils allument Capture, liée au multiball."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Complète tous les Diamonds : tu marques des points et tu allumes *Capture*, la clé du multiball.",
+     "Au passage, tu encaisses le Diamond Bonus, s'il y en a un.",
+     "En multiball, les points du plateau sont multipliés.",
+     "Si tous les Spades sont relevés quand tu finis les Diamonds, *tout ton score double*."
+    ]
+   },
+   {
+    "title": "Jackpot et Save",
+    "tips": [
+     [
+      "Spades",
+      "Complète-les tous pour que la rampe fasse avancer le Jackpot."
+     ],
+     [
+      "Jackpot",
+      "Quand la rampe clignote, monte-la pour ajouter une lettre. La dernière lettre te donne le Jackpot."
+     ],
+     [
+      "Cible Save",
+      "Touche les Diamonds du bas, à gauche et à droite, pour la faire monter."
+     ]
+    ]
+   },
+   {
+    "title": "Specials et Extra Ball",
+    "tips": [
+     [
+      "Joker Special",
+      "Termine le Royal Flush pour l'allumer."
+     ],
+     [
+      "Special Diamonds",
+      "Une fois tous les Diamonds complétés, un Diamond et le couloir extérieur droit s'allument pour le Special."
+     ],
+     [
+      "Special à 10X",
+      "Quand le multiplicateur est à 10X, vise le rollover allumé en haut."
+     ],
+     [
+      "Extra Ball",
+      "Quand le Royal Flush est allumé pour l'Extra Ball, complète-le."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

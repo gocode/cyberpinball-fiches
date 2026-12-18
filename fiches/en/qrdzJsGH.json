@@ -1,0 +1,197 @@
+{
+ "guide": {
+  "id": "metal-slug",
+  "vps": [
+   "qrdzJsGH"
+  ],
+  "title": "Metal Slug",
+  "sub": "Original · 2017",
+  "source": "Written for Cyber Pinball based on script excerpts from the table, read off the cabinet.",
+  "shots": {
+   "1": {
+    "name": "Top target trio",
+    "el": [
+     "C1",
+     "C2",
+     "C3"
+    ],
+    "at": [
+     347,
+     367
+    ]
+   },
+   "2": {
+    "name": "Top target",
+    "el": "C4",
+    "at": [
+     348,
+     220
+    ]
+   },
+   "3": {
+    "name": "Left drop targets",
+    "el": [
+     "S1",
+     "S2",
+     "S3"
+    ],
+    "at": [
+     59,
+     308
+    ]
+   },
+   "4": {
+    "name": "SLUG targets",
+    "el": [
+     "Slug1",
+     "Slug2",
+     "Slug3",
+     "Slug4",
+     "Slug5",
+     "Slug6",
+     "Slug7",
+     "Slug8",
+     "Slug9"
+    ],
+    "at": [
+     186,
+     849
+    ]
+   },
+   "5": {
+    "name": "WEAPON targets",
+    "el": [
+     "W1",
+     "W2",
+     "W3",
+     "W4",
+     "W5",
+     "W6"
+    ],
+    "at": [
+     482,
+     1049
+    ]
+   },
+   "6": {
+    "name": "POW lanes",
+    "el": [
+     "POWLane1",
+     "POWLane2",
+     "POWLane3"
+    ],
+    "at": [
+     673,
+     190
+    ]
+   },
+   "7": {
+    "name": "Loop",
+    "el": "LoopTrigger",
+    "at": [
+     471,
+     119
+    ]
+   },
+   "8": {
+    "name": "Left return lane",
+    "el": "LeftInLaneTrigger",
+    "at": [
+     117,
+     1403
+    ]
+   },
+   "9": {
+    "name": "Right return lane",
+    "el": "RightInLaneTrigger",
+    "at": [
+     746,
+     1399
+    ]
+   },
+   "10": {
+    "name": "Right outlane",
+    "el": "RightOutLaneTrigger",
+    "at": [
+     806,
+     1450
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "The goal",
+    "all": true,
+    "shots": {
+     "1": "Mission",
+     "2": "POW",
+     "3": "Points",
+     "4": "SLUG",
+     "5": "WEAPON",
+     "6": "Lanes",
+     "7": "Loop",
+     "8": "Kickback",
+     "9": "Kickback",
+     "10": "Bonus"
+    },
+    "intro": "Chain missions and aim for the *final mission*, played in 5-ball multiball.",
+    "note": "Start with the trio [1] or the target [2] to light a mission."
+   },
+   {
+    "title": "Final mission",
+    "steps": [
+     "Light missions with [1] or [2] and progress toward the final mission.",
+     "During the final mission, take advantage of the *5-ball multiball*."
+    ]
+   },
+   {
+    "title": "The missions",
+    "tips": [
+     [
+      "Mission 1",
+      "Almost every target counts: [1], [2], [3], [4] and [5]."
+     ],
+     [
+      "Mission 2",
+      "Aim for the WEAPON targets [5]."
+     ],
+     [
+      "Mission 4",
+      "Aim for the trio [1] and the top target [2]."
+     ],
+     [
+      "Mission 5",
+      "Go back to the WEAPON targets [5]."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Kickback",
+      "Light both return lanes [8] and [9]: the kickback protects the left outlane."
+     ],
+     [
+      "Right outlane",
+      "Lanes [8] and [9] also light [10], which is then worth 20,000 points more."
+     ],
+     [
+      "Top target",
+      "[2] is worth 8,000 points, advances the POW and knocks down one of the [3] targets."
+     ],
+     [
+      "Left targets",
+      "The three [3] targets are worth 1,000, 2,000 and 3,000 points."
+     ],
+     [
+      "Loop",
+      "[7] gives 2,500 points and resets the WEAPON targets [5]."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

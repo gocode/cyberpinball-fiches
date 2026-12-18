@@ -1,0 +1,48 @@
+{
+ "guide": {
+  "id": "airwolf",
+  "vps": [
+   "WPTZiSd0"
+  ],
+  "title": "Airwolf",
+  "sub": "Original · 2020",
+  "source": "Rédigée pour Cyber Pinball d’après le texte de règles rangé dans la table.",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Complète le mot *COSMIC* et fais avancer les *planètes* pour viser l'extra ball ou le special.",
+    "note": "Commence par les lettres de COSMIC : elles allument ensuite le couloir des chiffres."
+   },
+   {
+    "title": "COSMIC et planètes",
+    "tips": [
+     [
+      "COSMIC",
+      "Allume toutes les lettres du mot. Le couloir des chiffres s'allume alors, et les lettres repartent à zéro."
+     ],
+     [
+      "Couloir des chiffres",
+      "Passe dedans quand il clignote pour le special ou l'extra ball."
+     ],
+     [
+      "Planètes",
+      "Fais tomber toute la rangée de cibles, ou touche la cible qui correspond à la planète. Elle avance vers l'extra ball ou le special."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Lettres mobiles",
+      "Sers-toi des boutons de flippers pour déplacer la lettre allumée de COSMIC."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

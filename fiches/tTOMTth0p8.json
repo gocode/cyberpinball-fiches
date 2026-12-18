@@ -1,0 +1,160 @@
+{
+ "guide": {
+  "id": "medieval-castle",
+  "vps": [
+   "tTOMTth0p8"
+  ],
+  "title": "Medieval Castle",
+  "sub": "Original · 2006",
+  "source": "Rédigée pour Cyber Pinball d’après les extraits du script de la table, relevés par la borne.",
+  "shots": {
+   "1": {
+    "name": "Trou du haut à gauche",
+    "el": "Kicker1",
+    "at": [
+     312,
+     364
+    ]
+   },
+   "2": {
+    "name": "Cible Ganondorf",
+    "el": "TargetG1",
+    "at": [
+     526,
+     524
+    ]
+   },
+   "3": {
+    "name": "Bille captive (drapeaux)",
+    "el": "cbTarget",
+    "at": [
+     167,
+     331
+    ]
+   },
+   "4": {
+    "name": "Cibles Bow, Sword, Shield",
+    "el": [
+     "TargetR1",
+     "TargetR2",
+     "TargetR3"
+    ],
+    "at": [
+     298,
+     1187
+    ]
+   },
+   "5": {
+    "name": "Cible Deku Baba",
+    "el": "DropA2",
+    "at": [
+     87,
+     1040
+    ]
+   },
+   "6": {
+    "name": "Cible Deku Scrub",
+    "el": "DropA1",
+    "at": [
+     102,
+     1103
+    ]
+   },
+   "7": {
+    "name": "Passage Epona",
+    "el": "TriggerP4",
+    "at": [
+     72,
+     906
+    ]
+   },
+   "8": {
+    "name": "Spinner",
+    "el": "Spinner1",
+    "at": [
+     904,
+     699
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {
+     "1": "Multiball",
+     "2": "Ganondorf",
+     "3": "Drapeaux",
+     "4": "Armes",
+     "5": "Jackpot",
+     "6": "Extra ball",
+     "7": "Epona",
+     "8": "Points"
+    },
+    "intro": "Abats Ganondorf, prends la Triforce et *sauve Zelda*. Tu joues avec 3 billes.",
+    "note": "Commence par les armes [4] et les drapeaux [3], et vise le trou [1] dès qu'il est prêt."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Allume les quatre lumières de multiplicateur.",
+     "Envoie la bille dans le trou [1] : *4 billes* s'ajoutent, avec 8 000 points.",
+     "Tu as une sauvegarde de bille de 20 secondes.",
+     "Pendant le multiball, retourne dans [1] : 30 000 points à chaque fois."
+    ]
+   },
+   {
+    "title": "Ganondorf et drapeaux",
+    "tips": [
+     [
+      "Ganondorf",
+      "Touche la cible [2] : Ganondorf tombe, les portes s'ouvrent et tu marques 5 000 points."
+     ],
+     [
+      "Drapeaux",
+      "Frappe la bille captive [3]. Les trois premiers coups donnent chacun un drapeau et 1 000 points."
+     ],
+     [
+      "4e coup",
+      "Il allume le Special et relève les cibles [5] et [6]."
+     ],
+     [
+      "Deku Baba",
+      "Si sa lumière clignote, la cible [5] paie un jackpot de *100 000*. Sinon, 1 000."
+     ],
+     [
+      "Deku Scrub",
+      "Si sa lumière clignote, la cible [6] donne une *extra ball*."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Mystery",
+      "Trou [1] avec Mystery allumé, hors multiball : de 5 000 à 50 000 points."
+     ],
+     [
+      "Armes",
+      "Chaque cible [4] vaut 5 000 points."
+     ],
+     [
+      "Epona",
+      "Repasse en [7] : 1 000, puis 2 000, puis 3 000. Au 4e passage, l'écran annonce l'attaque."
+     ],
+     [
+      "Spinner",
+      "Le spinner [8] rapporte 1 000 par tour quand il est allumé, 100 sinon."
+     ],
+     [
+      "Save Ball",
+      "Quand sa lumière est allumée, la bille perdue dans le couloir extérieur gauche est relancée."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

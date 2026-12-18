@@ -1,0 +1,139 @@
+{
+ "guide": {
+  "id": "europe",
+  "vps": [
+   "UmZ1ZMTsG7"
+  ],
+  "title": "Europe",
+  "sub": "Original · 2025",
+  "source": "Written for Cyber Pinball based on the rules text stored in the table, and on script excerpts from the table, read off the cabinet.",
+  "shots": {
+   "1": {
+    "name": "The 5 Stars",
+    "el": [
+     "StarTrigger1",
+     "StarTrigger2",
+     "StarTrigger3",
+     "StarTrigger4",
+     "StarTrigger5"
+    ],
+    "at": [
+     432,
+     827
+    ]
+   },
+   "2": {
+    "name": "Hole",
+    "el": "LeftKicker",
+    "at": [
+     766,
+     371
+    ]
+   },
+   "3": {
+    "name": "Lane 6",
+    "el": "TriggerTop6",
+    "at": [
+     49,
+     953
+    ]
+   },
+   "4": {
+    "name": "Lane 7",
+    "el": "TriggerTop7",
+    "at": [
+     809,
+     777
+    ]
+   },
+   "5": {
+    "name": "Spinner",
+    "el": "Spinner1",
+    "at": [
+     430,
+     685
+    ]
+   },
+   "6": {
+    "name": "Bumpers",
+    "el": [
+     "Bumper1",
+     "Bumper2"
+    ],
+    "at": [
+     421,
+     486
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "shots": {
+     "1": "Light",
+     "2": "Collect",
+     "3": "Multiply",
+     "4": "Multiply",
+     "5": "Spin",
+     "6": "Score"
+    },
+    "intro": "Score as many points as you can. *Turn off the stars* to build up the hole, and protect your end-of-ball bonus.",
+    "note": "Start with the stars [1], then aim for the hole [2]."
+   },
+   {
+    "title": "Stars and Hole",
+    "steps": [
+     "Shoot a lit star [1]: it turns off and lights one of the hole's lights.",
+     "Then send the ball into the hole [2], which counts in five steps.",
+     "Each step is worth 1,000 points if its light is on, otherwise 100.",
+     "Light all five lights to get the most out of the hole."
+    ]
+   },
+   {
+    "title": "Bonus",
+    "tips": [
+     [
+      "End of Ball",
+      "The bonus is counted down in steps of 1,000 points."
+     ],
+     [
+      "Multiplier",
+      "Pass through lane 6 [3] or lane 7 [4] when its number is lit: the bonus goes to x2, then x3."
+     ],
+     [
+      "Last Ball",
+      "The bonus starts directly at x2."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Spinner",
+      "Each spin [5] is worth 10 points, or 100 when it is lit."
+     ],
+     [
+      "Bumpers",
+      "In a 3-ball game, each bumper [6] is worth 1,000 points. At 5 balls, 100."
+     ],
+     [
+      "Special",
+      "When the hole's Special [2] is lit, it gives you a credit."
+     ],
+     [
+      "Match",
+      "At the end of a game, if the last two digits of your score match the drawn number, you win a credit."
+     ],
+     [
+      "Tilt",
+      "Don't nudge too hard: on the third close nudge, it's tilt and nothing scores anymore."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

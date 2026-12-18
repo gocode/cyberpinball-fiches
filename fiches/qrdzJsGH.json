@@ -1,0 +1,197 @@
+{
+ "guide": {
+  "id": "metal-slug",
+  "vps": [
+   "qrdzJsGH"
+  ],
+  "title": "Metal Slug",
+  "sub": "Original · 2017",
+  "source": "Rédigée pour Cyber Pinball d’après les extraits du script de la table, relevés par la borne.",
+  "shots": {
+   "1": {
+    "name": "Trio de cibles du haut",
+    "el": [
+     "C1",
+     "C2",
+     "C3"
+    ],
+    "at": [
+     347,
+     367
+    ]
+   },
+   "2": {
+    "name": "Cible du sommet",
+    "el": "C4",
+    "at": [
+     348,
+     220
+    ]
+   },
+   "3": {
+    "name": "Cibles tombantes de gauche",
+    "el": [
+     "S1",
+     "S2",
+     "S3"
+    ],
+    "at": [
+     59,
+     308
+    ]
+   },
+   "4": {
+    "name": "Cibles SLUG",
+    "el": [
+     "Slug1",
+     "Slug2",
+     "Slug3",
+     "Slug4",
+     "Slug5",
+     "Slug6",
+     "Slug7",
+     "Slug8",
+     "Slug9"
+    ],
+    "at": [
+     186,
+     849
+    ]
+   },
+   "5": {
+    "name": "Cibles WEAPON",
+    "el": [
+     "W1",
+     "W2",
+     "W3",
+     "W4",
+     "W5",
+     "W6"
+    ],
+    "at": [
+     482,
+     1049
+    ]
+   },
+   "6": {
+    "name": "Couloirs POW",
+    "el": [
+     "POWLane1",
+     "POWLane2",
+     "POWLane3"
+    ],
+    "at": [
+     673,
+     190
+    ]
+   },
+   "7": {
+    "name": "Boucle",
+    "el": "LoopTrigger",
+    "at": [
+     471,
+     119
+    ]
+   },
+   "8": {
+    "name": "Couloir de retour gauche",
+    "el": "LeftInLaneTrigger",
+    "at": [
+     117,
+     1403
+    ]
+   },
+   "9": {
+    "name": "Couloir de retour droit",
+    "el": "RightInLaneTrigger",
+    "at": [
+     746,
+     1399
+    ]
+   },
+   "10": {
+    "name": "Couloir de sortie droit",
+    "el": "RightOutLaneTrigger",
+    "at": [
+     806,
+     1450
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {
+     "1": "Mission",
+     "2": "POW",
+     "3": "Points",
+     "4": "SLUG",
+     "5": "WEAPON",
+     "6": "Couloirs",
+     "7": "Boucle",
+     "8": "Kickback",
+     "9": "Kickback",
+     "10": "Bonus"
+    },
+    "intro": "Enchaîne les missions et vise la *mission finale*, jouée en multiball à 5 billes.",
+    "note": "Commence par le trio [1] ou la cible [2] pour allumer une mission."
+   },
+   {
+    "title": "Mission finale",
+    "steps": [
+     "Allume des missions avec [1] ou [2] et progresse vers la mission finale.",
+     "Pendant la mission finale, profite du *multiball à 5 billes*."
+    ]
+   },
+   {
+    "title": "Les missions",
+    "tips": [
+     [
+      "Mission 1",
+      "Presque toutes les cibles comptent : [1], [2], [3], [4] et [5]."
+     ],
+     [
+      "Mission 2",
+      "Vise les cibles WEAPON [5]."
+     ],
+     [
+      "Mission 4",
+      "Vise le trio [1] et la cible du sommet [2]."
+     ],
+     [
+      "Mission 5",
+      "Retourne sur les cibles WEAPON [5]."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Kickback",
+      "Allume les deux couloirs de retour [8] et [9] : le kickback protège la sortie gauche."
+     ],
+     [
+      "Sortie droite",
+      "Les couloirs [8] et [9] allument aussi [10], qui vaut alors 20 000 points de plus."
+     ],
+     [
+      "Cible du sommet",
+      "[2] vaut 8 000 points, fait avancer le POW et abat une des cibles [3]."
+     ],
+     [
+      "Cibles de gauche",
+      "Les trois cibles [3] rapportent 1 000, 2 000 et 3 000 points."
+     ],
+     [
+      "Boucle",
+      "[7] donne 2 500 points et réinitialise les cibles WEAPON [5]."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

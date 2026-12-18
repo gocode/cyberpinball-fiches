@@ -1,0 +1,139 @@
+{
+ "guide": {
+  "id": "europe",
+  "vps": [
+   "UmZ1ZMTsG7"
+  ],
+  "title": "Europe",
+  "sub": "Original · 2025",
+  "source": "Rédigée pour Cyber Pinball d’après le texte de règles rangé dans la table, les extraits du script de la table, relevés par la borne.",
+  "shots": {
+   "1": {
+    "name": "Les 5 étoiles",
+    "el": [
+     "StarTrigger1",
+     "StarTrigger2",
+     "StarTrigger3",
+     "StarTrigger4",
+     "StarTrigger5"
+    ],
+    "at": [
+     432,
+     827
+    ]
+   },
+   "2": {
+    "name": "Trou",
+    "el": "LeftKicker",
+    "at": [
+     766,
+     371
+    ]
+   },
+   "3": {
+    "name": "Couloir 6",
+    "el": "TriggerTop6",
+    "at": [
+     49,
+     953
+    ]
+   },
+   "4": {
+    "name": "Couloir 7",
+    "el": "TriggerTop7",
+    "at": [
+     809,
+     777
+    ]
+   },
+   "5": {
+    "name": "Spinner",
+    "el": "Spinner1",
+    "at": [
+     430,
+     685
+    ]
+   },
+   "6": {
+    "name": "Bumpers",
+    "el": [
+     "Bumper1",
+     "Bumper2"
+    ],
+    "at": [
+     421,
+     486
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {
+     "1": "Allume",
+     "2": "Encaisse",
+     "3": "Multiplie",
+     "4": "Multiplie",
+     "5": "Tourne",
+     "6": "Points"
+    },
+    "intro": "Marque un maximum de points. *Éteins les étoiles* pour faire grossir le trou, et soigne ton bonus de fin de bille.",
+    "note": "Commence par les étoiles [1], puis vise le trou [2]."
+   },
+   {
+    "title": "Étoiles et trou",
+    "steps": [
+     "Passe sur une étoile allumée [1] : elle s'éteint et allume une lumière du trou.",
+     "Envoie ensuite la bille dans le trou [2], qui compte en cinq temps.",
+     "Chaque temps vaut 1 000 points si sa lumière est allumée, sinon 100.",
+     "Allume les cinq lumières pour tirer le maximum du trou."
+    ]
+   },
+   {
+    "title": "Bonus",
+    "tips": [
+     [
+      "Fin de bille",
+      "Le bonus est décompté par tranches de 1 000 points."
+     ],
+     [
+      "Multiplicateur",
+      "Passe dans le couloir 6 [3] ou 7 [4] quand son numéro est allumé : le bonus passe en x2, puis en x3."
+     ],
+     [
+      "Dernière bille",
+      "Le bonus démarre directement en x2."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Spinner",
+      "Chaque tour [5] vaut 10 points, ou 100 quand il est allumé."
+     ],
+     [
+      "Bumpers",
+      "En partie à 3 billes, chaque bumper [6] vaut 1 000 points. À 5 billes, 100."
+     ],
+     [
+      "Special",
+      "Quand le Special du trou [2] est allumé, il te donne un crédit."
+     ],
+     [
+      "Match",
+      "En fin de partie, si les deux derniers chiffres de ton score sortent au tirage, tu gagnes un crédit."
+     ],
+     [
+      "Tilt",
+      "Ne secoue pas trop : au troisième coup rapproché, c'est le tilt et plus rien ne marque."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

@@ -1,0 +1,69 @@
+{
+ "guide": {
+  "id": "harley-quinn",
+  "vps": [
+   "uZVNFOc3"
+  ],
+  "title": "Harley Quinn",
+  "sub": "Original · 2017",
+  "source": "Written for Cyber Pinball based on the rules text stored in the table.",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Score as much as you can by completing the *Diamonds*, the *Spades* and the *Royal Flush*.",
+    "note": "Start with the Diamonds: they light Capture, which is tied to multiball."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Complete all the Diamonds: you score points and light *Capture*, the key to multiball.",
+     "On the way, collect the Diamond Bonus, if there is one.",
+     "During multiball, the playfield points are multiplied.",
+     "If all the Spades are raised when you finish the Diamonds, *your whole score doubles*."
+    ]
+   },
+   {
+    "title": "Jackpot and Save",
+    "tips": [
+     [
+      "Spades",
+      "Complete them all so the ramp advances the Jackpot."
+     ],
+     [
+      "Jackpot",
+      "When the ramp flashes, shoot it to add a letter. The last letter gives you the Jackpot."
+     ],
+     [
+      "Save Target",
+      "Hit the lower Diamonds, on the left and on the right, to raise it."
+     ]
+    ]
+   },
+   {
+    "title": "Specials and Extra Ball",
+    "tips": [
+     [
+      "Joker Special",
+      "Finish the Royal Flush to light it."
+     ],
+     [
+      "Special Diamonds",
+      "Once all the Diamonds are complete, one Diamond and the right outer lane light up for the Special."
+     ],
+     [
+      "10X Special",
+      "When the multiplier is at 10X, aim for the lit rollover at the top."
+     ],
+     [
+      "Extra Ball",
+      "When the Royal Flush is lit for the Extra Ball, complete it."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}
