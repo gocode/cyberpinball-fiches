@@ -1,0 +1,64 @@
+{
+ "guide": {
+  "id": "tron-classic",
+  "vps": [
+   "Sq1UUBL6"
+  ],
+  "title": "TRON Classic",
+  "sub": "Original · 2018",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Marque un maximum de points. *Complète les séquences* pour allumer le Special et l’Extra Ball, et fais monter ton multiplicateur avec les cibles tombantes.",
+    "note": "Commence par les cibles tombantes allumées et surveille les séquences de couleurs et de chiffres."
+   },
+   {
+    "title": "Special et Extra Ball",
+    "tips": [
+     [
+      "Special",
+      "Complète la séquence des passages jaune, bleu, rouge et vert. Le trou s’allume alors par alternance pour le Special : vise-le quand il est allumé."
+     ],
+     [
+      "Extra Ball",
+      "Complète la séquence 1-2-3 pour allumer la cible Extra Ball, puis touche-la."
+     ],
+     [
+      "Limites",
+      "Tu peux gagner un seul Special par partie et une seule Extra Ball par bille en jeu."
+     ]
+    ]
+   },
+   {
+    "title": "Cibles et points",
+    "tips": [
+     [
+      "Cibles tombantes",
+      "Chacune vaut 500 points. Allumée, elle en vaut 5 000 et ajoute du bonus."
+     ],
+     [
+      "Multiplicateur",
+      "Abats les trois cibles d’une même couleur quand elles sont allumées pour le faire avancer."
+     ],
+     [
+      "Pop bumpers",
+      "Chaque coup rapporte 1 000 points."
+     ],
+     [
+      "Loterie de fin",
+      "Après la partie, un nombre apparaît au fronton. S’il correspond aux deux derniers chiffres de ton score, tu gagnes une partie gratuite."
+     ],
+     [
+      "Tilt",
+      "Un tilt ne t’élimine pas de la partie."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "public"
+}

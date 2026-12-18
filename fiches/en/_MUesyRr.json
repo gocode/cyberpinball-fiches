@@ -1,0 +1,64 @@
+{
+ "guide": {
+  "id": "cybernaut",
+  "vps": [
+   "_MUesyRr"
+  ],
+  "title": "Cybernaut",
+  "sub": "Bally · 1985",
+  "source": "Written for Cyber Pinball from the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Raise the *Cybernaut Bonus* and light the *ION-GENERATOR* lights. When a special is lit, it can earn you a free game.",
+    "note": "Start with the pass buttons, the ION-GENERATOR targets and the tube: all three raise the bonus."
+   },
+   {
+    "title": "ION-GENERATOR and Bonus",
+    "tips": [
+     [
+      "Cybernaut Bonus",
+      "Advance it with the pass buttons, the ION-GENERATOR targets and the shot into the tube. If the special is lit, advancing it earns a free game."
+     ],
+     [
+      "Ramp lights",
+      "Light the ION-GENERATOR ramp lights. Depending on what is lit, you win an extra ball or a free game."
+     ],
+     [
+      "ION-GENERATOR value",
+      "When the ION-GENERATOR value is lit for the special, light all the ramp lights to win the free game."
+     ]
+    ]
+   },
+   {
+    "title": "Specials and Tips",
+    "tips": [
+     [
+      "Top buttons",
+      "Special lit? Light the top pass button lights for a free game."
+     ],
+     [
+      "Tube",
+      "When its special is lit, send the ball into the tube."
+     ],
+     [
+      "B-L-A-S-T",
+      "Complete the B-L-A-S-T letters when the special is lit to win a free game."
+     ],
+     [
+      "Extra ball",
+      "You can only win one per ball in play."
+     ],
+     [
+      "Tilt",
+      "Nudge with care: a tilt costs you the current ball."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "public"
+}

@@ -1,0 +1,84 @@
+{
+ "guide": {
+  "id": "ac-dc-pro",
+  "vps": [
+   "rRGogFTj8X"
+  ],
+  "title": "AC/DC (Pro)",
+  "sub": "Stern · 2012",
+  "source": "Written for Cyber Pinball from the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Choose your song, start the *multiballs*, and play every track to reach *Encore*.",
+    "note": "At the jukebox, change the track with the flipper buttons, then confirm with FIRE. To start, aim for both ramps and light Jam Multiball."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "*Jam Multiball*: shoot the left and right ramps to light it.",
+     "*Album Multiball*: shoot AC/DC, T.N.T. or ROCK to light it.",
+     "*Tour Multiball*: shoot the left loop (spinner) or the right loop (jukebox) to light it.",
+     "Once the multiball is lit, send the ball into the right ramp: it charges the cannon and the multiball starts."
+    ]
+   },
+   {
+    "title": "Encore",
+    "steps": [
+     "Play all the songs to start *Encore*.",
+     "Finish Encore to collect the *Encore Progressive Jackpot*."
+    ]
+   },
+   {
+    "title": "Songs and Bonuses",
+    "tips": [
+     [
+      "Boosted zones 1",
+      "Each song pays more on one zone. You Shook Me All Night Long: bumpers. Back In Black: AC/DC."
+     ],
+     [
+      "Boosted zones 2",
+      "Highway To Hell: right ramp. Rock N Roll Train: left ramp. War Machine: left loop."
+     ],
+     [
+      "Boosted zones 3",
+      "For Those About To Rock: FIRE and the cannon. Whole Lotta Rosie: AXE. T.N.T.: T.N.T. targets."
+     ],
+     [
+      "Boosted zones 4",
+      "Hells Bells: the bell. Hell Ain't A Bad Place To Be: right loop. Thunderstruck: lightning bolts. Let There Be Rock: ROCK."
+     ],
+     [
+      "Super Features",
+      "During a song, aim for the flashing music notes. You trigger a bonus: Super Targets, Lanes, Loops or Combos."
+     ],
+     [
+      "Super Effect",
+      "The bonus you start makes targets, lanes, loops or combos pay more, depending on its name."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Cannon",
+      "Spell FIRE to qualify Cannon Fodder, Cannon Volley or Cannon Chaos. The right ramp charges the cannon and lets you fire it."
+     ],
+     [
+      "Extra Ball",
+      "Complete AC/DC, T.N.T. and ROCK, then go get it in the right loop."
+     ],
+     [
+      "Special",
+      "Completing AC/DC, T.N.T. and ROCK also lights the Special. Complete all three again to collect it."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "public"
+}

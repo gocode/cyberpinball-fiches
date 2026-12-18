@@ -1,0 +1,84 @@
+{
+ "guide": {
+  "id": "ac-dc-pro",
+  "vps": [
+   "rRGogFTj8X"
+  ],
+  "title": "AC/DC (Pro)",
+  "sub": "Stern · 2012",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Choisis ta chanson, lance les *multiballs* et joue tous les morceaux pour atteindre *Encore*.",
+    "note": "Au jukebox, change de morceau avec les boutons de flipper, puis valide avec FIRE. Pour commencer, vise les deux rampes et prépare Jam Multiball."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "*Jam Multiball* : tire dans les rampes gauche et droite pour l’allumer.",
+     "*Album Multiball* : tire sur AC/DC, T.N.T. ou ROCK pour l’allumer.",
+     "*Tour Multiball* : tire dans la boucle gauche (spinner) ou la boucle droite (jukebox) pour l’allumer.",
+     "Une fois le multiball allumé, envoie la bille dans la rampe droite : elle charge le canon et le multiball démarre."
+    ]
+   },
+   {
+    "title": "Encore",
+    "steps": [
+     "Joue toutes les chansons pour lancer *Encore*.",
+     "Termine Encore pour empocher l’*Encore Progressive Jackpot*."
+    ]
+   },
+   {
+    "title": "Chansons et bonus",
+    "tips": [
+     [
+      "Zones boostées 1",
+      "Chaque chanson paie plus sur une zone. You Shook Me All Night Long : bumpers. Back In Black : AC/DC."
+     ],
+     [
+      "Zones boostées 2",
+      "Highway To Hell : rampe droite. Rock N Roll Train : rampe gauche. War Machine : boucle gauche."
+     ],
+     [
+      "Zones boostées 3",
+      "For Those About To Rock : FIRE et canon. Whole Lotta Rosie : AXE. T.N.T. : cibles T.N.T."
+     ],
+     [
+      "Zones boostées 4",
+      "Hells Bells : cloche. Hell Ain’t A Bad Place To Be : boucle droite. Thunderstruck : éclairs. Let There Be Rock : ROCK."
+     ],
+     [
+      "Super Features",
+      "Pendant une chanson, vise les notes de musique qui clignotent. Tu lances un bonus : Super Targets, Lanes, Loops ou Combos."
+     ],
+     [
+      "Effet des Super",
+      "Le bonus lancé fait payer plus les cibles, les couloirs, les boucles ou les combos, selon son nom."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Canon",
+      "Épelle FIRE pour qualifier Cannon Fodder, Cannon Volley ou Cannon Chaos. La rampe droite charge le canon et permet de tirer."
+     ],
+     [
+      "Extra Ball",
+      "Complète AC/DC, T.N.T. et ROCK, puis va la chercher dans la boucle droite."
+     ],
+     [
+      "Special",
+      "Compléter AC/DC, T.N.T. et ROCK allume aussi le Special. Complète les trois une nouvelle fois pour le prendre."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "public"
+}

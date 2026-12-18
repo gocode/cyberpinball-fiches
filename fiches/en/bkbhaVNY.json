@@ -1,0 +1,77 @@
+{
+ "guide": {
+  "id": "radical",
+  "vps": [
+   "bkbhaVNY"
+  ],
+  "title": "Radical!",
+  "sub": "Bally · 1990",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Complete *R-A-D-I-C-A-L* to light the locks and start the multiball.",
+    "note": "At launch, aim for the left ramp on the skill shot: you earn a letter."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Complete R-A-D-I-C-A-L to light the first lock.",
+     "Complete R-A-D-I-C-A-L a second time to light the second lock.",
+     "Lock both balls: the *multiball* starts.",
+     "During the multiball, lock a ball to light the *Mega-Million* shot."
+    ]
+   },
+   {
+    "title": "Snake Run and Targets",
+    "tips": [
+     [
+      "Upper drop targets",
+      "Knock them all down: you light Snake Run and the million, and raise the bonus multiplier."
+     ],
+     [
+      "Snake Run",
+      "Depending on what is lit: Skate or Die, extra ball, 1 million, Mystery Score, or collect the Tail Slider or the Verticals."
+     ],
+     [
+      "Snake",
+      "Complete Snake to light the extra ball."
+     ],
+     [
+      "Lower drop targets",
+      "Knock them all down to light the C of R-A-D-I-C-A-L."
+     ],
+     [
+      "Knockout Target",
+      "When lit, it gives a letter and a million."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "R-A-D-I-C-A-L Bonus",
+      "Completing the full word also lights the kickback and 1 million, and increases the end-of-ball bonus."
+     ],
+     [
+      "First A",
+      "Light it to put 50,000 points on the loop."
+     ],
+     [
+      "Second A",
+      "Light it to activate the Tail Slider."
+     ],
+     [
+      "Skill shot",
+      "Send the ball from the plunger into the left ramp: you are awarded a letter of R-A-D-I-C-A-L."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "public"
+}

@@ -1,0 +1,77 @@
+{
+ "guide": {
+  "id": "radical",
+  "vps": [
+   "bkbhaVNY"
+  ],
+  "title": "Radical!",
+  "sub": "Bally · 1990",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Complète *R-A-D-I-C-A-L* pour allumer les locks et lancer le multiball.",
+    "note": "Au lancement, vise la rampe gauche au skill shot : tu gagnes une lettre."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Complète R-A-D-I-C-A-L pour allumer un premier lock.",
+     "Complète R-A-D-I-C-A-L une seconde fois pour allumer le second lock.",
+     "Bloque les deux billes : le *multiball* démarre.",
+     "Pendant le multiball, bloque une bille pour allumer le tir *Mega-Million*."
+    ]
+   },
+   {
+    "title": "Snake Run et cibles",
+    "tips": [
+     [
+      "Cibles tombantes du haut",
+      "Abats-les toutes : tu allumes Snake Run et le million, et tu fais monter le multiplicateur de bonus."
+     ],
+     [
+      "Snake Run",
+      "Selon ce qui est allumé : Skate or Die, extra ball, 1 million, Mystery Score, encaissement du Tail Slider ou des Verticals."
+     ],
+     [
+      "Snake",
+      "Complète Snake pour allumer l'extra ball."
+     ],
+     [
+      "Cibles tombantes du bas",
+      "Abats-les toutes pour allumer le C de R-A-D-I-C-A-L."
+     ],
+     [
+      "Knockout Target",
+      "Quand elle est allumée, elle donne une lettre et un million."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Bonus de R-A-D-I-C-A-L",
+      "Le mot complet allume aussi le kickback et 1 million, et augmente le bonus de fin de bille."
+     ],
+     [
+      "Premier A",
+      "Allume-le pour mettre 50 000 points sur la boucle."
+     ],
+     [
+      "Second A",
+      "Allume-le pour activer le Tail Slider."
+     ],
+     [
+      "Skill shot",
+      "Envoie la bille du lanceur dans la rampe gauche : une lettre de R-A-D-I-C-A-L t'est offerte."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "public"
+}

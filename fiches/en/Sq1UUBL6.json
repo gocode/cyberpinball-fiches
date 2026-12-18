@@ -1,0 +1,64 @@
+{
+ "guide": {
+  "id": "tron-classic",
+  "vps": [
+   "Sq1UUBL6"
+  ],
+  "title": "TRON Classic",
+  "sub": "Original · 2018",
+  "source": "Written for Cyber Pinball from the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Score as many points as you can. *Complete the sequences* to light the Special and the Extra Ball, and raise your multiplier with the drop targets.",
+    "note": "Start with the lit drop targets and watch the color and number sequences."
+   },
+   {
+    "title": "Special and Extra Ball",
+    "tips": [
+     [
+      "Special",
+      "Complete the sequence of yellow, blue, red and green lanes. The hole then lights up alternately for the Special: aim for it when it is lit."
+     ],
+     [
+      "Extra Ball",
+      "Complete the 1-2-3 sequence to light the Extra Ball target, then hit it."
+     ],
+     [
+      "Limits",
+      "You can win only one Special per game and only one Extra Ball per ball in play."
+     ]
+    ]
+   },
+   {
+    "title": "Targets and Points",
+    "tips": [
+     [
+      "Drop targets",
+      "Each one is worth 500 points. When lit, it is worth 5,000 points and adds to the bonus."
+     ],
+     [
+      "Multiplier",
+      "Knock down all three targets of the same color when they are lit to advance it."
+     ],
+     [
+      "Pop bumpers",
+      "Each hit is worth 1,000 points."
+     ],
+     [
+      "End-of-game lottery",
+      "After the game, a number appears on the backbox. If it matches the last two digits of your score, you win a free game."
+     ],
+     [
+      "Tilt",
+      "A tilt does not eliminate you from the game."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "public"
+}

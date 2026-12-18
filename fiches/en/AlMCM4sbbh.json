@@ -1,0 +1,92 @@
+{
+ "guide": {
+  "id": "ac-dc-premium",
+  "vps": [
+   "AlMCM4sbbh"
+  ],
+  "title": "AC/DC (Premium)",
+  "sub": "Stern · 2012",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Pick a song, hit hard with it, and start the multiballs. *Play all the songs to reach Encore.*",
+    "note": "At the jukebox, change songs with the flipper buttons, then confirm with FIRE. To start, aim for both ramps and prepare Jam Multiball."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "*Jam Multiball*: light it by shooting the left ramp and the right ramp.",
+     "*Album Multiball*: light it by hitting AC/DC, T.N.T. or ROCK.",
+     "*Tour Multiball*: light it through the left loop (spinner) or the right loop (jukebox).",
+     "Once the multiball is lit, shoot the right ramp: the ball charges the cannon and the multiball starts."
+    ]
+   },
+   {
+    "title": "Final Mode: Encore",
+    "steps": [
+     "Play all the songs to start *Encore*.",
+     "Finish Encore to win the *Encore Progressive Jackpot*."
+    ]
+   },
+   {
+    "title": "The Songs",
+    "tips": [
+     [
+      "Ramps",
+      "Highway to Hell boosts the right ramp, Rock N Roll Train boosts the left ramp."
+     ],
+     [
+      "Loops",
+      "War Machine boosts the left loop and its spinner, Hell Ain't a Bad Place to Be boosts the right loop."
+     ],
+     [
+      "Letters",
+      "Back in Black boosts AC/DC, T.N.T. boosts T.N.T., Let There Be Rock boosts ROCK."
+     ],
+     [
+      "Cannon and Axe",
+      "For Those About to Rock boosts FIRE and the cannon, Whole Lotta Rosie boosts AXE."
+     ],
+     [
+      "Bell and Lightning",
+      "Hells Bells boosts the bell, Thunderstruck boosts the lightning."
+     ],
+     [
+      "Bumpers",
+      "You Shook Me All Night Long boosts the pop bumpers."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Super Features",
+      "During a song, aim for the flashing music notes: you start a bonus on the targets, lanes, loops or combos."
+     ],
+     [
+      "Cannon",
+      "Spell FIRE to prepare Cannon Fodder, Cannon Volley or Cannon Chaos, then charge the cannon through the right ramp and shoot."
+     ],
+     [
+      "Extra Ball",
+      "Complete AC/DC, T.N.T. and ROCK, then go get it at the right loop."
+     ],
+     [
+      "Special",
+      "Completing AC/DC, T.N.T. and ROCK can also light it. Complete them again to take it."
+     ],
+     [
+      "Lower Playfield",
+      "Complete the flashing devil horns, then go through the jukebox to access it."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "public"
+}

@@ -1,0 +1,64 @@
+{
+ "guide": {
+  "id": "cybernaut",
+  "vps": [
+   "_MUesyRr"
+  ],
+  "title": "Cybernaut",
+  "sub": "Bally · 1985",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Fais monter le *Cybernaut Bonus* et allume les lumières de l’*ION-GENERATOR*. Quand un special est allumé, il peut te valoir une partie gratuite.",
+    "note": "Commence par les boutons de passage, les cibles ION-GENERATOR et le tube : les trois font avancer le bonus."
+   },
+   {
+    "title": "ION-GENERATOR et bonus",
+    "tips": [
+     [
+      "Cybernaut Bonus",
+      "Avance-le avec les boutons de passage, les cibles ION-GENERATOR et le tir dans le tube. Si le special est allumé, le faire avancer donne une partie gratuite."
+     ],
+     [
+      "Lumières de rampe",
+      "Allume les lumières de rampe ION-GENERATOR. Selon ce qui est allumé, tu gagnes une extra ball ou une partie gratuite."
+     ],
+     [
+      "Valeur ION-GENERATOR",
+      "Quand c’est la valeur ION-GENERATOR qui est allumée pour le special, allume toutes les lumières de rampe pour gagner la partie gratuite."
+     ]
+    ]
+   },
+   {
+    "title": "Specials et astuces",
+    "tips": [
+     [
+      "Boutons du haut",
+      "Special allumé ? Allume les lumières des boutons de passage du haut pour une partie gratuite."
+     ],
+     [
+      "Tube",
+      "Quand son special est allumé, fais passer la bille dans le tube."
+     ],
+     [
+      "B-L-A-S-T",
+      "Complète les lettres B-L-A-S-T quand le special est allumé pour gagner une partie gratuite."
+     ],
+     [
+      "Extra ball",
+      "Tu ne peux en gagner qu’une par bille en jeu."
+     ],
+     [
+      "Tilt",
+      "Secoue avec mesure : un tilt te coûte la bille en cours."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "public"
+}
