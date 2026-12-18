@@ -1,0 +1,220 @@
+{
+ "guide": {
+  "id": "poltergeist",
+  "vps": [
+   "7TeS4VgmvR"
+  ],
+  "title": "Poltergeist",
+  "sub": "Original · 2022",
+  "source": "Rédigée pour Cyber Pinball d’après le texte de règles rangé dans la table, les extraits du script de la table, relevés par la borne.",
+  "shots": {
+   "1": {
+    "name": "Couloir extrême gauche",
+    "el": "hurrican",
+    "at": [
+     79,
+     560
+    ]
+   },
+   "2": {
+    "name": "Couloir gauche",
+    "el": "upperloop1",
+    "at": [
+     212,
+     442
+    ]
+   },
+   "3": {
+    "name": "Couloir central",
+    "el": "upperloop3",
+    "at": [
+     425,
+     273
+    ]
+   },
+   "4": {
+    "name": "Couloir droit",
+    "el": "upperloop4",
+    "at": [
+     762,
+     676
+    ]
+   },
+   "5": {
+    "name": "Passage du haut",
+    "el": "upperloop2",
+    "at": [
+     181,
+     126
+    ]
+   },
+   "6": {
+    "name": "Rampe du haut",
+    "el": "tramp",
+    "at": [
+     262,
+     66
+    ]
+   },
+   "7": {
+    "name": "Rampe gauche",
+    "el": "lramp",
+    "at": [
+     42,
+     436
+    ]
+   },
+   "8": {
+    "name": "Rampe droite",
+    "el": "rramp",
+    "at": [
+     902,
+     423
+    ]
+   },
+   "9": {
+    "name": "Bille captive",
+    "el": "cball",
+    "at": [
+     149,
+     670
+    ]
+   },
+   "10": {
+    "name": "Tir caché",
+    "el": "Trigger005",
+    "at": [
+     456,
+     472
+    ]
+   },
+   "11": {
+    "name": "Deux cibles de gauche",
+    "el": [
+     "leftkb",
+     "rightkb"
+    ],
+    "at": [
+     105,
+     1277
+    ]
+   },
+   "12": {
+    "name": "Deux cibles de droite",
+    "el": [
+     "lmyst",
+     "rmyst"
+    ],
+    "at": [
+     789,
+     1267
+    ]
+   },
+   "13": {
+    "name": "Cibles centrales",
+    "el": [
+     "liup1",
+     "liup2",
+     "liup3",
+     "liup4"
+    ],
+    "at": [
+     494,
+     709
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {
+     "1": "Combo",
+     "2": "Combo",
+     "3": "Modes",
+     "4": "Combo",
+     "5": "Démarrage",
+     "6": "Démarrage",
+     "7": "Extra ball",
+     "8": "Special",
+     "9": "Ball Breaker",
+     "10": "Multiplicateur",
+     "11": "Cibles",
+     "12": "Cibles",
+     "13": "Éclairs"
+    },
+    "intro": "Marque un maximum de points en *3 billes*. Les *modes* sont au cœur de la partie.",
+    "note": "Commence par le passage [5] et la rampe [6] : ils font avancer vers le lancement des modes."
+   },
+   {
+    "title": "Les modes",
+    "tips": [
+     [
+      "Lancer un mode",
+      "Hors mode, enchaîne le passage [5] et la rampe [6]."
+     ],
+     [
+      "Les quatre couloirs",
+      "Un mode te demande d'éteindre les couloirs [1], [2], [3] et [4]."
+     ],
+     [
+      "La série dans l'ordre",
+      "Un autre veut [1], puis [4], puis [2], puis [3]."
+     ],
+     [
+      "La chasse aux cibles",
+      "Un autre te fait éteindre les cibles allumées : [11], [12] et [13]."
+     ]
+    ]
+   },
+   {
+    "title": "Jackpots et combos",
+    "tips": [
+     [
+      "Jackpots",
+      "Quand ils sont actifs, vise les rampes [6], [7] et [8]."
+     ],
+     [
+      "Combos",
+      "Enchaîne les couloirs en montant, par exemple [1] puis [2], ou [4] puis [1]."
+     ],
+     [
+      "Bonus de combos",
+      "En fin de bille, chaque combo compte pour 25 000 points."
+     ],
+     [
+      "Rampe du haut",
+      "Elle paie gros : 500 000 points en temps normal."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Tir caché",
+      "Trouve le passage [10] : tous les 3 réussis, le multiplicateur de plateau monte (maximum x10)."
+     ],
+     [
+      "Ball Breaker",
+      "Frappe la bille captive [9]. Le 15e coup rapporte 750 000 points."
+     ],
+     [
+      "Extra ball",
+      "Quand elle est allumée, prends la rampe gauche [7]."
+     ],
+     [
+      "Special",
+      "Quand il est allumé, prends la rampe droite [8]."
+     ],
+     [
+      "Ball saver",
+      "Il dure 20 secondes au départ. Un couloir de sortie allumé t'en retire 10 si tu y passes."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

@@ -1,0 +1,118 @@
+{
+ "guide": {
+  "id": "pirate-gold",
+  "vps": [
+   "70PfsUOl"
+  ],
+  "title": "Pirate Gold",
+  "sub": "Chicago Coin · 1969",
+  "source": "Rédigée pour Cyber Pinball d’après les extraits du script de la table, relevés par la borne.",
+  "shots": {
+   "1": {
+    "name": "Bouton haut gauche",
+    "el": "RollOver0",
+    "at": [
+     113,
+     624
+    ]
+   },
+   "2": {
+    "name": "Bouton haut droit",
+    "el": "RollOver1",
+    "at": [
+     747,
+     628
+    ]
+   },
+   "3": {
+    "name": "Bouton central",
+    "el": "RollOver2",
+    "at": [
+     429,
+     945
+    ]
+   },
+   "4": {
+    "name": "Trou gauche",
+    "el": "Saucer0",
+    "at": [
+     104,
+     914
+    ]
+   },
+   "5": {
+    "name": "Trou droit",
+    "el": "Saucer1",
+    "at": [
+     756,
+     914
+    ]
+   },
+   "6": {
+    "name": "Bumper du haut",
+    "el": "bumper1",
+    "at": [
+     428,
+     571
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {
+     "1": "Monte",
+     "2": "Monte",
+     "3": "Monte",
+     "4": "Encaisse",
+     "5": "Encaisse",
+     "6": "100 allumé"
+    },
+    "intro": "Marque le plus de points possible. *Fais monter le bonus, puis encaisse-le* dans les trous.",
+    "note": "Commence par les boutons [1], [2] et [3]."
+   },
+   {
+    "title": "Le bonus",
+    "steps": [
+     "Touche [1], [2] ou [3] : le bonus monte d'un cran, jusqu'au cinquième.",
+     "Envoie la bille en [4] ou [5] pour encaisser.",
+     "Les cinq crans valent 50, 100, 200, 300 puis 500 points.",
+     "Certains couloirs allumés encaissent aussi le bonus. Éteints, ils donnent 100 points.",
+     "Le bonus reste acquis à la bille suivante. S'il est au maximum, il repart au premier cran."
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Bumpers",
+      "Le bumper [6] vaut 100 points allumé, mais 1 seul éteint. Les deux autres bumpers valent 10."
+     ],
+     [
+      "Alternance",
+      "Chaque coup de 10 points change les couloirs allumés pour encaisser le bonus."
+     ],
+     [
+      "Shoot Again",
+      "Un couloir peut t'offrir de rejouer la bille quand son Special est allumé."
+     ],
+     [
+      "Special",
+      "Un autre Special allumé donne un crédit gratuit."
+     ],
+     [
+      "Replay en 5 billes",
+      "Paliers : 5 000, 6 500, 7 600 et 8 700 points."
+     ],
+     [
+      "Replay en 3 billes",
+      "Paliers : 3 000, 4 000, 5 000 et 6 000 points."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

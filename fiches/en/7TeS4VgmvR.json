@@ -1,0 +1,220 @@
+{
+ "guide": {
+  "id": "poltergeist",
+  "vps": [
+   "7TeS4VgmvR"
+  ],
+  "title": "Poltergeist",
+  "sub": "Original · 2022",
+  "source": "Written for Cyber Pinball from the rulebook text stored in the table and script excerpts read from the cabinet.",
+  "shots": {
+   "1": {
+    "name": "Far left lane",
+    "el": "hurrican",
+    "at": [
+     79,
+     560
+    ]
+   },
+   "2": {
+    "name": "Left lane",
+    "el": "upperloop1",
+    "at": [
+     212,
+     442
+    ]
+   },
+   "3": {
+    "name": "Center lane",
+    "el": "upperloop3",
+    "at": [
+     425,
+     273
+    ]
+   },
+   "4": {
+    "name": "Right lane",
+    "el": "upperloop4",
+    "at": [
+     762,
+     676
+    ]
+   },
+   "5": {
+    "name": "Top passage",
+    "el": "upperloop2",
+    "at": [
+     181,
+     126
+    ]
+   },
+   "6": {
+    "name": "Top ramp",
+    "el": "tramp",
+    "at": [
+     262,
+     66
+    ]
+   },
+   "7": {
+    "name": "Left ramp",
+    "el": "lramp",
+    "at": [
+     42,
+     436
+    ]
+   },
+   "8": {
+    "name": "Right ramp",
+    "el": "rramp",
+    "at": [
+     902,
+     423
+    ]
+   },
+   "9": {
+    "name": "Captive ball",
+    "el": "cball",
+    "at": [
+     149,
+     670
+    ]
+   },
+   "10": {
+    "name": "Hidden shot",
+    "el": "Trigger005",
+    "at": [
+     456,
+     472
+    ]
+   },
+   "11": {
+    "name": "Left two targets",
+    "el": [
+     "leftkb",
+     "rightkb"
+    ],
+    "at": [
+     105,
+     1277
+    ]
+   },
+   "12": {
+    "name": "Right two targets",
+    "el": [
+     "lmyst",
+     "rmyst"
+    ],
+    "at": [
+     789,
+     1267
+    ]
+   },
+   "13": {
+    "name": "Center targets",
+    "el": [
+     "liup1",
+     "liup2",
+     "liup3",
+     "liup4"
+    ],
+    "at": [
+     494,
+     709
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "The goal",
+    "all": true,
+    "shots": {
+     "1": "Combo",
+     "2": "Combo",
+     "3": "Modes",
+     "4": "Combo",
+     "5": "Start",
+     "6": "Start",
+     "7": "Extra ball",
+     "8": "Special",
+     "9": "Ball Breaker",
+     "10": "Multiplier",
+     "11": "Targets",
+     "12": "Targets",
+     "13": "Lightning"
+    },
+    "intro": "Score as many points as you can in *3 balls*. *Modes* are the heart of the game.",
+    "note": "Start with the passage [5] and the ramp [6]: they move you toward starting the modes."
+   },
+   {
+    "title": "The modes",
+    "tips": [
+     [
+      "Starting a mode",
+      "Outside a mode, chain the passage [5] and the ramp [6]."
+     ],
+     [
+      "The four lanes",
+      "One mode asks you to turn off the lanes [1], [2], [3] and [4]."
+     ],
+     [
+      "The sequence in order",
+      "Another wants [1], then [4], then [2], then [3]."
+     ],
+     [
+      "The target hunt",
+      "Another makes you turn off the lit targets: [11], [12] and [13]."
+     ]
+    ]
+   },
+   {
+    "title": "Jackpots and combos",
+    "tips": [
+     [
+      "Jackpots",
+      "When they are active, aim for the ramps [6], [7] and [8]."
+     ],
+     [
+      "Combos",
+      "Chain the lanes going up, for example [1] then [2], or [4] then [1]."
+     ],
+     [
+      "Combo bonus",
+      "At the end of the ball, each combo is worth 25,000 points."
+     ],
+     [
+      "Top ramp",
+      "It pays big: 500,000 points under normal conditions."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Hidden shot",
+      "Find the passage [10]: every 3 successful hits, the table multiplier goes up (maximum x10)."
+     ],
+     [
+      "Ball Breaker",
+      "Hit the captive ball [9]. The 15th hit is worth 750,000 points."
+     ],
+     [
+      "Extra ball",
+      "When it is lit, take the left ramp [7]."
+     ],
+     [
+      "Special",
+      "When it is lit, take the right ramp [8]."
+     ],
+     [
+      "Ball saver",
+      "It lasts 20 seconds at the start. A lit exit lane takes 10 of them away if you go through it."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

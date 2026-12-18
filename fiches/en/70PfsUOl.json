@@ -1,0 +1,118 @@
+{
+ "guide": {
+  "id": "pirate-gold",
+  "vps": [
+   "70PfsUOl"
+  ],
+  "title": "Pirate Gold",
+  "sub": "Chicago Coin · 1969",
+  "source": "Written for Cyber Pinball based on excerpts from the table script, read from the cabinet.",
+  "shots": {
+   "1": {
+    "name": "Top left button",
+    "el": "RollOver0",
+    "at": [
+     113,
+     624
+    ]
+   },
+   "2": {
+    "name": "Top right button",
+    "el": "RollOver1",
+    "at": [
+     747,
+     628
+    ]
+   },
+   "3": {
+    "name": "Center button",
+    "el": "RollOver2",
+    "at": [
+     429,
+     945
+    ]
+   },
+   "4": {
+    "name": "Left hole",
+    "el": "Saucer0",
+    "at": [
+     104,
+     914
+    ]
+   },
+   "5": {
+    "name": "Right hole",
+    "el": "Saucer1",
+    "at": [
+     756,
+     914
+    ]
+   },
+   "6": {
+    "name": "Top bumper",
+    "el": "bumper1",
+    "at": [
+     428,
+     571
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "The goal",
+    "all": true,
+    "shots": {
+     "1": "Raises",
+     "2": "Raises",
+     "3": "Raises",
+     "4": "Collects",
+     "5": "Collects",
+     "6": "100 lit"
+    },
+    "intro": "Score as many points as possible. *Raise the bonus, then collect it* in the holes.",
+    "note": "Start with buttons [1], [2] and [3]."
+   },
+   {
+    "title": "The bonus",
+    "steps": [
+     "Hit [1], [2] or [3]: the bonus goes up one notch, up to the fifth.",
+     "Send the ball into [4] or [5] to collect.",
+     "The five notches are worth 50, 100, 200, 300, then 500 points.",
+     "Some lit lanes also collect the bonus. When unlit, they give 100 points.",
+     "The bonus is kept for the next ball. If it is at maximum, it goes back to the first notch."
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Bumpers",
+      "Bumper [6] is worth 100 points when lit, but only 1 when unlit. The other two bumpers are worth 10."
+     ],
+     [
+      "Alternation",
+      "Each 10-point hit changes which lanes are lit for collecting the bonus."
+     ],
+     [
+      "Shoot Again",
+      "A lane can give you a Shoot Again when its Special is lit."
+     ],
+     [
+      "Special",
+      "Another lit Special gives a free credit."
+     ],
+     [
+      "5-ball replay",
+      "Thresholds: 5,000, 6,500, 7,600 and 8,700 points."
+     ],
+     [
+      "3-ball replay",
+      "Thresholds: 3,000, 4,000, 5,000 and 6,000 points."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

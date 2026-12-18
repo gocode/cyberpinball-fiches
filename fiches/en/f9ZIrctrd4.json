@@ -1,0 +1,76 @@
+{
+ "guide": {
+  "id": "aerosmith",
+  "vps": [
+   "f9ZIrctrd4"
+  ],
+  "title": "Aerosmith",
+  "sub": "Original · 2019",
+  "source": "Written for Cyber Pinball based on the rules text stored in the table and script excerpts read from the cabinet.",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Play the song-based modes and finish them *at 100%*. The table also offers a wizard mode, *Medley Tour*.",
+    "note": "Start with the current mode, and use multiballs to collect shots."
+   },
+   {
+    "title": "Multiball Elevator",
+    "steps": [
+     "Go through the left and right orbits, then aim for the elevator (Elevator). Do it *three times*.",
+     "Then chain a shot followed by the elevator, *nine times*.",
+     "At the end, you grab the *Super Jackpot* and the mode is complete at 100%."
+    ]
+   },
+   {
+    "title": "Multiball Toy Box",
+    "steps": [
+     "During the Toy Box multiball, collect shots: they advance the *Toys* mode.",
+     "Watch the *2X* or *3X* countdown.",
+     "At zero, the Toy Box opens: *one ball* more in 2X, *two* in 3X."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Crank It Up",
+      "Hit a shot to light it, then mark it: *500,000* points and *20 seconds* more."
+     ],
+     [
+      "Love",
+      "Collect shots during the Elevator multiball."
+     ],
+     [
+      "Sweet",
+      "Tough mode: if you don't finish it at 100%, it starts over from zero."
+     ],
+     [
+      "Medley Tour",
+      "The table's wizard mode."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Skill shot",
+      "It earns *500,000* points and an extra missile."
+     ],
+     [
+      "Bonus",
+      "The three *Dude* lights raise the bonus multiplier."
+     ],
+     [
+      "Shot Multipliers",
+      "Finishing *Same Old Song and Dance* lights them too."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

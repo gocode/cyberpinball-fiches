@@ -1,0 +1,122 @@
+{
+ "guide": {
+  "id": "space-orbit",
+  "vps": [
+   "hEdiWO-k"
+  ],
+  "title": "Space Orbit",
+  "sub": "Gottlieb · 1972",
+  "source": "Written for Cyber Pinball from the table's script excerpts, read from the cabinet.",
+  "shots": {
+   "1": {
+    "name": "Six Buttons",
+    "el": [
+     "Trigger1",
+     "Trigger2",
+     "Trigger3",
+     "Trigger4",
+     "Trigger5",
+     "Trigger6"
+    ],
+    "at": [
+     293,
+     932
+    ]
+   },
+   "2": {
+    "name": "Left Vari-target",
+    "el": [
+     "vt1",
+     "vt2",
+     "vt3",
+     "vt4",
+     "vt5",
+     "vt6",
+     "vt7",
+     "vt8",
+     "vt9",
+     "vt10",
+     "vt11",
+     "vt12",
+     "vt13",
+     "vt14",
+     "vt15",
+     "vt16",
+     "vt17",
+     "vt18",
+     "vt19",
+     "vt20"
+    ],
+    "at": [
+     132,
+     833
+    ]
+   },
+   "3": {
+    "name": "Bumpers",
+    "el": [
+     "Bumper1",
+     "Bumper2",
+     "Bumper3"
+    ],
+    "at": [
+     519,
+     719
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "shots": {
+     "1": "Turn off",
+     "2": "Hit",
+     "3": "Hit"
+    },
+    "intro": "Make *the highest score* over 3 or 5 balls, depending on the setting.",
+    "note": "Start with the lit buttons [1]: they are worth much more than unlit ones."
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Buttons",
+      "A lit button [1] gives 1,000 points, then turns off. Unlit, it gives only 100."
+     ],
+     [
+      "Vari-target",
+      "The more you hit the target [2], the more it pays: tiers from 2,000 to 5,000 points."
+     ],
+     [
+      "Special",
+      "At the end of its run, the target [2] also gives the Special if its light is on."
+     ],
+     [
+      "Bumpers",
+      "When lit, the bumpers [3] are worth 100 points. Their hits also make table lights turn on."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Bonus",
+      "The bonus goes up to 10 steps. Each step is paid 1,000 points at the end-of-ball count."
+     ],
+     [
+      "Maximum Bonus",
+      "At 10 steps, target lights light up at the top of the table."
+     ],
+     [
+      "Tilt",
+      "Nudge with care: on the third close warning, it's tilt. Depending on the setting, it also costs you a ball."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

@@ -1,0 +1,76 @@
+{
+ "guide": {
+  "id": "aerosmith",
+  "vps": [
+   "f9ZIrctrd4"
+  ],
+  "title": "Aerosmith",
+  "sub": "Original · 2019",
+  "source": "Rédigée pour Cyber Pinball d’après le texte de règles rangé dans la table, les extraits du script de la table, relevés par la borne.",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Joue les modes liés aux chansons et termine-les *à 100 %*. La table propose aussi un mode wizard, *Medley Tour*.",
+    "note": "Commence par le mode en cours, et profite des multiballs pour ramasser les tirs."
+   },
+   {
+    "title": "Multiball Elevator",
+    "steps": [
+     "Passe par les orbites gauche et droite, puis vise l'ascenseur (Elevator). Fais-le *trois fois*.",
+     "Ensuite, enchaîne un tir puis l'ascenseur, *neuf fois*.",
+     "Au bout, tu décroches le *Super Jackpot* et le mode est complet à 100 %."
+    ]
+   },
+   {
+    "title": "Multiball Toy Box",
+    "steps": [
+     "Pendant le multiball de la Toy Box, ramasse les tirs : ils font avancer le mode *Toys*.",
+     "Surveille le compte à rebours *2X* ou *3X*.",
+     "À zéro, la Toy Box s'ouvre : *une bille* de plus en 2X, *deux* en 3X."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Crank It Up",
+      "Réussis un tir pour l'allumer, puis marque-le : *500 000* points et *20 secondes* de plus."
+     ],
+     [
+      "Love",
+      "Ramasse les tirs pendant le multiball Elevator."
+     ],
+     [
+      "Sweet",
+      "Mode corsé : si tu ne le finis pas à 100 %, il repart de zéro."
+     ],
+     [
+      "Medley Tour",
+      "Le mode wizard de la table."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Skill shot",
+      "Il rapporte *500 000* points et un missile en plus."
+     ],
+     [
+      "Bonus",
+      "Les trois lumières *Dude* font monter le multiplicateur de bonus."
+     ],
+     [
+      "Multiplicateurs de tirs",
+      "Terminer *Same Old Song and Dance* les allume aussi."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

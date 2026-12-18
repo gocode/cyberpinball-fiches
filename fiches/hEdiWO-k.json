@@ -1,0 +1,122 @@
+{
+ "guide": {
+  "id": "space-orbit",
+  "vps": [
+   "hEdiWO-k"
+  ],
+  "title": "Space Orbit",
+  "sub": "Gottlieb · 1972",
+  "source": "Rédigée pour Cyber Pinball d’après les extraits du script de la table, relevés par la borne.",
+  "shots": {
+   "1": {
+    "name": "Six boutons",
+    "el": [
+     "Trigger1",
+     "Trigger2",
+     "Trigger3",
+     "Trigger4",
+     "Trigger5",
+     "Trigger6"
+    ],
+    "at": [
+     293,
+     932
+    ]
+   },
+   "2": {
+    "name": "Vari-target gauche",
+    "el": [
+     "vt1",
+     "vt2",
+     "vt3",
+     "vt4",
+     "vt5",
+     "vt6",
+     "vt7",
+     "vt8",
+     "vt9",
+     "vt10",
+     "vt11",
+     "vt12",
+     "vt13",
+     "vt14",
+     "vt15",
+     "vt16",
+     "vt17",
+     "vt18",
+     "vt19",
+     "vt20"
+    ],
+    "at": [
+     132,
+     833
+    ]
+   },
+   "3": {
+    "name": "Bumpers",
+    "el": [
+     "Bumper1",
+     "Bumper2",
+     "Bumper3"
+    ],
+    "at": [
+     519,
+     719
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {
+     "1": "Éteins",
+     "2": "Enfonce",
+     "3": "Marque"
+    },
+    "intro": "Fais *le plus gros score* sur 3 ou 5 billes, selon le réglage.",
+    "note": "Commence par les boutons allumés [1] : ils valent bien plus qu'éteints."
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Boutons",
+      "Un bouton allumé [1] donne 1 000 points puis s'éteint. Éteint, il n'en donne que 100."
+     ],
+     [
+      "Vari-target",
+      "Plus tu enfonces la cible [2], plus elle paie : paliers de 2 000 à 5 000 points."
+     ],
+     [
+      "Special",
+      "Au bout de sa course, la cible [2] donne aussi le Special si sa lumière est allumée."
+     ],
+     [
+      "Bumpers",
+      "Allumés, les bumpers [3] valent 100 points. Leurs coups font aussi tourner des lumières de la table."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Bonus",
+      "Le bonus monte jusqu'à 10 crans. Chaque cran est payé 1 000 points au décompte de fin de bille."
+     ],
+     [
+      "Bonus au maximum",
+      "À 10 crans, des lumières de cibles s'allument en haut de la table."
+     ],
+     [
+      "Tilt",
+      "Secoue avec retenue : au troisième avertissement rapproché, c'est le tilt. Selon le réglage, il te coûte aussi une bille."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

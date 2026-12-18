@@ -1,0 +1,175 @@
+{
+ "guide": {
+  "id": "kill-bill",
+  "vps": [
+   "vMQ_YzNOI-"
+  ],
+  "title": "Kill Bill",
+  "sub": "Original · 2022",
+  "source": "Written for Cyber Pinball based on script excerpts from the table, read off the cabinet.",
+  "shots": {
+   "1": {
+    "name": "Left orbit",
+    "el": "Trigger011",
+    "at": [
+     56,
+     391
+    ]
+   },
+   "2": {
+    "name": "Right orbit",
+    "el": "Trigger013",
+    "at": [
+     895,
+     519
+    ]
+   },
+   "3": {
+    "name": "Bumpers",
+    "el": [
+     "Bumper1",
+     "Bumper2",
+     "Bumper3"
+    ],
+    "at": [
+     667,
+     398
+    ]
+   },
+   "4": {
+    "name": "Seven left targets",
+    "el": [
+     "Target010",
+     "Target011",
+     "Target012",
+     "Target013",
+     "Target014",
+     "Target015",
+     "Target016"
+    ],
+    "at": [
+     71,
+     1075
+    ]
+   },
+   "5": {
+    "name": "Upper lanes",
+    "el": [
+     "Trigger001",
+     "Trigger002",
+     "Trigger003"
+    ],
+    "at": [
+     662,
+     177
+    ]
+   },
+   "6": {
+    "name": "Lower lanes",
+    "el": [
+     "Trigger008",
+     "Trigger007",
+     "Trigger006",
+     "Trigger005"
+    ],
+    "at": [
+     433,
+     1570
+    ]
+   },
+   "7": {
+    "name": "Inner left lane",
+    "el": "Trigger007",
+    "at": [
+     129,
+     1542
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "The goal",
+    "all": true,
+    "shots": {
+     "1": "Orbit",
+     "2": "Orbit",
+     "3": "Bumpers",
+     "4": "Targets",
+     "5": "Bonus",
+     "6": "Multiplier",
+     "7": "Skill shot"
+    },
+    "intro": "Score as many points as you can by *completing mode objectives*: bumpers, ramps, orbits, targets. You play with 3 balls.",
+    "note": "At launch, aim for the skill shot [7]."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "In multiball, when *Add-a-ball* is ready, pass through the right orbit [2] to gain a ball.",
+     "Up to 7 balls can be in play.",
+     "Some modes light *jackpots*: aim for the lit shots."
+    ]
+   },
+   {
+    "title": "The modes",
+    "tips": [
+     [
+      "Bumpers",
+      "One mode asks you to hit the bumpers [3]."
+     ],
+     [
+      "Ramps",
+      "Another counts your passes through the ramps."
+     ],
+     [
+      "Orbits",
+      "Chain one orbit [1] and the other [2]: the ball must pass through both sides."
+     ],
+     [
+      "Targets",
+      "Hit the left targets [4]."
+     ],
+     [
+      "Arrows",
+      "Aim for the shots indicated by the lit arrows."
+     ],
+     [
+      "Combos",
+      "One mode asks you to make combos."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Skill shot",
+      "At launch, pass through the inner left lane [7] before hitting a bumper: 200,000 points."
+     ],
+     [
+      "Table multiplier",
+      "Light the four lower lanes [6]. It goes up to x6."
+     ],
+     [
+      "Bonus multiplier",
+      "Light the three upper lanes [5]. It goes up to x6."
+     ],
+     [
+      "Combo",
+      "Complete the same ramp twice in a row."
+     ],
+     [
+      "Seven targets",
+      "Try to light the seven left targets [4]."
+     ],
+     [
+      "Ball saver",
+      "It is set to 20 seconds."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}
