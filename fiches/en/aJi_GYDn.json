@@ -1,0 +1,146 @@
+{
+ "guide": {
+  "id": "lady-death",
+  "vps": [
+   "aJi_GYDn"
+  ],
+  "title": "Lady Death",
+  "sub": "Geiger · 1983",
+  "source": "Written for Cyber Pinball based on the rules text stored in the table.",
+  "shots": {
+   "1": {
+    "name": "Top hole",
+    "el": "Kicker1",
+    "at": [
+     429,
+     251
+    ]
+   },
+   "2": {
+    "name": "Upper left lane A-B",
+    "el": "sw31",
+    "at": [
+     274,
+     286
+    ]
+   },
+   "3": {
+    "name": "Upper right lane A-B",
+    "el": "sw30",
+    "at": [
+     582,
+     288
+    ]
+   },
+   "4": {
+    "name": "Left orbit",
+    "el": "sw29",
+    "at": [
+     52,
+     612
+    ]
+   },
+   "5": {
+    "name": "Right orbit",
+    "el": "sw28",
+    "at": [
+     804,
+     612
+    ]
+   },
+   "6": {
+    "name": "Left drop targets",
+    "el": [
+     "Target1",
+     "Target2",
+     "Target3",
+     "Target4"
+    ],
+    "at": [
+     212,
+     765
+    ]
+   },
+   "7": {
+    "name": "Right drop targets",
+    "el": [
+     "Target6",
+     "Target7",
+     "Target8",
+     "Target9"
+    ],
+    "at": [
+     641,
+     762
+    ]
+   },
+   "8": {
+    "name": "Left outlane",
+    "el": "sw34",
+    "at": [
+     45,
+     1365
+    ]
+   },
+   "9": {
+    "name": "Right outlane",
+    "el": "sw33",
+    "at": [
+     816,
+     1354
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "The goal",
+    "all": true,
+    "shots": {
+     "1": "Bonus",
+     "2": "A-B",
+     "3": "A-B",
+     "4": "A-B",
+     "5": "A-B",
+     "6": "Drops",
+     "7": "Drops",
+     "8": "50,000",
+     "9": "50,000"
+    },
+    "intro": "Three objectives: *knock down the targets*, *complete A-B* several times, and *lock the ball in the top hole* repeatedly.",
+    "note": "Start with the top hole [1]: it lights the bonus multipliers."
+   },
+   {
+    "title": "The top hole",
+    "steps": [
+     "1st time in [1]: 3,000 points, bonus advances 3 notches, and 2x lit.",
+     "The 1st time also awards 50,000 points to outlane [8].",
+     "2nd time: 3x lit and 50,000 points to outlane [9].",
+     "3rd time: the 5x lights up."
+    ]
+   },
+   {
+    "title": "A-B and targets",
+    "tips": [
+     [
+      "A-B",
+      "Make A and B through the upper lanes [2] [3] or the orbits [4] [5]. You score and raise the A-B value shown in the center."
+     ],
+     [
+      "Special A-B",
+      "When the special is lit, complete A and B to win a free game."
+     ],
+     [
+      "Drop targets",
+      "Knock down all the targets [6] [7]: 50,000 points and the target special lights up."
+     ],
+     [
+      "Target special",
+      "With the special lit, knock down all the targets again to claim the reward."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

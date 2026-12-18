@@ -1,0 +1,178 @@
+{
+ "guide": {
+  "id": "from-dusk-till-dawn",
+  "vps": [
+   "E6tdYAOs"
+  ],
+  "title": "From Dusk Till Dawn",
+  "sub": "Original · 2022",
+  "source": "Written for Cyber Pinball based on the rules text stored in the table.",
+  "shots": {
+   "1": {
+    "name": "Top left targets",
+    "el": [
+     "sw33",
+     "sw34",
+     "sw35"
+    ],
+    "at": [
+     276,
+     250
+    ]
+   },
+   "2": {
+    "name": "Top right targets",
+    "el": [
+     "sw37",
+     "sw38",
+     "sw39"
+    ],
+    "at": [
+     674,
+     202
+    ]
+   },
+   "3": {
+    "name": "Bottom left targets",
+    "el": [
+     "sw25",
+     "sw26",
+     "sw27"
+    ],
+    "at": [
+     115,
+     944
+    ]
+   },
+   "4": {
+    "name": "Bottom right targets",
+    "el": [
+     "sw29",
+     "sw30",
+     "sw31"
+    ],
+    "at": [
+     428,
+     804
+    ]
+   },
+   "5": {
+    "name": "Ball lock",
+    "el": "LockMech",
+    "at": [
+     203,
+     205
+    ]
+   },
+   "6": {
+    "name": "Eject hole",
+    "el": "sw24",
+    "at": [
+     512,
+     735
+    ]
+   },
+   "7": {
+    "name": "Spinner",
+    "el": "sw13",
+    "at": [
+     156,
+     706
+    ]
+   },
+   "8": {
+    "name": "Left return lane",
+    "el": "sw16",
+    "at": [
+     113,
+     1363
+    ]
+   },
+   "9": {
+    "name": "Right return lane",
+    "el": "sw15",
+    "at": [
+     746,
+     1363
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "shots": {
+     "1": "Drop",
+     "2": "Drop",
+     "3": "Drop",
+     "4": "Drop",
+     "5": "Lock",
+     "6": "Release",
+     "7": "Spinner",
+     "8": "Mystery",
+     "9": "Spinner"
+    },
+    "intro": "*Lock balls* on the upper playfield for Multiball. *Drop the targets* for Magna-Saves and the Extra Ball.",
+    "note": "Start with the upper targets [1] [2]: it's the easiest route to the Extra Ball."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Lock balls on the upper playfield [5], behind the targets [1].",
+     "Start the Multiball with three locked balls.",
+     "Or lock one or two balls, then send another one into the eject hole [6].",
+     "During Multiball, points are doubled or tripled depending on the number of balls in play.",
+     "No timer for locking. By default, the LOCK lights reset to zero with each new ball."
+    ]
+   },
+   {
+    "title": "Targets and Magna-Save",
+    "tips": [
+     [
+      "Timed targets",
+      "As soon as the first target drops, finish the row [1] [2] [3] [4] quickly, or it will reset."
+     ],
+     [
+      "Magna-Save",
+      "Complete a row to activate it on the bottom: right side first, then left. Press the Magna-Save button on the matching side to catch the ball. After use, it must be relit."
+     ],
+     [
+      "Upper Extra Ball",
+      "Complete both rows of the same level three times each. Then go through the left upper ramp's U-turn, at the top."
+     ],
+     [
+      "Second Extra Ball",
+      "Complete each of the four rows three times, then go get it from the bottom playfield's U-turn."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Mystery Score",
+      "Go through lane [8]: the center ramp lights up briefly. Shoot up it to win 20,000 to 99,000 points."
+     ],
+     [
+      "Spinner",
+      "Lane [9] lights the spinner [7] briefly: 5,000 points per turn."
+     ],
+     [
+      "Bonus Multiplier",
+      "The bottom U-turn raises the bonus up to 5X."
+     ],
+     [
+      "Bonus Ball",
+      "In multiplayer, the highest score plays 30 seconds of unlimited balls. Complete the four rows, then pass the U-turn for the Special."
+     ],
+     [
+      "In Multiball",
+      "Watch the level with the most balls. Aim for the Mystery Score and the spinner when they are lit."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

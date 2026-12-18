@@ -1,0 +1,178 @@
+{
+ "guide": {
+  "id": "from-dusk-till-dawn",
+  "vps": [
+   "E6tdYAOs"
+  ],
+  "title": "From Dusk Till Dawn",
+  "sub": "Original · 2022",
+  "source": "Rédigée pour Cyber Pinball d’après le texte de règles rangé dans la table.",
+  "shots": {
+   "1": {
+    "name": "Cibles en haut à gauche",
+    "el": [
+     "sw33",
+     "sw34",
+     "sw35"
+    ],
+    "at": [
+     276,
+     250
+    ]
+   },
+   "2": {
+    "name": "Cibles en haut à droite",
+    "el": [
+     "sw37",
+     "sw38",
+     "sw39"
+    ],
+    "at": [
+     674,
+     202
+    ]
+   },
+   "3": {
+    "name": "Cibles en bas à gauche",
+    "el": [
+     "sw25",
+     "sw26",
+     "sw27"
+    ],
+    "at": [
+     115,
+     944
+    ]
+   },
+   "4": {
+    "name": "Cibles en bas à droite",
+    "el": [
+     "sw29",
+     "sw30",
+     "sw31"
+    ],
+    "at": [
+     428,
+     804
+    ]
+   },
+   "5": {
+    "name": "Blocage de bille",
+    "el": "LockMech",
+    "at": [
+     203,
+     205
+    ]
+   },
+   "6": {
+    "name": "Trou d’éjection",
+    "el": "sw24",
+    "at": [
+     512,
+     735
+    ]
+   },
+   "7": {
+    "name": "Spinner",
+    "el": "sw13",
+    "at": [
+     156,
+     706
+    ]
+   },
+   "8": {
+    "name": "Couloir de retour gauche",
+    "el": "sw16",
+    "at": [
+     113,
+     1363
+    ]
+   },
+   "9": {
+    "name": "Couloir de retour droit",
+    "el": "sw15",
+    "at": [
+     746,
+     1363
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {
+     "1": "Abats",
+     "2": "Abats",
+     "3": "Abats",
+     "4": "Abats",
+     "5": "Bloque",
+     "6": "Libère",
+     "7": "Spinner",
+     "8": "Mystery",
+     "9": "Spinner"
+    },
+    "intro": "*Bloque des billes* sur le plateau du haut pour le Multiball. *Abats les cibles* pour les Magna-Save et l’Extra Ball.",
+    "note": "Commence par les cibles du haut [1] [2] : c’est la voie la plus facile vers l’Extra Ball."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Bloque des billes sur le plateau du haut [5], derrière les cibles [1].",
+     "Lance le Multiball avec trois billes bloquées.",
+     "Ou bloque une ou deux billes, puis envoie-en une autre dans le trou d’éjection [6].",
+     "Pendant le Multiball, les points sont doublés ou triplés selon le nombre de billes en jeu.",
+     "Aucun chrono pour bloquer. Par défaut, les lumières LOCK repartent à zéro à chaque nouvelle bille."
+    ]
+   },
+   {
+    "title": "Cibles et Magna-Save",
+    "tips": [
+     [
+      "Cibles chronométrées",
+      "Dès la première cible abattue, finis vite la rangée [1] [2] [3] [4], sinon elle se relève."
+     ],
+     [
+      "Magna-Save",
+      "Complète une rangée pour l’activer en bas : à droite d’abord, puis à gauche. Appuie sur le bouton Magna-Save du bon côté pour attraper la bille. Après usage, il faut la rallumer."
+     ],
+     [
+      "Extra Ball du haut",
+      "Complète trois fois chacune les deux rangées d’un même étage. Passe ensuite par le demi-tour de la rampe gauche, en haut."
+     ],
+     [
+      "Seconde Extra Ball",
+      "Complète trois fois chacune des quatre rangées, puis va la chercher dans le demi-tour du plateau du bas."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Mystery Score",
+      "Passe par le couloir [8] : la rampe centrale s’allume un court instant. Monte-la pour gagner de 20 000 à 99 000 points."
+     ],
+     [
+      "Spinner",
+      "Le couloir [9] allume le spinner [7] un court instant : 5 000 points par tour."
+     ],
+     [
+      "Multiplicateur de bonus",
+      "Le demi-tour du bas fait monter le bonus jusqu’à 5X."
+     ],
+     [
+      "Bonus Ball",
+      "À plusieurs, le meilleur score joue 30 secondes en billes illimitées. Complète les quatre rangées, puis passe le demi-tour pour le Special."
+     ],
+     [
+      "En Multiball",
+      "Surveille l’étage qui a le plus de billes. Vise le Mystery Score et le spinner quand ils sont allumés."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

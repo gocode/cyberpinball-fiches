@@ -1,0 +1,146 @@
+{
+ "guide": {
+  "id": "lady-death",
+  "vps": [
+   "aJi_GYDn"
+  ],
+  "title": "Lady Death",
+  "sub": "Geiger · 1983",
+  "source": "Rédigée pour Cyber Pinball d’après le texte de règles rangé dans la table.",
+  "shots": {
+   "1": {
+    "name": "Trou du haut",
+    "el": "Kicker1",
+    "at": [
+     429,
+     251
+    ]
+   },
+   "2": {
+    "name": "Couloir haut gauche A-B",
+    "el": "sw31",
+    "at": [
+     274,
+     286
+    ]
+   },
+   "3": {
+    "name": "Couloir haut droit A-B",
+    "el": "sw30",
+    "at": [
+     582,
+     288
+    ]
+   },
+   "4": {
+    "name": "Orbite gauche",
+    "el": "sw29",
+    "at": [
+     52,
+     612
+    ]
+   },
+   "5": {
+    "name": "Orbite droite",
+    "el": "sw28",
+    "at": [
+     804,
+     612
+    ]
+   },
+   "6": {
+    "name": "Cibles tombantes gauches",
+    "el": [
+     "Target1",
+     "Target2",
+     "Target3",
+     "Target4"
+    ],
+    "at": [
+     212,
+     765
+    ]
+   },
+   "7": {
+    "name": "Cibles tombantes droites",
+    "el": [
+     "Target6",
+     "Target7",
+     "Target8",
+     "Target9"
+    ],
+    "at": [
+     641,
+     762
+    ]
+   },
+   "8": {
+    "name": "Couloir extérieur gauche",
+    "el": "sw34",
+    "at": [
+     45,
+     1365
+    ]
+   },
+   "9": {
+    "name": "Couloir extérieur droit",
+    "el": "sw33",
+    "at": [
+     816,
+     1354
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {
+     "1": "Bonus",
+     "2": "A-B",
+     "3": "A-B",
+     "4": "A-B",
+     "5": "A-B",
+     "6": "Abats",
+     "7": "Abats",
+     "8": "50 000",
+     "9": "50 000"
+    },
+    "intro": "Trois objectifs : *abattre les cibles*, *compléter A-B* plusieurs fois et *loger la bille dans le trou du haut* à répétition.",
+    "note": "Commence par le trou du haut [1] : il allume les multiplicateurs de bonus."
+   },
+   {
+    "title": "Le trou du haut",
+    "steps": [
+     "1re fois dans [1] : 3 000 points, bonus avancé de 3 crans et 2x allumé.",
+     "La 1re fois allume aussi 50 000 points au couloir [8].",
+     "2e fois : 3x allumé et 50 000 points au couloir [9].",
+     "3e fois : le 5x s'allume."
+    ]
+   },
+   {
+    "title": "A-B et cibles",
+    "tips": [
+     [
+      "A-B",
+      "Fais A et B par les couloirs du haut [2] [3] ou par les orbites [4] [5]. Tu marques et tu fais monter la valeur A-B affichée au centre."
+     ],
+     [
+      "Special A-B",
+      "Quand le special est allumé, réussis A et B pour gagner une partie gratuite."
+     ],
+     [
+      "Cibles tombantes",
+      "Abats toutes les cibles [6] [7] : 50 000 points et le special des cibles s'allume."
+     ],
+     [
+      "Special cibles",
+      "Special allumé, abats de nouveau toutes les cibles pour décrocher la récompense."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

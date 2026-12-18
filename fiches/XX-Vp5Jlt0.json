@@ -1,0 +1,166 @@
+{
+ "guide": {
+  "id": "diablo-2",
+  "vps": [
+   "XX-Vp5Jlt0"
+  ],
+  "title": "Diablo 2",
+  "sub": "Original · 2026",
+  "source": "Rédigée pour Cyber Pinball d’après le texte de règles rangé dans la table, les extraits du script de la table, relevés par la borne.",
+  "shots": {
+   "1": {
+    "name": "Coffre",
+    "el": "ChestHole",
+    "at": [
+     268,
+     337
+    ]
+   },
+   "2": {
+    "name": "Orbite gauche",
+    "el": "OrbitTrigger1",
+    "at": [
+     242,
+     147
+    ]
+   },
+   "3": {
+    "name": "Orbite droite",
+    "el": "OrbitTrigger2",
+    "at": [
+     756,
+     61
+    ]
+   },
+   "4": {
+    "name": "Cibles BASH",
+    "el": [
+     "dt1",
+     "dt2",
+     "dt3",
+     "dt4"
+    ],
+    "at": [
+     110,
+     1045
+    ]
+   },
+   "5": {
+    "name": "Cibles SKILL du centre",
+    "el": [
+     "dt5",
+     "dt6",
+     "dt7"
+    ],
+    "at": [
+     501,
+     820
+    ]
+   },
+   "6": {
+    "name": "Cibles SKILL de droite",
+    "el": [
+     "dt8",
+     "dt9"
+    ],
+    "at": [
+     809,
+     1173
+    ]
+   },
+   "7": {
+    "name": "Bumpers",
+    "el": [
+     "Bumper1",
+     "Bumper2",
+     "Bumper3"
+    ],
+    "at": [
+     557,
+     594
+    ]
+   },
+   "8": {
+    "name": "Couloir haut du milieu",
+    "el": "triggertop2",
+    "at": [
+     521,
+     296
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {
+     "1": "Modes",
+     "2": "Combat",
+     "3": "Boucle",
+     "4": "BASH",
+     "5": "SKILL",
+     "6": "SKILL",
+     "7": "Frappe",
+     "8": "Skill shot"
+    },
+    "intro": "Enchaîne les combats *depuis le coffre* jusqu'à l'affrontement contre Malthael.",
+    "note": "Commence par le coffre [1] : hors mode, il lance le mode suivant."
+   },
+   {
+    "title": "Les combats",
+    "tips": [
+     [
+      "Lancer un mode",
+      "Ouvre la porte du coffre, puis envoie la bille dedans [1]."
+     ],
+     [
+      "Monstres",
+      "Dans certains modes, tire l'orbite gauche [2] quand elle est allumée pour abattre des monstres."
+     ],
+     [
+      "Seigneurs",
+      "Vide leur force. Selon le combat, frappe avec les bumpers [7], l'orbite gauche [2] ou les cibles [4] [5] [6]."
+     ],
+     [
+      "Cibles en combat",
+      "Quand les cibles servent d'arme, vise seulement les allumées. Une cible éteinte rend de la force au seigneur."
+     ]
+    ]
+   },
+   {
+    "title": "Malthael",
+    "steps": [
+     "Avance de mode en mode grâce au coffre [1].",
+     "Pendant le combat contre Malthael, envoie la bille dans le coffre [1] pour le vaincre."
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Skill shot",
+      "Au lancement, passe par le couloir haut du milieu [8]."
+     ],
+     [
+      "Récompense au hasard",
+      "Pendant un mode (hors Malthael), le coffre [1] en donne une. Une boucle en haut, de droite [3] à gauche, aussi."
+     ],
+     [
+      "Extra ball",
+      "Quand sa lampe clignote, va au coffre [1]."
+     ],
+     [
+      "Lettres à compléter",
+      "Travaille les cibles BASH [4] et SKILL [5] [6], ainsi que les couloirs QUEST en bas."
+     ],
+     [
+      "Ball saver",
+      "Il dure 20 secondes : profites-en pour tenter les tirs risqués."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

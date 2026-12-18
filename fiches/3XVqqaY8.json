@@ -1,0 +1,72 @@
+{
+ "guide": {
+  "id": "iron-maiden",
+  "vps": [
+   "3XVqqaY8"
+  ],
+  "title": "Iron Maiden",
+  "sub": "Original · 2019",
+  "source": "Rédigée pour Cyber Pinball d’après le texte de règles rangé dans la table, les extraits du script de la table, relevés par la borne.",
+  "shots": {
+   "1": {
+    "name": "Sarcophage",
+    "el": "trgSarcGate",
+    "at": [
+     367,
+     126
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {
+     "1": "Mummy"
+    },
+    "intro": "Marque un maximum de points en 3 billes et *fais grossir ton bonus* de fin de bille.",
+    "note": "Commence par repérer le sarcophage [1] : il mène au Mummy Multiball."
+   },
+   {
+    "title": "Mummy Multiball",
+    "steps": [
+     "Surveille le mode Mummy : il faut qu'il soit actif et que le lock soit prêt.",
+     "Tire alors dans le sarcophage [1].",
+     "Envoie la bille dans le lock pour lancer le multiball."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Tomb Treasure",
+      "Quand il est prêt, tire dans le sarcophage [1] pour l'encaisser."
+     ]
+    ]
+   },
+   {
+    "title": "Bonus et astuces",
+    "tips": [
+     [
+      "Gros bonus",
+      "Chaque Soul Shard et chaque Eddie collecté vaut 250 000 au bonus."
+     ],
+     [
+      "Le reste",
+      "Power Feature : 75 000. Loop : 50 000. Deathblow : 45 000. Lettre Mummy : 25 000. Contact : 3 500."
+     ],
+     [
+      "Multiplicateurs",
+      "Le bonus peut être multiplié jusqu'à x50, et le plateau jusqu'à x3."
+     ],
+     [
+      "Tilt",
+      "Ne secoue pas trop : un tilt te fait perdre le bonus."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

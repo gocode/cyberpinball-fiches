@@ -1,0 +1,128 @@
+{
+ "guide": {
+  "id": "4x4",
+  "vps": [
+   "EPLrE6jV"
+  ],
+  "title": "4X4",
+  "sub": "Atari · 1983",
+  "source": "Written for Cyber Pinball based on the rules text stored in the table and script excerpts read by the cabinet.",
+  "shots": {
+   "1": {
+    "name": "Top spinner",
+    "el": "Spinner1",
+    "at": [
+     421,
+     130
+    ]
+   },
+   "2": {
+    "name": "Top bumpers",
+    "el": [
+     "Bumper1",
+     "Bumper2"
+    ],
+    "at": [
+     623,
+     220
+    ]
+   },
+   "3": {
+    "name": "Left drop targets",
+    "el": [
+     "drop1",
+     "drop4",
+     "drop3"
+    ],
+    "at": [
+     211,
+     498
+    ]
+   },
+   "4": {
+    "name": "Right drop targets",
+    "el": [
+     "drop6",
+     "drop7",
+     "drop8",
+     "drop9"
+    ],
+    "at": [
+     689,
+     875
+    ]
+   },
+   "5": {
+    "name": "Left hole",
+    "el": "Kicker11",
+    "at": [
+     95,
+     1067
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "The goal",
+    "all": true,
+    "shots": {
+     "1": "Spinner",
+     "2": "100",
+     "3": "Bonus",
+     "4": "500",
+     "5": "2000"
+    },
+    "intro": "Roll your 4x4 around the track and *collect as many points as you can*. A stop at the pit stop earns Bonus Score points.",
+    "note": "Launch with the plunger, then aim for the targets [3] to build your bonus."
+   },
+   {
+    "title": "Targets and bonus",
+    "tips": [
+     [
+      "Left targets",
+      "At [3], each target gives 500 points and one bonus notch."
+     ],
+     [
+      "Complete set",
+      "Knock down the whole set to raise it back up. Under certain conditions, it is also worth 5000 points, once per ball at most."
+     ],
+     [
+      "End-of-ball bonus",
+      "Up to 10 notches. Each is worth 1000 points, and up to 3000 with the multipliers lit."
+     ],
+     [
+      "Right targets",
+      "At [4], each target knocked down gives 500 points."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Left hole",
+      "The hole [5] earns 2000 points."
+     ],
+     [
+      "Bumpers",
+      "Each bumper hit at [2] gives 100 points."
+     ],
+     [
+      "Lights",
+      "Keep an eye on them: some offer an extra ball or a free game."
+     ],
+     [
+      "Free games",
+      "Reach 62000, 76000, then 84000 points to earn one at each level."
+     ],
+     [
+      "Match",
+      "At the end of the game, if the last two digits of your score match the Match, you win a free game."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

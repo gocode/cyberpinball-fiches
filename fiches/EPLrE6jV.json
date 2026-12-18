@@ -1,0 +1,128 @@
+{
+ "guide": {
+  "id": "4x4",
+  "vps": [
+   "EPLrE6jV"
+  ],
+  "title": "4X4",
+  "sub": "Atari · 1983",
+  "source": "Rédigée pour Cyber Pinball d’après le texte de règles rangé dans la table, les extraits du script de la table, relevés par la borne.",
+  "shots": {
+   "1": {
+    "name": "Spinner du haut",
+    "el": "Spinner1",
+    "at": [
+     421,
+     130
+    ]
+   },
+   "2": {
+    "name": "Bumpers du haut",
+    "el": [
+     "Bumper1",
+     "Bumper2"
+    ],
+    "at": [
+     623,
+     220
+    ]
+   },
+   "3": {
+    "name": "Cibles tombantes de gauche",
+    "el": [
+     "drop1",
+     "drop4",
+     "drop3"
+    ],
+    "at": [
+     211,
+     498
+    ]
+   },
+   "4": {
+    "name": "Cibles tombantes de droite",
+    "el": [
+     "drop6",
+     "drop7",
+     "drop8",
+     "drop9"
+    ],
+    "at": [
+     689,
+     875
+    ]
+   },
+   "5": {
+    "name": "Trou de gauche",
+    "el": "Kicker11",
+    "at": [
+     95,
+     1067
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {
+     "1": "Spinner",
+     "2": "100",
+     "3": "Bonus",
+     "4": "500",
+     "5": "2000"
+    },
+    "intro": "Fais rouler ton 4x4 autour de la piste et *ramasse un maximum de points*. Un arrêt au pit stop rapporte des points de Bonus Score.",
+    "note": "Lance au plunger, puis vise les cibles [3] pour monter ton bonus."
+   },
+   {
+    "title": "Cibles et bonus",
+    "tips": [
+     [
+      "Cibles de gauche",
+      "En [3], chaque cible donne 500 points et un cran de bonus."
+     ],
+     [
+      "Série complète",
+      "Abattre toute la série les fait remonter. Sous certaines conditions, elle vaut aussi 5000 points, une fois par bille au plus."
+     ],
+     [
+      "Bonus de fin de bille",
+      "Jusqu'à 10 crans. Chacun vaut 1000 points, et jusqu'à 3000 avec les multiplicateurs allumés."
+     ],
+     [
+      "Cibles de droite",
+      "En [4], chaque cible abattue donne 500 points."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Trou de gauche",
+      "Le trou [5] rapporte 2000 points."
+     ],
+     [
+      "Bumpers",
+      "Chaque bumper touché en [2] donne 100 points."
+     ],
+     [
+      "Lumières",
+      "Surveille-les : certaines offrent une extra ball ou une partie gratuite."
+     ],
+     [
+      "Parties gratuites",
+      "Atteins 62000, 76000 puis 84000 points pour en gagner une à chaque palier."
+     ],
+     [
+      "Match",
+      "En fin de partie, si les deux derniers chiffres de ton score tombent sur le match, tu gagnes une partie."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}
