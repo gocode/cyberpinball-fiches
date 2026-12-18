@@ -1,0 +1,108 @@
+{
+ "guide": {
+  "id": "bond-60th",
+  "vps": [
+   "bwggWE8UrF"
+  ],
+  "title": "Bond 60th",
+  "sub": "Original · 2022",
+  "source": "Rédigée pour Cyber Pinball d’après le texte de règles rangé dans la table, les extraits du script de la table, relevés par la borne, carte d'instructions (copie de l'atelier).",
+  "shots": {
+   "1": {
+    "name": "Captive Ball",
+    "el": "Captrigger",
+    "at": [
+     510,
+     466
+    ]
+   },
+   "2": {
+    "name": "Pop bumpers",
+    "el": [
+     "Bumper1",
+     "Bumper2"
+    ],
+    "at": [
+     687,
+     447
+    ]
+   },
+   "3": {
+    "name": "Ball Lock",
+    "el": "Trigger011",
+    "at": [
+     255,
+     338
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {
+     "1": "Jackpot",
+     "2": "Bonus",
+     "3": "Lock"
+    },
+    "intro": "Joue les *Villain Modes* et décroche les multiballs : *Mission*, *Bond* et *Gadget*.",
+    "note": "Commence par les cibles B-O-N-D : elles allument l’Oddjob Disc et Collect Bond."
+   },
+   {
+    "title": "Mission Multiball",
+    "steps": [
+     "Abats les Inline Targets pour allumer le Ball Lock [3].",
+     "Si l’Action Button est vert, appuie dessus : il baisse ces cibles et allume le lock.",
+     "Bloque 2 billes en [3] : le multiball à 3 billes démarre.",
+     "Pendant le multiball, bloque 1 bille pour allumer le Jackpot sur la Captive Ball [1].",
+     "Bloques-en 2 pour y allumer le Double Jackpot."
+    ]
+   },
+   {
+    "title": "Villain Multiball",
+    "steps": [
+     "Allume l’Oddjob Disc avec les cibles B-O-N-D.",
+     "Frappe le disque pour choisir un Villain Mode.",
+     "Complète les cibles MI-6 pour le jouer.",
+     "Termine tous les Villain Modes pour allumer le *Villain Multiball*."
+    ]
+   },
+   {
+    "title": "Bond et Gadget",
+    "tips": [
+     [
+      "Bond Multiball",
+      "Complète B-O-N-D pour allumer Collect Bond. Réunis 6 Bonds pour lancer le multiball."
+     ],
+     [
+      "Gadget Multiball",
+      "Complète B-O-N-D, puis va chercher les Gadgets sur l’Oddjob Disc. Il en faut 4."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Couloirs 0-0-7",
+      "Complète-les pour allumer les pop bumpers [2] et toucher des récompenses."
+     ],
+     [
+      "Bumper Jackpot",
+      "Un bumper [2] allumé paie au moins 100 000. Plus ton score est haut, plus il rapporte."
+     ],
+     [
+      "Bonus",
+      "Complète les cibles A-B-C pour monter le multiplicateur de bonus, jusqu’à x5."
+     ],
+     [
+      "Ball saver",
+      "Sur la première bille, tu es protégé pendant 25 secondes."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

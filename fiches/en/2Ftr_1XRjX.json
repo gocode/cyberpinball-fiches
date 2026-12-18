@@ -1,0 +1,173 @@
+{
+ "guide": {
+  "id": "jack-sparrow",
+  "vps": [
+   "2Ftr_1XRjX"
+  ],
+  "title": "Jack Sparrow",
+  "sub": "Original · 2023",
+  "source": "Written for Cyber Pinball based on script excerpts from the table, captured from the cabinet.",
+  "shots": {
+   "1": {
+    "name": "Lock",
+    "el": "Lock",
+    "at": [
+     251,
+     464
+    ]
+   },
+   "2": {
+    "name": "Mode target",
+    "el": "Target9",
+    "at": [
+     803,
+     1117
+    ]
+   },
+   "3": {
+    "name": "Left spinner",
+    "el": "Spinner1",
+    "at": [
+     111,
+     345
+    ]
+   },
+   "4": {
+    "name": "Right spinner",
+    "el": "Spinner2",
+    "at": [
+     800,
+     390
+    ]
+   },
+   "5": {
+    "name": "Bumpers",
+    "el": [
+     "Bumper1",
+     "Bumper2",
+     "Bumper3"
+    ],
+    "at": [
+     460,
+     660
+    ]
+   },
+   "6": {
+    "name": "Six-target bank",
+    "el": [
+     "Target2",
+     "Target4",
+     "Target5",
+     "Target7",
+     "Target8",
+     "Target10"
+    ],
+    "at": [
+     324,
+     1013
+    ]
+   },
+   "7": {
+    "name": "Target pair",
+    "el": [
+     "Target13",
+     "Target1"
+    ],
+    "at": [
+     806,
+     1205
+    ]
+   },
+   "8": {
+    "name": "Skill shot lane",
+    "el": [
+     "sw6",
+     "sw6a"
+    ],
+    "at": [
+     362,
+     287
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "The goal",
+    "all": true,
+    "shots": {
+     "1": "Lock",
+     "2": "Mode",
+     "3": "Spinner",
+     "4": "Spinner",
+     "5": "Bumpers",
+     "6": "Targets",
+     "7": "Targets",
+     "8": "Skill shot"
+    },
+    "intro": "Score as many points as you can: *start the modes* and *lock three balls* for multiball.",
+    "note": "Start with target [2]: when no mode is running, it opens the mode choice."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "When the lock is lit, shoot the ball into the lock [1].",
+     "Lock three balls: the main multiball starts.",
+     "During jackpots, aim for lock [1] when it is lit to collect the Jackpot.",
+     "When target [2] is lit for the Super Jackpot, hit it. The jackpots then start again."
+    ]
+   },
+   {
+    "title": "Other modes",
+    "tips": [
+     [
+      "Spinners",
+      "One mode is played on spinners [3] and [4]: each turn counts and is worth a 3,000 bonus."
+     ],
+     [
+      "Bumpers",
+      "One mode is played on bumpers [5]: each hit adds 5,000."
+     ],
+     [
+      "Six targets",
+      "One mode has you hit targets [6]: 10,000 more per target."
+     ],
+     [
+      "Target pair",
+      "One mode is played on targets [7]: 25,000 more per hit."
+     ],
+     [
+      "Lit targets",
+      "In other modes, hit the lit target of pair [7] for 100,000."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Skill shot",
+      "At launch, lane [8] or target [2] gives the skill shot."
+     ],
+     [
+      "Outer lanes",
+      "They are worth 50,000. If their lamp is lit, you get 5 seconds of ball save."
+     ],
+     [
+      "Ball save",
+      "The ball save is set to 20 seconds."
+     ],
+     [
+      "Multipliers",
+      "Bonus and playfield go up to a maximum of x5. When lit, target [2] can raise the playfield multiplier."
+     ],
+     [
+      "Jackpot",
+      "When target [2] is lit for this, it adds 50,000 to the jackpot."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

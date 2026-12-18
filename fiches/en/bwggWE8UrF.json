@@ -1,0 +1,108 @@
+{
+ "guide": {
+  "id": "bond-60th",
+  "vps": [
+   "bwggWE8UrF"
+  ],
+  "title": "Bond 60th",
+  "sub": "Original · 2022",
+  "source": "Written for Cyber Pinball from the rules text stored in the table, extracts from the table script read by the cabinet, instruction card (workshop copy).",
+  "shots": {
+   "1": {
+    "name": "Captive Ball",
+    "el": "Captrigger",
+    "at": [
+     510,
+     466
+    ]
+   },
+   "2": {
+    "name": "Pop bumpers",
+    "el": [
+     "Bumper1",
+     "Bumper2"
+    ],
+    "at": [
+     687,
+     447
+    ]
+   },
+   "3": {
+    "name": "Ball Lock",
+    "el": "Trigger011",
+    "at": [
+     255,
+     338
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "Objective",
+    "all": true,
+    "shots": {
+     "1": "Jackpot",
+     "2": "Bonus",
+     "3": "Lock"
+    },
+    "intro": "Play the *Villain Modes* and win the multiballs: *Mission*, *Bond* and *Gadget*.",
+    "note": "Start with the B-O-N-D targets: they light the Oddjob Disc and Collect Bond."
+   },
+   {
+    "title": "Mission Multiball",
+    "steps": [
+     "Hit the Inline Targets to light the Ball Lock [3].",
+     "If the Action Button is green, press it: it lowers these targets and lights the lock.",
+     "Lock 2 balls in [3]: the 3-ball multiball starts.",
+     "During the multiball, lock 1 ball to light the Jackpot on the Captive Ball [1].",
+     "Lock 2 to light the Double Jackpot there."
+    ]
+   },
+   {
+    "title": "Villain Multiball",
+    "steps": [
+     "Light the Oddjob Disc with the B-O-N-D targets.",
+     "Hit the disc to choose a Villain Mode.",
+     "Complete the MI-6 targets to play it.",
+     "Finish all the Villain Modes to light the *Villain Multiball*."
+    ]
+   },
+   {
+    "title": "Bond and Gadget",
+    "tips": [
+     [
+      "Bond Multiball",
+      "Complete B-O-N-D to light Collect Bond. Collect 6 Bonds to start the multiball."
+     ],
+     [
+      "Gadget Multiball",
+      "Complete B-O-N-D, then go get the Gadgets on the Oddjob Disc. You need 4."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "0-0-7 Lanes",
+      "Complete them to light the pop bumpers [2] and hit rewards."
+     ],
+     [
+      "Bumper Jackpot",
+      "A lit bumper [2] pays at least 100,000. The higher your score, the more it pays."
+     ],
+     [
+      "Bonus",
+      "Complete the A-B-C targets to raise the bonus multiplier, up to x5."
+     ],
+     [
+      "Ball saver",
+      "On the first ball, you are protected for 25 seconds."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

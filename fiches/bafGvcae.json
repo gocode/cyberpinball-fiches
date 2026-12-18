@@ -1,0 +1,136 @@
+{
+ "guide": {
+  "id": "250-cc",
+  "vps": [
+   "bafGvcae"
+  ],
+  "title": "250 cc",
+  "sub": "Inder · 1992",
+  "source": "Rédigée pour Cyber Pinball d’après le texte de règles rangé dans la table, carte d'instructions (copie de l'atelier).",
+  "shots": {
+   "1": {
+    "name": "Cibles latérales gauches",
+    "el": [
+     "sw54",
+     "sw64",
+     "sw74"
+    ],
+    "at": [
+     114,
+     941
+    ]
+   },
+   "2": {
+    "name": "Cibles latérales droites",
+    "el": [
+     "sw75",
+     "sw65",
+     "sw55"
+    ],
+    "at": [
+     750,
+     941
+    ]
+   },
+   "3": {
+    "name": "Cibles tombantes du haut",
+    "el": [
+     "sw47",
+     "sw46",
+     "sw45"
+    ],
+    "at": [
+     269,
+     99
+    ]
+   },
+   "4": {
+    "name": "Bille captive",
+    "el": "TopBallC",
+    "at": [
+     432,
+     788
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {
+     "1": "Couleurs",
+     "2": "Couleurs",
+     "3": "Bonus du haut",
+     "4": "Extra Ball"
+    },
+    "intro": "Abats les cibles pour *allumer les Extra Balls et les Specials*, puis va les chercher pour faire grimper ton score.",
+    "note": "Commence par les cibles latérales [1] et [2] : elles ouvrent le plus de récompenses."
+   },
+   {
+    "title": "Les cibles latérales",
+    "tips": [
+     [
+      "Les deux rouges",
+      "Elles allument l'Extra Ball à l'étage, en haut à droite."
+     ],
+     [
+      "Les deux jaunes",
+      "Elles allument l'Extra Ball à la bille captive [4]."
+     ],
+     [
+      "Les deux vertes",
+      "Elles allument le Special à l'étage, en haut à droite."
+     ],
+     [
+      "Côté gauche complet",
+      "Abats les trois cibles [1] : l'Extra Ball s'allume au couloir de sortie gauche."
+     ],
+     [
+      "Côté droit complet",
+      "Abats les trois cibles [2] : la barrière du couloir de sortie droit s'ouvre."
+     ],
+     [
+      "Les deux côtés",
+      "Complète [1] et [2] : le Special s'allume en alternance sur les cibles latérales du bas."
+     ]
+    ]
+   },
+   {
+    "title": "Le haut du plateau",
+    "tips": [
+     [
+      "1re cible du haut",
+      "Parmi les cibles [3], elle allume le X5 au couloir en haut à gauche."
+     ],
+     [
+      "2e cible du haut",
+      "Elle allume l'Extra Ball à ce même couloir."
+     ],
+     [
+      "3e cible du haut",
+      "Elle y allume le Special."
+     ],
+     [
+      "Couloirs 1-2-3",
+      "Éteins les trois lampes 1, 2 et 3 : les 500 000 points et l'Extra Ball s'allument à l'étage, en haut à droite."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Score Special",
+      "La carte d'instructions annonce un Special au score à 3 300 000 points. Ce seuil peut dépendre du réglage de la table."
+     ],
+     [
+      "Points",
+      "Les cibles et les rampes rapportent aussi des points : garde la bille en jeu et continue de viser."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

@@ -1,0 +1,146 @@
+{
+ "guide": {
+  "id": "battlestar-galactica",
+  "vps": [
+   "Bb98H5K5"
+  ],
+  "title": "Battlestar Galactica",
+  "sub": "Original · 2018",
+  "source": "Written for Cyber Pinball from the rules text stored in the table.",
+  "shots": {
+   "1": {
+    "name": "Left eject hole",
+    "el": "Kicker1",
+    "at": [
+     89,
+     769
+    ]
+   },
+   "2": {
+    "name": "Right eject hole",
+    "el": "Kicker3",
+    "at": [
+     1111,
+     713
+    ]
+   },
+   "3": {
+    "name": "First group of 3 top targets",
+    "el": [
+     "Target1",
+     "Target2",
+     "Target3"
+    ],
+    "at": [
+     276,
+     211
+    ]
+   },
+   "4": {
+    "name": "Second group of 3 top targets",
+    "el": [
+     "Target4",
+     "Target5",
+     "Target6"
+    ],
+    "at": [
+     508,
+     170
+    ]
+   },
+   "5": {
+    "name": "Group of 5 targets",
+    "el": [
+     "Target7",
+     "Target8",
+     "Target9",
+     "Target10",
+     "Target11"
+    ],
+    "at": [
+     711,
+     839
+    ]
+   },
+   "6": {
+    "name": "Spinner",
+    "el": "Spinner1",
+    "at": [
+     121,
+     218
+    ]
+   },
+   "7": {
+    "name": "Upper right side lane",
+    "el": "sw49",
+    "at": [
+     1104,
+     359
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "The goal",
+    "all": true,
+    "shots": {
+     "1": "Lock",
+     "2": "Lock",
+     "3": "Value",
+     "4": "Value",
+     "5": "X",
+     "6": "1000",
+     "7": "Prize"
+    },
+    "intro": "Score as much as you can by starting *multiball* through both eject holes, then keep the timer running.",
+    "note": "Start by sending a ball into [1] or [2]."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Enter [1] or [2]: you collect the bonus, the ball is locked and another ball is served.",
+     "Send the new ball into the other hole: you collect both bonuses, both balls come out and the timer starts.",
+     "Keep both balls in play: the timer runs as long as they stay in.",
+     "Start another multiball, or wait for a ball to drain: every second on the timer is worth 1000.",
+     "During multiball, complete [5] to light the outer lanes and double the timer bonus."
+    ]
+   },
+   {
+    "title": "Targets and bumpers",
+    "tips": [
+     [
+      "Bumpers",
+      "Complete 1-2-3 or 4-5-6 to light a bumper."
+     ],
+     [
+      "Spinner",
+      "With the second bumper lit, [6] lights for 1000."
+     ],
+     [
+      "Top targets",
+      "Finish both groups [3] and [4]: you collect the lit value and advance it."
+     ],
+     [
+      "X value",
+      "Complete [5] to advance the \"X\" value."
+     ],
+     [
+      "Right lane",
+      "At certain times, [7] lights for 50,000, extra ball or special."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Reading the timer",
+      "During multiball, it shows in the window of the ball in play. The ball number changes to the last digit of the scores."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

@@ -1,0 +1,136 @@
+{
+ "guide": {
+  "id": "250-cc",
+  "vps": [
+   "bafGvcae"
+  ],
+  "title": "250 cc",
+  "sub": "Inder · 1992",
+  "source": "Written for Cyber Pinball based on the rules text kept on the table, instruction card (workshop copy).",
+  "shots": {
+   "1": {
+    "name": "Left side targets",
+    "el": [
+     "sw54",
+     "sw64",
+     "sw74"
+    ],
+    "at": [
+     114,
+     941
+    ]
+   },
+   "2": {
+    "name": "Right side targets",
+    "el": [
+     "sw75",
+     "sw65",
+     "sw55"
+    ],
+    "at": [
+     750,
+     941
+    ]
+   },
+   "3": {
+    "name": "Top drop targets",
+    "el": [
+     "sw47",
+     "sw46",
+     "sw45"
+    ],
+    "at": [
+     269,
+     99
+    ]
+   },
+   "4": {
+    "name": "Captive ball",
+    "el": "TopBallC",
+    "at": [
+     432,
+     788
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "The goal",
+    "all": true,
+    "shots": {
+     "1": "Colors",
+     "2": "Colors",
+     "3": "Top bonus",
+     "4": "Extra Ball"
+    },
+    "intro": "Hit the targets to *light the Extra Balls and Specials*, then go back for them to push your score up.",
+    "note": "Start with the side targets [1] and [2]: they open the most rewards."
+   },
+   {
+    "title": "The side targets",
+    "tips": [
+     [
+      "The two reds",
+      "They light the Extra Ball on the upper level, top right."
+     ],
+     [
+      "The two yellows",
+      "They light the Extra Ball on the captive ball [4]."
+     ],
+     [
+      "The two greens",
+      "They light the Special on the upper level, top right."
+     ],
+     [
+      "Left side complete",
+      "Hit all three targets [1]: the Extra Ball lights at the left exit lane."
+     ],
+     [
+      "Right side complete",
+      "Hit all three targets [2]: the barrier at the right exit lane opens."
+     ],
+     [
+      "Both sides",
+      "Complete [1] and [2]: the Special alternately lights on the lower side targets."
+     ]
+    ]
+   },
+   {
+    "title": "The top of the playfield",
+    "tips": [
+     [
+      "1st top target",
+      "Among targets [3], it lights the X5 at the top left lane."
+     ],
+     [
+      "2nd top target",
+      "It lights the Extra Ball at that same lane."
+     ],
+     [
+      "3rd top target",
+      "It lights the Special there."
+     ],
+     [
+      "Lanes 1-2-3",
+      "Turn off the three lamps 1, 2 and 3: the 500,000 points and the Extra Ball light on the upper level, top right."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Special score",
+      "The instruction card announces a Special at a score of 3,300,000 points. This threshold may depend on the table setting."
+     ],
+     [
+      "Points",
+      "Targets and ramps also score points: keep the ball in play and keep aiming."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

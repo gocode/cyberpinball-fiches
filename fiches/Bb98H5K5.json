@@ -1,0 +1,146 @@
+{
+ "guide": {
+  "id": "battlestar-galactica",
+  "vps": [
+   "Bb98H5K5"
+  ],
+  "title": "Battlestar Galactica",
+  "sub": "Original · 2018",
+  "source": "Rédigée pour Cyber Pinball d’après le texte de règles rangé dans la table.",
+  "shots": {
+   "1": {
+    "name": "Trou d'éjection gauche",
+    "el": "Kicker1",
+    "at": [
+     89,
+     769
+    ]
+   },
+   "2": {
+    "name": "Trou d'éjection droit",
+    "el": "Kicker3",
+    "at": [
+     1111,
+     713
+    ]
+   },
+   "3": {
+    "name": "Premier groupe de 3 cibles du haut",
+    "el": [
+     "Target1",
+     "Target2",
+     "Target3"
+    ],
+    "at": [
+     276,
+     211
+    ]
+   },
+   "4": {
+    "name": "Second groupe de 3 cibles du haut",
+    "el": [
+     "Target4",
+     "Target5",
+     "Target6"
+    ],
+    "at": [
+     508,
+     170
+    ]
+   },
+   "5": {
+    "name": "Groupe de 5 cibles",
+    "el": [
+     "Target7",
+     "Target8",
+     "Target9",
+     "Target10",
+     "Target11"
+    ],
+    "at": [
+     711,
+     839
+    ]
+   },
+   "6": {
+    "name": "Spinner",
+    "el": "Spinner1",
+    "at": [
+     121,
+     218
+    ]
+   },
+   "7": {
+    "name": "Voie latérale en haut à droite",
+    "el": "sw49",
+    "at": [
+     1104,
+     359
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {
+     "1": "Lock",
+     "2": "Lock",
+     "3": "Valeur",
+     "4": "Valeur",
+     "5": "X",
+     "6": "1000",
+     "7": "Prix"
+    },
+    "intro": "Marque un maximum en lançant le *multiball* par les deux trous d'éjection, puis fais durer le chrono.",
+    "note": "Commence par envoyer une bille en [1] ou en [2]."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Entre dans [1] ou [2] : tu encaisses le bonus, la bille est bloquée et une autre est servie.",
+     "Envoie la nouvelle bille dans l'autre trou : tu encaisses les deux bonus, les deux billes ressortent et le chrono démarre.",
+     "Garde les deux billes en jeu : le chrono tourne tant qu'elles y sont.",
+     "Relance un multiball, ou attends qu'une bille sorte : chaque seconde du chrono rapporte 1000.",
+     "Pendant le multiball, complète [5] pour allumer les couloirs extérieurs et doubler le bonus du chrono."
+    ]
+   },
+   {
+    "title": "Cibles et bumpers",
+    "tips": [
+     [
+      "Bumpers",
+      "Complète 1-2-3 ou 4-5-6 pour allumer un bumper."
+     ],
+     [
+      "Spinner",
+      "Avec le deuxième bumper allumé, [6] s'allume pour les 1000."
+     ],
+     [
+      "Cibles du haut",
+      "Termine les deux groupes [3] et [4] : tu marques la valeur allumée et tu la fais avancer."
+     ],
+     [
+      "Valeur X",
+      "Complète [5] pour faire avancer la valeur « X »."
+     ],
+     [
+      "Voie de droite",
+      "À certains moments, [7] s'allume pour 50 000, extra ball ou special."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Lire le chrono",
+      "En multiball, il s'affiche dans la fenêtre de la bille en jeu. Le numéro de bille passe au dernier chiffre des scores."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

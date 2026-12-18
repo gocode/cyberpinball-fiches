@@ -1,0 +1,118 @@
+{
+ "guide": {
+  "id": "johnny-mnemonic",
+  "vps": [
+   "-SbeVjPA"
+  ],
+  "title": "Johnny Mnemonic",
+  "sub": "Williams · 1995",
+  "source": "Written for Cyber Pinball based on the rules text stored in the table, instruction card (workshop copy).",
+  "shots": {
+   "1": {
+    "name": "Left ramp",
+    "el": "sw41",
+    "at": [
+     281,
+     972
+    ]
+   },
+   "2": {
+    "name": "Right ramp",
+    "el": "sw54",
+    "at": [
+     755,
+     642
+    ]
+   },
+   "3": {
+    "name": "Left loop",
+    "el": "sw56",
+    "at": [
+     145,
+     972
+    ]
+   },
+   "4": {
+    "name": "Right loop",
+    "el": "sw55",
+    "at": [
+     901,
+     683
+    ]
+   },
+   "5": {
+    "name": "Left flipper lane",
+    "el": "sw16",
+    "at": [
+     125,
+     1601
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "The goal",
+    "all": true,
+    "shots": {
+     "1": "Yakuza",
+     "2": "Spikes",
+     "3": "JOHNNY",
+     "4": "MNEMONIC",
+     "5": "Lighting"
+    },
+    "intro": "Collect *gigabytes* (Gb) to become the *Cyberpunk*. The game awards them throughout the game.",
+    "note": "Always aim for what is flashing. Start with *Crazy Bob's* to light the locks."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Shoot *Crazy Bob's*: the locks light up and you reveal the *Matrix* prizes.",
+     "When a *Cyberlock* is lit, shoot at it.",
+     "Place the ball in the *Matrix*: it gets locked and you claim the prize.",
+     "Lock 3 balls in the *Matrix* to start the multiball.",
+     "Line up 3 balls to collect a *triple jackpot*."
+    ]
+   },
+   {
+    "title": "Other modes",
+    "tips": [
+     [
+      "Yakuza Strike",
+      "Complete the red triangles on both ramps [1] and [2] to start it."
+     ],
+     [
+      "During a mode",
+      "Shoot the flashing white triangles."
+     ],
+     [
+      "Video images",
+      "When images appear, shoot the ramps [1] or [2] to collect them."
+     ],
+     [
+      "Powerdown",
+      "Play this mode to pick up the last gigabytes."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Spikes",
+      "Go through lane [5] to light them. To take the next one, shoot ramp [2] or loop [4]."
+     ],
+     [
+      "JOHNNY",
+      "The left loop [3] spells this word."
+     ],
+     [
+      "MNEMONIC",
+      "The right loop [4] spells this one."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}
