@@ -1,0 +1,186 @@
+{
+ "guide": {
+  "id": "gorillaz",
+  "vps": [
+   "RKSCOXhttJ"
+  ],
+  "title": "Gorillaz",
+  "sub": "Original · 2024",
+  "source": "Rédigée pour Cyber Pinball d’après le texte de règles rangé dans la table, les extraits du script de la table, relevés par la borne.",
+  "shots": {
+   "1": {
+    "name": "Lock",
+    "el": "lock",
+    "at": [
+     862,
+     59
+    ]
+   },
+   "2": {
+    "name": "Spinner gauche",
+    "el": "Spinner1",
+    "at": [
+     125,
+     648
+    ]
+   },
+   "3": {
+    "name": "Spinner droit",
+    "el": "Spinner2",
+    "at": [
+     808,
+     883
+    ]
+   },
+   "4": {
+    "name": "Bumpers",
+    "el": [
+     "Bumper1",
+     "Bumper2",
+     "Bumper3"
+    ],
+    "at": [
+     661,
+     471
+    ]
+   },
+   "5": {
+    "name": "Couloir haut du milieu",
+    "el": "sw10",
+    "at": [
+     669,
+     274
+    ]
+   },
+   "6": {
+    "name": "Couloir extérieur gauche",
+    "el": "sw1",
+    "at": [
+     52,
+     1606
+    ]
+   },
+   "7": {
+    "name": "Couloir extérieur droit",
+    "el": "sw4",
+    "at": [
+     813,
+     1605
+    ]
+   },
+   "8": {
+    "name": "Cibles de gauche",
+    "el": [
+     "Target10",
+     "Target11"
+    ],
+    "at": [
+     96,
+     1157
+    ]
+   },
+   "9": {
+    "name": "Cibles centrales",
+    "el": [
+     "Target4",
+     "Target5",
+     "Target7",
+     "Target8",
+     "Target9"
+    ],
+    "at": [
+     544,
+     757
+    ]
+   },
+   "10": {
+    "name": "Cibles de droite",
+    "el": [
+     "Target1",
+     "Target2",
+     "Target3"
+    ],
+    "at": [
+     821,
+     1155
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {
+     "1": "Lock",
+     "2": "Spinner",
+     "3": "Spinner",
+     "4": "Bumpers",
+     "5": "Skill shot",
+     "6": "Sauvetage",
+     "7": "Sauvetage",
+     "8": "Cibles",
+     "9": "Cibles",
+     "10": "Cibles"
+    },
+    "intro": "Marque un maximum de points : *remporte des batailles* et *verrouille des billes* pour le multiball.",
+    "note": "Commence par le skill shot [5], puis surveille le Lock [1]."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Quand le lock est allumé, envoie la bille dans le Lock [1].",
+     "Verrouille ainsi 3 billes.",
+     "La troisième lance le multiball."
+    ]
+   },
+   {
+    "title": "Batailles",
+    "tips": [
+     [
+      "Lancer",
+      "Quand une bataille est prête et qu'aucune n'est en cours, envoie la bille dans le Lock [1]."
+     ],
+     [
+      "Spinners",
+      "Une bataille te demande de faire tourner les spinners [2] [3]."
+     ],
+     [
+      "Bumpers",
+      "Une autre se joue aux bumpers [4]."
+     ],
+     [
+      "Cibles",
+      "D'autres demandent de toucher des cibles [8] [9] [10]. Suis les lumières."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Skill shot",
+      "Au lancement, vise le couloir du milieu en haut [5]."
+     ],
+     [
+      "Sauvetage",
+      "Un couloir extérieur allumé [6] [7] donne 5 secondes de ball saver. Les slingshots agissent sur ces lumières."
+     ],
+     [
+      "Ball saver",
+      "Il est réglé sur 20 secondes."
+     ],
+     [
+      "Multiplicateurs",
+      "Le bonus et le multiplicateur de jeu montent au plus à x5."
+     ],
+     [
+      "Carte de règles",
+      "Bille au lanceur, la touche monnaie affiche ou masque la carte de la table."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

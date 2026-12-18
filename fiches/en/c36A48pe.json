@@ -1,0 +1,163 @@
+{
+ "guide": {
+  "id": "agents-777",
+  "vps": [
+   "c36A48pe"
+  ],
+  "title": "Agents 777",
+  "sub": "Game Plan · 1984",
+  "source": "Written for Cyber Pinball based on the rules text stored in the table.",
+  "shots": {
+   "1": {
+    "name": "SPIN Lanes 1-2-3",
+    "el": [
+     "sw34",
+     "sw35",
+     "sw36"
+    ],
+    "at": [
+     477,
+     284
+    ]
+   },
+   "2": {
+    "name": "Left Saucer",
+    "el": "Kicker1",
+    "at": [
+     245,
+     319
+    ]
+   },
+   "3": {
+    "name": "Right Saucer",
+    "el": "Kicker2",
+    "at": [
+     707,
+     323
+    ]
+   },
+   "4": {
+    "name": "Drop Targets",
+    "el": [
+     "droptarget1a",
+     "droptarget2a",
+     "droptarget3a"
+    ],
+    "at": [
+     173,
+     910
+    ]
+   },
+   "5": {
+    "name": "Upper Left Lane",
+    "el": "sw32",
+    "at": [
+     50,
+     301
+    ]
+   },
+   "6": {
+    "name": "Middle Left Lane",
+    "el": "sw31",
+    "at": [
+     56,
+     828
+    ]
+   },
+   "7": {
+    "name": "Spinner",
+    "el": "SpinnerSW4",
+    "at": [
+     780,
+     656
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "shots": {
+     "1": "Reels",
+     "2": "Collect",
+     "3": "Collect",
+     "4": "Multiplier",
+     "5": "Special",
+     "6": "Extra Ball",
+     "7": "Points"
+    },
+    "intro": "Spin then stop the *three reels* of the slot machine. Then cash in your symbols in a saucer.",
+    "note": "Start with the lanes [1], then aim for [2] or [3]."
+   },
+   {
+    "title": "The Slot Machine",
+    "tips": [
+     [
+      "Reels",
+      "Lanes [1], drop targets [4] and standup targets control them. One shot starts the reel, the next one stops it."
+     ],
+     [
+      "Held Symbols",
+      "Two matching winning symbols stay locked until you collect them or the game ends."
+     ],
+     [
+      "Collect",
+      "Saucers [2] and [3] stop the reels and pay 5,000, plus the lit symbols. Depending on the setting, only complete lines pay."
+     ],
+     [
+      "777",
+      "Collect three 7s: the siren sounds and the header flashes."
+     ]
+    ]
+   },
+   {
+    "title": "Drop Targets",
+    "tips": [
+     [
+      "1st Bank",
+      "Knock down the three targets [4]: 2X lights up, and the spinner [7] goes to 1,000 instead of 100."
+     ],
+     [
+      "2nd and 3rd Banks",
+      "The 2nd lights 3X. The 3rd makes 2X, 3X and 4X flash: the extra ball is getting close."
+     ],
+     [
+      "4th Bank",
+      "2X, 3X and 4X stay lit and an Extra Ball lamp lights up. The targets then score 5,000 and add 2,000 bonus."
+     ],
+     [
+      "Super Bonus",
+      "The multiplier you earned applies to the bonus when the ball drains. It does not carry over to the next ball."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Lanes [1]",
+      "1,000, or 5,000 if lit. Make all three for 10,000 more."
+     ],
+     [
+      "Standup Targets",
+      "1,000, or 3,000 when lit. They increase the bonus and light their bumper, which goes from 100 to 1,000."
+     ],
+     [
+      "Special",
+      "Lane [5] is worth 50,000. Shoot it again on the same ball (2 or 3 times depending on the setting) to light Special."
+     ],
+     [
+      "Extra Ball",
+      "Lane [6] is worth 25,000. Repeating it (2 or 3 passes depending on the setting) lights Extra Ball."
+     ],
+     [
+      "Kept Bonus",
+      "Your bonus carries over from ball to ball, up to 40,000."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

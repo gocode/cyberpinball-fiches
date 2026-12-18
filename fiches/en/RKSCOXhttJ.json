@@ -1,0 +1,186 @@
+{
+ "guide": {
+  "id": "gorillaz",
+  "vps": [
+   "RKSCOXhttJ"
+  ],
+  "title": "Gorillaz",
+  "sub": "Original · 2024",
+  "source": "Written for Cyber Pinball based on the rules text stored in the table, and on extracts from the table script, read from the cabinet.",
+  "shots": {
+   "1": {
+    "name": "Lock",
+    "el": "lock",
+    "at": [
+     862,
+     59
+    ]
+   },
+   "2": {
+    "name": "Left spinner",
+    "el": "Spinner1",
+    "at": [
+     125,
+     648
+    ]
+   },
+   "3": {
+    "name": "Right spinner",
+    "el": "Spinner2",
+    "at": [
+     808,
+     883
+    ]
+   },
+   "4": {
+    "name": "Bumpers",
+    "el": [
+     "Bumper1",
+     "Bumper2",
+     "Bumper3"
+    ],
+    "at": [
+     661,
+     471
+    ]
+   },
+   "5": {
+    "name": "Top centre lane",
+    "el": "sw10",
+    "at": [
+     669,
+     274
+    ]
+   },
+   "6": {
+    "name": "Left outer lane",
+    "el": "sw1",
+    "at": [
+     52,
+     1606
+    ]
+   },
+   "7": {
+    "name": "Right outer lane",
+    "el": "sw4",
+    "at": [
+     813,
+     1605
+    ]
+   },
+   "8": {
+    "name": "Left targets",
+    "el": [
+     "Target10",
+     "Target11"
+    ],
+    "at": [
+     96,
+     1157
+    ]
+   },
+   "9": {
+    "name": "Centre targets",
+    "el": [
+     "Target4",
+     "Target5",
+     "Target7",
+     "Target8",
+     "Target9"
+    ],
+    "at": [
+     544,
+     757
+    ]
+   },
+   "10": {
+    "name": "Right targets",
+    "el": [
+     "Target1",
+     "Target2",
+     "Target3"
+    ],
+    "at": [
+     821,
+     1155
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "Goal",
+    "all": true,
+    "shots": {
+     "1": "Lock",
+     "2": "Spinner",
+     "3": "Spinner",
+     "4": "Bumpers",
+     "5": "Skill shot",
+     "6": "Save",
+     "7": "Save",
+     "8": "Targets",
+     "9": "Targets",
+     "10": "Targets"
+    },
+    "intro": "Score as many points as you can: *win battles* and *lock balls* for multiball.",
+    "note": "Start with the skill shot [5], then watch the Lock [1]."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "When the lock is lit, send the ball into the Lock [1].",
+     "Lock 3 balls this way.",
+     "The third one starts the multiball."
+    ]
+   },
+   {
+    "title": "Battles",
+    "tips": [
+     [
+      "Starting",
+      "When a battle is ready and none is in progress, send the ball into the Lock [1]."
+     ],
+     [
+      "Spinners",
+      "One battle asks you to spin the spinners [2] [3]."
+     ],
+     [
+      "Bumpers",
+      "Another is played on the bumpers [4]."
+     ],
+     [
+      "Targets",
+      "Others ask you to hit targets [8] [9] [10]. Follow the lights."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Skill shot",
+      "At launch, aim for the top centre lane [5]."
+     ],
+     [
+      "Save",
+      "A lit outer lane [6] [7] gives 5 seconds of ball saver. The slingshots act on these lights."
+     ],
+     [
+      "Ball saver",
+      "It is set to 20 seconds."
+     ],
+     [
+      "Multipliers",
+      "The bonus and the game multiplier go up to x5 at most."
+     ],
+     [
+      "Rule card",
+      "Ball in the shooter lane, the coin button shows or hides the table card."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

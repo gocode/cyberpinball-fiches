@@ -1,0 +1,198 @@
+{
+ "guide": {
+  "id": "tomb-raider",
+  "vps": [
+   "8xdRIsTZK7"
+  ],
+  "title": "Tomb Raider",
+  "sub": "Original · 2025",
+  "source": "Written for Cyber Pinball from excerpts of the table's script, taken from the cabinet, and the instruction card (workshop copy).",
+  "shots": {
+   "1": {
+    "name": "Mission Hole",
+    "el": "Kicker005",
+    "at": [
+     612,
+     806
+    ]
+   },
+   "2": {
+    "name": "CROFT Targets",
+    "el": [
+     "Target004",
+     "Target005",
+     "Target006",
+     "Target007",
+     "Target008"
+    ],
+    "at": [
+     775,
+     1243
+    ]
+   },
+   "3": {
+    "name": "LARA Targets",
+    "el": [
+     "Target000",
+     "Target001",
+     "Target002",
+     "Target003"
+    ],
+    "at": [
+     303,
+     878
+    ]
+   },
+   "4": {
+    "name": "Lock",
+    "el": "Kicker002",
+    "at": [
+     60,
+     1205
+    ]
+   },
+   "5": {
+    "name": "Skill Shot",
+    "el": "Trigger001",
+    "at": [
+     741,
+     998
+    ]
+   },
+   "6": {
+    "name": "Super Skill Shot",
+    "el": "Trigger003",
+    "at": [
+     845,
+     801
+    ]
+   },
+   "7": {
+    "name": "Underground",
+    "el": "Kicker006",
+    "at": [
+     134,
+     159
+    ]
+   },
+   "8": {
+    "name": "Bumpers",
+    "el": [
+     "Bumper1",
+     "Bumper2",
+     "Bumper3"
+    ],
+    "at": [
+     639,
+     603
+    ]
+   },
+   "9": {
+    "name": "Spinners",
+    "el": [
+     "rainspin1",
+     "rainspin2"
+    ],
+    "at": [
+     221,
+     864
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "shots": {
+     "1": "Mission",
+     "2": "CROFT",
+     "3": "LARA",
+     "4": "Lock",
+     "5": "25,000",
+     "6": "75,000",
+     "7": "Artifacts",
+     "8": "Relic",
+     "9": "Relic"
+    },
+    "intro": "Complete the *relic missions*, start the *multiball* and collect the *artifacts* in the Underground.",
+    "note": "Start with the CROFT targets [2], then aim for the hole [1]."
+   },
+   {
+    "title": "Multiball",
+    "paths": [
+     [
+      "l",
+      3
+     ]
+    ],
+    "steps": [
+     "Clear the LARA targets [3] to open the lock's door.",
+     "Lock 3 balls in the lock [4]: the 3-ball multiball starts.",
+     "During multiball, chain the center ramp and the left ramp for the Jackpot and the Super Jackpot."
+    ]
+   },
+   {
+    "title": "Missions and Relic All",
+    "paths": [
+     [
+      "l",
+      1
+     ]
+    ],
+    "steps": [
+     "Complete C-R-O-F-T on the targets [2] to light the mission.",
+     "Shoot the hole [1]: a relic mission starts, picked at random.",
+     "Complete all 5 missions, then relight the mission and return to the hole [1]: the final *Relic All* multiball starts."
+    ]
+   },
+   {
+    "title": "The Relics",
+    "tips": [
+     [
+      "Bumpers",
+      "Hit the bumpers [8] until the counter runs out."
+     ],
+     [
+      "Left Ramp",
+      "Complete the left ramp 3 times."
+     ],
+     [
+      "Right Ramp",
+      "Complete the right ramp 3 times."
+     ],
+     [
+      "All Ramps",
+      "Go through all the ramps and orbits."
+     ],
+     [
+      "Spinner",
+      "Spin the spinners [9] 50 times."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Skill Shot",
+      "On the launch, hit the passage [5]: 25,000. Then immediately chain the upper ramp [6]: 75,000 and a step toward the multiball."
+     ],
+     [
+      "Underground",
+      "Open the gate with the door on the right. The hole [7] sends you there if you have fewer than 5 artifacts and 2 balls or fewer in play."
+     ],
+     [
+      "Artifacts",
+      "There are 5 of them. They increase your bonus and move you toward the extra ball."
+     ],
+     [
+      "RAIDER",
+      "Go through the return and exit lanes to light the letters. Aim for the Extra Ball target when it is lit."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

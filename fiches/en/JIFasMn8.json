@@ -1,0 +1,149 @@
+{
+ "guide": {
+  "id": "4-roses",
+  "vps": [
+   "JIFasMn8"
+  ],
+  "title": "4 Roses",
+  "sub": "Williams · 1962",
+  "source": "Written for Cyber Pinball based on script excerpts from the table, read off the cabinet.",
+  "shots": {
+   "1": {
+    "name": "Left contacts (red)",
+    "el": [
+     "Trigger3",
+     "Trigger4",
+     "Trigger5",
+     "Trigger6",
+     "Trigger7"
+    ],
+    "at": [
+     242,
+     969
+    ]
+   },
+   "2": {
+    "name": "Right contacts (yellow)",
+    "el": [
+     "Trigger8",
+     "Trigger9",
+     "Trigger10",
+     "Trigger11",
+     "Trigger12"
+    ],
+    "at": [
+     665,
+     970
+    ]
+   },
+   "3": {
+    "name": "Top left bumper",
+    "el": "Bumper4",
+    "at": [
+     209,
+     368
+    ]
+   },
+   "4": {
+    "name": "Top right bumper",
+    "el": "Bumper5",
+    "at": [
+     695,
+     370
+    ]
+   },
+   "5": {
+    "name": "Top center passage",
+    "el": "trigger14",
+    "at": [
+     455,
+     383
+    ]
+   },
+   "6": {
+    "name": "Middle bumpers",
+    "el": [
+     "Bumper2",
+     "Bumper3"
+    ],
+    "at": [
+     269,
+     653
+    ]
+   },
+   "7": {
+    "name": "Center target",
+    "el": "maintarget",
+    "at": [
+     457,
+     995
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "The goal",
+    "all": true,
+    "shots": {
+     "1": "Red",
+     "2": "Yellow",
+     "3": "Yellow",
+     "4": "Red",
+     "5": "Colors",
+     "6": "Points",
+     "7": "Rotation"
+    },
+    "intro": "Score as many points as you can in *5 balls*. Advance the *red* and *yellow* lights.",
+    "note": "Start with the lit side contacts."
+   },
+   {
+    "title": "Red and yellow",
+    "tips": [
+     [
+      "Red",
+      "A lit left contact [1] is worth 10 points and advances red."
+     ],
+     [
+      "Yellow",
+      "A lit right contact [2] is worth 10 points and advances yellow."
+     ],
+     [
+      "Top bumpers",
+      "[3] advances yellow, [4] advances red, for 10 points each. It depends on the color's special light: it must be off."
+     ],
+     [
+      "Top passage",
+      "[5] is worth 10 points and advances each color whose special light is off."
+     ],
+     [
+      "Bottom of the playfield",
+      "The left bottom passage advances yellow, the right one advances red. Each is worth 10 points."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Middle bumpers",
+      "[6] are worth 10 points when lit, otherwise 1 point."
+     ],
+     [
+      "Center target",
+      "Hit [7] to rotate the target. The highest left red contact, when lit, also rotates it."
+     ],
+     [
+      "Replay",
+      "Replay levels are awarded when you pass 999, 1400, 1600, then 1800 points."
+     ],
+     [
+      "Tilt",
+      "Nudge with care: while tilted, slingshots no longer score."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

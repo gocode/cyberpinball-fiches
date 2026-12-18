@@ -1,0 +1,47 @@
+{
+ "guide": {
+  "id": "lenny-kravitz",
+  "vps": [
+   "y-qPSFTv9m"
+  ],
+  "title": "Lenny Kravitz",
+  "sub": "Original · 2025",
+  "source": "Written for Cyber Pinball based on the rules text stored in the table.",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Simple rules, where everything comes down to aim. Above all, aim for *the left ramp* to start multiball, and knock down the targets to spell *SORCERER*.",
+    "note": "Start with the left ramp."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Shoot the left ramp. It's your main shot.",
+     "Start multiball at 2 balls. You can relaunch it again and again.",
+     "During multiball, 3X and 5X multipliers are in play. Keep aiming for the ramp."
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "SORCERER",
+      "Knock down the drop targets to spell the word. It leads to a Special on the playfield."
+     ],
+     [
+      "Special",
+      "With the factory setting, it awards one credit."
+     ],
+     [
+      "A-B-C-D",
+      "Also try to complete this letter series."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

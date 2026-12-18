@@ -1,0 +1,47 @@
+{
+ "guide": {
+  "id": "lenny-kravitz",
+  "vps": [
+   "y-qPSFTv9m"
+  ],
+  "title": "Lenny Kravitz",
+  "sub": "Original · 2025",
+  "source": "Rédigée pour Cyber Pinball d’après le texte de règles rangé dans la table.",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Des règles simples, où tout se joue à l'adresse. Vise surtout *la rampe gauche* pour le multiball, et abats les cibles pour écrire *SORCERER*.",
+    "note": "Commence par la rampe gauche."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Tire dans la rampe gauche, c'est ton tir principal.",
+     "Décroche le multiball à 2 billes. Tu peux le relancer encore et encore.",
+     "Pendant le multiball, des multiplicateurs 3X et 5X sont en jeu. Continue à viser la rampe."
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "SORCERER",
+      "Abats les cibles tombantes pour épeler le mot. Il mène à un Special sur le plateau."
+     ],
+     [
+      "Special",
+      "Au réglage d'usine, il donne un crédit."
+     ],
+     [
+      "A-B-C-D",
+      "Pense aussi à compléter cette série de lettres."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

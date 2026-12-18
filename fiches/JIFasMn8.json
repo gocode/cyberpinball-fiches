@@ -1,0 +1,149 @@
+{
+ "guide": {
+  "id": "4-roses",
+  "vps": [
+   "JIFasMn8"
+  ],
+  "title": "4 Roses",
+  "sub": "Williams · 1962",
+  "source": "Rédigée pour Cyber Pinball d’après les extraits du script de la table, relevés par la borne.",
+  "shots": {
+   "1": {
+    "name": "Contacts de gauche (rouge)",
+    "el": [
+     "Trigger3",
+     "Trigger4",
+     "Trigger5",
+     "Trigger6",
+     "Trigger7"
+    ],
+    "at": [
+     242,
+     969
+    ]
+   },
+   "2": {
+    "name": "Contacts de droite (jaune)",
+    "el": [
+     "Trigger8",
+     "Trigger9",
+     "Trigger10",
+     "Trigger11",
+     "Trigger12"
+    ],
+    "at": [
+     665,
+     970
+    ]
+   },
+   "3": {
+    "name": "Bumper haut gauche",
+    "el": "Bumper4",
+    "at": [
+     209,
+     368
+    ]
+   },
+   "4": {
+    "name": "Bumper haut droit",
+    "el": "Bumper5",
+    "at": [
+     695,
+     370
+    ]
+   },
+   "5": {
+    "name": "Passage central du haut",
+    "el": "trigger14",
+    "at": [
+     455,
+     383
+    ]
+   },
+   "6": {
+    "name": "Bumpers du milieu",
+    "el": [
+     "Bumper2",
+     "Bumper3"
+    ],
+    "at": [
+     269,
+     653
+    ]
+   },
+   "7": {
+    "name": "Cible centrale",
+    "el": "maintarget",
+    "at": [
+     457,
+     995
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {
+     "1": "Rouge",
+     "2": "Jaune",
+     "3": "Jaune",
+     "4": "Rouge",
+     "5": "Couleurs",
+     "6": "Points",
+     "7": "Rotation"
+    },
+    "intro": "Marque un maximum de points en *5 billes*. Fais avancer les lumières *rouges* et *jaunes*.",
+    "note": "Commence par les contacts allumés sur les côtés."
+   },
+   {
+    "title": "Rouge et jaune",
+    "tips": [
+     [
+      "Rouge",
+      "Un contact allumé à gauche [1] vaut 10 points et fait avancer le rouge."
+     ],
+     [
+      "Jaune",
+      "Un contact allumé à droite [2] vaut 10 points et fait avancer le jaune."
+     ],
+     [
+      "Bumpers du haut",
+      "[3] fait avancer le jaune, [4] le rouge, pour 10 points. Cela dépend de la lumière spéciale de la couleur : elle doit être éteinte."
+     ],
+     [
+      "Passage du haut",
+      "[5] vaut 10 points et fait avancer chaque couleur dont la lumière spéciale est éteinte."
+     ],
+     [
+      "Bas du plateau",
+      "Le passage du bas à gauche fait avancer le jaune, celui de droite le rouge. Chacun vaut 10 points."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Bumpers du milieu",
+      "[6] valent 10 points quand ils sont allumés, sinon 1 point."
+     ],
+     [
+      "Cible centrale",
+      "Frappe [7] pour faire tourner la cible. Le contact rouge le plus haut à gauche, allumé, la fait aussi tourner."
+     ],
+     [
+      "Replay",
+      "Les paliers tombent quand tu dépasses 999, 1400, 1600 puis 1800 points."
+     ],
+     [
+      "Tilt",
+      "Secoue avec mesure : en tilt, les slingshots ne marquent plus."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}
