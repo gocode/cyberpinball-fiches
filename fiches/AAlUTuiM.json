@@ -1,0 +1,77 @@
+{
+ "guide": {
+  "id": "spy-hunter",
+  "vps": [
+   "AAlUTuiM"
+  ],
+  "title": "Spy Hunter",
+  "sub": "Bally · 1984",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Fais monter le *Spy Hunter Bonus* et complète les séries : *Weapons Warehouse*, *AGENT-GK* et les cibles tombantes.",
+    "note": "Commence par les cibles « Shot » : elles allument le spinner."
+   },
+   {
+    "title": "Spy Hunter Bonus",
+    "tips": [
+     [
+      "Spinner",
+      "Touche les cibles « Shot » pour l’allumer. Il fait ensuite avancer les lampes de droite du Spy Hunter Bonus."
+     ],
+     [
+      "Saucer",
+      "Envoie la bille dans la coupelle : elle marque, augmente la valeur du bonus et ouvre la porte."
+     ],
+     [
+      "Multiplicateurs",
+      "La coupelle fait aussi monter le multiplicateur (X2, X3, X5) quand la correspondance est faite."
+     ],
+     [
+      "Drop Targets",
+      "Abats toutes les cibles tombantes pour augmenter la valeur du bonus."
+     ]
+    ]
+   },
+   {
+    "title": "Extra ball et Special",
+    "tips": [
+     [
+      "Extra ball",
+      "Allume toutes les lampes *Weapons Warehouse* quand l’extra ball est allumée. Une seule au maximum par bille en jeu."
+     ],
+     [
+      "Special : séries",
+      "Quand le Special est allumé, complète Weapons Warehouse, AGENT-GK ou toutes les cibles tombantes pour gagner une partie."
+     ],
+     [
+      "Special : Missile",
+      "Touche la cible « Missile » quand elle clignote pour le Special."
+     ],
+     [
+      "Special : Saucer",
+      "Mets la bille dans la coupelle quand la valeur du bonus est allumée et correspond pour le Special."
+     ]
+    ]
+   },
+   {
+    "title": "Fin de bille",
+    "tips": [
+     [
+      "Points de sortie",
+      "Chaque lampe allumée de Weapons Warehouse, d’AGENT-GK et des cibles tombantes rapporte 10 000 points quand la bille sort."
+     ],
+     [
+      "Tilt",
+      "Attention en secouant : le tilt te pénalise sur la bille en cours."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "public"
+}

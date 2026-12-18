@@ -1,0 +1,56 @@
+{
+ "guide": {
+  "id": "break",
+  "vps": [
+   "TWrmdsystr"
+  ],
+  "title": "Break",
+  "sub": "Video Dens · 1986",
+  "source": "Written for Cyber Pinball from the workshop copy of the instruction card.",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Score as many points as you can. *Light A, B and C* at the top to build your bonus, then knock down the side targets to go for the Special.",
+    "note": "Start with the A, B and C lanes."
+   },
+   {
+    "title": "Bonus and Special",
+    "tips": [
+     [
+      "Double Bonus",
+      "Light the top lanes A, B and C."
+     ],
+     [
+      "Triple Bonus",
+      "On the last ball, lighting A, B and C triples the bonus."
+     ],
+     [
+      "Right Special",
+      "Knock down the whole right-side target bank. Then go for the lit Special at the Picabolas or in a bottom lane."
+     ],
+     [
+      "Left Special",
+      "Same idea with the left-side target bank."
+     ]
+    ]
+   },
+   {
+    "title": "Extra Ball and Lottery",
+    "tips": [
+     [
+      "Extra Ball",
+      "When it is lit, collect it at the Picabolas or in the left or right bottom lanes."
+     ],
+     [
+      "Lottery",
+      "At the end of the game, a Special drops if the last two digits of your score match the ones shown on the display."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "public"
+}

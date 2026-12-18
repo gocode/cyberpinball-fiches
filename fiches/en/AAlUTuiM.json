@@ -1,0 +1,77 @@
+{
+ "guide": {
+  "id": "spy-hunter",
+  "vps": [
+   "AAlUTuiM"
+  ],
+  "title": "Spy Hunter",
+  "sub": "Bally · 1984",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Raise the *Spy Hunter Bonus* and complete the sets: *Weapons Warehouse*, *AGENT-GK* and the drop targets.",
+    "note": "Start with the \"Shot\" targets: they light the spinner."
+   },
+   {
+    "title": "Spy Hunter Bonus",
+    "tips": [
+     [
+      "Spinner",
+      "Hit the \"Shot\" targets to light it. It then advances the right-side lamps of the Spy Hunter Bonus."
+     ],
+     [
+      "Saucer",
+      "Send the ball into the saucer: it scores, raises the bonus value and opens the door."
+     ],
+     [
+      "Multipliers",
+      "The saucer also raises the multiplier (X2, X3, X5) when the match is made."
+     ],
+     [
+      "Drop Targets",
+      "Knock down all the drop targets to raise the bonus value."
+     ]
+    ]
+   },
+   {
+    "title": "Extra Ball and Special",
+    "tips": [
+     [
+      "Extra Ball",
+      "Lights all the *Weapons Warehouse* lamps when the extra ball is lit. One at most per ball in play."
+     ],
+     [
+      "Special: sets",
+      "When the Special is lit, complete Weapons Warehouse, AGENT-GK or all the drop targets to win a game."
+     ],
+     [
+      "Special: Missile",
+      "Hit the \"Missile\" target when it flashes for the Special."
+     ],
+     [
+      "Special: Saucer",
+      "Put the ball in the saucer when the bonus value is lit and matches for the Special."
+     ]
+    ]
+   },
+   {
+    "title": "End of Ball",
+    "tips": [
+     [
+      "Exit Points",
+      "Each lit lamp of Weapons Warehouse, AGENT-GK and the drop targets scores 10,000 points when the ball drains."
+     ],
+     [
+      "Tilt",
+      "Be careful when nudging: tilt penalizes you on the current ball."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "public"
+}
