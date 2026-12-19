@@ -1,0 +1,116 @@
+{
+ "guide": {
+  "id": "fireball-xl5",
+  "vps": [
+   "3qz1-rgCNx"
+  ],
+  "title": "Fireball XL5",
+  "sub": "Original · 2024",
+  "source": "Rédigée pour Cyber Pinball d’après les extraits du script de la table, relevés par la borne, carte d'instructions (copie de l'atelier).",
+  "shots": {
+   "1": {
+    "name": "Spinner",
+    "el": "Spinner001",
+    "at": [
+     794,
+     572
+    ]
+   },
+   "2": {
+    "name": "Cibles en ligne",
+    "el": [
+     "Top_Target001",
+     "Top_Target002",
+     "Top_Target003",
+     "Jackpot_Target"
+    ],
+    "at": [
+     62,
+     139
+    ]
+   },
+   "3": {
+    "name": "Kickback gauche",
+    "el": "KickBack",
+    "at": [
+     54,
+     1736
+    ]
+   },
+   "4": {
+    "name": "Kickback droit",
+    "el": "KickBack2",
+    "at": [
+     821,
+     1741
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {
+     "1": "Lumières",
+     "2": "Jackpot",
+     "3": "Secours",
+     "4": "Secours"
+    },
+    "intro": "Remplis les *missions* de la table. Elle réserve aussi un grand *Wizard Multiball*.",
+    "note": "Commence par le skill shot, puis travaille le spinner [1] et les cibles."
+   },
+   {
+    "title": "Missions et cibles",
+    "tips": [
+     [
+      "Spinner",
+      "Fais tourner le spinner [1] pour allumer des lumières."
+     ],
+     [
+      "Cibles et jackpot",
+      "Abats les cibles en ligne [2] pour aller vers le jackpot."
+     ],
+     [
+      "Target Bank",
+      "Termine la série de cibles pour allumer les alertes."
+     ],
+     [
+      "Alien Drops",
+      "Détruis les cibles tombantes des aliens."
+     ],
+     [
+      "UFO",
+      "Complète les soucoupes pour progresser."
+     ],
+     [
+      "Zoom",
+      "Allume Zoom pour obtenir des modificateurs."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Skill shot",
+      "Réussis-le au lancement pour allumer tous les couloirs."
+     ],
+     [
+      "Ball save",
+      "Il démarre quand la bille sort du couloir de lancement. Réglage relevé : 7 secondes."
+     ],
+     [
+      "Kickbacks",
+      "Ils te renvoient en jeu [3] [4], puis s’éteignent peu après. Pendant le mode Wizard, ils restent actifs."
+     ],
+     [
+      "Bonus",
+      "Active le jackpot de bonus pour faire grossir ta fin de bille."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

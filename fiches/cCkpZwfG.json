@@ -1,0 +1,177 @@
+{
+ "guide": {
+  "id": "aces-high",
+  "vps": [
+   "cCkpZwfG"
+  ],
+  "title": "Aces High",
+  "sub": "Bally · 1965",
+  "source": "Rédigée pour Cyber Pinball d’après les extraits du script de la table, relevés par la borne.",
+  "shots": {
+   "1": {
+    "name": "Couloirs du haut",
+    "el": [
+     "Trigger1",
+     "Trigger2",
+     "Trigger3",
+     "Trigger4"
+    ],
+    "at": [
+     364,
+     434
+    ]
+   },
+   "2": {
+    "name": "Contact central",
+    "el": "Bumper8",
+    "at": [
+     441,
+     1006
+    ]
+   },
+   "3": {
+    "name": "Contact haut gauche",
+    "el": "Bumper5",
+    "at": [
+     159,
+     371
+    ]
+   },
+   "4": {
+    "name": "Contact haut droit",
+    "el": "Bumper6",
+    "at": [
+     668,
+     570
+    ]
+   },
+   "5": {
+    "name": "Série de gauche",
+    "el": [
+     "Bumper7",
+     "Trigger9"
+    ],
+    "at": [
+     76,
+     924
+    ]
+   },
+   "6": {
+    "name": "Série de droite",
+    "el": [
+     "Bumper9",
+     "Trigger10"
+    ],
+    "at": [
+     807,
+     931
+    ]
+   },
+   "7": {
+    "name": "Couloir gauche",
+    "el": "Trigger5",
+    "at": [
+     71,
+     1172
+    ]
+   },
+   "8": {
+    "name": "Couloir droit",
+    "el": "Trigger6",
+    "at": [
+     814,
+     1181
+    ]
+   },
+   "9": {
+    "name": "Couloir bas gauche",
+    "el": "Trigger7",
+    "at": [
+     75,
+     1524
+    ]
+   },
+   "10": {
+    "name": "Bumpers",
+    "el": [
+     "Bumper1",
+     "Bumper2",
+     "Bumper3",
+     "Bumper4"
+    ],
+    "at": [
+     399,
+     707
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {
+     "1": "Couloirs",
+     "2": "Bonus",
+     "3": "Série",
+     "4": "Série",
+     "5": "Série",
+     "6": "Série",
+     "7": "100",
+     "8": "100",
+     "9": "Spécial",
+     "10": "Points"
+    },
+    "intro": "Marque *le plus de points possible* en 5 billes. Vise les parties gratuites à 1400, 1800, 2200 et 2600 points.",
+    "note": "Commence par le contact central [2] : c’est là qu’une série complète rapporte un bonus."
+   },
+   {
+    "title": "Les séries",
+    "tips": [
+     [
+      "Série centrale",
+      "Touche [2] trois fois pour allumer ses trois lumières. Au passage suivant, tu prends 50 points de bonus en plus des 10."
+     ],
+     [
+      "Autres séries",
+      "En [3], [4], [5] et [6], chaque passage vaut 10 points et allume une lumière de plus, jusqu’à trois."
+     ],
+     [
+      "Deux accès",
+      "Les séries [5] et [6] avancent aussi par un second passage, plus bas du même côté."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Couloirs du haut",
+      "En [1], un couloir allumé vaut 50 points au lieu de 10."
+     ],
+     [
+      "Couloirs de côté",
+      "Allumés, [7] et [8] valent 100 points au lieu de 10."
+     ],
+     [
+      "Spécial",
+      "[9] donne toujours 50 points. Si sa lumière est allumée, tu gagnes aussi une partie gratuite."
+     ],
+     [
+      "Bumpers et slings",
+      "Un bumper [10] ou un grand slingshot allumé vaut 10 points au lieu de 1."
+     ],
+     [
+      "Loterie",
+      "En fin de partie, si le dernier chiffre de ton score égale le numéro tiré, tu gagnes une partie gratuite."
+     ],
+     [
+      "Tilt",
+      "Secoue avec mesure : trop de coups rapprochés et la table bascule en tilt."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

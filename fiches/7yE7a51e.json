@@ -1,0 +1,196 @@
+{
+ "guide": {
+  "id": "wayne-s-world",
+  "vps": [
+   "7yE7a51e"
+  ],
+  "title": "Wayne's World",
+  "sub": "Original · 2020",
+  "source": "Rédigée pour Cyber Pinball d’après le texte de règles rangé dans la table.",
+  "shots": {
+   "1": {
+    "name": "Snake Lane",
+    "el": "sw38",
+    "at": [
+     58,
+     915
+    ]
+   },
+   "2": {
+    "name": "Vertical Ramp",
+    "el": "sw37",
+    "at": [
+     263,
+     1046
+    ]
+   },
+   "3": {
+    "name": "Left Orbit (spinner du haut)",
+    "el": "Spinner2",
+    "at": [
+     333,
+     213
+    ]
+   },
+   "4": {
+    "name": "Rampe droite",
+    "el": "sw19",
+    "at": [
+     683,
+     361
+    ]
+   },
+   "5": {
+    "name": "Cibles tombantes du bas",
+    "el": [
+     "sw24",
+     "sw23",
+     "sw22"
+    ],
+    "at": [
+     670,
+     811
+    ]
+   },
+   "6": {
+    "name": "Right Orbit (spinner de droite)",
+    "el": "Spinner1",
+    "at": [
+     796,
+     804
+    ]
+   },
+   "7": {
+    "name": "Rampe gauche",
+    "at": [
+     300,
+     830
+    ]
+   },
+   "8": {
+    "name": "Cibles du haut et Snake Run",
+    "el": [
+     "sw32",
+     "sw31",
+     "sw30"
+    ],
+    "at": [
+     587,
+     337
+    ]
+   },
+   "9": {
+    "name": "Cible Spot Letter",
+    "el": "sw28",
+    "at": [
+     691,
+     777
+    ]
+   },
+   "10": {
+    "name": "Cibles de valeur des lettres",
+    "el": [
+     "sw43",
+     "sw44"
+    ],
+    "at": [
+     361,
+     1010
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {
+     "1": "R",
+     "2": "A",
+     "3": "D",
+     "4": "I",
+     "5": "C",
+     "6": "A",
+     "7": "L",
+     "8": "Surprise",
+     "9": "Lettre",
+     "10": "Valeur"
+    },
+    "intro": "Allume les lettres *RADICAL*, verrouille deux billes, puis va chercher le jackpot *Mega-Million*.",
+    "note": "Commence par les grands tirs, une lettre chacun. Ces règles sont celles de Radical!, rangées dans la table : les noms à l'écran peuvent différer."
+   },
+   {
+    "title": "Multiball",
+    "paths": [
+     [
+      "r",
+      7
+     ]
+    ],
+    "steps": [
+     "Complète *RADICAL* pour allumer *Skate or Die*, le mode de verrouillage.",
+     "Verrouille une bille dans [1], [7] ou [4].",
+     "Complète à nouveau *RADICAL* : cette fois, le skill shot et les couloirs de retour ne donnent plus de lettre.",
+     "Verrouille la 2e bille : le multiball démarre.",
+     "Tire dans [7] pour le *Mega-Million*, de 3 à 10 millions. Il reste allumé un court instant après la perte d'une bille.",
+     "Recomplète les lettres et retourne au verrou pour le rallumer."
+    ]
+   },
+   {
+    "title": "Snake Run et Tail Sliders",
+    "tips": [
+     [
+      "Snake Run",
+      "Abats les cibles [8] pour lancer un compte à rebours, puis tire le Snake Run derrière elles ou [1]."
+     ],
+     [
+      "Récompense surprise",
+      "Au hasard : Skate or Die, Extra Ball, un million, des points mystère ou une prime liée à tes Tail Sliders ou à tes Verticals."
+     ],
+     [
+      "Tail Sliders",
+      "La 2e lettre A, celle de la rampe gauche, les allume. Boucle [7] depuis le flipper en haut à droite : 100 000 à chaque fois."
+     ],
+     [
+      "Millions",
+      "Tire [4] quand *Top Million* est allumé. Réussir le Snake Run le rallume."
+     ],
+     [
+      "Bottom Million",
+      "Compléter RADICAL l'allume pour un temps limité : fonce sur [9]."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Skill shot",
+      "Au lancement, envoie la bille dans [7] : tu gagnes la lettre allumée au moment où elle entre."
+     ],
+     [
+      "Valeur des lettres",
+      "Elle monte à chaque lettre et peut atteindre 1 million, mais retombe avec le temps. Touche les deux cibles [10] pour la relever."
+     ],
+     [
+      "Extra Ball",
+      "Allume les cinq lettres SNAKE avec [1]. Tire ensuite [2] en 5 secondes, ou vise le couloir de sortie droit les 5 secondes suivantes."
+     ],
+     [
+      "Kickback",
+      "Compléter RADICAL le rallume à gauche."
+     ],
+     [
+      "Bonus",
+      "Les cibles [8] montent le multiplicateur, jusqu'à 5X."
+     ],
+     [
+      "Lettre cachée",
+      "Abats les cibles [5] : tu prends le C ou tu allumes [9]."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

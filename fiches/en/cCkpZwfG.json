@@ -1,0 +1,177 @@
+{
+ "guide": {
+  "id": "aces-high",
+  "vps": [
+   "cCkpZwfG"
+  ],
+  "title": "Aces High",
+  "sub": "Bally · 1965",
+  "source": "Written for Cyber Pinball based on script excerpts from the table, read off the cabinet.",
+  "shots": {
+   "1": {
+    "name": "Top lanes",
+    "el": [
+     "Trigger1",
+     "Trigger2",
+     "Trigger3",
+     "Trigger4"
+    ],
+    "at": [
+     364,
+     434
+    ]
+   },
+   "2": {
+    "name": "Center target",
+    "el": "Bumper8",
+    "at": [
+     441,
+     1006
+    ]
+   },
+   "3": {
+    "name": "Top left target",
+    "el": "Bumper5",
+    "at": [
+     159,
+     371
+    ]
+   },
+   "4": {
+    "name": "Top right target",
+    "el": "Bumper6",
+    "at": [
+     668,
+     570
+    ]
+   },
+   "5": {
+    "name": "Left series",
+    "el": [
+     "Bumper7",
+     "Trigger9"
+    ],
+    "at": [
+     76,
+     924
+    ]
+   },
+   "6": {
+    "name": "Right series",
+    "el": [
+     "Bumper9",
+     "Trigger10"
+    ],
+    "at": [
+     807,
+     931
+    ]
+   },
+   "7": {
+    "name": "Left lane",
+    "el": "Trigger5",
+    "at": [
+     71,
+     1172
+    ]
+   },
+   "8": {
+    "name": "Right lane",
+    "el": "Trigger6",
+    "at": [
+     814,
+     1181
+    ]
+   },
+   "9": {
+    "name": "Bottom left lane",
+    "el": "Trigger7",
+    "at": [
+     75,
+     1524
+    ]
+   },
+   "10": {
+    "name": "Bumpers",
+    "el": [
+     "Bumper1",
+     "Bumper2",
+     "Bumper3",
+     "Bumper4"
+    ],
+    "at": [
+     399,
+     707
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "The goal",
+    "all": true,
+    "shots": {
+     "1": "Lanes",
+     "2": "Bonus",
+     "3": "Series",
+     "4": "Series",
+     "5": "Series",
+     "6": "Series",
+     "7": "100",
+     "8": "100",
+     "9": "Special",
+     "10": "Points"
+    },
+    "intro": "Score *as many points as possible* in 5 balls. Aim for free games at 1400, 1800, 2200 and 2600 points.",
+    "note": "Start with the center target [2]: that is where a complete series pays a bonus."
+   },
+   {
+    "title": "The series",
+    "tips": [
+     [
+      "Center series",
+      "Hit [2] three times to light its three lights. On your next pass, you take 50 bonus points in addition to the 10."
+     ],
+     [
+      "Other series",
+      "On [3], [4], [5] and [6], each pass is worth 10 points and lights one more light, up to three."
+     ],
+     [
+      "Two entries",
+      "The series [5] and [6] also advance through a second pass, lower on the same side."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Top lanes",
+      "On [1], a lit lane is worth 50 points instead of 10."
+     ],
+     [
+      "Side lanes",
+      "When lit, [7] and [8] are worth 100 points instead of 10."
+     ],
+     [
+      "Special",
+      "[9] always gives 50 points. If its light is on, you also win a free game."
+     ],
+     [
+      "Bumpers and slings",
+      "A bumper [10] or a large slingshot that is lit is worth 10 points instead of 1."
+     ],
+     [
+      "Lottery",
+      "At the end of the game, if the last digit of your score matches the drawn number, you win a free game."
+     ],
+     [
+      "Tilt",
+      "Nudge with care: too many close hits and the table tilts."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

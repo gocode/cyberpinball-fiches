@@ -1,0 +1,176 @@
+{
+ "guide": {
+  "id": "barbarella",
+  "vps": [
+   "_mCPooDf"
+  ],
+  "title": "Barbarella",
+  "sub": "Automaticos · 1972",
+  "source": "Rédigée pour Cyber Pinball d’après les extraits du script de la table, relevés par la borne.",
+  "shots": {
+   "1": {
+    "name": "Couloir 3",
+    "el": "TriggerTop3",
+    "at": [
+     306,
+     300
+    ]
+   },
+   "2": {
+    "name": "Couloir 6",
+    "el": "TriggerTop6",
+    "at": [
+     398,
+     300
+    ]
+   },
+   "3": {
+    "name": "Couloir 12",
+    "el": "TriggerTop12",
+    "at": [
+     491,
+     301
+    ]
+   },
+   "4": {
+    "name": "Couloir 9",
+    "el": "TriggerTop9",
+    "at": [
+     586,
+     299
+    ]
+   },
+   "5": {
+    "name": "Cible gauche",
+    "el": "TargetLeft1",
+    "at": [
+     197,
+     380
+    ]
+   },
+   "6": {
+    "name": "Cible droite",
+    "el": "TargetRight1",
+    "at": [
+     679,
+     385
+    ]
+   },
+   "7": {
+    "name": "Bumpers du 6",
+    "el": [
+     "Bumper1",
+     "Bumper5"
+    ],
+    "at": [
+     337,
+     510
+    ]
+   },
+   "8": {
+    "name": "Bumpers du 12",
+    "el": [
+     "Bumper2",
+     "Bumper3"
+    ],
+    "at": [
+     530,
+     510
+    ]
+   },
+   "9": {
+    "name": "Bumper central",
+    "el": "Bumper4",
+    "at": [
+     429,
+     677
+    ]
+   },
+   "10": {
+    "name": "Passage latéral gauche",
+    "el": "TriggerCenterLeft",
+    "at": [
+     55,
+     853
+    ]
+   },
+   "11": {
+    "name": "Passage latéral droit",
+    "el": "TriggerCenterRight",
+    "at": [
+     810,
+     853
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {
+     "1": "Allume 5",
+     "2": "Allume 7",
+     "3": "Allume 8",
+     "4": "Allume 6",
+     "5": "100 ou 1000",
+     "6": "100 ou 1000",
+     "7": "10 ou 100",
+     "8": "10 ou 100",
+     "9": "10 ou 100",
+     "10": "1000",
+     "11": "1000"
+    },
+    "intro": "Marque un maximum de points. *Commence par les quatre couloirs du haut* : ils rendent les cibles et les bumpers bien plus payants.",
+    "note": "Vise d’abord [1], [2], [3] et [4]."
+   },
+   {
+    "title": "Allumer le plateau",
+    "tips": [
+     [
+      "Couloirs du haut",
+      "Chacun des couloirs [1], [2], [3] et [4] rapporte 1000 points."
+     ],
+     [
+      "Cibles",
+      "Le couloir [1] allume la cible [5]. Le couloir [4] allume la cible [6]. Une cible allumée vaut 1000 au lieu de 100."
+     ],
+     [
+      "Bumpers",
+      "Le couloir [2] allume les bumpers [7]. Le couloir [3] allume les bumpers [8]. Allumés, ils passent de 10 à 100 points."
+     ],
+     [
+      "Bumper central",
+      "Le bumper [9] est allumé dès le départ : 100 points par coup."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Bonus",
+      "Il monte jusqu’à 12 crans et se compte à la fin de la bille. Il peut être doublé."
+     ],
+     [
+      "Passages latéraux",
+      "[10] et [11] rapportent 1000 points à chaque passage."
+     ],
+     [
+      "Parties gratuites",
+      "Atteins les paliers de score affichés sur la carte de la table."
+     ],
+     [
+      "Loterie",
+      "En fin de partie, si le dernier chiffre de ton score sort au tirage, tu gagnes une partie."
+     ],
+     [
+      "Tilt",
+      "Ne secoue pas trop : trois coups rapprochés coupent les flippers."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

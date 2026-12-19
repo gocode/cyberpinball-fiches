@@ -1,0 +1,196 @@
+{
+ "guide": {
+  "id": "wayne-s-world",
+  "vps": [
+   "7yE7a51e"
+  ],
+  "title": "Wayne's World",
+  "sub": "Original · 2020",
+  "source": "Written for Cyber Pinball from the rules text stored in the table.",
+  "shots": {
+   "1": {
+    "name": "Snake Lane",
+    "el": "sw38",
+    "at": [
+     58,
+     915
+    ]
+   },
+   "2": {
+    "name": "Vertical Ramp",
+    "el": "sw37",
+    "at": [
+     263,
+     1046
+    ]
+   },
+   "3": {
+    "name": "Left Orbit (top spinner)",
+    "el": "Spinner2",
+    "at": [
+     333,
+     213
+    ]
+   },
+   "4": {
+    "name": "Right ramp",
+    "el": "sw19",
+    "at": [
+     683,
+     361
+    ]
+   },
+   "5": {
+    "name": "Bottom drop targets",
+    "el": [
+     "sw24",
+     "sw23",
+     "sw22"
+    ],
+    "at": [
+     670,
+     811
+    ]
+   },
+   "6": {
+    "name": "Right Orbit (right spinner)",
+    "el": "Spinner1",
+    "at": [
+     796,
+     804
+    ]
+   },
+   "7": {
+    "name": "Left ramp",
+    "at": [
+     300,
+     830
+    ]
+   },
+   "8": {
+    "name": "Top targets and Snake Run",
+    "el": [
+     "sw32",
+     "sw31",
+     "sw30"
+    ],
+    "at": [
+     587,
+     337
+    ]
+   },
+   "9": {
+    "name": "Spot Letter target",
+    "el": "sw28",
+    "at": [
+     691,
+     777
+    ]
+   },
+   "10": {
+    "name": "Letter value targets",
+    "el": [
+     "sw43",
+     "sw44"
+    ],
+    "at": [
+     361,
+     1010
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "The goal",
+    "all": true,
+    "shots": {
+     "1": "R",
+     "2": "A",
+     "3": "D",
+     "4": "I",
+     "5": "C",
+     "6": "A",
+     "7": "L",
+     "8": "Surprise",
+     "9": "Letter",
+     "10": "Value"
+    },
+    "intro": "Light up the *RADICAL* letters, lock two balls, then go for the *Mega-Million* jackpot.",
+    "note": "Start with the big shots, one letter each. These are the Radical! rules stored in the table: on-screen names may differ."
+   },
+   {
+    "title": "Multiball",
+    "paths": [
+     [
+      "r",
+      7
+     ]
+    ],
+    "steps": [
+     "Complete *RADICAL* to light *Skate or Die*, the lock mode.",
+     "Lock a ball in [1], [7] or [4].",
+     "Complete *RADICAL* again: this time, the skill shot and return lanes no longer give a letter.",
+     "Lock the 2nd ball: multiball starts.",
+     "Shoot [7] for the *Mega-Million*, from 3 to 10 million. It stays lit briefly after a ball is lost.",
+     "Complete the letters again and return to the lock to relight it."
+    ]
+   },
+   {
+    "title": "Snake Run and Tail Sliders",
+    "tips": [
+     [
+      "Snake Run",
+      "Clear the [8] targets to start a countdown, then shoot the Snake Run behind them or [1]."
+     ],
+     [
+      "Surprise reward",
+      "Random: Skate or Die, Extra Ball, one million, mystery points, or a bonus tied to your Tail Sliders or Verticals."
+     ],
+     [
+      "Tail Sliders",
+      "The 2nd A, the one on the left ramp, lights them. Loop [7] from the top-right flipper: 100,000 each time."
+     ],
+     [
+      "Millions",
+      "Shoot [4] when *Top Million* is lit. Completing the Snake Run relights it."
+     ],
+     [
+      "Bottom Million",
+      "Completing RADICAL lights it for a limited time: go for [9]."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Skill shot",
+      "At launch, send the ball into [7]: you win the lit letter when it enters."
+     ],
+     [
+      "Letter value",
+      "It rises with each letter and can reach 1 million, but drops back over time. Hit both [10] targets to raise it."
+     ],
+     [
+      "Extra Ball",
+      "Light all five SNAKE letters with [1]. Then shoot [2] within 5 seconds, or aim for the right exit lane during the following 5 seconds."
+     ],
+     [
+      "Kickback",
+      "Completing RADICAL relights it on the left."
+     ],
+     [
+      "Bonus",
+      "The [8] targets raise the multiplier, up to 5X."
+     ],
+     [
+      "Hidden letter",
+      "Clear the [5] targets: you take the C or light [9]."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

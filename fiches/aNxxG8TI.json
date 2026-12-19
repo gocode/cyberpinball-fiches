@@ -1,0 +1,200 @@
+{
+ "guide": {
+  "id": "o-brother-where-art-thou",
+  "vps": [
+   "aNxxG8TI"
+  ],
+  "title": "O Brother, Where Art Thou",
+  "sub": "Original · 2021",
+  "source": "Rédigée pour Cyber Pinball d’après le texte de règles rangé dans la table, les extraits du script de la table, relevés par la borne.",
+  "shots": {
+   "1": {
+    "name": "Trou de personnage gauche",
+    "el": "Kicker1",
+    "at": [
+     149,
+     759
+    ]
+   },
+   "2": {
+    "name": "Trou de personnage droit",
+    "el": "Kicker2",
+    "at": [
+     790,
+     687
+    ]
+   },
+   "3": {
+    "name": "Trou de personnage en haut à droite",
+    "el": "Kicker3",
+    "at": [
+     842,
+     240
+    ]
+   },
+   "4": {
+    "name": "Quatrième trou",
+    "el": "Kicker4",
+    "at": [
+     649,
+     473
+    ]
+   },
+   "5": {
+    "name": "Rampe gauche",
+    "el": "FrogRampTrigger",
+    "at": [
+     105,
+     449
+    ]
+   },
+   "6": {
+    "name": "Rampe droite",
+    "el": "WireRampTrigger",
+    "at": [
+     844,
+     650
+    ]
+   },
+   "7": {
+    "name": "Cible Stokes",
+    "el": "StokesSU",
+    "at": [
+     45,
+     1060
+    ]
+   },
+   "8": {
+    "name": "Cible Vernon",
+    "el": "VernonSU",
+    "at": [
+     70,
+     1023
+    ]
+   },
+   "9": {
+    "name": "Cible Dapper Dan",
+    "el": "DapperDanSU",
+    "at": [
+     404,
+     415
+    ]
+   },
+   "10": {
+    "name": "Cible FOP",
+    "el": "FOPSU",
+    "at": [
+     260,
+     506
+    ]
+   },
+   "11": {
+    "name": "Couloirs clés du haut",
+    "el": [
+     "Key1RO",
+     "Key2RO",
+     "Key3RO"
+    ],
+    "at": [
+     648,
+     155
+    ]
+   },
+   "12": {
+    "name": "Couloirs clés du bas",
+    "el": [
+     "Key5RO",
+     "Key4RO"
+    ],
+    "at": [
+     122,
+     1332
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {
+     "1": "Lock",
+     "2": "Lock",
+     "3": "Lock",
+     "4": "Points",
+     "5": "Objets",
+     "6": "Objets",
+     "7": "Stokes",
+     "8": "Vernon",
+     "9": "Bumpers on",
+     "10": "Bumpers off",
+     "11": "Clés",
+     "12": "Clés"
+    },
+    "intro": "Pars à la recherche du *Treasure*. Étape après étape, suis les voyants qui clignotent.",
+    "note": "Commence par verrouiller des billes dans les trous [1], [2] et [3]."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Verrouille des billes dans les trois trous de personnages [1], [2] et [3] pour lancer le multiball.",
+     "Chacun de ces trous rapporte 3000 points.",
+     "Quand le voyant multiball clignote, le trou [4] vaut 5000 points au lieu de 1000.",
+     "Revenu à une seule bille, pars chercher les objets et personnages de l'étape.",
+     "Une fois l'étape réunie, verrouille à nouveau pour relancer un multiball."
+    ]
+   },
+   {
+    "title": "Objets et personnages",
+    "tips": [
+     [
+      "Le principe",
+      "À une seule bille, les voyants désignent ce qui te manque. Réussis le tir pour le récupérer et avancer."
+     ],
+     [
+      "Rampe gauche",
+      "Vise [5] pour Mic ou Frog. Moonshine s'y prend aussi, une fois Frog obtenue."
+     ],
+     [
+      "Rampe droite",
+      "Vise [6] pour Handcar, Machine Gun ou Flour."
+     ],
+     [
+      "Stokes et Vernon",
+      "Touche les cibles [7] et [8] quand leur voyant clignote."
+     ],
+     [
+      "Ring",
+      "Entre dans le trou [4] quand le voyant Ring clignote."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Multiplicateur",
+      "Abats les cibles tombantes pour compléter BONA, puis FIDE, et faire monter le multiplicateur."
+     ],
+     [
+      "Clés",
+      "Allume les cinq clés dans les couloirs [11] et [12] pour doubler le multiplicateur. Les flippers déplacent les voyants."
+     ],
+     [
+      "Extra ball",
+      "Réunis la série de clés trois fois pour gagner une bille supplémentaire."
+     ],
+     [
+      "Bumpers",
+      "La cible [9] donne 1000 points et allume les bumpers, qui passent à 100 points. La cible [10] les éteint."
+     ],
+     [
+      "Slingshots",
+      "Tous les 20 coups de slingshot, tu touches 1000 points de plus."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

@@ -1,0 +1,116 @@
+{
+ "guide": {
+  "id": "fireball-xl5",
+  "vps": [
+   "3qz1-rgCNx"
+  ],
+  "title": "Fireball XL5",
+  "sub": "Original · 2024",
+  "source": "Written for Cyber Pinball from excerpts of the table's script, read off the cabinet, instruction card (workshop copy).",
+  "shots": {
+   "1": {
+    "name": "Spinner",
+    "el": "Spinner001",
+    "at": [
+     794,
+     572
+    ]
+   },
+   "2": {
+    "name": "Drop targets",
+    "el": [
+     "Top_Target001",
+     "Top_Target002",
+     "Top_Target003",
+     "Jackpot_Target"
+    ],
+    "at": [
+     62,
+     139
+    ]
+   },
+   "3": {
+    "name": "Left kickback",
+    "el": "KickBack",
+    "at": [
+     54,
+     1736
+    ]
+   },
+   "4": {
+    "name": "Right kickback",
+    "el": "KickBack2",
+    "at": [
+     821,
+     1741
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "The goal",
+    "all": true,
+    "shots": {
+     "1": "Lights",
+     "2": "Jackpot",
+     "3": "Save",
+     "4": "Save"
+    },
+    "intro": "Complete the table's *missions*. It also unlocks a big *Wizard Multiball*.",
+    "note": "Start with the skill shot, then work the spinner [1] and the targets."
+   },
+   {
+    "title": "Missions and targets",
+    "tips": [
+     [
+      "Spinner",
+      "Spin the spinner [1] to light up lights."
+     ],
+     [
+      "Targets and jackpot",
+      "Knock down the drop targets [2] to reach the jackpot."
+     ],
+     [
+      "Target Bank",
+      "Finish the target set to light the alerts."
+     ],
+     [
+      "Alien Drops",
+      "Destroy the aliens' falling targets."
+     ],
+     [
+      "UFO",
+      "Complete the saucers to advance."
+     ],
+     [
+      "Zoom",
+      "Light Zoom to get modifiers."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Skill shot",
+      "Make it on the launch to light all the lanes."
+     ],
+     [
+      "Ball save",
+      "It starts when the ball leaves the launch lane. Setting read off the cabinet: 7 seconds."
+     ],
+     [
+      "Kickbacks",
+      "They send you back into play [3] [4], then turn off shortly after. During Wizard mode, they stay active."
+     ],
+     [
+      "Bonus",
+      "Light the bonus jackpot to make your end-of-ball bonus grow."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

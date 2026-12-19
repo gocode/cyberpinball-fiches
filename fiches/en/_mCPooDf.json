@@ -1,0 +1,176 @@
+{
+ "guide": {
+  "id": "barbarella",
+  "vps": [
+   "_mCPooDf"
+  ],
+  "title": "Barbarella",
+  "sub": "Automaticos · 1972",
+  "source": "Written for Cyber Pinball from excerpts of the table's script, captured from the cabinet.",
+  "shots": {
+   "1": {
+    "name": "Lane 3",
+    "el": "TriggerTop3",
+    "at": [
+     306,
+     300
+    ]
+   },
+   "2": {
+    "name": "Lane 6",
+    "el": "TriggerTop6",
+    "at": [
+     398,
+     300
+    ]
+   },
+   "3": {
+    "name": "Lane 12",
+    "el": "TriggerTop12",
+    "at": [
+     491,
+     301
+    ]
+   },
+   "4": {
+    "name": "Lane 9",
+    "el": "TriggerTop9",
+    "at": [
+     586,
+     299
+    ]
+   },
+   "5": {
+    "name": "Left target",
+    "el": "TargetLeft1",
+    "at": [
+     197,
+     380
+    ]
+   },
+   "6": {
+    "name": "Right target",
+    "el": "TargetRight1",
+    "at": [
+     679,
+     385
+    ]
+   },
+   "7": {
+    "name": "Bumpers of 6",
+    "el": [
+     "Bumper1",
+     "Bumper5"
+    ],
+    "at": [
+     337,
+     510
+    ]
+   },
+   "8": {
+    "name": "Bumpers of 12",
+    "el": [
+     "Bumper2",
+     "Bumper3"
+    ],
+    "at": [
+     530,
+     510
+    ]
+   },
+   "9": {
+    "name": "Center bumper",
+    "el": "Bumper4",
+    "at": [
+     429,
+     677
+    ]
+   },
+   "10": {
+    "name": "Left side passage",
+    "el": "TriggerCenterLeft",
+    "at": [
+     55,
+     853
+    ]
+   },
+   "11": {
+    "name": "Right side passage",
+    "el": "TriggerCenterRight",
+    "at": [
+     810,
+     853
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "The goal",
+    "all": true,
+    "shots": {
+     "1": "Light 5",
+     "2": "Light 7",
+     "3": "Light 8",
+     "4": "Light 6",
+     "5": "100 or 1000",
+     "6": "100 or 1000",
+     "7": "10 or 100",
+     "8": "10 or 100",
+     "9": "10 or 100",
+     "10": "1000",
+     "11": "1000"
+    },
+    "intro": "Score as many points as you can. *Start with the four upper lanes*: they make the targets and bumpers worth much more.",
+    "note": "Aim for [1], [2], [3] and [4] first."
+   },
+   {
+    "title": "Lighting up the playfield",
+    "tips": [
+     [
+      "Upper lanes",
+      "Each of the lanes [1], [2], [3] and [4] scores 1000 points."
+     ],
+     [
+      "Targets",
+      "Lane [1] lights target [5]. Lane [4] lights target [6]. A lit target is worth 1000 instead of 100."
+     ],
+     [
+      "Bumpers",
+      "Lane [2] lights bumpers [7]. Lane [3] lights bumpers [8]. Once lit, they go from 10 to 100 points."
+     ],
+     [
+      "Center bumper",
+      "Bumper [9] is lit from the start: 100 points per hit."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Bonus",
+      "It climbs up to 12 steps and is counted at the end of the ball. It can be doubled."
+     ],
+     [
+      "Side passages",
+      "[10] and [11] score 1000 points each time you pass through."
+     ],
+     [
+      "Free games",
+      "Reach the score levels shown on the table's card."
+     ],
+     [
+      "Lottery",
+      "At the end of the game, if the last digit of your score comes up in the draw, you win a game."
+     ],
+     [
+      "Tilt",
+      "Don't shake too hard: three hits in quick succession cut the flippers."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

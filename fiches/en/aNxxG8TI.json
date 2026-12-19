@@ -1,0 +1,200 @@
+{
+ "guide": {
+  "id": "o-brother-where-art-thou",
+  "vps": [
+   "aNxxG8TI"
+  ],
+  "title": "O Brother, Where Art Thou",
+  "sub": "Original · 2021",
+  "source": "Written for Cyber Pinball based on the rules text stored in the table, and script excerpts read from the cabinet.",
+  "shots": {
+   "1": {
+    "name": "Left character hole",
+    "el": "Kicker1",
+    "at": [
+     149,
+     759
+    ]
+   },
+   "2": {
+    "name": "Right character hole",
+    "el": "Kicker2",
+    "at": [
+     790,
+     687
+    ]
+   },
+   "3": {
+    "name": "Upper right character hole",
+    "el": "Kicker3",
+    "at": [
+     842,
+     240
+    ]
+   },
+   "4": {
+    "name": "Fourth hole",
+    "el": "Kicker4",
+    "at": [
+     649,
+     473
+    ]
+   },
+   "5": {
+    "name": "Left ramp",
+    "el": "FrogRampTrigger",
+    "at": [
+     105,
+     449
+    ]
+   },
+   "6": {
+    "name": "Right ramp",
+    "el": "WireRampTrigger",
+    "at": [
+     844,
+     650
+    ]
+   },
+   "7": {
+    "name": "Stokes target",
+    "el": "StokesSU",
+    "at": [
+     45,
+     1060
+    ]
+   },
+   "8": {
+    "name": "Vernon target",
+    "el": "VernonSU",
+    "at": [
+     70,
+     1023
+    ]
+   },
+   "9": {
+    "name": "Dapper Dan target",
+    "el": "DapperDanSU",
+    "at": [
+     404,
+     415
+    ]
+   },
+   "10": {
+    "name": "FOP target",
+    "el": "FOPSU",
+    "at": [
+     260,
+     506
+    ]
+   },
+   "11": {
+    "name": "Upper key lanes",
+    "el": [
+     "Key1RO",
+     "Key2RO",
+     "Key3RO"
+    ],
+    "at": [
+     648,
+     155
+    ]
+   },
+   "12": {
+    "name": "Lower key lanes",
+    "el": [
+     "Key5RO",
+     "Key4RO"
+    ],
+    "at": [
+     122,
+     1332
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "The goal",
+    "all": true,
+    "shots": {
+     "1": "Lock",
+     "2": "Lock",
+     "3": "Lock",
+     "4": "Points",
+     "5": "Items",
+     "6": "Items",
+     "7": "Stokes",
+     "8": "Vernon",
+     "9": "Bumpers on",
+     "10": "Bumpers off",
+     "11": "Keys",
+     "12": "Keys"
+    },
+    "intro": "Go in search of the *Treasure*. Follow the flashing lights, step by step.",
+    "note": "Start by locking balls in holes [1], [2] and [3]."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Lock balls in the three character holes [1], [2] and [3] to start the multiball.",
+     "Each of these holes is worth 3000 points.",
+     "When the multiball light flashes, hole [4] is worth 5000 points instead of 1000.",
+     "Once back to a single ball, go collect the items and characters for the step.",
+     "Once the step is complete, lock again to restart a multiball."
+    ]
+   },
+   {
+    "title": "Items and characters",
+    "tips": [
+     [
+      "The principle",
+      "With a single ball, the lights show what you are missing. Make the shot to collect it and move forward."
+     ],
+     [
+      "Left ramp",
+      "Aim for [5] to get Mic or Frog. Moonshine also uses it, once Frog is obtained."
+     ],
+     [
+      "Right ramp",
+      "Aim for [6] to get Handcar, Machine Gun or Flour."
+     ],
+     [
+      "Stokes and Vernon",
+      "Hit targets [7] and [8] when their light flashes."
+     ],
+     [
+      "Ring",
+      "Enter hole [4] when the Ring light flashes."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Multiplier",
+      "Knock down the drop targets to complete BONA, then FIDE, to raise the multiplier."
+     ],
+     [
+      "Keys",
+      "Light all five keys in lanes [11] and [12] to double the multiplier. The flippers move the lights."
+     ],
+     [
+      "Extra ball",
+      "Complete the key series three times to earn an extra ball."
+     ],
+     [
+      "Bumpers",
+      "Target [9] is worth 1000 points and lights the bumpers, which go up to 100 points. Target [10] turns them off."
+     ],
+     [
+      "Slingshots",
+      "Every 20 slingshot hits, you score 1000 extra points."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}
