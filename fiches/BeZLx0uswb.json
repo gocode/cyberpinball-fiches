@@ -1,0 +1,72 @@
+{
+ "guide": {
+  "id": "gamatron",
+  "vps": [
+   "BeZLx0uswb"
+  ],
+  "title": "Gamatron",
+  "sub": "Sonic · 1986",
+  "source": "Rédigée pour Cyber Pinball d’après le texte de règles rangé dans la table.",
+  "shots": {
+   "1": {
+    "name": "Spinner gauche",
+    "el": "Spinner1",
+    "at": [
+     103,
+     805
+    ]
+   },
+   "2": {
+    "name": "Spinner droit",
+    "el": "Spinner2",
+    "at": [
+     711,
+     997
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {
+     "1": "Valeur",
+     "2": "Multiball"
+    },
+    "intro": "Marque un maximum de points. *Le multiball* est un gros moment à aller chercher.",
+    "note": "Lance le multiball et fais progresser le spinner gauche [1]."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Démarre le multiball : il rapporte beaucoup de points.",
+     "Pendant le multiball, fais tourner à fond le spinner droit [2].",
+     "Évite le spinner gauche [1] : de ce côté, tes billes se font de nouveau bloquer."
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Spinner gauche",
+      "Hors multiball, fais-le progresser : il prend une belle valeur."
+     ],
+     [
+      "WoW",
+      "À chercher notamment à la cible du multiplicateur de bonus."
+     ],
+     [
+      "Réglages",
+      "Si WoW et Special sont réglés sur des points, traite-les comme des jackpots."
+     ],
+     [
+      "Extra ball",
+      "Si la table est réglée pour en donner, elle vaut la peine d'être chassée."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

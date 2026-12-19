@@ -1,0 +1,80 @@
+{
+ "guide": {
+  "id": "spider-man-black-suited",
+  "vps": [
+   "UamNqqcBiF"
+  ],
+  "title": "Spider-Man (Black Suited)",
+  "sub": "Stern · 2007",
+  "source": "Written for Cyber Pinball based on the rules text stored in the table.",
+  "shots": {
+   "1": {
+    "name": "Right hole",
+    "el": "sw36",
+    "at": [
+     754,
+     600
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "The goal",
+    "all": true,
+    "shots": {
+     "1": "Doc Ock"
+    },
+    "intro": "Face the villains and *beat them* to light the big rewards.",
+    "note": "Start with the white web arrows when they are lit: they set up the start of a mode."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Hit the isolated white targets to light the green lock arrows.",
+     "When they are lit, shoot the left and right loops.",
+     "Lock your balls there to start multiball."
+    ]
+   },
+   {
+    "title": "The villains",
+    "tips": [
+     [
+      "Green Goblin",
+      "Aim for the green targets."
+     ],
+     [
+      "Doc Ock",
+      "Send the ball into the right hole [1]."
+     ],
+     [
+      "Sandman",
+      "Aim for the yellow targets."
+     ],
+     [
+      "Venom",
+      "Shoot the side ramp with the upper flipper."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Rewards",
+      "Beating the villains once lights Extra Ball, twice Battle Royale, three times Special."
+     ],
+     [
+      "Combos and jackpots",
+      "Shoot the red spider arrows when they flash."
+     ],
+     [
+      "Web",
+      "A lit white arrow collects the web value and lights the start of a mode."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

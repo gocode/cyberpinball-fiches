@@ -1,0 +1,80 @@
+{
+ "guide": {
+  "id": "the-shining",
+  "vps": [
+   "NfGo4bpY"
+  ],
+  "title": "The Shining",
+  "sub": "Original · 2022",
+  "source": "Written for Cyber Pinball based on the rules text stored in the table.",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Hit the *central kicker* to advance through the story, up to the showdown with *Wendy*.",
+    "note": "Start by aiming for the central kicker: four hits are enough for the first step."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Send four balls into the left *multiball chamber*: you start a multiball with 5 balls or more, depending on the balls you already have.",
+     "On the right, the *multiball ramp*, marked with green arrows, starts a 2-ball multiball.",
+     "During a multiball, \"fix\" *Wendy* to receive even more balls."
+    ]
+   },
+   {
+    "title": "Facing Wendy",
+    "steps": [
+     "Hit the central kicker 4 times to neutralize *Dick Hallorann*. The kickbacks activate.",
+     "Hit it 4 more times to punish *Danny*.",
+     "Then face the ultimate enemy: *Wendy*."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Bumpers",
+      "Hit them 100 times for 32,000 points. The circle of lights on the playfield shows your progress."
+     ],
+     [
+      "Overlook Hotel",
+      "When the hotel image flashes, hit it: 10K, then 25K, then 75K."
+     ],
+     [
+      "Grady Girls",
+      "When they start spinning, aim for the spinning disc: 5K per hit."
+     ],
+     [
+      "Drop Targets",
+      "Clear the row: its value goes up each time."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Bottom-left room",
+      "Send the ball into it for a random reward."
+     ],
+     [
+      "Extra ball",
+      "You earn it at 400K points."
+     ],
+     [
+      "Bat",
+      "Each bat hit on the ball is worth 10K."
+     ],
+     [
+      "Music",
+      "The left MagnaSave changes the song."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

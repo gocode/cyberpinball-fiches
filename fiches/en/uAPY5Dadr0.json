@@ -1,0 +1,176 @@
+{
+ "guide": {
+  "id": "mega-man",
+  "vps": [
+   "uAPY5Dadr0"
+  ],
+  "title": "Mega Man",
+  "sub": "Original · 2023",
+  "source": "Written for Cyber Pinball based on the rules text stored in the table.",
+  "shots": {
+   "1": {
+    "name": "Snake Lane",
+    "el": "sw38",
+    "at": [
+     58,
+     915
+    ]
+   },
+   "2": {
+    "name": "Vertical ramp",
+    "el": "sw37",
+    "at": [
+     263,
+     1046
+    ]
+   },
+   "3": {
+    "name": "Top spinner",
+    "el": "Spinner2",
+    "at": [
+     333,
+     213
+    ]
+   },
+   "4": {
+    "name": "Right ramp",
+    "el": "sw19",
+    "at": [
+     683,
+     361
+    ]
+   },
+   "5": {
+    "name": "Bottom drop targets",
+    "el": [
+     "sw22",
+     "sw23",
+     "sw24"
+    ],
+    "at": [
+     670,
+     811
+    ]
+   },
+   "6": {
+    "name": "Right spinner",
+    "el": "Spinner1",
+    "at": [
+     796,
+     804
+    ]
+   },
+   "7": {
+    "name": "Left ramp",
+    "at": [
+     310,
+     830
+    ]
+   },
+   "8": {
+    "name": "Top drop targets",
+    "el": [
+     "sw30",
+     "sw31",
+     "sw32"
+    ],
+    "at": [
+     587,
+     337
+    ]
+   },
+   "9": {
+    "name": "Hidden target",
+    "el": "sw28",
+    "at": [
+     691,
+     777
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "The goal",
+    "all": true,
+    "shots": {
+     "1": "Letter 1",
+     "2": "Letter 2",
+     "3": "Letter 3",
+     "4": "Letter 4",
+     "5": "Letter 5",
+     "6": "Letter 6",
+     "7": "Letter 7",
+     "8": "Snake Run",
+     "9": "Bonus letter"
+    },
+    "intro": "Light the *7 letters*, lock *2 balls*, then go for the *Mega-Million* in multiball.",
+    "note": "Start with shots [1] to [7]: each one gives a letter."
+   },
+   {
+    "title": "Multiball",
+    "paths": [
+     [
+      "r",
+      7
+     ]
+    ],
+    "steps": [
+     "Complete the 7 letters to start Skate or Die.",
+     "Lock one ball in [1], [4] or [7].",
+     "Redo the 7 letters. This time, neither the skill shot nor the return lanes will help you.",
+     "Lock the 2nd ball: multiball starts.",
+     "Shoot [7] for the Mega-Million, from 3 to 10 million picked at random.",
+     "Ball lost? The Mega-Million only stays lit for a short moment. Hurry."
+    ]
+   },
+   {
+    "title": "Other modes",
+    "tips": [
+     [
+      "Snake Run",
+      "Knock down the [8] targets, then quickly aim for the Snake Run lane behind them, or [1]. You win a random reward."
+     ],
+     [
+      "Tail Slider",
+      "Lit with the letter from shot [6]. Chain the [7] ramp from the upper-right flipper: 100,000 each time."
+     ],
+     [
+      "Million",
+      "The [4] ramp pays 1 million when Top Million is lit. Snake Run relights it."
+     ],
+     [
+      "Bottom Million",
+      "After the 7 letters, quickly aim for the hidden target [9] behind the [5] targets."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Skill shot",
+      "The letters scroll: send the ball into the [7] ramp to take the one that is lit."
+     ],
+     [
+      "Letter value",
+      "It goes up with each letter collected, up to 1 million. Chain them before it drops back."
+     ],
+     [
+      "Kickback",
+      "The 7 letters relight it."
+     ],
+     [
+      "Extra Ball",
+      "Light the 5 SNAKE letters via [1], or repeat the [2] ramp. Then quickly aim for [2], then the right outer lane."
+     ],
+     [
+      "Bonus",
+      "[8] targets raise the multiplier, up to 5X."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

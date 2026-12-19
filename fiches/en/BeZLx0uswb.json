@@ -1,0 +1,72 @@
+{
+ "guide": {
+  "id": "gamatron",
+  "vps": [
+   "BeZLx0uswb"
+  ],
+  "title": "Gamatron",
+  "sub": "Sonic · 1986",
+  "source": "Written for Cyber Pinball based on the rules text stored in the table.",
+  "shots": {
+   "1": {
+    "name": "Left spinner",
+    "el": "Spinner1",
+    "at": [
+     103,
+     805
+    ]
+   },
+   "2": {
+    "name": "Right spinner",
+    "el": "Spinner2",
+    "at": [
+     711,
+     997
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "Goal",
+    "all": true,
+    "shots": {
+     "1": "Value",
+     "2": "Multiball"
+    },
+    "intro": "Score as many points as you can. *Multiball* is a big moment to go for.",
+    "note": "Start multiball and build up the left spinner [1]."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Start multiball: it scores a lot of points.",
+     "During multiball, spin the right spinner [2] as hard as you can.",
+     "Avoid the left spinner [1]: on that side, your balls get stuck again."
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Left spinner",
+      "Outside multiball, build it up: it's worth a good value."
+     ],
+     [
+      "WoW",
+      "Aim for it, especially at the bonus multiplier target."
+     ],
+     [
+      "Settings",
+      "If WoW and Special are set to points, treat them like jackpots."
+     ],
+     [
+      "Extra ball",
+      "If the table is set to award them, it's worth chasing."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

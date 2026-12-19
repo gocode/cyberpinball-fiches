@@ -1,0 +1,80 @@
+{
+ "guide": {
+  "id": "the-shining",
+  "vps": [
+   "NfGo4bpY"
+  ],
+  "title": "The Shining",
+  "sub": "Original · 2022",
+  "source": "Rédigée pour Cyber Pinball d’après le texte de règles rangé dans la table.",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Frappe le *kicker central* pour avancer dans l’histoire, jusqu’à l’affrontement avec *Wendy*.",
+    "note": "Commence par viser le kicker central : quatre coups suffisent pour la première étape."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Envoie quatre billes dans la *chambre multiball* de gauche : tu lances un multiball à 5 billes ou plus, selon les billes que tu as déjà.",
+     "À droite, la *rampe multiball*, marquée de flèches vertes, donne un multiball à 2 billes.",
+     "Pendant un multiball, « corrige » *Wendy* pour recevoir encore plus de billes."
+    ]
+   },
+   {
+    "title": "Face à Wendy",
+    "steps": [
+     "Touche 4 fois le kicker central pour neutraliser *Dick Hallorann*. Les kickbacks s’activent.",
+     "Touche-le encore 4 fois pour punir *Danny*.",
+     "Affronte ensuite l’ennemie ultime : *Wendy*."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Bumpers",
+      "Touche-les 100 fois pour 32 000 points. Le cercle de lumières sur le plateau montre ta progression."
+     ],
+     [
+      "Overlook Hotel",
+      "Quand l’image de l’hôtel clignote, frappe-la : 10K, puis 25K, puis 75K."
+     ],
+     [
+      "Filles de Grady",
+      "Quand elles se mettent à tourner, vise le disque tournant : 5K par touche."
+     ],
+     [
+      "Cibles tombantes",
+      "Vide la rangée : sa valeur monte à chaque fois."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Salle en bas à gauche",
+      "Envoie la bille dedans pour une récompense au hasard."
+     ],
+     [
+      "Extra ball",
+      "Tu la gagnes à 400K points."
+     ],
+     [
+      "Batte",
+      "Chaque coup de batte sur la bille rapporte 10K."
+     ],
+     [
+      "Musique",
+      "Le MagnaSave gauche change de morceau."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

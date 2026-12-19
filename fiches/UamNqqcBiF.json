@@ -1,0 +1,80 @@
+{
+ "guide": {
+  "id": "spider-man-black-suited",
+  "vps": [
+   "UamNqqcBiF"
+  ],
+  "title": "Spider-Man (Black Suited)",
+  "sub": "Stern · 2007",
+  "source": "Rédigée pour Cyber Pinball d’après le texte de règles rangé dans la table.",
+  "shots": {
+   "1": {
+    "name": "Trou à droite",
+    "el": "sw36",
+    "at": [
+     754,
+     600
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {
+     "1": "Doc Ock"
+    },
+    "intro": "Affronte les méchants et *bats-les* pour allumer les grosses récompenses.",
+    "note": "Commence par les flèches blanches en toile quand elles sont allumées : elles préparent le lancement d'un mode."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Touche les cibles blanches isolées pour allumer les flèches vertes de lock.",
+     "Quand elles sont allumées, tire dans les boucles gauche et droite.",
+     "Bloque-y tes billes pour lancer le multiball."
+    ]
+   },
+   {
+    "title": "Les méchants",
+    "tips": [
+     [
+      "Green Goblin",
+      "Vise les cibles vertes."
+     ],
+     [
+      "Doc Ock",
+      "Envoie la bille dans le trou à droite [1]."
+     ],
+     [
+      "Sandman",
+      "Vise les cibles jaunes."
+     ],
+     [
+      "Venom",
+      "Tire la rampe latérale avec le flipper du haut."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Récompenses",
+      "Battre les méchants une fois allume Extra Ball, deux fois Battle Royale, trois fois Special."
+     ],
+     [
+      "Combos et jackpots",
+      "Tire les flèches rouges à araignée quand elles clignotent."
+     ],
+     [
+      "Toile",
+      "Une flèche blanche allumée encaisse la valeur de toile et allume le lancement d'un mode."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

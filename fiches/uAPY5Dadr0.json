@@ -1,0 +1,176 @@
+{
+ "guide": {
+  "id": "mega-man",
+  "vps": [
+   "uAPY5Dadr0"
+  ],
+  "title": "Mega Man",
+  "sub": "Original · 2023",
+  "source": "Rédigée pour Cyber Pinball d’après le texte de règles rangé dans la table.",
+  "shots": {
+   "1": {
+    "name": "Snake Lane",
+    "el": "sw38",
+    "at": [
+     58,
+     915
+    ]
+   },
+   "2": {
+    "name": "Rampe verticale",
+    "el": "sw37",
+    "at": [
+     263,
+     1046
+    ]
+   },
+   "3": {
+    "name": "Spinner du haut",
+    "el": "Spinner2",
+    "at": [
+     333,
+     213
+    ]
+   },
+   "4": {
+    "name": "Rampe droite",
+    "el": "sw19",
+    "at": [
+     683,
+     361
+    ]
+   },
+   "5": {
+    "name": "Cibles tombantes du bas",
+    "el": [
+     "sw22",
+     "sw23",
+     "sw24"
+    ],
+    "at": [
+     670,
+     811
+    ]
+   },
+   "6": {
+    "name": "Spinner droit",
+    "el": "Spinner1",
+    "at": [
+     796,
+     804
+    ]
+   },
+   "7": {
+    "name": "Rampe gauche",
+    "at": [
+     310,
+     830
+    ]
+   },
+   "8": {
+    "name": "Cibles tombantes du haut",
+    "el": [
+     "sw30",
+     "sw31",
+     "sw32"
+    ],
+    "at": [
+     587,
+     337
+    ]
+   },
+   "9": {
+    "name": "Cible cachée",
+    "el": "sw28",
+    "at": [
+     691,
+     777
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {
+     "1": "Lettre 1",
+     "2": "Lettre 2",
+     "3": "Lettre 3",
+     "4": "Lettre 4",
+     "5": "Lettre 5",
+     "6": "Lettre 6",
+     "7": "Lettre 7",
+     "8": "Snake Run",
+     "9": "Lettre bonus"
+    },
+    "intro": "Allume les *7 lettres*, bloque *2 billes*, puis va chercher le *Mega-Million* en multiball.",
+    "note": "Commence par les coups [1] à [7] : chacun donne une lettre."
+   },
+   {
+    "title": "Multiball",
+    "paths": [
+     [
+      "r",
+      7
+     ]
+    ],
+    "steps": [
+     "Complète les 7 lettres pour lancer Skate or Die.",
+     "Bloque une bille en [1], [4] ou [7].",
+     "Refais les 7 lettres. Cette fois, ni le skill shot ni les couloirs de retour ne t'aident.",
+     "Bloque la 2e bille : le multiball démarre.",
+     "Tire en [7] pour le Mega-Million, de 3 à 10 millions tirés au sort.",
+     "Une bille perdue ? Le Mega-Million ne reste allumé qu'un court instant. Fonce."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Snake Run",
+      "Fais tomber les cibles [8], puis vise vite le couloir Snake Run derrière elles, ou [1]. Tu gagnes une récompense au hasard."
+     ],
+     [
+      "Tail Slider",
+      "S'allume avec la lettre du coup [6]. Enchaîne la rampe [7] depuis le flipper en haut à droite : 100 000 à chaque fois."
+     ],
+     [
+      "Million",
+      "La rampe [4] paie 1 million quand Top Million est allumé. Le Snake Run le rallume."
+     ],
+     [
+      "Bottom Million",
+      "Après les 7 lettres, vise vite la cible cachée [9] derrière les cibles [5]."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Skill shot",
+      "Les lettres défilent : envoie la bille dans la rampe [7] pour prendre celle qui est allumée."
+     ],
+     [
+      "Valeur des lettres",
+      "Elle monte à chaque lettre prise, jusqu'à 1 million. Enchaîne avant qu'elle retombe."
+     ],
+     [
+      "Kickback",
+      "Les 7 lettres le rallument."
+     ],
+     [
+      "Extra Ball",
+      "Allume les 5 lettres SNAKE via [1], ou répète la rampe [2]. Puis vise vite [2], ensuite le couloir extérieur droit."
+     ],
+     [
+      "Bonus",
+      "Les cibles [8] montent le multiplicateur, jusqu'à 5X."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}
