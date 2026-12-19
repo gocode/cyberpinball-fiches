@@ -1,0 +1,159 @@
+{
+ "guide": {
+  "id": "lady-luck",
+  "vps": [
+   "OSskeKrA"
+  ],
+  "title": "Lady Luck",
+  "sub": "Recel · 1976",
+  "source": "Written for Cyber Pinball based on script excerpts from the table, captured from the cabinet.",
+  "shots": {
+   "1": {
+    "name": "Top lanes A K Q J",
+    "el": [
+     "TriggerTopA",
+     "TriggerTopK",
+     "TriggerTopQ",
+     "TriggerTopJ"
+    ],
+    "at": [
+     511,
+     355
+    ]
+   },
+   "2": {
+    "name": "Top 10 target",
+    "el": "Target2",
+    "at": [
+     741,
+     364
+    ]
+   },
+   "3": {
+    "name": "A to 10 target bank",
+    "el": [
+     "Target3",
+     "Target4",
+     "Target5",
+     "Target6",
+     "Target7"
+    ],
+    "at": [
+     653,
+     916
+    ]
+   },
+   "4": {
+    "name": "Left A target",
+    "el": "Target1",
+    "at": [
+     118,
+     1035
+    ]
+   },
+   "5": {
+    "name": "10 J Q K A rollovers",
+    "el": [
+     "Trigger10",
+     "TriggerJ",
+     "TriggerQ",
+     "TriggerK",
+     "TriggerA"
+    ],
+    "at": [
+     294,
+     783
+    ]
+   },
+   "6": {
+    "name": "Captive ball",
+    "el": "TargetCBUpper",
+    "at": [
+     87,
+     703
+    ]
+   },
+   "7": {
+    "name": "Top right lane",
+    "el": "TriggerTopRight",
+    "at": [
+     804,
+     739
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "The goal",
+    "all": true,
+    "shots": {
+     "1": "Light",
+     "2": "Light",
+     "3": "Collect",
+     "4": "Collect",
+     "5": "Run",
+     "6": "50,000",
+     "7": "Bonus"
+    },
+    "intro": "Light your cards, then hit the targets to *build the bonus*. Complete the run from 10 to ace to aim for big points.",
+    "note": "Start with the top lanes [1] and the 10 target [2]."
+   },
+   {
+    "title": "The run and the captive ball",
+    "steps": [
+     "In the rollovers [5], take in order: *10, J, Q, K, A*. Only the lit rollover advances the run.",
+     "Once you get the ace, hit the captive ball [6]: *50,000 points*, double bonus and extra ball lit.",
+     "Hit the captive ball [6] again: 50,000 points and *the extra ball*."
+    ]
+   },
+   {
+    "title": "Cards and targets",
+    "tips": [
+     [
+      "Top lanes",
+      "Each lane [1] is worth 500 and lights the targets on its card."
+     ],
+     [
+      "10 card",
+      "The target [2] is worth 1,000. It lights the 10 target and the left return lane."
+     ],
+     [
+      "Lit targets",
+      "At [3] and [4]: 5,000 and one bonus step. Unlit: 500."
+     ],
+     [
+      "Right lanes",
+      "The top K, Q and J lanes each light one right-hand lane. Once lit, it adds bonus."
+     ]
+    ]
+   },
+   {
+    "title": "Bonus and scores",
+    "tips": [
+     [
+      "Bonus",
+      "Each step is worth 10,000 at end of ball, 20,000 with double bonus. Maximum 55 steps."
+     ],
+     [
+      "Top right lane",
+      "The rollover [7] gives 5,000 and one bonus step every time."
+     ],
+     [
+      "Outer lanes",
+      "They are worth 10,000."
+     ],
+     [
+      "Free games",
+      "One at 600,000, 720,000 and 840,000 points."
+     ],
+     [
+      "Tilt",
+      "If you tilt, the bonus is lost."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

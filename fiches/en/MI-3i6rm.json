@@ -1,0 +1,212 @@
+{
+ "guide": {
+  "id": "penthouse",
+  "vps": [
+   "MI-3i6rm"
+  ],
+  "title": "Penthouse",
+  "sub": "Pinball Dreams · 2008",
+  "source": "Written for Cyber Pinball based on the rules text stored in the table.",
+  "shots": {
+   "1": {
+    "name": "Top Saucer",
+    "el": "sw24",
+    "at": [
+     438,
+     244
+    ]
+   },
+   "2": {
+    "name": "Drop Targets",
+    "el": [
+     "d1",
+     "d2",
+     "d3",
+     "d4"
+    ],
+    "at": [
+     774,
+     547
+    ]
+   },
+   "3": {
+    "name": "Saucer Free Throw",
+    "el": "sw32",
+    "at": [
+     686,
+     245
+    ]
+   },
+   "4": {
+    "name": "Players Targets",
+    "el": [
+     "sw26",
+     "sw27",
+     "sw28",
+     "sw29",
+     "sw30"
+    ],
+    "at": [
+     108,
+     938
+    ]
+   },
+   "5": {
+    "name": "Slam Dunk Target",
+    "el": "sw35",
+    "at": [
+     828,
+     870
+    ]
+   },
+   "6": {
+    "name": "Spinner Fast Break",
+    "el": "sw17",
+    "at": [
+     124,
+     591
+    ]
+   },
+   "7": {
+    "name": "Center Spinners",
+    "el": [
+     "sw33",
+     "sw25"
+    ],
+    "at": [
+     435,
+     740
+    ]
+   },
+   "8": {
+    "name": "Return Lane",
+    "el": "sw22",
+    "at": [
+     755,
+     1336
+    ]
+   },
+   "9": {
+    "name": "Left Outlane",
+    "el": "sw31",
+    "at": [
+     53,
+     1337
+    ]
+   },
+   "10": {
+    "name": "Right Outlane",
+    "el": "sw23",
+    "at": [
+     820,
+     1334
+    ]
+   },
+   "11": {
+    "name": "Bumpers",
+    "el": [
+     "Bumper1",
+     "Bumper2",
+     "Bumper3"
+    ],
+    "at": [
+     436,
+     526
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "shots": {
+     "1": "H-O-U-S-E letters",
+     "2": "Multiplier",
+     "3": "25,000 then Special",
+     "4": "Lights Slam Dunk",
+     "5": "Extra Ball",
+     "6": "Up to 2,000 per lap",
+     "7": "Bonus",
+     "8": "Bonus",
+     "9": "Up to 25,000",
+     "10": "Return if gate is open",
+     "11": "100 or 1,000"
+    },
+    "intro": "Score as much as you can by completing *H-O-U-S-E*, the drop targets and the Players targets.",
+    "note": "Start with the drop targets [2]: they give letters and raise the bonus."
+   },
+   {
+    "title": "H-O-U-S-E",
+    "paths": [
+     [
+      "l",
+      1
+     ],
+     [
+      "r",
+      2
+     ]
+    ],
+    "steps": [
+     "Aim for the top saucer [1]: 3,000 points, three bonus steps and the lit letter.",
+     "The drop targets [2] also give the lit letter.",
+     "Complete H-O-U-S-E to score 50,000 points.",
+     "At 5 balls: the 1st time lights 25,000 at the outlane [9], the 2nd lights Globe Special, then a Special each time.",
+     "At 3 balls: the 1st time lights Globe Special, then a Special each time."
+    ]
+   },
+   {
+    "title": "Targets and Free Throw",
+    "paths": [
+     [
+      "l",
+      2
+     ],
+     [
+      "r",
+      4
+     ]
+    ],
+    "steps": [
+     "Each drop target [2] is worth 5,000 points and advances the bonus.",
+     "The spinner [6] rises to 100, 200, 1,000, then 2,000 points per lap as the targets are knocked down.",
+     "The last three targets give the bonus X2, X3, then X5.",
+     "Knock down all four, then aim for Free Throw [3]: 25,000 the 1st time, then Special. The targets come back up.",
+     "Complete the Players targets [4] to light Slam Dunk [5].",
+     "Slam Dunk [5]: Extra Ball the 1st time, Special the 2nd."
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Return gate",
+      "Slam Dunk [5] opens the gate: the right outlane [10] is then worth 3,000 instead of 1,000. It closes again after the ball passes through."
+     ],
+     [
+      "Center spinners",
+      "Each lap of [7] is worth 100 points. When lit, they advance the bonus every five laps."
+     ],
+     [
+      "Super Bonus",
+      "When active, it carries over from one ball to the next as soon as the bonus has reached 20,000, 30,000 or 40,000."
+     ],
+     [
+      "Replays",
+      "At 3 balls: 280,000 and 400,000 points. At 5 balls: 420,000 and 600,000."
+     ],
+     [
+      "Big prizes",
+      "Beating the best score gives three replays. Going past 999,990 gives three more."
+     ],
+     [
+      "Limits",
+      "Only one Extra Ball per ball in play. A tilt costs you the ball."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

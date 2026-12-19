@@ -1,0 +1,118 @@
+{
+ "guide": {
+  "id": "freedom-em",
+  "vps": [
+   "eZYc1Xs-"
+  ],
+  "title": "Freedom (EM)",
+  "sub": "Bally · 1976",
+  "source": "Rédigée pour Cyber Pinball d’après le texte de règles rangé dans la table, les extraits du script de la table, relevés par la borne.",
+  "shots": {
+   "1": {
+    "name": "Trou du haut",
+    "el": "Kicker1",
+    "at": [
+     428,
+     207
+    ]
+   },
+   "2": {
+    "name": "Trou de droite",
+    "el": "Kicker2",
+    "at": [
+     822,
+     790
+    ]
+   },
+   "3": {
+    "name": "Cibles de gauche",
+    "el": [
+     "Target1",
+     "Target2",
+     "Target3",
+     "Target4",
+     "Target5"
+    ],
+    "at": [
+     127,
+     789
+    ]
+   },
+   "4": {
+    "name": "Spinner gauche",
+    "el": "SpinnerLeft",
+    "at": [
+     204,
+     563
+    ]
+   },
+   "5": {
+    "name": "Spinner droit",
+    "el": "SpinnerRight",
+    "at": [
+     780,
+     681
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {
+     "1": "Lot",
+     "2": "Lot",
+     "3": "5000",
+     "4": "Spinner",
+     "5": "Spinner"
+    },
+    "intro": "Fais monter *un gros bonus* : c'est lui qui fait les grands scores. Vise les cibles et les trous.",
+    "note": "Commence par les trous [1] [2] et les cibles [3]."
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Roue centrale",
+      "Les trous [1] [2] et les couloirs de sortie encaissent son lot du moment."
+     ],
+     [
+      "Les lots",
+      "Selon la roue : 5000 points, 3000 points et 3 avances de bonus, ou 500 points avec un avantage."
+     ],
+     [
+      "Avantages à 500",
+      "Une avance de bonus, le Double Bonus ou l'allumage des spinners."
+     ],
+     [
+      "Cibles",
+      "Abats toute la série [3] : 5000 points et le Special s'allume."
+     ],
+     [
+      "Deuxième série",
+      "Vide la série [3] une seconde fois sur la même bille : bille supplémentaire et partie gratuite."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Double Bonus",
+      "Obtiens-le avant de perdre la bille : le décompte du bonus rapporte alors le double."
+     ],
+     [
+      "Spinners allumés",
+      "[4] et [5] valent 100 points par tour en 5 billes, 1000 en 3 billes. Éteints, seulement 10."
+     ],
+     [
+      "Tilt",
+      "Secoue avec retenue : trois coups rapprochés et la table se bloque."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

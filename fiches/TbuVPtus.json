@@ -1,0 +1,89 @@
+{
+ "guide": {
+  "id": "iron-maiden-senjutsu",
+  "vps": [
+   "TbuVPtus"
+  ],
+  "title": "Iron Maiden Senjutsu",
+  "sub": "Original · 2021",
+  "source": "Rédigée pour Cyber Pinball d’après le texte de règles rangé dans la table, les extraits du script de la table, relevés par la borne.",
+  "shots": {
+   "1": {
+    "name": "Sarcophage",
+    "el": "trgSarcGate",
+    "at": [
+     367,
+     126
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {
+     "1": "Mummy"
+    },
+    "intro": "Marque un maximum de points : lance *Mummy Multiball* et remplis ton bonus de fin de bille.",
+    "note": "Commence par viser le sarcophage [1], près de la tête du pharaon."
+   },
+   {
+    "title": "Mummy Multiball",
+    "steps": [
+     "Quand le lock de la momie est prêt, envoie la bille vers le sarcophage [1].",
+     "Laisse la tête du pharaon et la rampe faire leur travail : *Mummy Multiball* démarre.",
+     "Après le premier multiball, ce tir peut rapporter *150 000* et doubler la valeur des contacts, quand le mode est actif et le lock prêt."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Tomb Treasure",
+      "Quand il est prêt, passe par le sarcophage [1] pour l'empocher."
+     ]
+    ]
+   },
+   {
+    "title": "Bonus de fin de bille",
+    "tips": [
+     [
+      "Gros lots",
+      "Chaque Soul Shard et chaque Eddie ramassé vaut 250 000."
+     ],
+     [
+      "Le reste",
+      "Power feature : 75 000. Loop : 50 000. Deathblow : 45 000. Lettre de Mummy : 25 000. Contact : 3 500."
+     ],
+     [
+      "Multiplicateur",
+      "Le bonus peut être multiplié jusqu'à 50 fois."
+     ],
+     [
+      "Tilt",
+      "Ne secoue pas trop : un tilt te fait perdre le bonus."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Skill shot",
+      "Il expire au bout d'un moment : ne traîne pas au lancement."
+     ],
+     [
+      "Extra ball",
+      "La bille gagnée redonne un skill shot et une protection de bille."
+     ],
+     [
+      "Multiplicateur de jeu",
+      "Sur le plateau, il monte au maximum à x3."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

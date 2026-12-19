@@ -1,0 +1,212 @@
+{
+ "guide": {
+  "id": "penthouse",
+  "vps": [
+   "MI-3i6rm"
+  ],
+  "title": "Penthouse",
+  "sub": "Pinball Dreams · 2008",
+  "source": "Rédigée pour Cyber Pinball d’après le texte de règles rangé dans la table.",
+  "shots": {
+   "1": {
+    "name": "Saucer du haut",
+    "el": "sw24",
+    "at": [
+     438,
+     244
+    ]
+   },
+   "2": {
+    "name": "Cibles tombantes",
+    "el": [
+     "d1",
+     "d2",
+     "d3",
+     "d4"
+    ],
+    "at": [
+     774,
+     547
+    ]
+   },
+   "3": {
+    "name": "Saucer Free Throw",
+    "el": "sw32",
+    "at": [
+     686,
+     245
+    ]
+   },
+   "4": {
+    "name": "Cibles Players",
+    "el": [
+     "sw26",
+     "sw27",
+     "sw28",
+     "sw29",
+     "sw30"
+    ],
+    "at": [
+     108,
+     938
+    ]
+   },
+   "5": {
+    "name": "Cible Slam Dunk",
+    "el": "sw35",
+    "at": [
+     828,
+     870
+    ]
+   },
+   "6": {
+    "name": "Spinner Fast Break",
+    "el": "sw17",
+    "at": [
+     124,
+     591
+    ]
+   },
+   "7": {
+    "name": "Spinners centraux",
+    "el": [
+     "sw33",
+     "sw25"
+    ],
+    "at": [
+     435,
+     740
+    ]
+   },
+   "8": {
+    "name": "Couloir de retour",
+    "el": "sw22",
+    "at": [
+     755,
+     1336
+    ]
+   },
+   "9": {
+    "name": "Couloir extérieur gauche",
+    "el": "sw31",
+    "at": [
+     53,
+     1337
+    ]
+   },
+   "10": {
+    "name": "Couloir extérieur droit",
+    "el": "sw23",
+    "at": [
+     820,
+     1334
+    ]
+   },
+   "11": {
+    "name": "Bumpers",
+    "el": [
+     "Bumper1",
+     "Bumper2",
+     "Bumper3"
+    ],
+    "at": [
+     436,
+     526
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {
+     "1": "Lettres H-O-U-S-E",
+     "2": "Multiplicateur",
+     "3": "25 000 puis Special",
+     "4": "Allume Slam Dunk",
+     "5": "Extra Ball",
+     "6": "Jusqu'à 2 000 par tour",
+     "7": "Bonus",
+     "8": "Bonus",
+     "9": "Jusqu'à 25 000",
+     "10": "Retour si porte ouverte",
+     "11": "100 ou 1 000"
+    },
+    "intro": "Marque le maximum en complétant *H-O-U-S-E*, les cibles tombantes et les cibles Players.",
+    "note": "Commence par les cibles tombantes [2] : elles donnent des lettres et font monter le bonus."
+   },
+   {
+    "title": "H-O-U-S-E",
+    "paths": [
+     [
+      "l",
+      1
+     ],
+     [
+      "r",
+      2
+     ]
+    ],
+    "steps": [
+     "Vise le saucer du haut [1] : 3 000 points, trois crans de bonus et la lettre allumée.",
+     "Les cibles tombantes [2] donnent aussi la lettre allumée.",
+     "Complète H-O-U-S-E pour marquer 50 000 points.",
+     "À 5 billes : la 1re fois allume 25 000 au couloir [9], la 2e le Globe Special, puis chaque fois un Special.",
+     "À 3 billes : la 1re fois allume le Globe Special, puis chaque fois un Special."
+    ]
+   },
+   {
+    "title": "Cibles et Free Throw",
+    "paths": [
+     [
+      "l",
+      2
+     ],
+     [
+      "r",
+      4
+     ]
+    ],
+    "steps": [
+     "Chaque cible tombante [2] vaut 5 000 points et avance le bonus.",
+     "Le spinner [6] monte à 100, 200, 1 000 puis 2 000 points par tour avec les cibles abattues.",
+     "Les trois dernières cibles donnent le bonus X2, X3 puis X5.",
+     "Abats les quatre, puis vise Free Throw [3] : 25 000 la 1re fois, ensuite Special. Les cibles se relèvent.",
+     "Complète les cibles Players [4] pour allumer Slam Dunk [5].",
+     "Slam Dunk [5] : Extra Ball la 1re fois, Special la 2e."
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Porte de retour",
+      "Slam Dunk [5] ouvre la porte : le couloir droit [10] vaut alors 3 000 au lieu de 1 000. Elle se referme après le passage de la bille."
+     ],
+     [
+      "Spinners centraux",
+      "Chaque tour de [7] vaut 100 points. Allumés, ils avancent le bonus tous les cinq tours."
+     ],
+     [
+      "Super Bonus",
+      "Quand il est actif, il reste d'une bille à l'autre dès que le bonus a atteint 20 000, 30 000 ou 40 000."
+     ],
+     [
+      "Replays",
+      "À 3 billes : 280 000 et 400 000 points. À 5 billes : 420 000 et 600 000."
+     ],
+     [
+      "Gros lots",
+      "Battre le meilleur score donne trois replays. Dépasser 999 990 en donne trois de plus."
+     ],
+     [
+      "Limites",
+      "Une seule Extra Ball par bille en jeu. Un tilt te coûte la bille."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

@@ -1,0 +1,142 @@
+{
+ "guide": {
+  "id": "led-zeppelin",
+  "vps": [
+   "qF9hjijj"
+  ],
+  "title": "Led Zeppelin",
+  "sub": "Original · 2020",
+  "source": "Rédigée pour Cyber Pinball d’après le texte de règles rangé dans la table, les extraits du script de la table, relevés par la borne.",
+  "shots": {
+   "1": {
+    "name": "Trou du haut",
+    "el": "Kicker1",
+    "at": [
+     429,
+     207
+    ]
+   },
+   "2": {
+    "name": "Trou de droite",
+    "el": "Kicker2",
+    "at": [
+     819,
+     789
+    ]
+   },
+   "3": {
+    "name": "Spinner gauche",
+    "el": "SpinnerLeft",
+    "at": [
+     207,
+     564
+    ]
+   },
+   "4": {
+    "name": "Spinner droit",
+    "el": "SpinnerRight",
+    "at": [
+     777,
+     668
+    ]
+   },
+   "5": {
+    "name": "Cibles tombantes",
+    "at": [
+     128,
+     787
+    ]
+   },
+   "6": {
+    "name": "Sortie gauche",
+    "el": "LeftOutlane",
+    "at": [
+     59,
+     1434
+    ]
+   },
+   "7": {
+    "name": "Sortie droite",
+    "el": "RightOutlane",
+    "at": [
+     809,
+     1431
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {
+     "1": "Lot",
+     "2": "Lot",
+     "3": "Points",
+     "4": "Points",
+     "5": "5 000",
+     "6": "Lot",
+     "7": "Lot"
+    },
+    "intro": "Fais grimper le *bonus* : c’est lui qui fait les gros scores. Il est compté quand ta bille est perdue.",
+    "note": "Commence par les trous [1] [2] et les cibles [5]."
+   },
+   {
+    "title": "Les lots",
+    "tips": [
+     [
+      "Où les prendre",
+      "Les trous [1] [2] et les sorties [6] [7] donnent le lot en cours."
+     ],
+     [
+      "Gros points",
+      "Le lot peut valoir 5 000, ou 3 000 avec trois avances de bonus."
+     ],
+     [
+      "Bonus",
+      "Il peut aussi donner 500 et une avance de bonus."
+     ],
+     [
+      "Double Bonus",
+      "Un lot à 500 l’allume. Chaque cran de bonus vaut alors 2 000 au lieu de 1 000."
+     ],
+     [
+      "Spinners",
+      "Un autre lot à 500 peut renforcer les spinners [3] [4]."
+     ]
+    ]
+   },
+   {
+    "title": "Cibles tombantes",
+    "tips": [
+     [
+      "Série complète",
+      "Abats toutes les cibles [5] : 5 000 points, le Special s’allume et les cibles se relèvent."
+     ],
+     [
+      "Deuxième série",
+      "Termine-les une seconde fois : tu gagnes une bille supplémentaire et une partie gratuite."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Spinners",
+      "Ils valent 10 points, et 100 ou 1 000 quand leur lampe est allumée. Vise-les à ce moment-là."
+     ],
+     [
+      "Tilt",
+      "Secoue avec retenue : trois secousses rapprochées coupent les flippers."
+     ],
+     [
+      "Loterie",
+      "En fin de partie, si les deux derniers chiffres de ton score sortent au tirage, tu gagnes une partie."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

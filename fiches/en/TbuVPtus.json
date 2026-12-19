@@ -1,0 +1,89 @@
+{
+ "guide": {
+  "id": "iron-maiden-senjutsu",
+  "vps": [
+   "TbuVPtus"
+  ],
+  "title": "Iron Maiden Senjutsu",
+  "sub": "Original · 2021",
+  "source": "Written for Cyber Pinball from the rules text stored in the table, and extracts from the table script, read from the cabinet.",
+  "shots": {
+   "1": {
+    "name": "Sarcophagus",
+    "el": "trgSarcGate",
+    "at": [
+     367,
+     126
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "shots": {
+     "1": "Mummy"
+    },
+    "intro": "Score as many points as you can: start *Mummy Multiball* and fill your end-of-ball bonus.",
+    "note": "Start by aiming for the sarcophagus [1], near the pharaoh's head."
+   },
+   {
+    "title": "Mummy Multiball",
+    "steps": [
+     "When the mummy lock is ready, send the ball to the sarcophagus [1].",
+     "Let the pharaoh's head and the ramp do their work: *Mummy Multiball* starts.",
+     "After the first multiball, this shot can award *150,000* and double the value of the contacts, when the mode is active and the lock is ready."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Tomb Treasure",
+      "When it is ready, go through the sarcophagus [1] to collect it."
+     ]
+    ]
+   },
+   {
+    "title": "End-of-Ball Bonus",
+    "tips": [
+     [
+      "Big Prizes",
+      "Each Soul Shard and each Eddie collected is worth 250,000."
+     ],
+     [
+      "The Rest",
+      "Power feature: 75,000. Loop: 50,000. Deathblow: 45,000. Mummy letter: 25,000. Contact: 3,500."
+     ],
+     [
+      "Multiplier",
+      "The bonus can be multiplied up to 50 times."
+     ],
+     [
+      "Tilt",
+      "Don't nudge too hard: a tilt makes you lose the bonus."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Skill shot",
+      "It expires after a while: don't hang around at the launch."
+     ],
+     [
+      "Extra ball",
+      "The extra ball you win gives you another skill shot and a ball save."
+     ],
+     [
+      "Game multiplier",
+      "On the playfield, it goes up to x3 at most."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

@@ -1,0 +1,118 @@
+{
+ "guide": {
+  "id": "freedom-em",
+  "vps": [
+   "eZYc1Xs-"
+  ],
+  "title": "Freedom (EM)",
+  "sub": "Bally · 1976",
+  "source": "Written for Cyber Pinball from the rules text stored in the table and the table script excerpts, read off the cabinet.",
+  "shots": {
+   "1": {
+    "name": "Top hole",
+    "el": "Kicker1",
+    "at": [
+     428,
+     207
+    ]
+   },
+   "2": {
+    "name": "Right hole",
+    "el": "Kicker2",
+    "at": [
+     822,
+     790
+    ]
+   },
+   "3": {
+    "name": "Left targets",
+    "el": [
+     "Target1",
+     "Target2",
+     "Target3",
+     "Target4",
+     "Target5"
+    ],
+    "at": [
+     127,
+     789
+    ]
+   },
+   "4": {
+    "name": "Left spinner",
+    "el": "SpinnerLeft",
+    "at": [
+     204,
+     563
+    ]
+   },
+   "5": {
+    "name": "Right spinner",
+    "el": "SpinnerRight",
+    "at": [
+     780,
+     681
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "The goal",
+    "all": true,
+    "shots": {
+     "1": "Award",
+     "2": "Award",
+     "3": "5000",
+     "4": "Spinner",
+     "5": "Spinner"
+    },
+    "intro": "Build *a big bonus*: it drives the high scores. Aim for the targets and the holes.",
+    "note": "Start with holes [1] [2] and targets [3]."
+   },
+   {
+    "title": "Other modes",
+    "tips": [
+     [
+      "Center wheel",
+      "The holes [1] [2] and the exit lanes collect its current award."
+     ],
+     [
+      "Awards",
+      "Depending on the wheel: 5000 points, 3000 points and 3 bonus advances, or 500 points with a perk."
+     ],
+     [
+      "Perks at 500",
+      "A bonus advance, Double Bonus, or lighting the spinners."
+     ],
+     [
+      "Targets",
+      "Knock down the whole bank [3]: 5000 points and the Special lights up."
+     ],
+     [
+      "Second bank",
+      "Clear bank [3] a second time on the same ball: extra ball and free game."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Double Bonus",
+      "Get it before you lose the ball: the bonus count then pays double."
+     ],
+     [
+      "Lit spinners",
+      "[4] and [5] are worth 100 points per turn in 5-ball play, 1000 in 3-ball. Unlit: only 10."
+     ],
+     [
+      "Tilt",
+      "Nudge gently: three close nudges and the table tilts."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

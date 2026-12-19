@@ -1,0 +1,142 @@
+{
+ "guide": {
+  "id": "led-zeppelin",
+  "vps": [
+   "qF9hjijj"
+  ],
+  "title": "Led Zeppelin",
+  "sub": "Original · 2020",
+  "source": "Written for Cyber Pinball based on the rules text stored in the table, and on script extracts read from the machine.",
+  "shots": {
+   "1": {
+    "name": "Top hole",
+    "el": "Kicker1",
+    "at": [
+     429,
+     207
+    ]
+   },
+   "2": {
+    "name": "Right hole",
+    "el": "Kicker2",
+    "at": [
+     819,
+     789
+    ]
+   },
+   "3": {
+    "name": "Left spinner",
+    "el": "SpinnerLeft",
+    "at": [
+     207,
+     564
+    ]
+   },
+   "4": {
+    "name": "Right spinner",
+    "el": "SpinnerRight",
+    "at": [
+     777,
+     668
+    ]
+   },
+   "5": {
+    "name": "Drop targets",
+    "at": [
+     128,
+     787
+    ]
+   },
+   "6": {
+    "name": "Left outlane",
+    "el": "LeftOutlane",
+    "at": [
+     59,
+     1434
+    ]
+   },
+   "7": {
+    "name": "Right outlane",
+    "el": "RightOutlane",
+    "at": [
+     809,
+     1431
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "The goal",
+    "all": true,
+    "shots": {
+     "1": "Lot",
+     "2": "Lot",
+     "3": "Points",
+     "4": "Points",
+     "5": "5 000",
+     "6": "Lot",
+     "7": "Lot"
+    },
+    "intro": "*Build up the bonus*: it is what makes the big scores. It is counted when your ball is lost.",
+    "note": "Start with holes [1] [2] and targets [5]."
+   },
+   {
+    "title": "The lots",
+    "tips": [
+     [
+      "Where to get them",
+      "Holes [1] [2] and outlanes [6] [7] give the current lot."
+     ],
+     [
+      "Big points",
+      "The lot can be worth 5 000, or 3 000 with three bonus advances."
+     ],
+     [
+      "Bonus",
+      "It can also give 500 and one bonus advance."
+     ],
+     [
+      "Double Bonus",
+      "A lot at 500 lights it. Each bonus step is then worth 2 000 instead of 1 000."
+     ],
+     [
+      "Spinners",
+      "Another lot at 500 can strengthen the spinners [3] [4]."
+     ]
+    ]
+   },
+   {
+    "title": "Drop targets",
+    "tips": [
+     [
+      "Full set",
+      "Clear all targets [5]: 5 000 points, the Special lights and the targets rise again."
+     ],
+     [
+      "Second set",
+      "Clear them a second time: you win an extra ball and a free game."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Spinners",
+      "They are worth 10 points, and 100 or 1 000 when their light is on. Aim for them at that moment."
+     ],
+     [
+      "Tilt",
+      "Nudge with restraint: three close nudges cut the flippers."
+     ],
+     [
+      "Lottery",
+      "At the end of the game, if the last two digits of your score come up in the draw, you win a free game."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}
