@@ -1,0 +1,137 @@
+{
+ "guide": {
+  "id": "the-batman",
+  "vps": [
+   "9yWIOq1izb"
+  ],
+  "title": "The Batman",
+  "sub": "Original · 2022",
+  "source": "Written for Cyber Pinball based on script extracts from the table, read from the cabinet.",
+  "shots": {
+   "1": {
+    "name": "Top hole",
+    "el": "Kicker001",
+    "at": [
+     752,
+     45
+    ]
+   },
+   "2": {
+    "name": "Lock lane",
+    "el": [
+     "trgBallLock1",
+     "trgBallLock2",
+     "trgBallLock3"
+    ],
+    "at": [
+     454,
+     264
+    ]
+   },
+   "3": {
+    "name": "Gordon target",
+    "el": "tgGordon",
+    "at": [
+     649,
+     710
+    ]
+   },
+   "4": {
+    "name": "POW target",
+    "el": "tgtPow",
+    "at": [
+     603,
+     458
+    ]
+   },
+   "5": {
+    "name": "Bumpers",
+    "el": [
+     "Bumper001",
+     "Bumper002",
+     "Bumper003"
+    ],
+    "at": [
+     696,
+     441
+    ]
+   },
+   "6": {
+    "name": "Spinner",
+    "el": "Spinner001",
+    "at": [
+     596,
+     621
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "The goal",
+    "all": true,
+    "shots": {
+     "1": "Villains",
+     "2": "Lock",
+     "3": "Multiplier",
+     "4": "POW",
+     "5": "Bumpers",
+     "6": "Spinner"
+    },
+    "intro": "Face Gotham's *villains* and raise your score with their modes and the multiball.",
+    "note": "Start by watching the top hole [1]: it launches or collects several rewards."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "When the back door is open, send the ball into the lane [2] to lock it.",
+     "The *Villain Multiball* releases the locked balls.",
+     "During multiballs, there can be up to 6 balls in play."
+    ]
+   },
+   {
+    "title": "Modes",
+    "tips": [
+     [
+      "Minor villains",
+      "When the TV is ready, shoot into the hole [1], outside multiball."
+     ],
+     [
+      "Special choice",
+      "If the Batman light flashes outside multiball, the hole [1] opens a mode selection."
+     ],
+     [
+      "Mystery",
+      "Mystery light on: go get your surprise in the hole [1]."
+     ],
+     [
+      "Villain Escape",
+      "If the ball drains during its countdown, it is returned to you and the rest of the mode starts."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Gordon",
+      "Hit the target [3] several times to make the multipliers flash. The hit that completes the series shows 300,000."
+     ],
+     [
+      "POW",
+      "The target [4] is worth 300,000, then 10,000 more each time. It also raises the value of the bumpers."
+     ],
+     [
+      "Bumpers",
+      "Each hit in the bumpers [5] scores at least 50,000. Enough hits trigger the POW on their own."
+     ],
+     [
+      "Combos",
+      "Chain your shots without dawdling: combos are counted and pay out."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

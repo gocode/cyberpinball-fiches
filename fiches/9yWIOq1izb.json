@@ -1,0 +1,137 @@
+{
+ "guide": {
+  "id": "the-batman",
+  "vps": [
+   "9yWIOq1izb"
+  ],
+  "title": "The Batman",
+  "sub": "Original · 2022",
+  "source": "Rédigée pour Cyber Pinball d’après les extraits du script de la table, relevés par la borne.",
+  "shots": {
+   "1": {
+    "name": "Trou du haut",
+    "el": "Kicker001",
+    "at": [
+     752,
+     45
+    ]
+   },
+   "2": {
+    "name": "Couloir de lock",
+    "el": [
+     "trgBallLock1",
+     "trgBallLock2",
+     "trgBallLock3"
+    ],
+    "at": [
+     454,
+     264
+    ]
+   },
+   "3": {
+    "name": "Cible Gordon",
+    "el": "tgGordon",
+    "at": [
+     649,
+     710
+    ]
+   },
+   "4": {
+    "name": "Cible POW",
+    "el": "tgtPow",
+    "at": [
+     603,
+     458
+    ]
+   },
+   "5": {
+    "name": "Bumpers",
+    "el": [
+     "Bumper001",
+     "Bumper002",
+     "Bumper003"
+    ],
+    "at": [
+     696,
+     441
+    ]
+   },
+   "6": {
+    "name": "Spinner",
+    "el": "Spinner001",
+    "at": [
+     596,
+     621
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {
+     "1": "Méchants",
+     "2": "Lock",
+     "3": "Multiplicateur",
+     "4": "POW",
+     "5": "Bumpers",
+     "6": "Spinner"
+    },
+    "intro": "Affronte les *méchants* de Gotham et fais monter ton score avec leurs modes et le multiball.",
+    "note": "Commence par surveiller le trou du haut [1] : il lance ou encaisse plusieurs récompenses."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Quand la porte du fond est ouverte, envoie la bille dans le couloir [2] pour la bloquer.",
+     "Le *Villain Multiball* libère les billes bloquées.",
+     "Pendant les multiballs, il peut y avoir jusqu'à 6 billes en jeu."
+    ]
+   },
+   {
+    "title": "Modes",
+    "tips": [
+     [
+      "Méchants mineurs",
+      "Quand la télé est prête, tire dans le trou [1], hors multiball."
+     ],
+     [
+      "Choix spécial",
+      "Si le voyant Batman clignote hors multiball, le trou [1] ouvre une sélection de mode."
+     ],
+     [
+      "Mystery",
+      "Voyant Mystery allumé : va chercher ta surprise dans le trou [1]."
+     ],
+     [
+      "Villain Escape",
+      "Si la bille se perd pendant son compte à rebours, elle t'est rendue et la suite du mode démarre."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Gordon",
+      "Frappe la cible [3] plusieurs fois pour faire clignoter les multiplicateurs. Le coup qui termine la série affiche 300 000."
+     ],
+     [
+      "POW",
+      "La cible [4] vaut 300 000, puis 10 000 de plus à chaque fois. Elle augmente aussi la valeur des bumpers."
+     ],
+     [
+      "Bumpers",
+      "Chaque coup dans les bumpers [5] rapporte au moins 50 000. Assez de coups déclenchent le POW tout seul."
+     ],
+     [
+      "Combos",
+      "Enchaîne les tirs sans traîner : les combos sont comptés et paient."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

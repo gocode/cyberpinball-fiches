@@ -1,0 +1,125 @@
+{
+ "guide": {
+  "id": "chance",
+  "vps": [
+   "WHS3snE9"
+  ],
+  "title": "Chance",
+  "sub": "Playmatic · 1978",
+  "source": "Written for Cyber Pinball based on the rules text stored in the table.",
+  "shots": {
+   "1": {
+    "name": "Center target",
+    "el": "sw37",
+    "at": [
+     425,
+     716
+    ]
+   },
+   "2": {
+    "name": "Left drop targets",
+    "el": [
+     "sw38a",
+     "sw28a",
+     "sw28b",
+     "sw26",
+     "sw27a",
+     "sw27b",
+     "sw34a"
+    ],
+    "at": [
+     133,
+     548
+    ]
+   },
+   "3": {
+    "name": "Right drop targets",
+    "el": [
+     "sw38b",
+     "sw21b",
+     "sw21a",
+     "sw23",
+     "sw22a",
+     "sw22b",
+     "sw34b"
+    ],
+    "at": [
+     720,
+     551
+    ]
+   },
+   "4": {
+    "name": "Eject hole",
+    "el": "Kicker1",
+    "at": [
+     422,
+     334
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "The goal",
+    "all": true,
+    "shots": {
+     "1": "Collect",
+     "2": "Knock down",
+     "3": "Knock down",
+     "4": "Bonus"
+    },
+    "intro": "Raise the *Crystal Ball* with the drop targets, then collect its value at the center target.",
+    "note": "Start with drop targets [2] and [3]."
+   },
+   {
+    "title": "Crystal Ball",
+    "steps": [
+     "Advance one notch on the apron: knock down one orange target, or two blue or two green targets in [2] or [3].",
+     "Hit the center target [1] to score the current value. If the x2 or x3 is lit, it is multiplied.",
+     "Red targets also score the Crystal Ball value.",
+     "Complete one or two full loops: the center target [1] then multiplies the value by 2 or 3.",
+     "Each full loop also lights the *Special* through the drop targets."
+    ]
+   },
+   {
+    "title": "Bonus and extra ball",
+    "tips": [
+     [
+      "Bonus x2 and x3",
+      "Knock down both target banks [2] and [3] to multiply your bonus."
+     ],
+     [
+      "Bonus x10",
+      "When 10X is lit, send the ball into the hole [4]."
+     ],
+     [
+      "Extra Ball",
+      "When the hole [4] shows it, put the ball in: an outer lane lights for the Extra Ball."
+     ],
+     [
+      "Slingshots",
+      "Their hits make the Extra Ball lighting alternate."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Special",
+      "Once lit, it is collected through the Crystal Ball or the drop targets. Depending on the setting, it gives one game or one extra ball."
+     ],
+     [
+      "High score",
+      "Beating the best score earns free games."
+     ],
+     [
+      "Tilt",
+      "Nudge with care: a tilt makes you lose the current ball."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

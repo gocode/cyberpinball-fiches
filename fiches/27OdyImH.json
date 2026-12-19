@@ -1,0 +1,115 @@
+{
+ "guide": {
+  "id": "capersville",
+  "vps": [
+   "27OdyImH"
+  ],
+  "title": "Capersville",
+  "sub": "Bally · 1966",
+  "source": "Rédigée pour Cyber Pinball d’après les extraits du script de la table, relevés par la borne.",
+  "shots": {
+   "1": {
+    "name": "Rollover rouge",
+    "el": "RedRollOver",
+    "at": [
+     438,
+     158
+    ]
+   },
+   "2": {
+    "name": "Passage central haut",
+    "el": "TopCenterTrigger",
+    "at": [
+     438,
+     374
+    ]
+   },
+   "3": {
+    "name": "Couloir de gauche",
+    "el": "CodeZapperTrigger",
+    "at": [
+     53,
+     1091
+    ]
+   },
+   "4": {
+    "name": "Bumpers",
+    "el": [
+     "Bumper1",
+     "Bumper2",
+     "Bumper3"
+    ],
+    "at": [
+     436,
+     570
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {
+     "1": "Avance",
+     "2": "100",
+     "3": "Bonus",
+     "4": "10"
+    },
+    "intro": "Marque des points pour gagner des *parties gratuites*. Vise d'abord le rollover rouge, tout en haut.",
+    "note": "Commence par le rollover rouge [1] : il fait avancer les voyants et ouvre un passage."
+   },
+   {
+    "title": "Le rollover rouge",
+    "tips": [
+     [
+      "Voyants",
+      "Chaque passage en [1] rapporte 10 points et allume un voyant de plus."
+     ],
+     [
+      "Série complète",
+      "À la 29e avancée, ton compteur de bonus monte d'un cran."
+     ],
+     [
+      "Special",
+      "Au 5e puis au 9e cran du compteur, tu gagnes un crédit."
+     ],
+     [
+      "Passage ouvert",
+      "[1] abaisse aussi un blocage et allume le voyant du passage de gauche. Le blocage revient à la bille suivante."
+     ],
+     [
+      "Couloir de gauche",
+      "En [3], un passage sur deux rapporte 100, 300 ou 500 points, selon le niveau en cours."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Parties gratuites",
+      "Un crédit à 5 800, un autre à 7 200 et un dernier à 8 700 points."
+     ],
+     [
+      "Points en haut",
+      "Le passage [2] vaut 100 points."
+     ],
+     [
+      "Couloirs extérieurs",
+      "Chacun rapporte 50 points quand la bille y passe."
+     ],
+     [
+      "Match",
+      "En fin de partie, si le dernier chiffre de ton score sort au tirage, tu gagnes un crédit."
+     ],
+     [
+      "Tilt",
+      "Secoue avec retenue : trop de coups rapprochés déclenchent le tilt."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

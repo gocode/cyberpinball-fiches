@@ -1,0 +1,143 @@
+{
+ "guide": {
+  "id": "fireball",
+  "vps": [
+   "2v0eTaJ5"
+  ],
+  "title": "Fireball",
+  "sub": "Bally · 1972",
+  "source": "Written for Cyber Pinball based on script excerpts from the table, read off the machine.",
+  "shots": {
+   "1": {
+    "name": "Top left target",
+    "el": "Target1",
+    "at": [
+     83,
+     334
+    ]
+   },
+   "2": {
+    "name": "Odin hole",
+    "el": "Kicker1",
+    "at": [
+     79,
+     690
+    ]
+   },
+   "3": {
+    "name": "Wotan hole",
+    "el": "Kicker2",
+    "at": [
+     803,
+     621
+    ]
+   },
+   "4": {
+    "name": "Center mushroom",
+    "el": "TrigMushC",
+    "at": [
+     417,
+     733
+    ]
+   },
+   "5": {
+    "name": "Left mushroom",
+    "el": "TrigMushL",
+    "at": [
+     91,
+     983
+    ]
+   },
+   "6": {
+    "name": "Right mushroom",
+    "el": "TrigMushR",
+    "at": [
+     718,
+     983
+    ]
+   },
+   "7": {
+    "name": "Top passage",
+    "el": "Trigger17",
+    "at": [
+     615,
+     267
+    ]
+   },
+   "8": {
+    "name": "Center contact",
+    "el": "Trigger4",
+    "at": [
+     427,
+     908
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "The goal",
+    "all": true,
+    "shots": {
+     "1": "Release",
+     "2": "Odin",
+     "3": "Wotan",
+     "4": "Tighten",
+     "5": "Spread",
+     "6": "Spread",
+     "7": "Bumpers",
+     "8": "Kickback"
+    },
+    "intro": "Score as many points as you can to win free games. *Play multiball* by releasing the balls from Odin and Wotan.",
+    "note": "Start with the center mushroom [4] to bring your flippers closer together."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Place a ball in the Odin hole [2] or the Wotan hole [3].",
+     "While it is held there, hit the target [1]: it returns to play. The target is worth 1,000 points.",
+     "When Odin releases the ball, the lit bonus lights award 1,000 to 5,000 points."
+    ]
+   },
+   {
+    "title": "Other modes",
+    "tips": [
+     [
+      "Movable flippers",
+      "The center mushroom [4] brings the flippers closer together. The left [5] or right [6] mushroom spreads them apart again."
+     ],
+     [
+      "Lit bumpers",
+      "Pass through [7]: 1,000 points, and the two top bumpers go from 10 to 100 points."
+     ],
+     [
+      "Kickback",
+      "The center contact [8] lights the kickback on the outer left lane. This kickback gives 1,000 points."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Right lane",
+      "Each of its three contacts is worth 100 points, or 1,000 when its light is on."
+     ],
+     [
+      "Bottom bumper",
+      "It always gives 100 points."
+     ],
+     [
+      "Match",
+      "At the end of the game, if the last two digits of your score match the drawn digits, you win a credit."
+     ],
+     [
+      "Tilt",
+      "Nudge with care: hitting the machine too often will cut off the flippers and bumpers."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

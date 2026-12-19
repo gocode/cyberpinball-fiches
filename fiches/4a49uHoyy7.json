@@ -1,0 +1,197 @@
+{
+ "guide": {
+  "id": "camping-trip",
+  "vps": [
+   "4a49uHoyy7"
+  ],
+  "title": "Camping Trip!",
+  "sub": "Original · 2025",
+  "source": "Rédigée pour Cyber Pinball d’après le texte de règles rangé dans la table, les extraits du script de la table, relevés par la borne.",
+  "shots": {
+   "1": {
+    "name": "Bus",
+    "el": "BusWall",
+    "at": [
+     316,
+     590
+    ]
+   },
+   "2": {
+    "name": "Grotte",
+    "el": "LpfTrigger",
+    "at": [
+     460,
+     442
+    ]
+   },
+   "3": {
+    "name": "Départ des modes",
+    "el": "ModeKicker",
+    "at": [
+     611,
+     607
+    ]
+   },
+   "4": {
+    "name": "Orbite gauche",
+    "el": "sw8",
+    "at": [
+     71,
+     292
+    ]
+   },
+   "5": {
+    "name": "Orbite droite",
+    "el": "sw7",
+    "at": [
+     939,
+     252
+    ]
+   },
+   "6": {
+    "name": "Tête de Toto",
+    "el": "TotoWall",
+    "at": [
+     452,
+     904
+    ]
+   },
+   "7": {
+    "name": "Cabane (Mystery)",
+    "el": "CandyKicker",
+    "at": [
+     41,
+     1247
+    ]
+   },
+   "8": {
+    "name": "Cibles tombantes",
+    "el": [
+     "Target001",
+     "Target002",
+     "Target003",
+     "Target004"
+    ],
+    "at": [
+     816,
+     1250
+    ]
+   },
+   "9": {
+    "name": "Bumpers",
+    "el": [
+     "Bumper1",
+     "Bumper2",
+     "Bumper3"
+    ],
+    "at": [
+     774,
+     479
+    ]
+   },
+   "10": {
+    "name": "Couloirs du haut",
+    "el": [
+     "sw9",
+     "sw1",
+     "sw6"
+    ],
+    "at": [
+     717,
+     228
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {
+     "1": "Lock",
+     "2": "Tente",
+     "3": "Modes",
+     "4": "Orbite",
+     "5": "Orbite",
+     "6": "Toto",
+     "7": "Mystery",
+     "8": "Banque",
+     "9": "Bubblegum",
+     "10": "Bonus X"
+    },
+    "intro": "Réussis les *six modes* de cette sortie camping et enchaîne les multiballs jusqu’à *Bye Bye Baby*.",
+    "note": "Commence par lancer un mode en [3], ou vise le bus [1] pour préparer le premier multiball."
+   },
+   {
+    "title": "Pee Dance Multiball",
+    "steps": [
+     "Hors mode, travaille le bus [1] et verrouille-y 3 billes pour lancer le multiball à 3 billes.",
+     "Prends les jackpots aux rampes et aux orbites [4] [5] allumées.",
+     "Après 5 jackpots, le Super Jackpot s’allume : va le chercher à la grotte [2].",
+     "Toutes les 60 secondes, tu peux compter sur une bille en plus.",
+     "Terminer ce multiball allume une Extra Ball, à prendre en [5]."
+    ]
+   },
+   {
+    "title": "Les grands multiballs",
+    "steps": [
+     "*Bear Hug* (3 billes) : termine 5 modes, n’importe lesquels.",
+     "Dans Bear Hug, 3 jackpots allument le Super Jackpot en [2].",
+     "*Bye Bye Baby* (5 billes) : termine tous les modes.",
+     "Dans Bye Bye Baby, 4 jackpots allument le Super Jackpot en [2]."
+    ]
+   },
+   {
+    "title": "Les modes",
+    "tips": [
+     [
+      "Camping Trip",
+      "Réussis 3 tirs allumés pour ramasser le matériel de camping."
+     ],
+     [
+      "Get On The Bus",
+      "Envoie la bille 3 fois dans le bus [1] pour mettre ta ceinture."
+     ],
+     [
+      "The Hike",
+      "Suis le tir qui clignote, 4 tirs en tout."
+     ],
+     [
+      "Toto's Magic Show",
+      "Fais 3 tirs de rampe, puis frappe Toto [6] : 4 secondes pour le jackpot aux orbites [4] [5]."
+     ],
+     [
+      "Get In The Tent",
+      "Entre par la grotte [2] sur le plateau inférieur et touche 10 cibles."
+     ],
+     [
+      "Bubblegum",
+      "Fais 15 touches de bumpers [9]."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Skill shot",
+      "Au lancement, fais passer la bille dans le couloir du haut [10] qui clignote."
+     ],
+     [
+      "Bonus X",
+      "Complète les couloirs du haut [10] : de 2x à 5x, puis Extra Ball allumée."
+     ],
+     [
+      "Playfield X",
+      "Complète les couloirs du bas pour passer de 2x à 5x. Il redescend après 30 secondes."
+     ],
+     [
+      "Mystery",
+      "Abats les 4 cibles tombantes [8], puis va à la cabane [7]."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

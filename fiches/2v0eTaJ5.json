@@ -1,0 +1,143 @@
+{
+ "guide": {
+  "id": "fireball",
+  "vps": [
+   "2v0eTaJ5"
+  ],
+  "title": "Fireball",
+  "sub": "Bally · 1972",
+  "source": "Rédigée pour Cyber Pinball d’après les extraits du script de la table, relevés par la borne.",
+  "shots": {
+   "1": {
+    "name": "Cible en haut à gauche",
+    "el": "Target1",
+    "at": [
+     83,
+     334
+    ]
+   },
+   "2": {
+    "name": "Trou Odin",
+    "el": "Kicker1",
+    "at": [
+     79,
+     690
+    ]
+   },
+   "3": {
+    "name": "Trou Wotan",
+    "el": "Kicker2",
+    "at": [
+     803,
+     621
+    ]
+   },
+   "4": {
+    "name": "Champignon central",
+    "el": "TrigMushC",
+    "at": [
+     417,
+     733
+    ]
+   },
+   "5": {
+    "name": "Champignon gauche",
+    "el": "TrigMushL",
+    "at": [
+     91,
+     983
+    ]
+   },
+   "6": {
+    "name": "Champignon droit",
+    "el": "TrigMushR",
+    "at": [
+     718,
+     983
+    ]
+   },
+   "7": {
+    "name": "Passage du haut",
+    "el": "Trigger17",
+    "at": [
+     615,
+     267
+    ]
+   },
+   "8": {
+    "name": "Contact central",
+    "el": "Trigger4",
+    "at": [
+     427,
+     908
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {
+     "1": "Libère",
+     "2": "Odin",
+     "3": "Wotan",
+     "4": "Resserre",
+     "5": "Écarte",
+     "6": "Écarte",
+     "7": "Bumpers",
+     "8": "Kickback"
+    },
+    "intro": "Marque un maximum de points pour gagner des parties gratuites. *Joue à plusieurs billes* en libérant celles d’Odin et de Wotan.",
+    "note": "Commence par le champignon central [4] pour resserrer tes flippers."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Place une bille dans le trou Odin [2] ou le trou Wotan [3].",
+     "Quand elle y est retenue, touche la cible [1] : elle revient en jeu. La cible vaut 1 000 points.",
+     "À la sortie d’Odin, les voyants de bonus allumés rapportent de 1 000 à 5 000 points."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Flippers mobiles",
+      "Le champignon central [4] rapproche les flippers. Le gauche [5] ou le droit [6] les écarte à nouveau."
+     ],
+     [
+      "Bumpers allumés",
+      "Passe en [7] : 1 000 points, et les deux bumpers du haut passent de 10 à 100 points."
+     ],
+     [
+      "Kickback",
+      "Le contact central [8] allume le renvoi du couloir extérieur gauche. Ce renvoi donne 1 000 points."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Couloir droit",
+      "Chacun de ses trois contacts vaut 100 points, ou 1 000 quand son voyant est allumé."
+     ],
+     [
+      "Bumper du bas",
+      "Il rapporte toujours 100 points."
+     ],
+     [
+      "Match",
+      "En fin de partie, si les deux derniers chiffres de ton score tombent au tirage, tu gagnes un crédit."
+     ],
+     [
+      "Tilt",
+      "Secoue avec mesure : des coups trop rapprochés coupent les flippers et les bumpers."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

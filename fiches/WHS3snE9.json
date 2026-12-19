@@ -1,0 +1,125 @@
+{
+ "guide": {
+  "id": "chance",
+  "vps": [
+   "WHS3snE9"
+  ],
+  "title": "Chance",
+  "sub": "Playmatic · 1978",
+  "source": "Rédigée pour Cyber Pinball d’après le texte de règles rangé dans la table.",
+  "shots": {
+   "1": {
+    "name": "Cible centrale",
+    "el": "sw37",
+    "at": [
+     425,
+     716
+    ]
+   },
+   "2": {
+    "name": "Cibles tombantes de gauche",
+    "el": [
+     "sw38a",
+     "sw28a",
+     "sw28b",
+     "sw26",
+     "sw27a",
+     "sw27b",
+     "sw34a"
+    ],
+    "at": [
+     133,
+     548
+    ]
+   },
+   "3": {
+    "name": "Cibles tombantes de droite",
+    "el": [
+     "sw38b",
+     "sw21b",
+     "sw21a",
+     "sw23",
+     "sw22a",
+     "sw22b",
+     "sw34b"
+    ],
+    "at": [
+     720,
+     551
+    ]
+   },
+   "4": {
+    "name": "Trou éjecteur",
+    "el": "Kicker1",
+    "at": [
+     422,
+     334
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {
+     "1": "Encaisse",
+     "2": "Abats",
+     "3": "Abats",
+     "4": "Bonus"
+    },
+    "intro": "Fais monter la *Crystal Ball* avec les cibles tombantes, puis encaisse sa valeur à la cible centrale.",
+    "note": "Commence par les cibles tombantes [2] et [3]."
+   },
+   {
+    "title": "Crystal Ball",
+    "steps": [
+     "Avance d’un cran au fronton : abats une cible orange, deux bleues ou deux vertes en [2] ou [3].",
+     "Frappe la cible centrale [1] pour marquer la valeur en cours. Si le x2 ou x3 est allumé, elle est multipliée.",
+     "Les cibles rouges marquent aussi la valeur de la Crystal Ball.",
+     "Boucle un ou deux tours complets : la cible centrale [1] multiplie alors la valeur par 2 ou 3.",
+     "Chaque tour complet fait aussi allumer le *Special* par les cibles tombantes."
+    ]
+   },
+   {
+    "title": "Bonus et extra ball",
+    "tips": [
+     [
+      "Bonus x2 et x3",
+      "Abats les deux séries de cibles [2] et [3] pour multiplier ton bonus."
+     ],
+     [
+      "Bonus x10",
+      "Quand le 10X est allumé, loge la bille dans le trou [4]."
+     ],
+     [
+      "Extra Ball",
+      "Quand le trou [4] l’affiche, mets-y la bille : un couloir extérieur s’allume pour l’Extra Ball."
+     ],
+     [
+      "Slingshots",
+      "Leurs coups font alterner l’allumage de l’Extra Ball."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Special",
+      "Allumé, il se prend à la Crystal Ball ou par les cibles tombantes. Selon le réglage, il donne une partie ou une bille en plus."
+     ],
+     [
+      "Record",
+      "Battre le meilleur score rapporte des parties gratuites."
+     ],
+     [
+      "Tilt",
+      "Secoue avec mesure : un tilt te fait perdre la bille en cours."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

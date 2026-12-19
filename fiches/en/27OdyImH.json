@@ -1,0 +1,115 @@
+{
+ "guide": {
+  "id": "capersville",
+  "vps": [
+   "27OdyImH"
+  ],
+  "title": "Capersville",
+  "sub": "Bally · 1966",
+  "source": "Written for Cyber Pinball from excerpts of the table's script, captured from the cabinet.",
+  "shots": {
+   "1": {
+    "name": "Red rollover",
+    "el": "RedRollOver",
+    "at": [
+     438,
+     158
+    ]
+   },
+   "2": {
+    "name": "Top center lane",
+    "el": "TopCenterTrigger",
+    "at": [
+     438,
+     374
+    ]
+   },
+   "3": {
+    "name": "Left lane",
+    "el": "CodeZapperTrigger",
+    "at": [
+     53,
+     1091
+    ]
+   },
+   "4": {
+    "name": "Bumpers",
+    "el": [
+     "Bumper1",
+     "Bumper2",
+     "Bumper3"
+    ],
+    "at": [
+     436,
+     570
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "The goal",
+    "all": true,
+    "shots": {
+     "1": "Advance",
+     "2": "100",
+     "3": "Bonus",
+     "4": "10"
+    },
+    "intro": "Score points to win *free games*. First, aim for the red rollover, at the very top.",
+    "note": "Start with the red rollover [1]: it advances the lights and opens a passage."
+   },
+   {
+    "title": "The red rollover",
+    "tips": [
+     [
+      "Lights",
+      "Each pass through [1] scores 10 points and lights one more light."
+     ],
+     [
+      "Full series",
+      "At the 29th advance, your bonus counter goes up one notch."
+     ],
+     [
+      "Special",
+      "At the 5th and then the 9th notch of the counter, you earn a credit."
+     ],
+     [
+      "Open passage",
+      "[1] also lowers a block and lights the left passage light. The block returns on the next ball."
+     ],
+     [
+      "Left lane",
+      "At [3], every other pass scores 100, 300 or 500 points, depending on the current level."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Free games",
+      "One credit at 5,800, another at 7,200, and a last one at 8,700 points."
+     ],
+     [
+      "Top passage",
+      "Passage [2] is worth 100 points."
+     ],
+     [
+      "Outer lanes",
+      "Each one scores 50 points when the ball goes through it."
+     ],
+     [
+      "Match",
+      "At the end of the game, if the last digit of your score matches the draw, you earn a credit."
+     ],
+     [
+      "Tilt",
+      "Nudge with care: too many close hits trigger tilt."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

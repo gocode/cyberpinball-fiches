@@ -1,0 +1,197 @@
+{
+ "guide": {
+  "id": "camping-trip",
+  "vps": [
+   "4a49uHoyy7"
+  ],
+  "title": "Camping Trip!",
+  "sub": "Original · 2025",
+  "source": "Written for Cyber Pinball based on the rules text stored in the table and script excerpts read from the cabinet.",
+  "shots": {
+   "1": {
+    "name": "Bus",
+    "el": "BusWall",
+    "at": [
+     316,
+     590
+    ]
+   },
+   "2": {
+    "name": "Cave",
+    "el": "LpfTrigger",
+    "at": [
+     460,
+     442
+    ]
+   },
+   "3": {
+    "name": "Mode start",
+    "el": "ModeKicker",
+    "at": [
+     611,
+     607
+    ]
+   },
+   "4": {
+    "name": "Left orbit",
+    "el": "sw8",
+    "at": [
+     71,
+     292
+    ]
+   },
+   "5": {
+    "name": "Right orbit",
+    "el": "sw7",
+    "at": [
+     939,
+     252
+    ]
+   },
+   "6": {
+    "name": "Toto's head",
+    "el": "TotoWall",
+    "at": [
+     452,
+     904
+    ]
+   },
+   "7": {
+    "name": "Shack (Mystery)",
+    "el": "CandyKicker",
+    "at": [
+     41,
+     1247
+    ]
+   },
+   "8": {
+    "name": "Drop targets",
+    "el": [
+     "Target001",
+     "Target002",
+     "Target003",
+     "Target004"
+    ],
+    "at": [
+     816,
+     1250
+    ]
+   },
+   "9": {
+    "name": "Bumpers",
+    "el": [
+     "Bumper1",
+     "Bumper2",
+     "Bumper3"
+    ],
+    "at": [
+     774,
+     479
+    ]
+   },
+   "10": {
+    "name": "Upper lanes",
+    "el": [
+     "sw9",
+     "sw1",
+     "sw6"
+    ],
+    "at": [
+     717,
+     228
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "The goal",
+    "all": true,
+    "shots": {
+     "1": "Lock",
+     "2": "Tent",
+     "3": "Modes",
+     "4": "Orbit",
+     "5": "Orbit",
+     "6": "Toto",
+     "7": "Mystery",
+     "8": "Bank",
+     "9": "Bubblegum",
+     "10": "Bonus X"
+    },
+    "intro": "Complete all *six modes* of this camping trip and chain multiballs up to *Bye Bye Baby*.",
+    "note": "Start by launching a mode at [3], or aim for the bus [1] to set up the first multiball."
+   },
+   {
+    "title": "Pee Dance Multiball",
+    "steps": [
+     "Outside of modes, work the bus [1] and lock 3 balls there to start the 3-ball multiball.",
+     "Take the jackpots at the ramps and at the orbits [4] [5] when they are lit.",
+     "After 5 jackpots, the Super Jackpot lights up: go get it at the cave [2].",
+     "Every 60 seconds, you can count on one extra ball.",
+     "Finishing this multiball lights an Extra Ball, to collect at [5]."
+    ]
+   },
+   {
+    "title": "The big multiballs",
+    "steps": [
+     "*Bear Hug* (3 balls): complete 5 modes, any of them.",
+     "In Bear Hug, 3 jackpots light the Super Jackpot at [2].",
+     "*Bye Bye Baby* (5 balls): complete all modes.",
+     "In Bye Bye Baby, 4 jackpots light the Super Jackpot at [2]."
+    ]
+   },
+   {
+    "title": "Modes",
+    "tips": [
+     [
+      "Camping Trip",
+      "Make 3 lit shots to pick up the camping gear."
+     ],
+     [
+      "Get On The Bus",
+      "Send the ball into the bus [1] 3 times to buckle your seatbelt."
+     ],
+     [
+      "The Hike",
+      "Follow the flashing shot, 4 shots in total."
+     ],
+     [
+      "Toto's Magic Show",
+      "Make 3 ramp shots, then hit Toto [6]: 4 seconds for the jackpot at the orbits [4] [5]."
+     ],
+     [
+      "Get In The Tent",
+      "Enter through the cave [2] on the lower level and hit 10 targets."
+     ],
+     [
+      "Bubblegum",
+      "Make 15 bumper hits [9]."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Skill shot",
+      "At launch, get the ball into the flashing upper lane [10]."
+     ],
+     [
+      "Bonus X",
+      "Complete the upper lanes [10]: from 2x to 5x, then Extra Ball lit."
+     ],
+     [
+      "Playfield X",
+      "Complete the lower lanes to go from 2x to 5x. It drops back after 30 seconds."
+     ],
+     [
+      "Mystery",
+      "Knock down the 4 drop targets [8], then go to the shack [7]."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}
