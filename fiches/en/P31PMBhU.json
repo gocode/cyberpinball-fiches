@@ -1,0 +1,185 @@
+{
+ "guide": {
+  "id": "prison-break",
+  "vps": [
+   "P31PMBhU"
+  ],
+  "title": "Prison Break",
+  "sub": "Original · 2018",
+  "source": "Written for Cyber Pinball based on the rules text stored in the table, and on excerpts from the table script, read from the cabinet.",
+  "shots": {
+   "1": {
+    "name": "O-P-T-I-O-N targets",
+    "el": [
+     "StandupO1",
+     "StandupP",
+     "StandupT",
+     "StandupI",
+     "StandupO2",
+     "StandupN"
+    ],
+    "at": [
+     344,
+     834
+    ]
+   },
+   "2": {
+    "name": "Side loop",
+    "el": "TriggerSideLoop",
+    "at": [
+     161,
+     233
+    ]
+   },
+   "3": {
+    "name": "Center hole",
+    "el": "KickerCenter",
+    "at": [
+     380,
+     784
+    ]
+   },
+   "4": {
+    "name": "Big Core yellow targets",
+    "el": [
+     "StandupCore1",
+     "StandupCore2"
+    ],
+    "at": [
+     486,
+     545
+    ]
+   },
+   "5": {
+    "name": "Turquoise target",
+    "el": "StandupLightCap",
+    "at": [
+     806,
+     1050
+    ]
+   },
+   "6": {
+    "name": "Lower lanes",
+    "el": [
+     "LeftOutlane",
+     "LeftInlane",
+     "RightInlane",
+     "RightOutlane"
+    ],
+    "at": [
+     120,
+     1586
+    ]
+   },
+   "7": {
+    "name": "Upper lanes",
+    "el": [
+     "RolloverU1",
+     "RolloverU2",
+     "RolloverU3"
+    ],
+    "at": [
+     417,
+     137
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "Goal",
+    "all": true,
+    "shots": {
+     "1": "Lock",
+     "2": "Jackpot",
+     "3": "Boss",
+     "4": "Core",
+     "5": "Capsules",
+     "6": "Mystery",
+     "7": "Bonus"
+    },
+    "intro": "Open the *Boss Battle*: use every power-up, score a jackpot, eliminate all the enemies and defeat Big Core.",
+    "note": "Start with the [1] targets to prepare the multiball."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Complete O-P-T-I-O-N on the [1] targets to light the lock at the ramps. The OPTION power-up also lights it.",
+     "The lock can be lit up to three times. Trap your balls in the ramps.",
+     "When you trap a ball and no other lock is lit, the multiball starts.",
+     "In multiball, pass through each ramp once.",
+     "Then collect the *Jackpot* at the [2] side loop."
+    ]
+   },
+   {
+    "title": "Final mode",
+    "steps": [
+     "Once the four objectives are complete, go to the [3] center hole to start the *Boss Battle*.",
+     "Shoot the lit shots before time runs out.",
+     "Launch the balls that reach the plunger, or the timer runs down faster.",
+     "Win: 13,000 points, plus 1,000 per successful shot. Lose: only 1,000 per shot.",
+     "There is also an *Arcade Wizard* mode: hit each shot twice to win it."
+    ]
+   },
+   {
+    "title": "Other modes",
+    "tips": [
+     [
+      "Power-ups",
+      "Aim for the lit capsule shots. Activate the lit power-up with the right MagnaSave."
+     ],
+     [
+      "Capsules",
+      "The [5] turquoise target lights extra capsules."
+     ],
+     [
+      "Enemies",
+      "Light the three blue lights of a shot to defeat the enemy and start a hurry-up."
+     ],
+     [
+      "Hurry-up",
+      "Collect it at the [3] center hole while it is spinning."
+     ],
+     [
+      "Big Core",
+      "Hit the [4] yellow targets until its health bar is empty."
+     ],
+     [
+      "Mystery",
+      "Complete the green lights of the [6] lanes, then go to the [3] center hole."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "LETTER and OPTION",
+      "LETTER gives a letter of O-P-T-I-O-N. OPTION lights a lock."
+     ],
+     [
+      "MISSILE",
+      "Advances an enemy on a randomly chosen shot."
+     ],
+     [
+      "BUMPERS and SPINNER",
+      "100 points per bumper hit or per spinner turn, for 25 hits or turns."
+     ],
+     [
+      "BARRIER",
+      "Raises drop targets near the outer lanes."
+     ],
+     [
+      "Skill shot",
+      "Make it on the launch. Its value rises by 100 with each success, up to a cap."
+     ],
+     [
+      "Bonus",
+      "Complete the three [7] upper lanes to raise the multiplier, up to 10X."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

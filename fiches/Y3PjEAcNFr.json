@@ -1,0 +1,81 @@
+{
+ "guide": {
+  "id": "tmnt",
+  "vps": [
+   "Y3PjEAcNFr"
+  ],
+  "title": "TMNT",
+  "sub": "Original · 2020",
+  "source": "Rédigée pour Cyber Pinball d’après les extraits du script de la table, relevés par la borne.",
+  "shots": {
+   "1": {
+    "name": "Cible gauche",
+    "el": "Target002",
+    "at": [
+     123,
+     1177
+    ]
+   },
+   "2": {
+    "name": "Cible droite",
+    "el": "Target001",
+    "at": [
+     774,
+     1180
+    ]
+   },
+   "3": {
+    "name": "Bumpers",
+    "el": [
+     "Bumper001",
+     "Bumper002",
+     "Bumper003"
+    ],
+    "at": [
+     509,
+     381
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {
+     "1": "Bille en plus",
+     "2": "Bille en plus",
+     "3": "Points et bonus"
+    },
+    "intro": "Marque le plus de points possible. *Les cibles de gauche et de droite* ajoutent des billes en jeu.",
+    "note": "Commence par la cible gauche [1] : elle demande une touche de moins."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Touche 4 fois la cible gauche [1] : une bille de plus entre en jeu.",
+     "Touche 5 fois la cible droite [2] : tu reçois aussi une bille de plus.",
+     "Chaque compte repart ensuite de zéro. Recommence pour ajouter d’autres billes."
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Bumpers",
+      "Chaque coup de bumper [3] rapporte 1 000 points."
+     ],
+     [
+      "Bonus bumpers",
+      "Tous les 40 coups, les trois bumpers réunis, tu gagnes 50 000 points de plus."
+     ],
+     [
+      "Cibles",
+      "Chaque touche sur [1] ou [2] rapporte aussi 1 000 points."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

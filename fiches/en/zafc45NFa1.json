@@ -1,0 +1,168 @@
+{
+ "guide": {
+  "id": "evil-dead-2",
+  "vps": [
+   "zafc45NFa1"
+  ],
+  "title": "Evil Dead 2",
+  "sub": "Original · 2022",
+  "source": "Written for Cyber Pinball based on the rules text stored in the table.",
+  "shots": {
+   "1": {
+    "name": "Left ramp spinner",
+    "el": "Spinner1",
+    "at": [
+     167,
+     967
+    ]
+   },
+   "2": {
+    "name": "Bottom 5 drop targets",
+    "el": [
+     "sw29",
+     "sw28",
+     "sw27",
+     "sw26",
+     "sw25"
+    ],
+    "at": [
+     460,
+     951
+    ]
+   },
+   "3": {
+    "name": "Left 3 drop targets",
+    "el": [
+     "sw22",
+     "sw23",
+     "sw24"
+    ],
+    "at": [
+     116,
+     1144
+    ]
+   },
+   "4": {
+    "name": "Bottom 3 letter targets",
+    "el": [
+     "sw15",
+     "sw16",
+     "sw30"
+    ],
+    "at": [
+     648,
+     762
+    ]
+   },
+   "5": {
+    "name": "Top 5 drop targets",
+    "el": [
+     "sw17",
+     "sw18",
+     "sw19",
+     "sw20",
+     "sw21"
+    ],
+    "at": [
+     297,
+     131
+    ]
+   },
+   "6": {
+    "name": "Top 3 letter targets",
+    "el": [
+     "sw12",
+     "sw13",
+     "sw14"
+    ],
+    "at": [
+     77,
+     290
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "The goal",
+    "all": true,
+    "shots": {
+     "1": "Spinner",
+     "2": "Multiplier",
+     "3": "Time",
+     "4": "Letters",
+     "5": "Multiplier",
+     "6": "Letters"
+    },
+    "intro": "Light *all the letters of the big word* to aim for multiball. Knock down the drop targets to raise your multiplier.",
+    "note": "Start with letters [4] and [6]. Your buttons also control the small top flippers."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Light the letters with [4], [6] and the lanes that lead to the bottom flippers.",
+     "Full word: go straight in through the upper playfield passage.",
+     "Or hit the target near the right ramp: it opens a gate to the right exit lane. Exit that way, then relaunch toward the lit arrow gate.",
+     "The 3 balls in the reserve are released.",
+     "In multiball, aim for the right special target: 20,000, free letters and a chance at Extra Ball."
+    ]
+   },
+   {
+    "title": "Bonus Time",
+    "steps": [
+     "Knock down the 3 [3] targets: the faster you go, the more time you gain, up to 90 seconds.",
+     "This time is played after your last ball. Lost balls return as long as time remains.",
+     "During Bonus Time, [3] can still add more. A ball sent to the reserve gives you 3 seconds.",
+     "Start a multiball during Bonus Time: time becomes unlimited until all balls are lost."
+    ]
+   },
+   {
+    "title": "Multiplier",
+    "tips": [
+     [
+      "Raise the x",
+      "Knock down all the [2] or [5] targets, then hit the 3 target in the opposite row. Maximum x5."
+     ],
+     [
+      "End of ball",
+      "Points from both rows of 5 targets are added, then multiplied."
+     ],
+     [
+      "Extra Ball",
+      "Knock down a row of 5 in ascending order: the chance lights up on the other level."
+     ],
+     [
+      "SPECIAL",
+      "Knock down a row of 5 in descending order: the chance lights up on the other level."
+     ],
+     [
+      "SPECIAL at x5",
+      "At x5, the right special target can award it. The top slingshot turns it on or off. The multiplier then drops back to x2."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Launch",
+      "Control your shot: soft for the first gate, harder for the second, full power for the main playfield."
+     ],
+     [
+      "Arrow",
+      "A lit arrow gate is worth 10,000, otherwise 5,000."
+     ],
+     [
+      "Spinner",
+      "At [1], each turn is worth 300, plus 100 per lit letter."
+     ],
+     [
+      "Spinner value",
+      "The slingshots light it. Once earned, the green arrow multiplies the spinner points."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

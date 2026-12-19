@@ -1,0 +1,185 @@
+{
+ "guide": {
+  "id": "prison-break",
+  "vps": [
+   "P31PMBhU"
+  ],
+  "title": "Prison Break",
+  "sub": "Original · 2018",
+  "source": "Rédigée pour Cyber Pinball d’après le texte de règles rangé dans la table, les extraits du script de la table, relevés par la borne.",
+  "shots": {
+   "1": {
+    "name": "Cibles O-P-T-I-O-N",
+    "el": [
+     "StandupO1",
+     "StandupP",
+     "StandupT",
+     "StandupI",
+     "StandupO2",
+     "StandupN"
+    ],
+    "at": [
+     344,
+     834
+    ]
+   },
+   "2": {
+    "name": "Boucle latérale",
+    "el": "TriggerSideLoop",
+    "at": [
+     161,
+     233
+    ]
+   },
+   "3": {
+    "name": "Trou central",
+    "el": "KickerCenter",
+    "at": [
+     380,
+     784
+    ]
+   },
+   "4": {
+    "name": "Cibles jaunes Big Core",
+    "el": [
+     "StandupCore1",
+     "StandupCore2"
+    ],
+    "at": [
+     486,
+     545
+    ]
+   },
+   "5": {
+    "name": "Cible turquoise",
+    "el": "StandupLightCap",
+    "at": [
+     806,
+     1050
+    ]
+   },
+   "6": {
+    "name": "Couloirs du bas",
+    "el": [
+     "LeftOutlane",
+     "LeftInlane",
+     "RightInlane",
+     "RightOutlane"
+    ],
+    "at": [
+     120,
+     1586
+    ]
+   },
+   "7": {
+    "name": "Couloirs du haut",
+    "el": [
+     "RolloverU1",
+     "RolloverU2",
+     "RolloverU3"
+    ],
+    "at": [
+     417,
+     137
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {
+     "1": "Lock",
+     "2": "Jackpot",
+     "3": "Boss",
+     "4": "Core",
+     "5": "Capsules",
+     "6": "Mystery",
+     "7": "Bonus"
+    },
+    "intro": "Ouvre la *Boss Battle* : utilise chaque power-up, marque un jackpot, élimine tous les ennemis et bats Big Core.",
+    "note": "Commence par les cibles [1] pour préparer le multiball."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Complète O-P-T-I-O-N sur les cibles [1] pour allumer le lock aux rampes. Le power-up OPTION l'allume aussi.",
+     "Le lock peut s'allumer jusqu'à trois fois. Bloque tes billes dans les rampes.",
+     "Quand tu bloques une bille et qu'aucun autre lock n'est allumé, le multiball démarre.",
+     "En multiball, passe une fois dans chaque rampe.",
+     "Encaisse ensuite le *Jackpot* à la boucle latérale [2]."
+    ]
+   },
+   {
+    "title": "Mode final",
+    "steps": [
+     "Les quatre objectifs remplis, va au trou central [3] pour lancer la *Boss Battle*.",
+     "Tire sur les tirs allumés avant la fin du temps.",
+     "Lance les billes qui arrivent au lanceur, sinon le chrono file plus vite.",
+     "Victoire : 13 000 points, plus 1 000 par tir réussi. Défaite : seulement 1 000 par tir.",
+     "Il existe aussi un mode *Arcade Wizard* : touche chaque tir deux fois pour le gagner."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Power-ups",
+      "Vise les tirs à capsule allumée. Active le power-up allumé avec le MagnaSave droit."
+     ],
+     [
+      "Capsules",
+      "La cible turquoise [5] allume des capsules supplémentaires."
+     ],
+     [
+      "Enemies",
+      "Allume les trois lumières bleues d'un tir pour vaincre l'ennemi et lancer un hurry-up."
+     ],
+     [
+      "Hurry-up",
+      "Encaisse-le au trou central [3] pendant qu'il tourne."
+     ],
+     [
+      "Big Core",
+      "Frappe les cibles jaunes [4] jusqu'à vider sa barre de vie."
+     ],
+     [
+      "Mystery",
+      "Complète les lumières vertes des couloirs [6], puis va au trou central [3]."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "LETTER et OPTION",
+      "LETTER donne une lettre d'O-P-T-I-O-N. OPTION allume un lock."
+     ],
+     [
+      "MISSILE",
+      "Fait avancer un ennemi sur un tir choisi au hasard."
+     ],
+     [
+      "BUMPERS et SPINNER",
+      "100 points par coup de bumper ou par tour de spinner, pour 25 coups ou tours."
+     ],
+     [
+      "BARRIER",
+      "Relève des cibles tombantes près des couloirs extérieurs."
+     ],
+     [
+      "Skill shot",
+      "Réussis-le au lancement. Sa valeur grimpe de 100 à chaque réussite, jusqu'à un plafond."
+     ],
+     [
+      "Bonus",
+      "Complète les trois couloirs du haut [7] pour monter le multiplicateur, jusqu'à 10X."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

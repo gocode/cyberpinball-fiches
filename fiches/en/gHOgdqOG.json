@@ -1,0 +1,101 @@
+{
+ "guide": {
+  "id": "johnny-hallyday",
+  "vps": [
+   "gHOgdqOG"
+  ],
+  "title": "Johnny Hallyday",
+  "sub": "Original · 2020",
+  "source": "Written for Cyber Pinball based on the rules text stored in the table.",
+  "shots": {
+   "1": {
+    "name": "4-Target Bank",
+    "el": [
+     "sw40",
+     "sw50",
+     "sw60",
+     "sw70"
+    ],
+    "at": [
+     251,
+     117
+    ]
+   },
+   "2": {
+    "name": "5-Target Bank",
+    "el": [
+     "sw51",
+     "sw61",
+     "sw71",
+     "sw62",
+     "sw72"
+    ],
+    "at": [
+     368,
+     850
+    ]
+   },
+   "3": {
+    "name": "Top Three Lanes",
+    "el": [
+     "sw53",
+     "sw63",
+     "sw73"
+    ],
+    "at": [
+     642,
+     284
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "shots": {
+     "1": "Special",
+     "2": "Bonus",
+     "3": "Multiplier"
+    },
+    "intro": "Raise your score and your bonus, then go for *the Extra Ball and the Special*.",
+    "note": "Start with the lanes [3] and the targets [2] to build a big bonus."
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Double Scoring",
+      "Pass under the center loop to light it. Points count double for a limited time."
+     ],
+     [
+      "Rock and Roll Lives",
+      "Finish this bonus sequence to light the Extra Ball."
+     ],
+     [
+      "Extra Ball",
+      "Once lit, go for it with the center loop and the left-side lane."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Special",
+      "Hit the targets [1] in order to raise the score level. At level 4, the Special lights up: repeat the sequence in order to earn it."
+     ],
+     [
+      "Bonus",
+      "A lit target at [2] advances the bonus by two steps. A side lane advances it by only one."
+     ],
+     [
+      "Multiplier",
+      "Complete all three lanes [3] to increase the bonus multiplier."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

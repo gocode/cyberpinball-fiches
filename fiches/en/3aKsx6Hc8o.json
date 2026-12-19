@@ -1,0 +1,161 @@
+{
+ "guide": {
+  "id": "les-insus",
+  "vps": [
+   "3aKsx6Hc8o"
+  ],
+  "title": "Les Insus",
+  "sub": "Original · 2026",
+  "source": "Written for Cyber Pinball from the table's script excerpts, recorded by the cabinet.",
+  "shots": {
+   "1": {
+    "name": "Lane A",
+    "el": "Trigger_A1",
+    "at": [
+     330,
+     304
+    ]
+   },
+   "2": {
+    "name": "Lane B",
+    "el": "Trigger_B1",
+    "at": [
+     431,
+     305
+    ]
+   },
+   "3": {
+    "name": "Lane C",
+    "el": "Trigger_C1",
+    "at": [
+     534,
+     305
+    ]
+   },
+   "4": {
+    "name": "Left targets",
+    "el": [
+     "Target1",
+     "Target2",
+     "Target3",
+     "Target4",
+     "Target5"
+    ],
+    "at": [
+     154,
+     941
+    ]
+   },
+   "5": {
+    "name": "Right targets",
+    "el": [
+     "Target6",
+     "Target7",
+     "Target8",
+     "Target9",
+     "Target10"
+    ],
+    "at": [
+     713,
+     936
+    ]
+   },
+   "6": {
+    "name": "Left hole",
+    "el": "LKicker",
+    "at": [
+     144,
+     756
+    ]
+   },
+   "7": {
+    "name": "Right hole",
+    "el": "RKicker",
+    "at": [
+     718,
+     753
+    ]
+   },
+   "8": {
+    "name": "Center bumper",
+    "el": "Bumper3",
+    "at": [
+     433,
+     595
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "The goal",
+    "all": true,
+    "shots": {
+     "1": "A",
+     "2": "B",
+     "3": "C",
+     "4": "Targets",
+     "5": "Targets",
+     "6": "Hole",
+     "7": "Hole",
+     "8": "Special"
+    },
+    "intro": "Score as many points as you can in 3 balls. *Light A, B and C*, then knock down the targets.",
+    "note": "Start with the upper lanes: [1], [2] and [3]."
+   },
+   {
+    "title": "Special",
+    "steps": [
+     "Light the three letters A, B and C.",
+     "Knock down the five targets on one side, [4] or [5].",
+     "The Special lights at the hole on the opposite side: [7] for the left targets, [6] for the right ones.",
+     "Aim for this hole to collect your bonus.",
+     "Warning: every hit on the [8] bumper switches the Special to the other side."
+    ]
+   },
+   {
+    "title": "Other modes",
+    "tips": [
+     [
+      "Extra Ball",
+      "Knock down all ten targets in [4] and [5] to light it. Only one per player per game."
+     ],
+     [
+      "5,000 targets",
+      "After the ten targets, the center target of each bank goes from 500 to 5,000 points."
+     ],
+     [
+      "Bumpers",
+      "A boosts the left bumper and C the right one: 100 points instead of 10. B raises the center one to 1,000."
+     ],
+     [
+      "Holes",
+      "[6] and [7] without Special: 1,000 points, plus 1,000 per lit letter."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Bonus x2",
+      "Light A, B and C to double the bonus."
+     ],
+     [
+      "Last ball",
+      "The bonus is doubled automatically. Complete A, B and C to triple it."
+     ],
+     [
+      "Replay",
+      "Three levels to aim for: 98,000, 123,000 and 150,000 points."
+     ],
+     [
+      "Match",
+      "At the end of a game, if the draw matches your last two digits, you win a credit."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

@@ -1,0 +1,161 @@
+{
+ "guide": {
+  "id": "les-insus",
+  "vps": [
+   "3aKsx6Hc8o"
+  ],
+  "title": "Les Insus",
+  "sub": "Original · 2026",
+  "source": "Rédigée pour Cyber Pinball d’après les extraits du script de la table, relevés par la borne.",
+  "shots": {
+   "1": {
+    "name": "Couloir A",
+    "el": "Trigger_A1",
+    "at": [
+     330,
+     304
+    ]
+   },
+   "2": {
+    "name": "Couloir B",
+    "el": "Trigger_B1",
+    "at": [
+     431,
+     305
+    ]
+   },
+   "3": {
+    "name": "Couloir C",
+    "el": "Trigger_C1",
+    "at": [
+     534,
+     305
+    ]
+   },
+   "4": {
+    "name": "Cibles gauches",
+    "el": [
+     "Target1",
+     "Target2",
+     "Target3",
+     "Target4",
+     "Target5"
+    ],
+    "at": [
+     154,
+     941
+    ]
+   },
+   "5": {
+    "name": "Cibles droites",
+    "el": [
+     "Target6",
+     "Target7",
+     "Target8",
+     "Target9",
+     "Target10"
+    ],
+    "at": [
+     713,
+     936
+    ]
+   },
+   "6": {
+    "name": "Trou gauche",
+    "el": "LKicker",
+    "at": [
+     144,
+     756
+    ]
+   },
+   "7": {
+    "name": "Trou droit",
+    "el": "RKicker",
+    "at": [
+     718,
+     753
+    ]
+   },
+   "8": {
+    "name": "Bumper central",
+    "el": "Bumper3",
+    "at": [
+     433,
+     595
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {
+     "1": "A",
+     "2": "B",
+     "3": "C",
+     "4": "Cibles",
+     "5": "Cibles",
+     "6": "Trou",
+     "7": "Trou",
+     "8": "Special"
+    },
+    "intro": "Marque un maximum de points en 3 billes. *Allume A, B et C*, puis abats les cibles.",
+    "note": "Commence par les couloirs du haut : [1], [2] et [3]."
+   },
+   {
+    "title": "Special",
+    "steps": [
+     "Allume les trois lettres A, B et C.",
+     "Abats les cinq cibles d'un même côté, [4] ou [5].",
+     "Le Special s'allume au trou du côté opposé : [7] pour les cibles gauches, [6] pour les droites.",
+     "Vise ce trou pour encaisser ton bonus.",
+     "Attention : chaque coup sur le bumper [8] fait changer le Special de côté."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Extra Ball",
+      "Abats les dix cibles de [4] et [5] pour l'allumer. Une seule par joueur et par partie."
+     ],
+     [
+      "Cibles à 5 000",
+      "Après les dix cibles, la cible centrale de chaque banque passe de 500 à 5 000 points."
+     ],
+     [
+      "Bumpers",
+      "A renforce le bumper gauche et C le droit : 100 points au lieu de 10. B fait passer le central à 1 000."
+     ],
+     [
+      "Trous",
+      "[6] et [7] sans Special : 1 000 points, plus 1 000 par lettre allumée."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Bonus x2",
+      "Allume A, B et C pour doubler le bonus."
+     ],
+     [
+      "Dernière bille",
+      "Le bonus est doublé d'office. Complète A, B et C pour le tripler."
+     ],
+     [
+      "Replay",
+      "Trois paliers à viser : 98 000, 123 000 et 150 000 points."
+     ],
+     [
+      "Match",
+      "En fin de partie, si le tirage tombe sur tes deux derniers chiffres, tu gagnes un crédit."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

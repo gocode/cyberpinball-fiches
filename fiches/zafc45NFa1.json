@@ -1,0 +1,168 @@
+{
+ "guide": {
+  "id": "evil-dead-2",
+  "vps": [
+   "zafc45NFa1"
+  ],
+  "title": "Evil Dead 2",
+  "sub": "Original · 2022",
+  "source": "Rédigée pour Cyber Pinball d’après le texte de règles rangé dans la table.",
+  "shots": {
+   "1": {
+    "name": "Spinner de la rampe gauche",
+    "el": "Spinner1",
+    "at": [
+     167,
+     967
+    ]
+   },
+   "2": {
+    "name": "5 cibles tombantes du bas",
+    "el": [
+     "sw29",
+     "sw28",
+     "sw27",
+     "sw26",
+     "sw25"
+    ],
+    "at": [
+     460,
+     951
+    ]
+   },
+   "3": {
+    "name": "3 cibles tombantes de gauche",
+    "el": [
+     "sw22",
+     "sw23",
+     "sw24"
+    ],
+    "at": [
+     116,
+     1144
+    ]
+   },
+   "4": {
+    "name": "3 cibles à lettres du bas",
+    "el": [
+     "sw15",
+     "sw16",
+     "sw30"
+    ],
+    "at": [
+     648,
+     762
+    ]
+   },
+   "5": {
+    "name": "5 cibles tombantes du haut",
+    "el": [
+     "sw17",
+     "sw18",
+     "sw19",
+     "sw20",
+     "sw21"
+    ],
+    "at": [
+     297,
+     131
+    ]
+   },
+   "6": {
+    "name": "3 cibles à lettres du haut",
+    "el": [
+     "sw12",
+     "sw13",
+     "sw14"
+    ],
+    "at": [
+     77,
+     290
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {
+     "1": "Spinner",
+     "2": "Multiplicateur",
+     "3": "Temps",
+     "4": "Lettres",
+     "5": "Multiplicateur",
+     "6": "Lettres"
+    },
+    "intro": "Allume *toutes les lettres du grand mot* pour viser le multiball. Abats les cibles tombantes pour monter ton multiplicateur.",
+    "note": "Commence par les lettres [4] et [6]. Tes boutons commandent aussi les petits flippers du haut."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Allume les lettres avec [4], [6] et les couloirs qui mènent aux flippers du bas.",
+     "Mot complet : entre directement par le passage du plateau haut.",
+     "Ou touche la cible près de la rampe droite : elle ouvre une porte au couloir de sortie droit. Sors par là, puis relance vers la porte à flèche allumée.",
+     "Les 3 billes de la réserve sont libérées.",
+     "En multiball, vise la cible spéciale à droite : 20 000, des lettres offertes et une chance d'Extra Ball."
+    ]
+   },
+   {
+    "title": "Bonus Time",
+    "steps": [
+     "Abats les 3 cibles [3] : plus tu vas vite, plus tu gagnes de temps, jusqu'à 90 secondes.",
+     "Ce temps se joue après ta dernière bille. Les billes perdues reviennent tant qu'il reste du temps.",
+     "Pendant le Bonus Time, [3] peut encore en ajouter. Une bille envoyée en réserve rapporte 3 secondes.",
+     "Lance un multiball pendant le Bonus Time : le temps devient illimité jusqu'à la perte de toutes les billes."
+    ]
+   },
+   {
+    "title": "Multiplicateur",
+    "tips": [
+     [
+      "Monter le x",
+      "Abats toutes les cibles [2] ou [5], puis touche la cible 3 de la rangée opposée. Maximum x5."
+     ],
+     [
+      "Fin de bille",
+      "Les points des deux rangées de 5 cibles sont additionnés puis multipliés."
+     ],
+     [
+      "Extra Ball",
+      "Abats une rangée de 5 dans l'ordre croissant : la chance s'allume à l'autre étage."
+     ],
+     [
+      "SPECIAL",
+      "Abats une rangée de 5 dans l'ordre décroissant : la chance s'allume à l'autre étage."
+     ],
+     [
+      "SPECIAL à x5",
+      "À x5, la cible spéciale de droite peut le donner. Le slingshot du haut l'allume ou l'éteint. Le multiplicateur retombe ensuite à x2."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Lancement",
+      "Dose ton tir : faible pour la première porte, plus fort pour la deuxième, à fond pour le plateau principal."
+     ],
+     [
+      "Flèche",
+      "Une porte à flèche allumée rapporte 10 000, sinon 5 000."
+     ],
+     [
+      "Spinner",
+      "Au [1], chaque tour vaut 300, plus 100 par lettre allumée."
+     ],
+     [
+      "Spinner value",
+      "Les slingshots l'allument. Une fois obtenu, la flèche verte multiplie les points du spinner."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

@@ -1,0 +1,101 @@
+{
+ "guide": {
+  "id": "johnny-hallyday",
+  "vps": [
+   "gHOgdqOG"
+  ],
+  "title": "Johnny Hallyday",
+  "sub": "Original · 2020",
+  "source": "Rédigée pour Cyber Pinball d’après le texte de règles rangé dans la table.",
+  "shots": {
+   "1": {
+    "name": "Banque de 4 cibles",
+    "el": [
+     "sw40",
+     "sw50",
+     "sw60",
+     "sw70"
+    ],
+    "at": [
+     251,
+     117
+    ]
+   },
+   "2": {
+    "name": "Banque de 5 cibles",
+    "el": [
+     "sw51",
+     "sw61",
+     "sw71",
+     "sw62",
+     "sw72"
+    ],
+    "at": [
+     368,
+     850
+    ]
+   },
+   "3": {
+    "name": "Trois couloirs du haut",
+    "el": [
+     "sw53",
+     "sw63",
+     "sw73"
+    ],
+    "at": [
+     642,
+     284
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {
+     "1": "Special",
+     "2": "Bonus",
+     "3": "Multiplicateur"
+    },
+    "intro": "Fais grimper ton score et ton bonus, puis va chercher *l’Extra Ball et le Special*.",
+    "note": "Commence par les couloirs [3] et les cibles [2] pour bâtir un gros bonus."
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Double Scoring",
+      "Passe sous la boucle centrale pour l’allumer. Les points comptent double pendant un temps limité."
+     ],
+     [
+      "Rock and Roll Lives",
+      "Termine cette séquence de bonus pour allumer l’Extra Ball."
+     ],
+     [
+      "Extra Ball",
+      "Une fois allumée, va la chercher avec la boucle centrale et le couloir du côté gauche."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Special",
+      "Abats les cibles [1] dans l’ordre pour monter le niveau de score. Au niveau 4, le Special s’allume : refais la série dans l’ordre pour le gagner."
+     ],
+     [
+      "Bonus",
+      "Une cible allumée en [2] fait avancer le bonus de deux crans. Un couloir latéral l’avance d’un seul."
+     ],
+     [
+      "Multiplicateur",
+      "Valide les trois couloirs [3] pour augmenter le multiplicateur de bonus."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}
