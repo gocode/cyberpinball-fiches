@@ -1,0 +1,158 @@
+{
+ "guide": {
+  "id": "sharp-shooter-ii",
+  "vps": [
+   "qg_PhuDb"
+  ],
+  "title": "Sharp Shooter II",
+  "sub": "Game Plan · 1983",
+  "source": "Written for Cyber Pinball based on the rules text stored in the table.",
+  "shots": {
+   "1": {
+    "name": "SHOOTER targets",
+    "el": [
+     "TargetS",
+     "TargetH",
+     "TargetO1",
+     "TargetO2",
+     "TargetT",
+     "TargetE",
+     "TargetR"
+    ],
+    "at": [
+     285,
+     949
+    ]
+   },
+   "2": {
+    "name": "Kickout hole",
+    "el": "Kicker1",
+    "at": [
+     639,
+     406
+    ]
+   },
+   "3": {
+    "name": "Loop lane",
+    "el": "Roll5",
+    "at": [
+     736,
+     445
+    ]
+   },
+   "4": {
+    "name": "Spinner",
+    "el": "Spinner",
+    "at": [
+     764,
+     790
+    ]
+   },
+   "5": {
+    "name": "Top fixed target",
+    "el": "Spot1",
+    "at": [
+     97,
+     416
+    ]
+   },
+   "6": {
+    "name": "Bottom fixed target",
+    "el": "Spot2",
+    "at": [
+     70,
+     514
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "The goal",
+    "all": true,
+    "shots": {
+     "1": "Multiplier",
+     "2": "Points",
+     "3": "Loop",
+     "4": "Spinner",
+     "5": "Bumpers",
+     "6": "Bumpers"
+    },
+    "intro": "Score points and *raise the bonus multiplier*. Aim for the Special and the extra ball.",
+    "note": "Start with the SHARP lanes and the SHOOTER targets [1]."
+   },
+   {
+    "title": "Bonus and Special",
+    "tips": [
+     [
+      "Bonus",
+      "The SHARP lanes, the SHOOTER targets [1] and the loop [3] advance it. It is paid when the ball drains."
+     ],
+     [
+      "SHARP lanes",
+      "1000 points per pass. Once all the lanes are done, repeated passes also count toward the bonus."
+     ],
+     [
+      "Multiplier",
+      "Raise it with the SHARP lanes, the SHOOTER targets [1] or the kickout [2]."
+     ],
+     [
+      "Special",
+      "At 5X, redo SHARP or SHOOTER to light it."
+     ],
+     [
+      "After the Special",
+      "Knock down the targets [1] again: the last one standing flashes for the Special."
+     ]
+    ]
+   },
+   {
+    "title": "The shots",
+    "tips": [
+     [
+      "Kickout [2]",
+      "5000 points, multiplied from 2X to 5X when lit. When lit, it can also give 25,000 points or the Special."
+     ],
+     [
+      "Loop [3]",
+      "1000 points. It raises the kickout [2] multiplier and gives the extra ball if the top one is lit."
+     ],
+     [
+      "Spinner [4]",
+      "Set the bonus to 2X to light it: it then scores 1000 instead of 100."
+     ],
+     [
+      "Top target [5]",
+      "Lights the top-left bumper and the higher of the two bottom bumpers: 1000 instead of 100."
+     ],
+     [
+      "Bottom target [6]",
+      "Lights the top-right bumper and the lower of the two bottom bumpers."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Bottom lanes",
+      "One gives the extra ball, the other the Special, when lit. Each is worth 1000 points and advances the bonus."
+     ],
+     [
+      "From ball to ball",
+      "Your progress is kept, except the SHOOTER targets."
+     ],
+     [
+      "Extra ball",
+      "It is played right after the ball that earned it."
+     ],
+     [
+      "Tilt",
+      "You lose the current ball. A slam (too violent a hit) makes you lose the game."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

@@ -1,0 +1,164 @@
+{
+ "guide": {
+  "id": "indochine-central-tour",
+  "vps": [
+   "F0T2RaAZUQ"
+  ],
+  "title": "Indochine Central Tour",
+  "sub": "Original · 2023",
+  "source": "Written for Cyber Pinball based on script excerpts from the table, captured from the cabinet.",
+  "shots": {
+   "1": {
+    "name": "Skill shot target",
+    "el": "Target001",
+    "at": [
+     91,
+     1270
+    ]
+   },
+   "2": {
+    "name": "Bottom ramp",
+    "el": "Trigger008",
+    "at": [
+     545,
+     60
+    ]
+   },
+   "3": {
+    "name": "Upper left ramp",
+    "el": "Trigger009",
+    "at": [
+     273,
+     552
+    ]
+   },
+   "4": {
+    "name": "Right loop",
+    "el": "Trigger005",
+    "at": [
+     839,
+     661
+    ]
+   },
+   "5": {
+    "name": "Center target",
+    "el": "Target003",
+    "at": [
+     365,
+     847
+    ]
+   },
+   "6": {
+    "name": "Bumpers",
+    "el": [
+     "Bumper1",
+     "Bumper2",
+     "Bumper3"
+    ],
+    "at": [
+     178,
+     898
+    ]
+   },
+   "7": {
+    "name": "Outer left lane",
+    "el": "Trigger001",
+    "at": [
+     50,
+     1653
+    ]
+   },
+   "8": {
+    "name": "Inner left lane",
+    "el": "Trigger002",
+    "at": [
+     135,
+     1587
+    ]
+   },
+   "9": {
+    "name": "Left target",
+    "el": "Target002",
+    "at": [
+     202,
+     1135
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "The goal",
+    "all": true,
+    "shots": {
+     "1": "Skill shot",
+     "2": "BRUJA",
+     "3": "BRUJA",
+     "4": "Loop",
+     "5": "Jackpot",
+     "6": "Pops",
+     "7": "Secret",
+     "8": "Secret",
+     "9": "Target"
+    },
+    "intro": "Score as much as you can by lighting the letters *BRUJA*, starting modes and hitting the multiball *jackpots*.",
+    "note": "Start with the skill shot [1], then aim for [2] and [3]."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Watch for the lock announcement: the ramp lifts when it is ready.",
+     "During the witch multiball, shoot the lit arrows for jackpots, as in [3] and [5].",
+     "Each successful arrow counts. After three, the *super jackpot* lights up."
+    ]
+   },
+   {
+    "title": "Other modes",
+    "tips": [
+     [
+      "BRUJA",
+      "When their light is on, [2] and [3] each give a letter."
+     ],
+     [
+      "Tomb Treasure",
+      "Pass through [2] five times to start it, then go back through it to hit the treasure."
+     ],
+     [
+      "Finisterra",
+      "During this mode, go for the bumpers [6] and the targets [1], [9] and [5]."
+     ],
+     [
+      "Super Pops",
+      "By hitting the bumpers [6] repeatedly, they go from 125,000 to 375,000 points."
+     ],
+     [
+      "Extra ball",
+      "When the opportunity is active, shoot the lit arrows at [2], [3] and in the loops."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Skill shot",
+      "The target [1] gives the skill shot, a BRUJA letter and 5 s of extra ball save."
+     ],
+     [
+      "Secrets",
+      "At launch, [7] is worth 20 million and [8] is worth 5 million. The loop [4] up to the top is worth 6."
+     ],
+     [
+      "Secret bonus",
+      "Each secret skill shot raises the playfield multiplier and adds 10 s of ball save."
+     ],
+     [
+      "Extra ball",
+      "When it is lit, go collect it at the target [1]."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

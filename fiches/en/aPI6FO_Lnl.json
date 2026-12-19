@@ -1,0 +1,192 @@
+{
+ "guide": {
+  "id": "kim-wilde",
+  "vps": [
+   "aPI6FO_Lnl"
+  ],
+  "title": "Kim Wilde",
+  "sub": "Original · 2025",
+  "source": "Written for Cyber Pinball from the rules text stored in the table and script excerpts read from the cabinet.",
+  "shots": {
+   "1": {
+    "name": "WILDE targets",
+    "el": [
+     "TargetLeftW",
+     "TargetLeftI",
+     "TargetLeftL",
+     "TargetLeftD",
+     "TargetLeftE"
+    ],
+    "at": [
+     73,
+     1262
+    ]
+   },
+   "2": {
+    "name": "Left lane",
+    "el": "KI03",
+    "at": [
+     89,
+     399
+    ]
+   },
+   "3": {
+    "name": "KIM targets",
+    "el": [
+     "sw1",
+     "sw2",
+     "sw3"
+    ],
+    "at": [
+     657,
+     944
+    ]
+   },
+   "4": {
+    "name": "Lock hole",
+    "el": "Ki01",
+    "at": [
+     683,
+     880
+    ]
+   },
+   "5": {
+    "name": "Right lane",
+    "el": "KI04",
+    "at": [
+     806,
+     693
+    ]
+   },
+   "6": {
+    "name": "Jackpot left edge",
+    "el": "T8",
+    "at": [
+     68,
+     677
+    ]
+   },
+   "7": {
+    "name": "Left jackpot",
+    "el": "T9",
+    "at": [
+     172,
+     928
+    ]
+   },
+   "8": {
+    "name": "Left center jackpot",
+    "el": "T10",
+    "at": [
+     290,
+     716
+    ]
+   },
+   "9": {
+    "name": "Center jackpot",
+    "el": "T10B",
+    "at": [
+     443,
+     918
+    ]
+   },
+   "10": {
+    "name": "Right jackpot",
+    "el": "T11",
+    "at": [
+     813,
+     842
+    ]
+   },
+   "11": {
+    "name": "Top lanes",
+    "el": [
+     "T05",
+     "T06",
+     "T07"
+    ],
+    "at": [
+     295,
+     235
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "The goal",
+    "all": true,
+    "shots": {
+     "1": "WILDE",
+     "2": "Secret",
+     "3": "KIM",
+     "4": "Lock",
+     "5": "Disco",
+     "6": "Jackpot",
+     "7": "Jackpot",
+     "8": "Jackpot",
+     "9": "Jackpot",
+     "10": "Jackpot",
+     "11": "Skill shot"
+    },
+    "intro": "Have fun and score big. Your main goal: collect *the 5 secrets* to unlock Super Magic Mode.",
+    "note": "Start with the WILDE targets [1], on the left."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Hit the KIM targets [3] to light the three letters.",
+     "The lock opens: send the ball into the hole [4].",
+     "During multiball, aim for the lit jackpot among [6], [7], [8], [9] and [10].",
+     "Each jackpot you collect lights a random one. It is worth 8,000 points, or 9,000 on [7].",
+     "The jackpot mode ends when only one ball is left."
+    ]
+   },
+   {
+    "title": "Super Magic Mode",
+    "steps": [
+     "Spell WILDE on the targets [1]: 700 points per new letter.",
+     "Then go into the left lane [2] to take a secret, picked at random.",
+     "Among the secrets: playfield x5, extra ball or kept bonus.",
+     "No secrets during multiball or Disco Mode."
+    ],
+    "final": "Collect the 5 secrets to unlock Super Magic Mode."
+   },
+   {
+    "title": "Other modes",
+    "tips": [
+     [
+      "Disco Mode",
+      "From time to time, the right lane [5] offers it for a limited time. Go for it: you play with 2 balls."
+     ],
+     [
+      "Secret Garden",
+      "When it flashes, go through [8] to collect 6,000 points."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Skill shot",
+      "At launch, aim for the flashing top lane [11]."
+     ],
+     [
+      "Multiplier",
+      "Light the top lanes [11] to advance the bonus multiplier."
+     ],
+     [
+      "Ramp Loop",
+      "On [7], with no jackpot lit, you earn 1,000 points and some bonus."
+     ],
+     [
+      "Ball saver",
+      "You have 15 seconds of ball saver: go for the risky shots."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

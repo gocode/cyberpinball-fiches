@@ -1,0 +1,178 @@
+{
+ "guide": {
+  "id": "guardians-of-the-galaxy-trilogy",
+  "vps": [
+   "671IjPCYuN"
+  ],
+  "title": "Guardians of the Galaxy Trilogy",
+  "sub": "Original · 2023",
+  "source": "Written for Cyber Pinball based on script excerpts from the table, read off the cabinet.",
+  "shots": {
+   "1": {
+    "name": "Lock hole",
+    "el": "lock",
+    "at": [
+     526,
+     278
+    ]
+   },
+   "2": {
+    "name": "Left spinner",
+    "el": "Spinner1",
+    "at": [
+     70,
+     507
+    ]
+   },
+   "3": {
+    "name": "Right spinner",
+    "el": "Spinner2",
+    "at": [
+     808,
+     872
+    ]
+   },
+   "4": {
+    "name": "Bumpers",
+    "el": [
+     "Bumper1",
+     "Bumper2",
+     "Bumper3"
+    ],
+    "at": [
+     296,
+     467
+    ]
+   },
+   "5": {
+    "name": "Top 3 targets",
+    "el": [
+     "Target1",
+     "Target2",
+     "Target3"
+    ],
+    "at": [
+     305,
+     217
+    ]
+   },
+   "6": {
+    "name": "Lower left target",
+    "el": "Target10",
+    "at": [
+     77,
+     1222
+    ]
+   },
+   "7": {
+    "name": "Lower right target",
+    "el": "Target11",
+    "at": [
+     804,
+     1195
+    ]
+   },
+   "8": {
+    "name": "5-target bank",
+    "el": [
+     "Target8",
+     "Target4",
+     "Target5",
+     "Target7",
+     "Target9"
+    ],
+    "at": [
+     507,
+     797
+    ]
+   },
+   "9": {
+    "name": "Skill shot lane",
+    "el": "sw9",
+    "at": [
+     103,
+     902
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "The goal",
+    "all": true,
+    "shots": {
+     "1": "Lock",
+     "2": "Spinner",
+     "3": "Spinner",
+     "4": "Bumpers",
+     "5": "Targets",
+     "6": "Target",
+     "7": "Target",
+     "8": "Targets",
+     "9": "Skill shot"
+    },
+    "intro": "Score as many points as you can in 5 balls. *Lock 3 balls* for multiball and *win the battles*.",
+    "note": "Start by watching hole [1]: it is used for the lock and the battles."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "When the lock is lit, shoot the ball into hole [1].",
+     "Lock 3 balls this way: the main multiball starts.",
+     "Multiball ends when only one ball is left in play."
+    ]
+   },
+   {
+    "title": "The battles",
+    "tips": [
+     [
+      "Starting",
+      "When a battle is ready and none is in progress, shoot into hole [1]."
+     ],
+     [
+      "Spinners",
+      "Depending on the battle, spin [2] and [3]: each turn is worth 3,000 more points."
+     ],
+     [
+      "Bumpers",
+      "Another battle is fought in the [4]: 5,000 more points per hit."
+     ],
+     [
+      "Lit targets",
+      "Some battles require you to hit the lit targets among [5], [6] and [7]. They are worth 100,000."
+     ],
+     [
+      "Target bank",
+      "One battle counts hits on [8], at 50,000 points each."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Skill shot",
+      "When the ball is launched, aim for the lane [9]."
+     ],
+     [
+      "Outer lanes",
+      "They are worth 50,000. If they are lit, you also get 5 seconds of ball saver."
+     ],
+     [
+      "End-of-ball bonus",
+      "Lanes and targets feed it. Don't tilt, or it is lost."
+     ],
+     [
+      "Multipliers",
+      "The bonus and the playfield can go up to x5."
+     ],
+     [
+      "Ball saver",
+      "It is set to 20 seconds. A ball lost during this time comes back."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

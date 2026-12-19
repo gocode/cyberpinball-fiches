@@ -1,0 +1,192 @@
+{
+ "guide": {
+  "id": "kim-wilde",
+  "vps": [
+   "aPI6FO_Lnl"
+  ],
+  "title": "Kim Wilde",
+  "sub": "Original · 2025",
+  "source": "Rédigée pour Cyber Pinball d’après le texte de règles rangé dans la table, les extraits du script de la table, relevés par la borne.",
+  "shots": {
+   "1": {
+    "name": "Cibles WILDE",
+    "el": [
+     "TargetLeftW",
+     "TargetLeftI",
+     "TargetLeftL",
+     "TargetLeftD",
+     "TargetLeftE"
+    ],
+    "at": [
+     73,
+     1262
+    ]
+   },
+   "2": {
+    "name": "Couloir gauche",
+    "el": "KI03",
+    "at": [
+     89,
+     399
+    ]
+   },
+   "3": {
+    "name": "Cibles KIM",
+    "el": [
+     "sw1",
+     "sw2",
+     "sw3"
+    ],
+    "at": [
+     657,
+     944
+    ]
+   },
+   "4": {
+    "name": "Trou de lock",
+    "el": "Ki01",
+    "at": [
+     683,
+     880
+    ]
+   },
+   "5": {
+    "name": "Couloir droit",
+    "el": "KI04",
+    "at": [
+     806,
+     693
+    ]
+   },
+   "6": {
+    "name": "Jackpot bord gauche",
+    "el": "T8",
+    "at": [
+     68,
+     677
+    ]
+   },
+   "7": {
+    "name": "Jackpot gauche",
+    "el": "T9",
+    "at": [
+     172,
+     928
+    ]
+   },
+   "8": {
+    "name": "Jackpot centre gauche",
+    "el": "T10",
+    "at": [
+     290,
+     716
+    ]
+   },
+   "9": {
+    "name": "Jackpot centre",
+    "el": "T10B",
+    "at": [
+     443,
+     918
+    ]
+   },
+   "10": {
+    "name": "Jackpot droit",
+    "el": "T11",
+    "at": [
+     813,
+     842
+    ]
+   },
+   "11": {
+    "name": "Couloirs du haut",
+    "el": [
+     "T05",
+     "T06",
+     "T07"
+    ],
+    "at": [
+     295,
+     235
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {
+     "1": "WILDE",
+     "2": "Secret",
+     "3": "KIM",
+     "4": "Lock",
+     "5": "Disco",
+     "6": "Jackpot",
+     "7": "Jackpot",
+     "8": "Jackpot",
+     "9": "Jackpot",
+     "10": "Jackpot",
+     "11": "Skill shot"
+    },
+    "intro": "Amuse-toi et marque gros. Ton grand objectif : réunir *les 5 secrets* pour décrocher la Super Magic Mode.",
+    "note": "Commence par les cibles WILDE [1], à gauche."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Touche les cibles KIM [3] pour allumer les trois lettres.",
+     "Le lock s'ouvre : envoie la bille dans le trou [4].",
+     "Pendant le multiball, vise le jackpot allumé parmi [6], [7], [8], [9] et [10].",
+     "Chaque jackpot pris en allume un au hasard. Il vaut 8 000 points, ou 9 000 en [7].",
+     "Le mode jackpot s'arrête quand il ne te reste qu'une bille."
+    ]
+   },
+   {
+    "title": "Super Magic Mode",
+    "steps": [
+     "Épelle WILDE sur les cibles [1] : 700 points par nouvelle lettre.",
+     "Va ensuite dans le couloir gauche [2] pour prendre un secret, tiré au hasard.",
+     "Parmi les secrets : playfield x5, extra ball ou bonus conservé.",
+     "Pas de secret pendant le multiball ni pendant le Disco Mode."
+    ],
+    "final": "Réunis les 5 secrets pour obtenir la Super Magic Mode."
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Disco Mode",
+      "De temps en temps, le couloir droit [5] le propose pour une durée limitée. Fonce : tu joues avec 2 billes."
+     ],
+     [
+      "Secret Garden",
+      "Quand il clignote, passe en [8] pour empocher 6 000 points."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Skill shot",
+      "Au lancement, vise celui des couloirs du haut [11] qui clignote."
+     ],
+     [
+      "Multiplicateur",
+      "Allume les couloirs du haut [11] pour faire progresser le multiplicateur de bonus."
+     ],
+     [
+      "Ramp Loop",
+      "En [7], sans jackpot allumé, tu gagnes 1 000 points et du bonus."
+     ],
+     [
+      "Ball saver",
+      "Tu as 15 secondes de sauvegarde de bille : ose les tirs risqués."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

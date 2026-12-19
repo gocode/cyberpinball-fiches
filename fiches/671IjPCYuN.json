@@ -1,0 +1,178 @@
+{
+ "guide": {
+  "id": "guardians-of-the-galaxy-trilogy",
+  "vps": [
+   "671IjPCYuN"
+  ],
+  "title": "Guardians of the Galaxy Trilogy",
+  "sub": "Original · 2023",
+  "source": "Rédigée pour Cyber Pinball d’après les extraits du script de la table, relevés par la borne.",
+  "shots": {
+   "1": {
+    "name": "Trou de lock",
+    "el": "lock",
+    "at": [
+     526,
+     278
+    ]
+   },
+   "2": {
+    "name": "Spinner gauche",
+    "el": "Spinner1",
+    "at": [
+     70,
+     507
+    ]
+   },
+   "3": {
+    "name": "Spinner droit",
+    "el": "Spinner2",
+    "at": [
+     808,
+     872
+    ]
+   },
+   "4": {
+    "name": "Bumpers",
+    "el": [
+     "Bumper1",
+     "Bumper2",
+     "Bumper3"
+    ],
+    "at": [
+     296,
+     467
+    ]
+   },
+   "5": {
+    "name": "Les 3 cibles du haut",
+    "el": [
+     "Target1",
+     "Target2",
+     "Target3"
+    ],
+    "at": [
+     305,
+     217
+    ]
+   },
+   "6": {
+    "name": "Cible basse gauche",
+    "el": "Target10",
+    "at": [
+     77,
+     1222
+    ]
+   },
+   "7": {
+    "name": "Cible basse droite",
+    "el": "Target11",
+    "at": [
+     804,
+     1195
+    ]
+   },
+   "8": {
+    "name": "Groupe de 5 cibles",
+    "el": [
+     "Target8",
+     "Target4",
+     "Target5",
+     "Target7",
+     "Target9"
+    ],
+    "at": [
+     507,
+     797
+    ]
+   },
+   "9": {
+    "name": "Couloir du skill shot",
+    "el": "sw9",
+    "at": [
+     103,
+     902
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {
+     "1": "Lock",
+     "2": "Spinner",
+     "3": "Spinner",
+     "4": "Bumpers",
+     "5": "Cibles",
+     "6": "Cible",
+     "7": "Cible",
+     "8": "Cibles",
+     "9": "Skill shot"
+    },
+    "intro": "Marque un maximum de points en 5 billes. *Verrouille 3 billes* pour le multiball et *gagne les combats*.",
+    "note": "Commence par surveiller le trou [1] : il sert au lock et aux combats."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Quand le lock est allumé, envoie la bille dans le trou [1].",
+     "Verrouille ainsi 3 billes : le multiball principal démarre.",
+     "Le multiball s’arrête quand il ne reste qu’une bille en jeu."
+    ]
+   },
+   {
+    "title": "Les combats",
+    "tips": [
+     [
+      "Lancement",
+      "Quand un combat est prêt et qu’aucun n’est en cours, tire dans le trou [1]."
+     ],
+     [
+      "Spinners",
+      "Selon le combat, fais tourner [2] et [3] : chaque tour rapporte 3 000 points de plus."
+     ],
+     [
+      "Bumpers",
+      "Un autre combat se joue dans les [4] : 5 000 points de plus par coup."
+     ],
+     [
+      "Cibles allumées",
+      "Certains combats demandent de viser les cibles allumées parmi [5], [6] et [7]. Elles valent 100 000."
+     ],
+     [
+      "Série de cibles",
+      "Un combat compte les touches sur [8], à 50 000 points chacune."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Skill shot",
+      "Au lancement de la bille, vise le couloir [9]."
+     ],
+     [
+      "Couloirs extérieurs",
+      "Ils valent 50 000. S’ils sont allumés, tu gagnes aussi 5 secondes de ball saver."
+     ],
+     [
+      "Bonus de fin de bille",
+      "Couloirs et cibles l’alimentent. Ne fais pas tilt, sinon il est perdu."
+     ],
+     [
+      "Multiplicateurs",
+      "Le bonus et le plateau peuvent monter jusqu’à x5."
+     ],
+     [
+      "Ball saver",
+      "Il est réglé sur 20 secondes. Une bille perdue pendant ce temps revient."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

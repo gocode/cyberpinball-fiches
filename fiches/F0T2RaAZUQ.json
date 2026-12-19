@@ -1,0 +1,164 @@
+{
+ "guide": {
+  "id": "indochine-central-tour",
+  "vps": [
+   "F0T2RaAZUQ"
+  ],
+  "title": "Indochine Central Tour",
+  "sub": "Original · 2023",
+  "source": "Rédigée pour Cyber Pinball d’après les extraits du script de la table, relevés par la borne.",
+  "shots": {
+   "1": {
+    "name": "Cible du skill shot",
+    "el": "Target001",
+    "at": [
+     91,
+     1270
+    ]
+   },
+   "2": {
+    "name": "Passage du fond",
+    "el": "Trigger008",
+    "at": [
+     545,
+     60
+    ]
+   },
+   "3": {
+    "name": "Passage haut gauche",
+    "el": "Trigger009",
+    "at": [
+     273,
+     552
+    ]
+   },
+   "4": {
+    "name": "Boucle droite",
+    "el": "Trigger005",
+    "at": [
+     839,
+     661
+    ]
+   },
+   "5": {
+    "name": "Cible centrale",
+    "el": "Target003",
+    "at": [
+     365,
+     847
+    ]
+   },
+   "6": {
+    "name": "Bumpers",
+    "el": [
+     "Bumper1",
+     "Bumper2",
+     "Bumper3"
+    ],
+    "at": [
+     178,
+     898
+    ]
+   },
+   "7": {
+    "name": "Couloir extérieur gauche",
+    "el": "Trigger001",
+    "at": [
+     50,
+     1653
+    ]
+   },
+   "8": {
+    "name": "Couloir intérieur gauche",
+    "el": "Trigger002",
+    "at": [
+     135,
+     1587
+    ]
+   },
+   "9": {
+    "name": "Cible gauche",
+    "el": "Target002",
+    "at": [
+     202,
+     1135
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {
+     "1": "Skill shot",
+     "2": "BRUJA",
+     "3": "BRUJA",
+     "4": "Boucle",
+     "5": "Jackpot",
+     "6": "Pops",
+     "7": "Secret",
+     "8": "Secret",
+     "9": "Cible"
+    },
+    "intro": "Marque un maximum en allumant les lettres *BRUJA*, en lançant les modes et en décrochant les *jackpots* du multiball.",
+    "note": "Commence par le skill shot [1], puis vise [2] et [3]."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Surveille l'annonce du lock : la rampe se lève quand il est prêt.",
+     "Au multiball de la sorcière, tire les flèches allumées pour les jackpots, comme en [3] et [5].",
+     "Chaque flèche réussie compte. Après trois, le *super jackpot* s'allume."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "BRUJA",
+      "Quand leur lumière est allumée, [2] et [3] donnent chacun une lettre."
+     ],
+     [
+      "Tomb Treasure",
+      "Passe cinq fois par [2] pour le lancer, puis repasse-y pour toucher le trésor."
+     ],
+     [
+      "Finisterra",
+      "Pendant ce mode, va chercher les bumpers [6] et les cibles [1], [9] et [5]."
+     ],
+     [
+      "Super Pops",
+      "À force de frapper les bumpers [6], ils passent de 125 000 à 375 000 points."
+     ],
+     [
+      "Bille en plus",
+      "Quand l'occasion est active, tire les flèches allumées en [2], [3] et dans les boucles."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Skill shot",
+      "La cible [1] donne le skill shot, une lettre BRUJA et 5 s de sauvegarde en plus."
+     ],
+     [
+      "Secrets",
+      "Au lancement, [7] vaut 20 millions et [8] 5 millions. La boucle [4] jusqu'en haut en vaut 6."
+     ],
+     [
+      "Bonus des secrets",
+      "Chaque skill shot secret monte le multiplicateur du plateau et ajoute 10 s de sauvegarde."
+     ],
+     [
+      "Extra ball",
+      "Quand elle est allumée, va la prendre sur la cible [1]."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

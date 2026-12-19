@@ -1,0 +1,177 @@
+{
+ "guide": {
+  "id": "fight-night",
+  "vps": [
+   "AYGICKmD"
+  ],
+  "title": "Fight Night",
+  "sub": "Original · 2021",
+  "source": "Rédigée pour Cyber Pinball d’après le texte de règles rangé dans la table, les extraits du script de la table, relevés par la borne.",
+  "shots": {
+   "1": {
+    "name": "Cible Trainer",
+    "el": "TargetTrainer",
+    "at": [
+     214,
+     770
+    ]
+   },
+   "2": {
+    "name": "Trou Promoter",
+    "el": "PromoterKicker",
+    "at": [
+     186,
+     1099
+    ]
+   },
+   "3": {
+    "name": "Cibles F-I-G-H-T",
+    "el": [
+     "FightTarget01",
+     "FightTarget02",
+     "FightTarget03",
+     "FightTarget04",
+     "FightTarget05"
+    ],
+    "at": [
+     913,
+     1137
+    ]
+   },
+   "4": {
+    "name": "Gym",
+    "el": "GymBumper",
+    "at": [
+     585,
+     354
+    ]
+   },
+   "5": {
+    "name": "Training Loop gauche",
+    "el": "LoopTrigger1",
+    "at": [
+     115,
+     717
+    ]
+   },
+   "6": {
+    "name": "Training Loop droite",
+    "el": "LoopTrigger9",
+    "at": [
+     907,
+     621
+    ]
+   },
+   "7": {
+    "name": "Arena Door",
+    "el": "RingDoor",
+    "at": [
+     798,
+     644
+    ]
+   },
+   "8": {
+    "name": "Weigh-In",
+    "el": "WeighInKicker",
+    "at": [
+     942,
+     1317
+    ]
+   },
+   "9": {
+    "name": "Rampe",
+    "el": "RampTrigger",
+    "at": [
+     77,
+     861
+    ]
+   },
+   "10": {
+    "name": "Box Office",
+    "el": "TargetBoxOffice",
+    "at": [
+     698,
+     706
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {
+     "1": "Entraîneur",
+     "2": "Promoteur",
+     "3": "Adversaire",
+     "4": "Forme",
+     "5": "Forme",
+     "6": "Forme",
+     "7": "Combat",
+     "8": "Pesée",
+     "9": "Locks",
+     "10": "Bourse"
+    },
+    "intro": "Décroche des *combats de boxe* et gagne-les. Dix boxeurs t’attendent, chacun plus coriace que le précédent.",
+    "note": "Commence par la cible Trainer [1], sous la rampe, puis vise le trou Promoter [2]."
+   },
+   {
+    "title": "Le combat",
+    "steps": [
+     "Prends ton entraîneur [1] et ton promoteur [2], puis complète F-I-G-H-T [3] pour avoir un adversaire.",
+     "Monte ton Training à 50 % au moins : Gym [4] ou Training Loops [5] [6]. Il faut d’abord l’entraîneur.",
+     "Vise l’Arena Door [7] pour l’ouvrir, puis passe par la porte signalée au stroboscope.",
+     "Sur le ring, frappe ton adversaire avec la bille. Il te touche s’il atteint un des deux plots centraux ou si ta bille tombe en bas du ring.",
+     "Au tapis, il faut se relever avant 10. Plus tu es entraîné, plus tu te relèves vite et souvent.",
+     "Après le match, refais F-I-G-H-T [3] et remonte à 50 % de Training."
+    ]
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Les flippers commandent l’aiguillage de la rampe [9]. Passe par la branche droite pour allumer les locks.",
+     "Locks allumés, bloque tes billes au Weigh-In [8] et au trou Promoter [2].",
+     "Pendant le multiball, entre dans l’Arena Door [7] pour le *Jackpot*."
+    ]
+   },
+   {
+    "title": "Mode final",
+    "steps": [
+     "Affronte le champion pour déclencher la *STREET FIGHT*, un multiball à six billes.",
+     "Épelle FIGHT [3] pour battre chaque adversaire.",
+     "Bats les dix boxeurs pour le *Super Jackpot* de 10 millions."
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Weigh-In",
+      "Au [8] : prix au hasard sur trois niveaux, sinon 100 fois ton poids. Les Training Loops montent le niveau. Une porte arrière se cache derrière le flipper haut droit."
+     ],
+     [
+      "Extra Ball",
+      "La branche gauche de la rampe [9] l’avance. Une fois allumée, prends-la à la cible Trainer [1]."
+     ],
+     [
+      "Box Office",
+      "Avec un adversaire trouvé, touche [10] pour grossir la bourse du combat."
+     ],
+     [
+      "Kickback",
+      "Après usage, retourne au trou Promoter [2] quand sa flèche clignote pour le réarmer."
+     ],
+     [
+      "B-O-X",
+      "Allume les trois couloirs du haut pour faire monter le multiplicateur."
+     ],
+     [
+      "Saved By The Bell",
+      "La cloche ou le couloir extérieur droit peuvent t’offrir ce prix de 10 000 points."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

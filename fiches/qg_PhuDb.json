@@ -1,0 +1,158 @@
+{
+ "guide": {
+  "id": "sharp-shooter-ii",
+  "vps": [
+   "qg_PhuDb"
+  ],
+  "title": "Sharp Shooter II",
+  "sub": "Game Plan · 1983",
+  "source": "Rédigée pour Cyber Pinball d’après le texte de règles rangé dans la table.",
+  "shots": {
+   "1": {
+    "name": "Cibles SHOOTER",
+    "el": [
+     "TargetS",
+     "TargetH",
+     "TargetO1",
+     "TargetO2",
+     "TargetT",
+     "TargetE",
+     "TargetR"
+    ],
+    "at": [
+     285,
+     949
+    ]
+   },
+   "2": {
+    "name": "Trou kickout",
+    "el": "Kicker1",
+    "at": [
+     639,
+     406
+    ]
+   },
+   "3": {
+    "name": "Couloir de boucle",
+    "el": "Roll5",
+    "at": [
+     736,
+     445
+    ]
+   },
+   "4": {
+    "name": "Spinner",
+    "el": "Spinner",
+    "at": [
+     764,
+     790
+    ]
+   },
+   "5": {
+    "name": "Cible fixe du haut",
+    "el": "Spot1",
+    "at": [
+     97,
+     416
+    ]
+   },
+   "6": {
+    "name": "Cible fixe du bas",
+    "el": "Spot2",
+    "at": [
+     70,
+     514
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {
+     "1": "Multiplicateur",
+     "2": "Points",
+     "3": "Boucle",
+     "4": "Spinner",
+     "5": "Bumpers",
+     "6": "Bumpers"
+    },
+    "intro": "Marque des points et *monte le multiplicateur de bonus*. Vise le Special et l’extra ball.",
+    "note": "Commence par les couloirs SHARP et les cibles SHOOTER [1]."
+   },
+   {
+    "title": "Bonus et Special",
+    "tips": [
+     [
+      "Bonus",
+      "Les couloirs SHARP, les cibles SHOOTER [1] et la boucle [3] le font avancer. Il est payé quand la bille tombe."
+     ],
+     [
+      "Couloirs SHARP",
+      "1000 points par passage. Une fois tous les couloirs faits, les passages répétés comptent aussi pour le bonus."
+     ],
+     [
+      "Multiplicateur",
+      "Monte-le avec les couloirs SHARP, les cibles SHOOTER [1] ou le kickout [2]."
+     ],
+     [
+      "Special",
+      "À 5X, refais SHARP ou SHOOTER pour l’allumer."
+     ],
+     [
+      "Après le Special",
+      "Abats encore les cibles [1] : la dernière debout clignote pour le Special."
+     ]
+    ]
+   },
+   {
+    "title": "Les tirs",
+    "tips": [
+     [
+      "Kickout [2]",
+      "5000 points, multipliés de 2X à 5X quand c’est allumé. Allumé, il peut aussi donner 25 000 points ou le Special."
+     ],
+     [
+      "Boucle [3]",
+      "1000 points. Elle fait monter le multiplicateur du kickout [2] et donne l’extra ball si celle du haut est allumée."
+     ],
+     [
+      "Spinner [4]",
+      "Passe le bonus à 2X pour l’allumer : il vaut alors 1000 au lieu de 100."
+     ],
+     [
+      "Cible du haut [5]",
+      "Allume le bumper haut gauche et le plus haut des deux bumpers du bas : 1000 au lieu de 100."
+     ],
+     [
+      "Cible du bas [6]",
+      "Allume le bumper haut droit et le plus bas des deux bumpers du bas."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Couloirs du bas",
+      "L’un donne l’extra ball, l’autre le Special, quand ils sont allumés. Chacun vaut 1000 points et avance le bonus."
+     ],
+     [
+      "D’une bille à l’autre",
+      "Ta progression est gardée, sauf les cibles SHOOTER."
+     ],
+     [
+      "Extra ball",
+      "Elle se joue tout de suite après la bille qui l’a gagnée."
+     ],
+     [
+      "Tilt",
+      "Tu perds la bille en cours. Un coup trop violent (slam) te fait perdre la partie."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

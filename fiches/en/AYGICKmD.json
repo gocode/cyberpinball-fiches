@@ -1,0 +1,177 @@
+{
+ "guide": {
+  "id": "fight-night",
+  "vps": [
+   "AYGICKmD"
+  ],
+  "title": "Fight Night",
+  "sub": "Original · 2021",
+  "source": "Written for Cyber Pinball from the rulebook text stored in the table, and script excerpts read from the cabinet.",
+  "shots": {
+   "1": {
+    "name": "Trainer Target",
+    "el": "TargetTrainer",
+    "at": [
+     214,
+     770
+    ]
+   },
+   "2": {
+    "name": "Promoter Hole",
+    "el": "PromoterKicker",
+    "at": [
+     186,
+     1099
+    ]
+   },
+   "3": {
+    "name": "F-I-G-H-T Targets",
+    "el": [
+     "FightTarget01",
+     "FightTarget02",
+     "FightTarget03",
+     "FightTarget04",
+     "FightTarget05"
+    ],
+    "at": [
+     913,
+     1137
+    ]
+   },
+   "4": {
+    "name": "Gym",
+    "el": "GymBumper",
+    "at": [
+     585,
+     354
+    ]
+   },
+   "5": {
+    "name": "Left Training Loop",
+    "el": "LoopTrigger1",
+    "at": [
+     115,
+     717
+    ]
+   },
+   "6": {
+    "name": "Right Training Loop",
+    "el": "LoopTrigger9",
+    "at": [
+     907,
+     621
+    ]
+   },
+   "7": {
+    "name": "Arena Door",
+    "el": "RingDoor",
+    "at": [
+     798,
+     644
+    ]
+   },
+   "8": {
+    "name": "Weigh-In",
+    "el": "WeighInKicker",
+    "at": [
+     942,
+     1317
+    ]
+   },
+   "9": {
+    "name": "Ramp",
+    "el": "RampTrigger",
+    "at": [
+     77,
+     861
+    ]
+   },
+   "10": {
+    "name": "Box Office",
+    "el": "TargetBoxOffice",
+    "at": [
+     698,
+     706
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "shots": {
+     "1": "Trainer",
+     "2": "Promoter",
+     "3": "Opponent",
+     "4": "Form",
+     "5": "Form",
+     "6": "Form",
+     "7": "Fight",
+     "8": "Weigh-In",
+     "9": "Locks",
+     "10": "Purse"
+    },
+    "intro": "Land *boxing matches* and win them. Ten boxers await you, each tougher than the last.",
+    "note": "Start with the Trainer target [1], under the ramp, then aim for the Promoter hole [2]."
+   },
+   {
+    "title": "The Fight",
+    "steps": [
+     "Take your trainer [1] and your promoter [2], then complete F-I-G-H-T [3] to get an opponent.",
+     "Raise your Training to at least 50%: Gym [4] or Training Loops [5] [6]. You need the trainer first.",
+     "Aim for the Arena Door [7] to open it, then go through the door signaled by the strobe.",
+     "In the ring, hit your opponent with the ball. He hits you if he reaches one of the two central posts, or if your ball drops to the bottom of the ring.",
+     "On the canvas, you must get up before 10. The more trained you are, the faster and more often you get up.",
+     "After the match, complete F-I-G-H-T [3] again and raise Training back to 50%."
+    ]
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "The flippers control the ramp diverter [9]. Go through the right branch to light the locks.",
+     "Locks lit, lock your balls at the Weigh-In [8] and the Promoter hole [2].",
+     "During multiball, enter the Arena Door [7] for the *Jackpot*."
+    ]
+   },
+   {
+    "title": "Final Mode",
+    "steps": [
+     "Face the champion to start the *STREET FIGHT*, a six-ball multiball.",
+     "Spell FIGHT [3] to beat each opponent.",
+     "Beat all ten boxers for the *Super Jackpot* of 10 million."
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Weigh-In",
+      "At [8]: random prize across three levels, otherwise 100 times your weight. Training Loops raise the level. A back door is hidden behind the upper right flipper."
+     ],
+     [
+      "Extra Ball",
+      "The left branch of the ramp [9] advances it. Once lit, take it at the Trainer target [1]."
+     ],
+     [
+      "Box Office",
+      "With an opponent found, hit [10] to grow the fight's purse."
+     ],
+     [
+      "Kickback",
+      "After use, return to the Promoter hole [2] when its arrow flashes to rearm it."
+     ],
+     [
+      "B-O-X",
+      "Light all three upper lanes to raise the multiplier."
+     ],
+     [
+      "Saved By The Bell",
+      "The bell or the right outer lane can award this 10,000-point prize."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}
