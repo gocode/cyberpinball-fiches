@@ -1,0 +1,64 @@
+{
+ "guide": {
+  "id": "the-fog",
+  "vps": [
+   "1GuYeDq4"
+  ],
+  "title": "The Fog",
+  "sub": "Original · 2020",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Tu as 5 billes. *Abats les cibles tombantes* pour allumer les bonus, augmenter les points et ouvrir le « Special ».",
+    "note": "Commence par finir le groupe de gauche ou celui de droite."
+   },
+   {
+    "title": "Les cibles tombantes",
+    "tips": [
+     [
+      "Gauche ou droite",
+      "Finis l'un de ces deux groupes : tu allumes le bonus 2X. Les rollovers du bas et les cibles restantes rapportent alors davantage."
+     ],
+     [
+      "Les deux groupes du fond",
+      "Finis-les tous les deux : bonus 2X, fonction Extra Ball, et plus de points sur les rollovers du bas et les cibles restantes."
+     ],
+     [
+      "Toutes les cibles",
+      "Abats-les toutes pour allumer les rollovers « Special »."
+     ],
+     [
+      "Special",
+      "Réussis-le pour gagner une bille en plus. Tu as droit à une seule extra ball par bille jouée."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Dernière bille",
+      "Le bonus 2X s'allume d'office."
+     ],
+     [
+      "Bonus 3X",
+      "Sur la dernière bille seulement : finis le groupe de gauche, celui de droite, ou les deux groupes du fond."
+     ],
+     [
+      "Pop bumper",
+      "Il vaut 1 000 points."
+     ],
+     [
+      "Tilt",
+      "Un tilt ne t'élimine pas de la partie."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "public"
+}

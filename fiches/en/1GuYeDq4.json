@@ -1,0 +1,64 @@
+{
+ "guide": {
+  "id": "the-fog",
+  "vps": [
+   "1GuYeDq4"
+  ],
+  "title": "The Fog",
+  "sub": "Original · 2020",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The goal",
+    "all": true,
+    "intro": "You have 5 balls. *Clear the drop targets* to light the bonuses, raise your points, and open the \"Special\".",
+    "note": "Start by finishing either the left group or the right group."
+   },
+   {
+    "title": "The drop targets",
+    "tips": [
+     [
+      "Left or right",
+      "Finish one of these two groups: you light the 2X bonus. The bottom rollovers and the remaining targets then score more."
+     ],
+     [
+      "The two back groups",
+      "Finish both of them: 2X bonus, Extra Ball feature, and more points on the bottom rollovers and remaining targets."
+     ],
+     [
+      "All the targets",
+      "Clear all of them to light the \"Special\" rollovers."
+     ],
+     [
+      "Special",
+      "Make it to win one extra ball. You are allowed only one extra ball per ball played."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Last ball",
+      "The 2X bonus lights automatically."
+     ],
+     [
+      "3X bonus",
+      "On the last ball only: finish the left group, the right group, or both back groups."
+     ],
+     [
+      "Pop bumper",
+      "It is worth 1,000 points."
+     ],
+     [
+      "Tilt",
+      "A tilt does not eliminate you from the game."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "public"
+}

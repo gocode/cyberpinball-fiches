@@ -1,0 +1,128 @@
+{
+ "guide": {
+  "id": "cuphead",
+  "vps": [
+   "Z1W6Jd3JVM"
+  ],
+  "title": "Cuphead",
+  "sub": "Original · 2019",
+  "source": "Written for Cyber Pinball based on script excerpts from the table, read off the machine.",
+  "shots": {
+   "1": {
+    "name": "Upper right lane",
+    "el": "TriggerUpperRightRollover",
+    "at": [
+     803,
+     648
+    ]
+   },
+   "2": {
+    "name": "Right hole",
+    "el": "Kicker1",
+    "at": [
+     798,
+     765
+    ]
+   },
+   "3": {
+    "name": "Center bumper",
+    "el": "Bumper2",
+    "at": [
+     434,
+     627
+    ]
+   },
+   "4": {
+    "name": "Top four lanes",
+    "el": [
+     "TriggerTopA",
+     "TriggerTopB",
+     "TriggerTopC",
+     "TriggerTopD"
+    ],
+    "at": [
+     434,
+     313
+    ]
+   },
+   "5": {
+    "name": "Upper right hole",
+    "el": "Kicker2",
+    "at": [
+     762,
+     298
+    ]
+   },
+   "6": {
+    "name": "Right standup target",
+    "el": "StandUpRight",
+    "at": [
+     677,
+     352
+    ]
+   },
+   "7": {
+    "name": "Lower left star",
+    "el": "LowerLeftStar",
+    "at": [
+     66,
+     686
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "The goal",
+    "all": true,
+    "shots": {
+     "1": "Charge",
+     "2": "Multiball",
+     "3": "Devil",
+     "4": "Multiplier",
+     "5": "Collect",
+     "6": "Stars",
+     "7": "500"
+    },
+    "intro": "Score as many points as you can and *start the multiball*: pass six times through [1], then aim for [2].",
+    "note": "Start with the lane [1]. Also build your multiplier with [4]."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Pass through the lane [1]. A light turns on every two passes.",
+     "On the sixth pass, the three flags flash.",
+     "Send the ball into the hole [2]: a second ball enters play.",
+     "The bumper [3] flashes and shows the devil: hit it.",
+     "Keep your balls: a drain during multiball ends it."
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Multiplier",
+      "Light the four lanes [4]: 1,000 points and one more bonus notch, up to 4X."
+     ],
+     [
+      "Top hole",
+      "The hole [5] pays 1,000 points, plus 1,000 per light lit by the lane [1]."
+     ],
+     [
+      "Stars",
+      "The target [6] makes the stars flash. The star [7] is then worth 500 points instead of 50."
+     ],
+     [
+      "Extra ball",
+      "When the extra ball light is lit, go into the hole [5]."
+     ],
+     [
+      "Bumpers",
+      "A lit bumper is worth 100 points instead of 10."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

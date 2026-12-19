@@ -1,0 +1,253 @@
+{
+ "guide": {
+  "id": "beetlejuice-showtime",
+  "vps": [
+   "0gLD06F7yL"
+  ],
+  "title": "Beetlejuice Showtime",
+  "sub": "Original · 2026",
+  "source": "Written for Cyber Pinball based on the rules text stored in the table, and excerpts from the table script, read from the cabinet.",
+  "shots": {
+   "1": {
+    "name": "Worm Battle targets",
+    "el": [
+     "Targetbattle1",
+     "Targetbattle2",
+     "Targetbattle3",
+     "Targetbattle4",
+     "Targetbattle5"
+    ],
+    "at": [
+     585,
+     702
+    ]
+   },
+   "2": {
+    "name": "Hungry Worms targets",
+    "el": [
+     "Targethungry1",
+     "Targethungry2",
+     "Targethungry3"
+    ],
+    "at": [
+     594,
+     629
+    ]
+   },
+   "3": {
+    "name": "Sandworm hole",
+    "el": "Khungry",
+    "at": [
+     605,
+     499
+    ]
+   },
+   "4": {
+    "name": "Handbook target",
+    "el": "Targetbook",
+    "at": [
+     725,
+     969
+    ]
+   },
+   "5": {
+    "name": "First Tomb target",
+    "el": "Targettomb1",
+    "at": [
+     816,
+     883
+    ]
+   },
+   "6": {
+    "name": "Second Tomb target",
+    "el": "Targettomb2",
+    "at": [
+     870,
+     305
+    ]
+   },
+   "7": {
+    "name": "Grave",
+    "el": [
+     "Ktomb1",
+     "Ktomb1a"
+    ],
+    "at": [
+     851,
+     731
+    ]
+   },
+   "8": {
+    "name": "Knock passages",
+    "el": [
+     "Tknock1",
+     "Tknock2",
+     "Tknock3"
+    ],
+    "at": [
+     206,
+     70
+    ]
+   },
+   "9": {
+    "name": "Juno",
+    "el": "Kickerjuno",
+    "at": [
+     170,
+     162
+    ]
+   },
+   "10": {
+    "name": "Lock The Room",
+    "el": [
+     "Kroom1",
+     "Kroom2",
+     "Kroom3"
+    ],
+    "at": [
+     302,
+     170
+    ]
+   },
+   "11": {
+    "name": "Lost Soul 1",
+    "el": "Tlostsoul1",
+    "at": [
+     60,
+     875
+    ]
+   },
+   "12": {
+    "name": "Lost Soul 2",
+    "el": "Tlostsoul2",
+    "at": [
+     128,
+     979
+    ]
+   },
+   "13": {
+    "name": "Lost Soul 3",
+    "el": "Tlostsoul3",
+    "at": [
+     255,
+     763
+    ]
+   },
+   "14": {
+    "name": "Lost Soul 4",
+    "el": "Tlostsoul4",
+    "at": [
+     728,
+     727
+    ]
+   },
+   "15": {
+    "name": "Lost Soul 5",
+    "el": "Tlostsoul5",
+    "at": [
+     672,
+     228
+    ]
+   },
+   "16": {
+    "name": "Lost Souls entrance",
+    "el": [
+     "Kickroom",
+     "Kickroom1"
+    ],
+    "at": [
+     448,
+     597
+    ]
+   },
+   "17": {
+    "name": "Bonus Life lane",
+    "el": "Triggerbonus",
+    "at": [
+     852,
+     1584
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "The goal",
+    "all": true,
+    "shots": {
+     "1": "Battle",
+     "2": "Hungry",
+     "3": "Sandworm",
+     "4": "Handbook",
+     "5": "Tomb",
+     "6": "Tomb",
+     "7": "Grave",
+     "8": "Knock",
+     "9": "Juno",
+     "10": "Lock",
+     "11": "Soul",
+     "12": "Soul",
+     "13": "Soul",
+     "14": "Soul",
+     "15": "Soul",
+     "16": "Souls",
+     "17": "Bonus"
+    },
+    "intro": "Advance the Beetlejuice modes and *start the multiballs* to push your score up.",
+    "note": "To start, aim for the Handbook target [4] or the Knock passages [8]."
+   },
+   {
+    "title": "Sandworm multiball",
+    "steps": [
+     "In Worm Battle, hit the 5 targets [1] in order. Each is worth 10,000.",
+     "Move on to Hungry Worms: hit the 3 targets [2] in order, 10,000 each.",
+     "Shoot the hole [3]: *50,000 and the multiball*, with 3 balls added."
+    ]
+   },
+   {
+    "title": "Beetlejuice multiball",
+    "steps": [
+     "Launch the Handbook onto the target [4]. If a mission is running, it waits until the end.",
+     "Hit the Tomb target [5], then the Tomb target [6].",
+     "Enter the grave [7] to open the Beetlejuice Tombstones.",
+     "At the end of the Tombstones, return to the grave [7]: *4 balls added*."
+    ]
+   },
+   {
+    "title": "Other modes",
+    "tips": [
+     [
+      "The Room",
+      "Pass through the 3 Knock passages [8] in order, then shoot Juno [9]. The first Knock doesn't count during a mission."
+     ],
+     [
+      "Locks",
+      "Lock 3 balls in The Room [10]."
+     ],
+     [
+      "Lost Souls",
+      "Light [11], [12], [13], [14], then [15] in order, for 1,000 to 5,000 points. Then enter [16]."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Bonus Life",
+      "The lane [17] pays 100,000, then 250,000, 500,000, and finally 1,000,000."
+     ],
+     [
+      "Ball saver",
+      "You get 20 seconds of ball saving."
+     ],
+     [
+      "Multipliers",
+      "The bonus and the playfield each go up to x5."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

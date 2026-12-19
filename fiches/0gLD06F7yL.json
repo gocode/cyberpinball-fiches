@@ -1,0 +1,253 @@
+{
+ "guide": {
+  "id": "beetlejuice-showtime",
+  "vps": [
+   "0gLD06F7yL"
+  ],
+  "title": "Beetlejuice Showtime",
+  "sub": "Original · 2026",
+  "source": "Rédigée pour Cyber Pinball d’après le texte de règles rangé dans la table, les extraits du script de la table, relevés par la borne.",
+  "shots": {
+   "1": {
+    "name": "Cibles Worm Battle",
+    "el": [
+     "Targetbattle1",
+     "Targetbattle2",
+     "Targetbattle3",
+     "Targetbattle4",
+     "Targetbattle5"
+    ],
+    "at": [
+     585,
+     702
+    ]
+   },
+   "2": {
+    "name": "Cibles Hungry Worms",
+    "el": [
+     "Targethungry1",
+     "Targethungry2",
+     "Targethungry3"
+    ],
+    "at": [
+     594,
+     629
+    ]
+   },
+   "3": {
+    "name": "Trou Sandworm",
+    "el": "Khungry",
+    "at": [
+     605,
+     499
+    ]
+   },
+   "4": {
+    "name": "Cible Handbook",
+    "el": "Targetbook",
+    "at": [
+     725,
+     969
+    ]
+   },
+   "5": {
+    "name": "Première cible Tomb",
+    "el": "Targettomb1",
+    "at": [
+     816,
+     883
+    ]
+   },
+   "6": {
+    "name": "Deuxième cible Tomb",
+    "el": "Targettomb2",
+    "at": [
+     870,
+     305
+    ]
+   },
+   "7": {
+    "name": "Tombe",
+    "el": [
+     "Ktomb1",
+     "Ktomb1a"
+    ],
+    "at": [
+     851,
+     731
+    ]
+   },
+   "8": {
+    "name": "Passages Knock",
+    "el": [
+     "Tknock1",
+     "Tknock2",
+     "Tknock3"
+    ],
+    "at": [
+     206,
+     70
+    ]
+   },
+   "9": {
+    "name": "Juno",
+    "el": "Kickerjuno",
+    "at": [
+     170,
+     162
+    ]
+   },
+   "10": {
+    "name": "Lock The Room",
+    "el": [
+     "Kroom1",
+     "Kroom2",
+     "Kroom3"
+    ],
+    "at": [
+     302,
+     170
+    ]
+   },
+   "11": {
+    "name": "Lost Soul 1",
+    "el": "Tlostsoul1",
+    "at": [
+     60,
+     875
+    ]
+   },
+   "12": {
+    "name": "Lost Soul 2",
+    "el": "Tlostsoul2",
+    "at": [
+     128,
+     979
+    ]
+   },
+   "13": {
+    "name": "Lost Soul 3",
+    "el": "Tlostsoul3",
+    "at": [
+     255,
+     763
+    ]
+   },
+   "14": {
+    "name": "Lost Soul 4",
+    "el": "Tlostsoul4",
+    "at": [
+     728,
+     727
+    ]
+   },
+   "15": {
+    "name": "Lost Soul 5",
+    "el": "Tlostsoul5",
+    "at": [
+     672,
+     228
+    ]
+   },
+   "16": {
+    "name": "Entrée Lost Souls",
+    "el": [
+     "Kickroom",
+     "Kickroom1"
+    ],
+    "at": [
+     448,
+     597
+    ]
+   },
+   "17": {
+    "name": "Couloir Bonus Life",
+    "el": "Triggerbonus",
+    "at": [
+     852,
+     1584
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {
+     "1": "Battle",
+     "2": "Hungry",
+     "3": "Sandworm",
+     "4": "Handbook",
+     "5": "Tomb",
+     "6": "Tomb",
+     "7": "Tombe",
+     "8": "Knock",
+     "9": "Juno",
+     "10": "Lock",
+     "11": "Soul",
+     "12": "Soul",
+     "13": "Soul",
+     "14": "Soul",
+     "15": "Soul",
+     "16": "Souls",
+     "17": "Bonus"
+    },
+    "intro": "Fais avancer les modes de Beetlejuice et *déclenche les multiballs* pour faire grimper ton score.",
+    "note": "Pour commencer, vise la cible Handbook [4] ou les passages Knock [8]."
+   },
+   {
+    "title": "Multiball Sandworm",
+    "steps": [
+     "Au stade Worm Battle, touche les 5 cibles [1] dans l’ordre. Chacune vaut 10 000.",
+     "Passe aux Hungry Worms : touche les 3 cibles [2] dans l’ordre, à 10 000 chacune.",
+     "Tire dans le trou [3] : *50 000 et le multiball*, avec 3 billes ajoutées."
+    ]
+   },
+   {
+    "title": "Multiball Beetlejuice",
+    "steps": [
+     "Lance le Handbook sur la cible [4]. Si une mission est en cours, il attend la fin.",
+     "Touche la cible Tomb [5], puis la cible Tomb [6].",
+     "Entre dans la tombe [7] pour ouvrir les Beetlejuice Tombstones.",
+     "Au bout des Tombstones, retourne dans la tombe [7] : *4 billes ajoutées*."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "The Room",
+      "Passe les 3 Knock [8] dans l’ordre, puis tire sur Juno [9]. Le premier Knock ne compte pas pendant une mission."
+     ],
+     [
+      "Locks",
+      "Verrouille 3 billes dans The Room [10]."
+     ],
+     [
+      "Lost Souls",
+      "Allume dans l’ordre [11], [12], [13], [14] puis [15], de 1 000 à 5 000 points. Entre ensuite en [16]."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Bonus Life",
+      "Le couloir [17] paie 100 000, puis 250 000, 500 000 et enfin 1 000 000."
+     ],
+     [
+      "Ball saver",
+      "Tu as 20 secondes de protection de bille."
+     ],
+     [
+      "Multiplicateurs",
+      "Le bonus et le plateau montent chacun jusqu’à x5."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

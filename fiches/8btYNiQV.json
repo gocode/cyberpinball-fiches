@@ -1,0 +1,233 @@
+{
+ "guide": {
+  "id": "ultron",
+  "vps": [
+   "8btYNiQV"
+  ],
+  "title": "Ultron",
+  "sub": "Original · 2022",
+  "source": "Rédigée pour Cyber Pinball d’après les extraits du script de la table, relevés par la borne.",
+  "shots": {
+   "1": {
+    "name": "Passage haut gauche",
+    "el": "Trigger014",
+    "at": [
+     372,
+     359
+    ]
+   },
+   "2": {
+    "name": "Passage extrême gauche",
+    "el": "Trigger012",
+    "at": [
+     109,
+     668
+    ]
+   },
+   "3": {
+    "name": "Passage gauche",
+    "el": "Trigger013",
+    "at": [
+     202,
+     632
+    ]
+   },
+   "4": {
+    "name": "Passage central",
+    "el": "Trigger011",
+    "at": [
+     578,
+     594
+    ]
+   },
+   "5": {
+    "name": "Passage droit",
+    "el": "Trigger010",
+    "at": [
+     1054,
+     459
+    ]
+   },
+   "6": {
+    "name": "Trou du haut à droite",
+    "el": "Kicker002",
+    "at": [
+     995,
+     61
+    ]
+   },
+   "7": {
+    "name": "Trou du flanc droit",
+    "el": "Kicker001",
+    "at": [
+     991,
+     1114
+    ]
+   },
+   "8": {
+    "name": "Couloirs du haut",
+    "el": [
+     "Trigger007",
+     "Trigger008",
+     "Trigger009"
+    ],
+    "at": [
+     625,
+     214
+    ]
+   },
+   "9": {
+    "name": "Couloirs du bas à gauche",
+    "el": [
+     "Trigger002",
+     "Trigger003"
+    ],
+    "at": [
+     214,
+     1478
+    ]
+   },
+   "10": {
+    "name": "Couloirs du bas à droite",
+    "el": [
+     "Trigger004",
+     "Trigger005"
+    ],
+    "at": [
+     944,
+     1478
+    ]
+   },
+   "11": {
+    "name": "Cible gauche",
+    "el": "Target001",
+    "at": [
+     450,
+     699
+    ]
+   },
+   "12": {
+    "name": "Cible centre gauche",
+    "el": "Target002",
+    "at": [
+     554,
+     746
+    ]
+   },
+   "13": {
+    "name": "Cible centre droite",
+    "el": "Target003",
+    "at": [
+     608,
+     746
+    ]
+   },
+   "14": {
+    "name": "Cible droite",
+    "el": "Target004",
+    "at": [
+     721,
+     720
+    ]
+   },
+   "15": {
+    "name": "Spinner",
+    "el": "Spinner001",
+    "at": [
+     865,
+     372
+    ]
+   },
+   "16": {
+    "name": "Bumpers",
+    "el": [
+     "Bumper001",
+     "Bumper002"
+    ],
+    "at": [
+     634,
+     410
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {
+     "1": "Multiball",
+     "2": "Multiball",
+     "3": "Multiball",
+     "4": "Multiball",
+     "5": "Multiball",
+     "6": "Multiball",
+     "7": "Couloirs",
+     "8": "Multiplicateur",
+     "9": "Multiball",
+     "10": "Multiball",
+     "11": "Prime",
+     "12": "Prime",
+     "13": "Prime",
+     "14": "Prime",
+     "15": "Points",
+     "16": "Points"
+    },
+    "intro": "Marque un maximum en *enchaînant les multiballs* et en montant le multiplicateur.",
+    "note": "Commence par les couloirs du haut [8] : sans multiplicateur, ton bonus ne rapporte rien."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Passe 4 fois en [4], 5 fois en [3] ou 6 fois en [1] : chaque série ajoute une bille.",
+     "Passe 6 fois en [5] ou 7 fois en [2] pour la même récompense.",
+     "Entre 2 fois dans le trou [6] pour lancer un autre multiball.",
+     "Couloirs : franchis les quatre en [9] et [10], entre 2 fois dans le trou [7], puis repasse dans un couloir du bas."
+    ]
+   },
+   {
+    "title": "Cibles à prime",
+    "tips": [
+     [
+      "Cible [11]",
+      "Termine la série du passage [1] : la cible vaut ensuite 10 000 de plus."
+     ],
+     [
+      "Cible [12]",
+      "Même prime après la série du passage [2]."
+     ],
+     [
+      "Cible [13]",
+      "Même prime après les 2 entrées dans le trou [6]."
+     ],
+     [
+      "Cible [14]",
+      "Même prime après la série du passage [5]."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Multiplicateur",
+      "Franchis les trois couloirs [8] pour le monter d'un cran, jusqu'à 5."
+     ],
+     [
+      "Bonus",
+      "Les passages, cibles et trous font grossir ton bonus. À chaque marque, tu touches en plus 1 000 × bonus × multiplicateur."
+     ],
+     [
+      "Bumpers",
+      "Chaque coup en [16] vaut 1 000. Tous les 20 coups, 10 000 de plus."
+     ],
+     [
+      "Passage central",
+      "Chaque passage en [4] vaut 10 000."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

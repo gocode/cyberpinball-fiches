@@ -1,0 +1,128 @@
+{
+ "guide": {
+  "id": "cuphead",
+  "vps": [
+   "Z1W6Jd3JVM"
+  ],
+  "title": "Cuphead",
+  "sub": "Original · 2019",
+  "source": "Rédigée pour Cyber Pinball d’après les extraits du script de la table, relevés par la borne.",
+  "shots": {
+   "1": {
+    "name": "Couloir en haut à droite",
+    "el": "TriggerUpperRightRollover",
+    "at": [
+     803,
+     648
+    ]
+   },
+   "2": {
+    "name": "Trou de droite",
+    "el": "Kicker1",
+    "at": [
+     798,
+     765
+    ]
+   },
+   "3": {
+    "name": "Bumper central",
+    "el": "Bumper2",
+    "at": [
+     434,
+     627
+    ]
+   },
+   "4": {
+    "name": "Quatre couloirs du haut",
+    "el": [
+     "TriggerTopA",
+     "TriggerTopB",
+     "TriggerTopC",
+     "TriggerTopD"
+    ],
+    "at": [
+     434,
+     313
+    ]
+   },
+   "5": {
+    "name": "Trou du haut à droite",
+    "el": "Kicker2",
+    "at": [
+     762,
+     298
+    ]
+   },
+   "6": {
+    "name": "Cible fixe de droite",
+    "el": "StandUpRight",
+    "at": [
+     677,
+     352
+    ]
+   },
+   "7": {
+    "name": "Étoile basse à gauche",
+    "el": "LowerLeftStar",
+    "at": [
+     66,
+     686
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {
+     "1": "Charger",
+     "2": "Multiball",
+     "3": "Diable",
+     "4": "Multiplier",
+     "5": "Encaisser",
+     "6": "Étoiles",
+     "7": "500"
+    },
+    "intro": "Marque un maximum de points et *lance le multiball* : passe six fois en [1], puis vise [2].",
+    "note": "Commence par le couloir [1]. Monte aussi ton multiplicateur avec [4]."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Passe dans le couloir [1]. Un voyant s’allume tous les deux passages.",
+     "Au sixième passage, les trois feux clignotent.",
+     "Envoie la bille dans le trou [2] : une deuxième bille entre en jeu.",
+     "Le bumper [3] clignote et montre le diable : va le toucher.",
+     "Garde tes billes : un drain pendant le multiball y met fin."
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Multiplicateur",
+      "Allume les quatre couloirs [4] : 1 000 points et un cran de bonus en plus, jusqu’à 4X."
+     ],
+     [
+      "Trou du haut",
+      "Le trou [5] paie 1 000 points, plus 1 000 par voyant allumé grâce au couloir [1]."
+     ],
+     [
+      "Étoiles",
+      "La cible [6] fait clignoter les étoiles. L’étoile [7] vaut alors 500 points au lieu de 50."
+     ],
+     [
+      "Extra ball",
+      "Quand le voyant d’extra ball est allumé, va dans le trou [5]."
+     ],
+     [
+      "Bumpers",
+      "Un bumper allumé vaut 100 points au lieu de 10."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

@@ -1,0 +1,109 @@
+{
+ "guide": {
+  "id": "with-dust-in-my-arms",
+  "vps": [
+   "9qF-PN5kLn"
+  ],
+  "title": "With Dust In My Arms",
+  "sub": "Original · 2026",
+  "source": "Written for Cyber Pinball based on the rules text stored in the table.",
+  "shots": {
+   "1": {
+    "name": "Top lanes",
+    "el": [
+     "Ctrigger1",
+     "Ctrigger2",
+     "Ctrigger3",
+     "Ctrigger4"
+    ],
+    "at": [
+     436,
+     181
+    ]
+   },
+   "2": {
+    "name": "Top kicker",
+    "el": "Kicker001",
+    "at": [
+     202,
+     113
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "The goal",
+    "all": true,
+    "shots": {
+     "1": "Bonus X",
+     "2": "Multiball"
+    },
+    "intro": "Score as much as you can by raising *the multipliers* and starting multiballs.",
+    "note": "Start with the top lanes [1] to raise your bonus multiplier."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Lock 2 balls in the ramp locks to start multiball.",
+     "Then shoot the right-side lane of the playfield to release the balls.",
+     "4-ball multiball: complete the center targets until all linked lights are lit.",
+     "Hit the four targets again to light a shot, then make it to light the left kicker.",
+     "Aim for that kicker to activate the diverter, then shoot the top kicker [2].",
+     "During any multiball, points are *doubled*."
+    ]
+   },
+   {
+    "title": "Other modes",
+    "tips": [
+     [
+      "Drop targets",
+      "Knock them all down to flash their light, then do it again: for one minute, all points are doubled."
+     ],
+     [
+      "Blue gate",
+      "On the left side of the playfield. One shot lights for 15 s: blue gate, left ramp, right ramp or right lane."
+     ],
+     [
+      "Blue gate: the streak",
+      "Each successful shot restarts the 15 s and is worth 25k times its place in the streak. Aim for the 7th."
+     ],
+     [
+      "Loop shots",
+      "A left or right ramp lights them. Repeat them before time runs out: points double each time."
+     ],
+     [
+      "ORCHARD",
+      "The orchard lane lights the top flashers. Light them all to start a mode."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Bonus X",
+      "Complete the top lanes [1]: 2x, 3x, 4x, 5x and beyond. Past 5x, the lights flash."
+     ],
+     [
+      "Table multiplier",
+      "The loop lane lights one light at a time. Once all are lit, shoot the ramps: all points go up one step."
+     ],
+     [
+      "Up to 5x",
+      "This table multiplier applies to all points. At 5x, the three X lights flash."
+     ],
+     [
+      "Light streak",
+      "The left kicker lights one, from 50k to 300k in 50k steps. You score the total of the lit lights."
+     ],
+     [
+      "Bonus ramps",
+      "Hit the four center targets: ramps are worth 5k more for a short time."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

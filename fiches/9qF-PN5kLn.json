@@ -1,0 +1,109 @@
+{
+ "guide": {
+  "id": "with-dust-in-my-arms",
+  "vps": [
+   "9qF-PN5kLn"
+  ],
+  "title": "With Dust In My Arms",
+  "sub": "Original · 2026",
+  "source": "Rédigée pour Cyber Pinball d’après le texte de règles rangé dans la table.",
+  "shots": {
+   "1": {
+    "name": "Couloirs du haut",
+    "el": [
+     "Ctrigger1",
+     "Ctrigger2",
+     "Ctrigger3",
+     "Ctrigger4"
+    ],
+    "at": [
+     436,
+     181
+    ]
+   },
+   "2": {
+    "name": "Kicker du haut",
+    "el": "Kicker001",
+    "at": [
+     202,
+     113
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {
+     "1": "Bonus X",
+     "2": "Multiball"
+    },
+    "intro": "Marque un maximum en faisant grimper *les multiplicateurs* et en lançant les multiballs.",
+    "note": "Commence par les couloirs du haut [1] pour monter ton multiplicateur de bonus."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Verrouille 2 billes dans les locks des rampes pour activer le multiball.",
+     "Tire ensuite dans le couloir à droite du plateau pour libérer les billes.",
+     "Multiball à 4 billes : complète les cibles centrales jusqu'à allumer tous les voyants associés.",
+     "Touche encore les quatre cibles pour allumer un tir, puis réussis-le pour allumer le kicker de gauche.",
+     "Vise ce kicker pour activer l'aiguillage, puis tire dans le kicker du haut [2].",
+     "Pendant tout multiball, les points sont *doublés*."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Cibles tombantes",
+      "Abats-les pour faire clignoter leur voyant, puis recommence : pendant une minute, tous les points sont doublés."
+     ],
+     [
+      "Porte bleue",
+      "À gauche du plateau. Un tir s'allume 15 s : porte bleue, rampe gauche, rampe droite ou couloir droit."
+     ],
+     [
+      "Porte bleue : la série",
+      "Chaque tir réussi relance les 15 s et vaut 25k fois son rang dans la série. Vise jusqu'au 7e."
+     ],
+     [
+      "Loop shots",
+      "Une rampe, gauche ou droite, les allume. Répète-les avant la fin du temps : les points doublent à chaque fois."
+     ],
+     [
+      "ORCHARD",
+      "Le couloir orchard allume les flashers du haut. Allume-les tous pour activer un mode."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Bonus X",
+      "Complète les couloirs du haut [1] : 2x, 3x, 4x, 5x et au-delà. Passé 5x, les voyants clignotent."
+     ],
+     [
+      "Multiplicateur de table",
+      "Le couloir de boucle allume un voyant à la fois. Tous allumés, tire les rampes : tous les points montent d'un cran."
+     ],
+     [
+      "Jusqu'à 5x",
+      "Ce multiplicateur de table vaut pour tous les points. À 5x, les trois voyants X clignotent."
+     ],
+     [
+      "Série de voyants",
+      "Le kicker de gauche en allume une, de 50k à 300k par pas de 50k. Tu touches la somme des voyants allumés."
+     ],
+     [
+      "Rampes bonus",
+      "Touche les quatre cibles centrales : les rampes rapportent 5k de plus pendant un court moment."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}
