@@ -1,0 +1,228 @@
+{
+ "guide": {
+  "id": "saw-the-final-game",
+  "vps": [
+   "EUBJM30t"
+  ],
+  "title": "Saw - The Final Game",
+  "sub": "Original · 2026",
+  "source": "Rédigée pour Cyber Pinball d’après le texte de règles rangé dans la table, les extraits du script de la table, relevés par la borne, carte d'instructions (copie de l'atelier).",
+  "shots": {
+   "1": {
+    "name": "Bear Trap",
+    "el": "Kicker1",
+    "at": [
+     183,
+     604
+    ]
+   },
+   "2": {
+    "name": "Bumpers",
+    "el": [
+     "Bumper5",
+     "Bumper3",
+     "Bumper4"
+    ],
+    "at": [
+     558,
+     498
+    ]
+   },
+   "3": {
+    "name": "Kickers de la Bathroom",
+    "el": [
+     "Kicker002",
+     "Kicker001"
+    ],
+    "at": [
+     579,
+     672
+    ]
+   },
+   "4": {
+    "name": "Cibles SAW gauches",
+    "el": [
+     "sw11",
+     "sw12",
+     "sw13"
+    ],
+    "at": [
+     140,
+     1152
+    ]
+   },
+   "5": {
+    "name": "Cibles SAW droites",
+    "el": [
+     "sw1",
+     "sw2",
+     "sw3"
+    ],
+    "at": [
+     726,
+     1149
+    ]
+   },
+   "6": {
+    "name": "Couloirs du haut P-R-A-T",
+    "el": [
+     "sw6",
+     "sw7",
+     "sw8",
+     "sw9"
+    ],
+    "at": [
+     502,
+     287
+    ]
+   },
+   "7": {
+    "name": "Spinner gauche",
+    "el": "Spinner",
+    "at": [
+     117,
+     795
+    ]
+   },
+   "8": {
+    "name": "Spinner droit",
+    "el": "Spinner001",
+    "at": [
+     665,
+     989
+    ]
+   },
+   "9": {
+    "name": "Kicker intérieur",
+    "el": "kickerinside",
+    "at": [
+     324,
+     385
+    ]
+   },
+   "10": {
+    "name": "Cibles Escape",
+    "el": [
+     "targetesc1",
+     "targetesc2",
+     "targetesc3",
+     "targetesc4"
+    ],
+    "at": [
+     108,
+     351
+    ]
+   },
+   "11": {
+    "name": "Cibles outils cachées",
+    "el": [
+     "thiden1",
+     "thiden2",
+     "thiden3",
+     "thiden4"
+    ],
+    "at": [
+     324,
+     503
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {
+     "1": "Piège",
+     "2": "Aiguilles",
+     "3": "Toilettes",
+     "4": "SAW",
+     "5": "SAW",
+     "6": "Couloirs",
+     "7": "Spinner",
+     "8": "Spinner",
+     "9": "Intérieur",
+     "10": "Escape",
+     "11": "Outils"
+    },
+    "intro": "Réussis les *missions*, survis à l’*Escape* et ouvre le *Wizard*. Tu as 3 billes.",
+    "note": "Épelle SAW en [4] ou [5] pour appeler Billy, puis frappe-le."
+   },
+   {
+    "title": "Les missions",
+    "tips": [
+     [
+      "Lancer une mission",
+      "Après Billy, touche l’élément de la mission voulue. Il faut 1 coup sur Billy pour la 1re, 2 pour les 2e à 4e, 3 pour les 5e à 7e. Tu as ensuite 60 secondes."
+     ],
+     [
+      "Bear Trap et Bathroom",
+      "Frappe 3 fois le piège [1] (50 000). Pour la Bathroom, réussis les deux kickers [3] (150 000)."
+     ],
+     [
+      "Needles",
+      "Fais 15 coups de bumpers [2] pour 250 000."
+     ],
+     [
+      "Razor Wire et Furnace",
+      "Fais tourner 25 fois le spinner de la mission, en [7] ou [8]. Razor Wire vaut 350 000, Furnace 450 000."
+     ],
+     [
+      "Carousel",
+      "Complète les quatre couloirs du haut [6] pour 550 000."
+     ],
+     [
+      "The Rack",
+      "Touche les 6 cibles SAW en [4] et [5] pour 650 000."
+     ]
+    ]
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Réussis 3 missions. L’*Escape* démarre dès que les autres modes sont finis.",
+     "Touche les cibles [10] dans l’ordre 1, 2, 3, 4, puis passe la porte du haut. Tu as 120 secondes.",
+     "Gagne *5 000 000* et un multiball à 3 billes. Les billes perdues reviennent pendant les 30 premières secondes.",
+     "Autre défi : libère la bille captive quand elle est disponible, puis trouve les cibles cachées des têtes de cochon avant la fin du temps."
+    ]
+   },
+   {
+    "title": "Final et Wizard",
+    "steps": [
+     "*Final Choice* : après les missions 1 à 7, passe 3 fois la porte bonus en 30 secondes pour lancer le mode Jackpot.",
+     "*Wizard* : obtiens Master of Beartrap (3 billes bloquées), Puzzle King et Tools Thief.",
+     "Avec une seule bille et aucun autre mode en cours, entre dans le piège [1].",
+     "Ouverture : fais 48 coups de chaîne en 6 secondes.",
+     "Épelle SAW, réussis chaque rampe et le kicker [9].",
+     "Termine dans le piège [1] : *Super Jackpot* de 10 000 000."
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Skill shot",
+      "Au début de la bille, vise le couloir [6] dont la lettre est annoncée."
+     ],
+     [
+      "Tools",
+      "Fais tomber les 4 cibles cachées [11], puis tire en [9]. Il faut 2, 3, 4 puis 5 touches selon la manche. Deux manches donnent Tools Thief."
+     ],
+     [
+      "Extra ball",
+      "Complète les combinaisons de couloirs demandées. Quand elle est allumée, va la chercher aux kickers [3]."
+     ],
+     [
+      "Launcher",
+      "Active le lanceur, vise avec les boutons de flippers et tire sur la cible choisie. Plus le tir est rapide, plus il rapporte."
+     ],
+     [
+      "Multiplicateurs",
+      "Allume X2, X4, X8 et X10 pour faire grimper tes points."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

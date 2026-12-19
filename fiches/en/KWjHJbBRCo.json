@@ -1,0 +1,210 @@
+{
+ "guide": {
+  "id": "resident-evil",
+  "vps": [
+   "KWjHJbBRCo"
+  ],
+  "title": "Resident Evil",
+  "sub": "Original · 2022",
+  "source": "Written for Cyber Pinball from the table script excerpts, read off the cabinet.",
+  "shots": {
+   "1": {
+    "name": "C targets",
+    "el": [
+     "C1",
+     "C2",
+     "C3"
+    ],
+    "at": [
+     348,
+     367
+    ]
+   },
+   "2": {
+    "name": "C4 target, at the back",
+    "el": "C4",
+    "at": [
+     348,
+     220
+    ]
+   },
+   "3": {
+    "name": "Weapon targets",
+    "el": [
+     "W1",
+     "W2",
+     "W3",
+     "W4",
+     "W5",
+     "W6"
+    ],
+    "at": [
+     520,
+     1040
+    ]
+   },
+   "4": {
+    "name": "Left Slug targets",
+    "el": [
+     "Slug1",
+     "Slug2",
+     "Slug3",
+     "Slug4",
+     "Slug5"
+    ],
+    "at": [
+     186,
+     849
+    ]
+   },
+   "5": {
+    "name": "Center Slug targets",
+    "el": [
+     "Slug6",
+     "Slug7",
+     "Slug8",
+     "Slug9"
+    ],
+    "at": [
+     608,
+     666
+    ]
+   },
+   "6": {
+    "name": "Drop targets S",
+    "el": [
+     "S1",
+     "S2",
+     "S3"
+    ],
+    "at": [
+     59,
+     308
+    ]
+   },
+   "7": {
+    "name": "Upper loop",
+    "el": "LoopTrigger",
+    "at": [
+     471,
+     119
+    ]
+   },
+   "8": {
+    "name": "POW lanes",
+    "el": [
+     "POWLane1",
+     "POWLane2",
+     "POWLane3"
+    ],
+    "at": [
+     673,
+     190
+    ]
+   },
+   "9": {
+    "name": "Return lanes",
+    "el": [
+     "LeftInLaneTrigger",
+     "RightInLaneTrigger"
+    ],
+    "at": [
+     117,
+     1403
+    ]
+   },
+   "10": {
+    "name": "Left outlane",
+    "el": "LeftOutLaneTrigger",
+    "at": [
+     48,
+     1598
+    ]
+   },
+   "11": {
+    "name": "Right outlane",
+    "el": "RightOutLaneTrigger",
+    "at": [
+     806,
+     1450
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "The goal",
+    "all": true,
+    "shots": {
+     "1": "Mission",
+     "2": "Mission",
+     "3": "Weapons",
+     "4": "Slug",
+     "5": "Slug",
+     "6": "Points",
+     "7": "Loop",
+     "8": "POW",
+     "9": "Kickback",
+     "10": "Save",
+     "11": "Bonus"
+    },
+    "intro": "Chain missions and aim for the *final mission*, played in multiball.",
+    "note": "Start with the C targets [1] and the C4 target [2] to light a mission."
+   },
+   {
+    "title": "Final mission",
+    "steps": [
+     "The final mission starts a *5-ball multiball*.",
+     "The Weapon targets [3] stay active during this mission: each one is worth 500 points."
+    ]
+   },
+   {
+    "title": "The missions",
+    "tips": [
+     [
+      "Light it",
+      "Outside a mission, hit the C targets [1] or the C4 target [2]."
+     ],
+     [
+      "Mission 1",
+      "Everything counts: Slug targets [4] [5], Weapon [3], S [6], C [1] and C4 [2]."
+     ],
+     [
+      "Missions 2 and 5",
+      "Aim for the Weapon targets [3]."
+     ],
+     [
+      "Mission 4",
+      "Aim for the C targets [1] and the C4 target [2]."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Kickback",
+      "Go through both return lanes [9]: this lights the kickback at the left outlane [10] and the bonus at the right outlane [11]."
+     ],
+     [
+      "Right outlane",
+      "When it is lit, the right outlane [11] scores 20,000 extra points."
+     ],
+     [
+      "C4 target",
+      "8,000 points. It advances the POW and knocks down an S target [6]."
+     ],
+     [
+      "Loop",
+      "The upper loop [7] scores 2,500 points and resets the Weapon targets [3]."
+     ],
+     [
+      "POW lanes",
+      "Light all three POW lanes [8]."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

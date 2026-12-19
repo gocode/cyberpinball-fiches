@@ -1,0 +1,163 @@
+{
+ "guide": {
+  "id": "goldwing",
+  "vps": [
+   "xVUqpMHM"
+  ],
+  "title": "GoldWing",
+  "sub": "Original · 2018",
+  "source": "Rédigée pour Cyber Pinball d’après les extraits du script de la table, relevés par la borne.",
+  "shots": {
+   "1": {
+    "name": "Couloirs du haut",
+    "el": [
+     "TGtop1",
+     "TGtop2",
+     "TGtop3",
+     "TGtop4"
+    ],
+    "at": [
+     430,
+     302
+    ]
+   },
+   "2": {
+    "name": "Quatre cibles de droite",
+    "el": [
+     "Target1",
+     "Target2",
+     "Target3",
+     "Target4"
+    ],
+    "at": [
+     765,
+     729
+    ]
+   },
+   "3": {
+    "name": "Trois cibles tombantes",
+    "el": [
+     "Target5",
+     "Target6",
+     "Target7"
+    ],
+    "at": [
+     380,
+     869
+    ]
+   },
+   "4": {
+    "name": "Trou en haut à droite",
+    "el": "RKicker",
+    "at": [
+     733,
+     314
+    ]
+   },
+   "5": {
+    "name": "Spinner",
+    "el": "Spinner1",
+    "at": [
+     108,
+     666
+    ]
+   },
+   "6": {
+    "name": "Trou de gauche",
+    "el": "Kicker1",
+    "at": [
+     57,
+     1004
+    ]
+   },
+   "7": {
+    "name": "Sortie gauche",
+    "el": "TGoutL",
+    "at": [
+     48,
+     1318
+    ]
+   },
+   "8": {
+    "name": "Sortie droite",
+    "el": "TGoutR",
+    "at": [
+     811,
+     1319
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {
+     "1": "Gold",
+     "2": "Bonus",
+     "3": "Spinner",
+     "4": "Extra ball",
+     "5": "Points",
+     "6": "Trou",
+     "7": "Sortie",
+     "8": "Sortie"
+    },
+    "intro": "Marque un maximum de points. *Allume le gold* et fais tomber les cibles de droite pour viser l'extra ball.",
+    "note": "Commence par les couloirs du haut [1] et les cibles [2]."
+   },
+   {
+    "title": "Extra ball",
+    "steps": [
+     "Passe dans les quatre couloirs du haut [1] : le gold s'allume.",
+     "Abats les quatre cibles [2] au moins une fois. L'ordre avec le gold est libre.",
+     "L'extra ball est allumée : envoie la bille dans le trou [4].",
+     "Une sortie allumée, [7] ou [8], vaut 5000 et donne aussi accès à l'extra ball.",
+     "Fais tout sur la même bille : la suivante repart de zéro."
+    ]
+   },
+   {
+    "title": "Bonus et spinner",
+    "tips": [
+     [
+      "Double bonus",
+      "Abats les quatre cibles [2] une fois. Elles se relèvent."
+     ],
+     [
+      "Triple bonus",
+      "Abats-les une deuxième fois sur la même bille."
+     ],
+     [
+      "Fin de bille",
+      "Chaque cran de bonus vaut 10 000, multiplié par 2 ou 3. Six crans au maximum."
+     ],
+     [
+      "Spinner à 1000",
+      "Complète deux fois les trois cibles [3] : le spinner [5] passe de 100 à 1000."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Trou de gauche",
+      "Le trou [6] vaut 500, puis 1000 une fois le gold allumé."
+     ],
+     [
+      "Couloirs du haut",
+      "Chaque passage en [1] rapporte 500."
+     ],
+     [
+      "Sorties mobiles",
+      "Extra ball allumée, les slingshots et le trou [6] font alterner la lumière des sorties."
+     ],
+     [
+      "Tilt",
+      "Ne secoue pas trop : des coups rapprochés font tilter."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

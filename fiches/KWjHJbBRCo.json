@@ -1,0 +1,210 @@
+{
+ "guide": {
+  "id": "resident-evil",
+  "vps": [
+   "KWjHJbBRCo"
+  ],
+  "title": "Resident Evil",
+  "sub": "Original · 2022",
+  "source": "Rédigée pour Cyber Pinball d’après les extraits du script de la table, relevés par la borne.",
+  "shots": {
+   "1": {
+    "name": "Cibles C",
+    "el": [
+     "C1",
+     "C2",
+     "C3"
+    ],
+    "at": [
+     348,
+     367
+    ]
+   },
+   "2": {
+    "name": "Cible C4, au fond",
+    "el": "C4",
+    "at": [
+     348,
+     220
+    ]
+   },
+   "3": {
+    "name": "Cibles Weapon",
+    "el": [
+     "W1",
+     "W2",
+     "W3",
+     "W4",
+     "W5",
+     "W6"
+    ],
+    "at": [
+     520,
+     1040
+    ]
+   },
+   "4": {
+    "name": "Cibles Slug de gauche",
+    "el": [
+     "Slug1",
+     "Slug2",
+     "Slug3",
+     "Slug4",
+     "Slug5"
+    ],
+    "at": [
+     186,
+     849
+    ]
+   },
+   "5": {
+    "name": "Cibles Slug du centre",
+    "el": [
+     "Slug6",
+     "Slug7",
+     "Slug8",
+     "Slug9"
+    ],
+    "at": [
+     608,
+     666
+    ]
+   },
+   "6": {
+    "name": "Cibles tombantes S",
+    "el": [
+     "S1",
+     "S2",
+     "S3"
+    ],
+    "at": [
+     59,
+     308
+    ]
+   },
+   "7": {
+    "name": "Boucle du haut",
+    "el": "LoopTrigger",
+    "at": [
+     471,
+     119
+    ]
+   },
+   "8": {
+    "name": "Couloirs POW",
+    "el": [
+     "POWLane1",
+     "POWLane2",
+     "POWLane3"
+    ],
+    "at": [
+     673,
+     190
+    ]
+   },
+   "9": {
+    "name": "Couloirs de retour",
+    "el": [
+     "LeftInLaneTrigger",
+     "RightInLaneTrigger"
+    ],
+    "at": [
+     117,
+     1403
+    ]
+   },
+   "10": {
+    "name": "Sortie gauche",
+    "el": "LeftOutLaneTrigger",
+    "at": [
+     48,
+     1598
+    ]
+   },
+   "11": {
+    "name": "Sortie droite",
+    "el": "RightOutLaneTrigger",
+    "at": [
+     806,
+     1450
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {
+     "1": "Mission",
+     "2": "Mission",
+     "3": "Armes",
+     "4": "Slug",
+     "5": "Slug",
+     "6": "Points",
+     "7": "Boucle",
+     "8": "POW",
+     "9": "Kickback",
+     "10": "Secours",
+     "11": "Bonus"
+    },
+    "intro": "Enchaîne les missions et vise la *mission finale*, jouée en multiball.",
+    "note": "Commence par les cibles C [1] et la cible C4 [2] pour allumer une mission."
+   },
+   {
+    "title": "Mission finale",
+    "steps": [
+     "La mission finale lance un *multiball à 5 billes*.",
+     "Les cibles Weapon [3] restent actives pendant cette mission : chacune vaut 500 points."
+    ]
+   },
+   {
+    "title": "Les missions",
+    "tips": [
+     [
+      "Allumer",
+      "Hors mission, touche les cibles C [1] ou la cible C4 [2]."
+     ],
+     [
+      "Mission 1",
+      "Tout sert : cibles Slug [4] [5], Weapon [3], S [6], C [1] et C4 [2]."
+     ],
+     [
+      "Missions 2 et 5",
+      "Vise les cibles Weapon [3]."
+     ],
+     [
+      "Mission 4",
+      "Vise les cibles C [1] et la cible C4 [2]."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Kickback",
+      "Passe par les deux couloirs de retour [9] : tu allumes le kickback à la sortie gauche [10] et le bonus de la sortie droite [11]."
+     ],
+     [
+      "Sortie droite",
+      "Quand elle est allumée, la sortie droite [11] rapporte 20 000 points en plus."
+     ],
+     [
+      "Cible C4",
+      "8 000 points. Elle fait avancer le POW et abat une cible S [6]."
+     ],
+     [
+      "Boucle",
+      "La boucle du haut [7] donne 2 500 points et réarme les cibles Weapon [3]."
+     ],
+     [
+      "Couloirs POW",
+      "Allume les trois couloirs POW [8]."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

@@ -1,0 +1,147 @@
+{
+ "guide": {
+  "id": "the-vampire-lestat",
+  "vps": [
+   "sJS0M07StE"
+  ],
+  "title": "The Vampire Lestat",
+  "sub": "Original · 2026",
+  "source": "Written for Cyber Pinball based on the rules text stored in the table, script excerpts read from the cabinet, instruction card (workshop copy).",
+  "shots": {
+   "1": {
+    "name": "Left orbit",
+    "el": "sw14",
+    "at": [
+     65,
+     418
+    ]
+   },
+   "2": {
+    "name": "Right orbit",
+    "el": "sw24",
+    "at": [
+     869,
+     280
+    ]
+   },
+   "3": {
+    "name": "Left ramp (center)",
+    "el": "RampStart1",
+    "at": [
+     473,
+     523
+    ]
+   },
+   "4": {
+    "name": "Right ramp",
+    "el": "RampStart2",
+    "at": [
+     742,
+     773
+    ]
+   },
+   "5": {
+    "name": "Spinner",
+    "el": "Spinner",
+    "at": [
+     806,
+     954
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "shots": {
+     "1": "Magnus",
+     "2": "Nicki",
+     "3": "Armand",
+     "4": "Daniel",
+     "5": "Points"
+    },
+    "intro": "Become Lestat: *finish all 8 modes*, gather his band, start the multiballs and open *Montreal Mode*.",
+    "note": "Choose your mode with the flipper buttons before launching the ball."
+   },
+   {
+    "title": "Multiballs",
+    "steps": [
+     "*Lestat Multiball*: light the lock, then shoot it. Each lock gives a letter of L-E-S-T-A-T.",
+     "Lock 6 balls to start it, then aim for the lit jackpots.",
+     "*Brat Prince Multiball*: light Rock Star Bonus, then enter the scoop.",
+     "Round 1: hit the 5 lit shots for 1 000 000 each, then the center jackpot for 2 000 000.",
+     "Round 2: hit the 5 shots again, then take the center Super Jackpot for *5 000 000*.",
+     "*Big Boss Mode*: light the Rotten Greedy Little Gremlin targets, enter the kicker, then aim for the jackpots."
+    ]
+   },
+   {
+    "title": "Montreal Mode",
+    "steps": [
+     "Find the vampires: *Louis, Gabriella, Claudia and Lestat*.",
+     "Light their four inserts to open *Montreal Mode*.",
+     "It's a multiball with a big score: keep your balls in play."
+    ]
+   },
+   {
+    "title": "The 8 Modes",
+    "tips": [
+     [
+      "Devil's Road / Thirst for Blood",
+      "For each, shoot the left orbit [1] and the scoop."
+     ],
+     [
+      "Great Conversion / Come to Me",
+      "Great Conversion: right orbit [2]. Come to Me: both orbits [1] [2]."
+     ],
+     [
+      "The Little Drink",
+      "Knock down the ROCK targets."
+     ],
+     [
+      "I Own the Night",
+      "Follow the flashing shots on the playfield."
+     ],
+     [
+      "Talamasca / Make More",
+      "For each, aim for the center ramp [3]."
+     ],
+     [
+      "Next mode",
+      "A finished mode lights New Mode at the scoop. Enter it to choose another one."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Characters",
+      "3 shots each: Magnus [1], Nicki [2], Armand [3], Daniel [4]. 100 000 per character, 1 000 000 for all four. The launch doesn't count."
+     ],
+     [
+      "The band",
+      "Tough Cookie and Alex: complete their lit objective. Larry: the lock when Find Larry is lit. Salamander: the STAR targets."
+     ],
+     [
+      "Extra Ball",
+      "Gather all four band members, then go get it at the scoop."
+     ],
+     [
+      "Backstage Pass",
+      "When lit, the scoop gives a random prize: 2 000 000, a bonus multiplier, or a Super mode."
+     ],
+     [
+      "Super Spinner and Bumpers",
+      "Super Spinner: each spin at the spinner [5] is worth more than the last. Super Bumpers: 200 000 per hit."
+     ],
+     [
+      "ROCK Hurry Up",
+      "When it announces itself, head for the left orbit [1]: up to 1 000 000 to collect."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

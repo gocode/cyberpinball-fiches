@@ -1,0 +1,169 @@
+{
+ "guide": {
+  "id": "twisted-metal",
+  "vps": [
+   "U-6CcRSo"
+  ],
+  "title": "Twisted Metal",
+  "sub": "Original · 2024",
+  "source": "Rédigée pour Cyber Pinball d’après le texte de règles rangé dans la table, les extraits du script de la table, relevés par la borne.",
+  "shots": {
+   "1": {
+    "name": "Spinner gauche",
+    "el": "Spinner1",
+    "at": [
+     188,
+     907
+    ]
+   },
+   "2": {
+    "name": "Spinner droit",
+    "el": "Spinner2",
+    "at": [
+     820,
+     704
+    ]
+   },
+   "3": {
+    "name": "Bumpers",
+    "el": [
+     "Bumper1",
+     "Bumper2",
+     "Bumper3"
+    ],
+    "at": [
+     716,
+     316
+    ]
+   },
+   "4": {
+    "name": "Cinq cibles du centre",
+    "el": [
+     "Target4",
+     "Target5",
+     "Target7",
+     "Target8",
+     "Target9"
+    ],
+    "at": [
+     496,
+     802
+    ]
+   },
+   "5": {
+    "name": "Couloir haut droit",
+    "el": "sw9",
+    "at": [
+     755,
+     136
+    ]
+   },
+   "6": {
+    "name": "Trois cibles de gauche",
+    "el": [
+     "Target1",
+     "Target2",
+     "Target3"
+    ],
+    "at": [
+     131,
+     1188
+    ]
+   },
+   "7": {
+    "name": "Deux cibles de droite",
+    "el": [
+     "Target10",
+     "Target11"
+    ],
+    "at": [
+     809,
+     1136
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {
+     "1": "Mission",
+     "2": "Mission",
+     "3": "Mission",
+     "4": "Mission",
+     "5": "Skill shot",
+     "6": "Mission",
+     "7": "Mission"
+    },
+    "intro": "*Réussis toutes les missions* dans la même partie pour affronter le roi de Twisted Metal.",
+    "note": "Commence par la rampe Sweet Tooth : elle sert à lancer les missions."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Touche les cibles de lock pour allumer le lock.",
+     "Tire dans la rampe Sweet Tooth pour bloquer une bille.",
+     "Bloque *3 billes* pour lancer le multiball principal."
+    ]
+   },
+   {
+    "title": "Mode final",
+    "steps": [
+     "Lance les missions par la rampe Sweet Tooth.",
+     "Termine-les toutes au cours d'une seule partie.",
+     "Tu affrontes alors *le roi de Twisted Metal*."
+    ]
+   },
+   {
+    "title": "Missions",
+    "tips": [
+     [
+      "Spinners",
+      "Une mission te demande de faire tourner les spinners [1] et [2]."
+     ],
+     [
+      "Bumpers",
+      "Une autre se joue dans les bumpers [3]."
+     ],
+     [
+      "Cibles allumées",
+      "Certaines missions te font viser les cibles allumées, comme en [6] et [7]."
+     ],
+     [
+      "Cibles du centre",
+      "D'autres comptent tes touches sur les cibles, dont celles du centre [4]."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "paths": [
+     [
+      "plunger",
+      5
+     ]
+    ],
+    "tips": [
+     [
+      "Skill shot",
+      "Au lancement, fais passer la bille dans le couloir haut droit [5]."
+     ],
+     [
+      "Couloirs extérieurs",
+      "Chacun vaut 50 000 points. S'il est allumé, il active le ball saver pendant 5 secondes."
+     ],
+     [
+      "Multiplicateurs",
+      "Le bonus et le plateau peuvent monter jusqu'à x5."
+     ],
+     [
+      "Ball saver",
+      "Au réglage de la table, il dure 20 secondes."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

@@ -1,0 +1,228 @@
+{
+ "guide": {
+  "id": "saw-the-final-game",
+  "vps": [
+   "EUBJM30t"
+  ],
+  "title": "Saw - The Final Game",
+  "sub": "Original · 2026",
+  "source": "Written for Cyber Pinball from the rulebook text stored in the table, script excerpts read from the cabinet, and the workshop instruction card (workshop copy).",
+  "shots": {
+   "1": {
+    "name": "Bear Trap",
+    "el": "Kicker1",
+    "at": [
+     183,
+     604
+    ]
+   },
+   "2": {
+    "name": "Bumpers",
+    "el": [
+     "Bumper5",
+     "Bumper3",
+     "Bumper4"
+    ],
+    "at": [
+     558,
+     498
+    ]
+   },
+   "3": {
+    "name": "Bathroom Kickers",
+    "el": [
+     "Kicker002",
+     "Kicker001"
+    ],
+    "at": [
+     579,
+     672
+    ]
+   },
+   "4": {
+    "name": "Left SAW Targets",
+    "el": [
+     "sw11",
+     "sw12",
+     "sw13"
+    ],
+    "at": [
+     140,
+     1152
+    ]
+   },
+   "5": {
+    "name": "Right SAW Targets",
+    "el": [
+     "sw1",
+     "sw2",
+     "sw3"
+    ],
+    "at": [
+     726,
+     1149
+    ]
+   },
+   "6": {
+    "name": "Upper P-R-A-T Lanes",
+    "el": [
+     "sw6",
+     "sw7",
+     "sw8",
+     "sw9"
+    ],
+    "at": [
+     502,
+     287
+    ]
+   },
+   "7": {
+    "name": "Left Spinner",
+    "el": "Spinner",
+    "at": [
+     117,
+     795
+    ]
+   },
+   "8": {
+    "name": "Right Spinner",
+    "el": "Spinner001",
+    "at": [
+     665,
+     989
+    ]
+   },
+   "9": {
+    "name": "Inner Kicker",
+    "el": "kickerinside",
+    "at": [
+     324,
+     385
+    ]
+   },
+   "10": {
+    "name": "Escape Targets",
+    "el": [
+     "targetesc1",
+     "targetesc2",
+     "targetesc3",
+     "targetesc4"
+    ],
+    "at": [
+     108,
+     351
+    ]
+   },
+   "11": {
+    "name": "Hidden Tool Targets",
+    "el": [
+     "thiden1",
+     "thiden2",
+     "thiden3",
+     "thiden4"
+    ],
+    "at": [
+     324,
+     503
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "shots": {
+     "1": "Trap",
+     "2": "Needles",
+     "3": "Toilets",
+     "4": "SAW",
+     "5": "SAW",
+     "6": "Lanes",
+     "7": "Spinner",
+     "8": "Spinner",
+     "9": "Inner",
+     "10": "Escape",
+     "11": "Tools"
+    },
+    "intro": "Complete the *missions*, survive the *Escape* and open the *Wizard*. You have 3 balls.",
+    "note": "Spell SAW in [4] or [5] to call Billy, then hit him."
+   },
+   {
+    "title": "The Missions",
+    "tips": [
+     [
+      "Starting a mission",
+      "After Billy, hit the element of the mission you want. You need 1 hit on Billy for the 1st, 2 for the 2nd to 4th, 3 for the 5th to 7th. You then have 60 seconds."
+     ],
+     [
+      "Bear Trap and Bathroom",
+      "Hit the trap [1] 3 times (50,000). For the Bathroom, complete both kickers [3] (150,000)."
+     ],
+     [
+      "Needles",
+      "Make 15 bumper hits [2] for 250,000."
+     ],
+     [
+      "Razor Wire and Furnace",
+      "Spin the mission spinner 25 times, at [7] or [8]. Razor Wire is worth 350,000, Furnace 450,000."
+     ],
+     [
+      "Carousel",
+      "Complete the four upper lanes [6] for 550,000."
+     ],
+     [
+      "The Rack",
+      "Hit the 6 SAW targets at [4] and [5] for 650,000."
+     ]
+    ]
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Complete 3 missions. The *Escape* starts as soon as the other modes are finished.",
+     "Hit the targets [10] in the order 1, 2, 3, 4, then go through the upper gate. You have 120 seconds.",
+     "Earn *5,000,000* and a 3-ball multiball. Lost balls return during the first 30 seconds.",
+     "Another challenge: release the captive ball when it is available, then find the hidden pig head targets before time runs out."
+    ]
+   },
+   {
+    "title": "Final and Wizard",
+    "steps": [
+     "*Final Choice*: after missions 1 to 7, pass the bonus gate 3 times within 30 seconds to start the Jackpot mode.",
+     "*Wizard*: get Master of Beartrap (3 locked balls), Puzzle King and Tools Thief.",
+     "With a single ball and no other mode running, enter the trap [1].",
+     "Opening: make 48 chain hits in 6 seconds.",
+     "Spell SAW, complete each ramp and the kicker [9].",
+     "Finish in the trap [1]: *Super Jackpot* of 10,000,000."
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Skill shot",
+      "At the start of the ball, aim for the lane [6] whose letter is announced."
+     ],
+     [
+      "Tools",
+      "Knock down the 4 hidden targets [11], then shoot at [9]. You need 2, 3, 4, then 5 hits depending on the round. Two rounds earn Tools Thief."
+     ],
+     [
+      "Extra ball",
+      "Complete the requested lane combinations. When it is lit, go get it at the kickers [3]."
+     ],
+     [
+      "Launcher",
+      "Activate the launcher, aim with the flipper buttons and shoot the chosen target. The faster the shot, the more it pays."
+     ],
+     [
+      "Multipliers",
+      "Light X2, X4, X8 and X10 to make your points climb."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}
