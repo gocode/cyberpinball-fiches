@@ -1,0 +1,174 @@
+{
+ "guide": {
+  "id": "monsters-of-rock",
+  "vps": [
+   "D7ulwxe2g-"
+  ],
+  "title": "Monsters of Rock",
+  "sub": "Original · 2021",
+  "source": "Rédigée pour Cyber Pinball d’après le texte de règles rangé dans la table, les extraits du script de la table, relevés par la borne.",
+  "shots": {
+   "1": {
+    "name": "Witch’s Nest",
+    "el": "WitchNest",
+    "at": [
+     559,
+     250
+    ]
+   },
+   "2": {
+    "name": "Cibles tombantes",
+    "el": [
+     "Target004",
+     "Target005",
+     "Target006"
+    ],
+    "at": [
+     663,
+     719
+    ]
+   },
+   "3": {
+    "name": "Bille captive",
+    "el": "CapTrigger2",
+    "at": [
+     451,
+     531
+    ]
+   },
+   "4": {
+    "name": "Cible de Bruja",
+    "at": [
+     559,
+     81
+    ]
+   },
+   "5": {
+    "name": "Boucle droite",
+    "el": "Trigger005",
+    "at": [
+     899,
+     586
+    ]
+   },
+   "6": {
+    "name": "Spinner gauche",
+    "el": "Spinner001",
+    "at": [
+     100,
+     1148
+    ]
+   },
+   "7": {
+    "name": "Bumpers",
+    "el": [
+     "Bumper1",
+     "Bumper2",
+     "Bumper3"
+    ],
+    "at": [
+     159,
+     910
+    ]
+   },
+   "8": {
+    "name": "Cible du skill shot",
+    "el": "Target001",
+    "at": [
+     345,
+     927
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {
+     "1": "Lock",
+     "2": "Allumer",
+     "3": "ILLUSSIA",
+     "4": "Frapper fort",
+     "5": "Loop",
+     "6": "Ball save",
+     "7": "Pyramid",
+     "8": "Skill shot"
+    },
+    "intro": "Termine les *5 albums* pour jouer *Finisterra*, le mode final. Au début de la partie, choisis ta musique avec les flippers.",
+    "note": "Commence par les cibles tombantes [2] : elles préparent le lock et le Mystery ORB."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "*Witch Multiball* : abats les cibles tombantes [2] pour allumer le lock.",
+     "Bloque 3 billes dans le Witch’s Nest [1] pour lancer le multiball.",
+     "Pendant ce multiball, vise les flèches allumées pour les jackpots. Après 3 flèches, le Super Jackpot s’allume.",
+     "*ILLUSSIA* : frappe la bille captive [3] pour avancer vers ce multiball."
+    ]
+   },
+   {
+    "title": "Finisterra",
+    "steps": [
+     "Termine les 5 albums.",
+     "Tu accèdes alors à *Finisterra*, le wizard mode de la table."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Summon Bruja",
+      "Tire les flèches blanches pour épeler B-R-U-J-A, puis entre dans le Witch’s Nest [1] pour lancer le combat."
+     ],
+     [
+      "Super Pyramid",
+      "Fais-la monter avec les bumpers [7], les spinners, les rampes, les cibles et les orbites."
+     ],
+     [
+      "Super Pyramid Jackpot",
+      "Les récompenses Power Pyramid font grossir sa valeur. Tire l’Orb pour l’encaisser."
+     ],
+     [
+      "Loop Jackpot",
+      "Avec les flippers du haut, enchaîne les boucles [5] pour le construire et l’allumer."
+     ],
+     [
+      "Mystery ORB",
+      "Les cibles tombantes [2] allument cette récompense."
+     ],
+     [
+      "Bruja Target",
+      "Vise le milieu [4]. Plus le coup est fort, plus ça paie : 1x, 2x ou 3x."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Skill shot",
+      "Au lancement, touche la cible [8] : tu gagnes une lettre de BRUJA et 5 secondes de ball saver en plus."
+     ],
+     [
+      "Secret skill shot",
+      "Au lancement, réussir la boucle droite [5] jusqu’en haut rapporte 6 000 000, monte le multiplicateur et prolonge le ball saver. Un slingshot annule ta chance."
+     ],
+     [
+      "Ball save",
+      "Fais tourner le spinner gauche [6]. Une fois la série complète, des plots protègent les couloirs extérieurs et le centre."
+     ],
+     [
+      "Extra ball",
+      "Complète la Power Pyramid pour l’allumer."
+     ],
+     [
+      "Bumpers",
+      "Chaque coup vaut au moins 125 000. À force de frapper [7], tu allumes les Super Pops."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

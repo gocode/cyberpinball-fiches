@@ -1,0 +1,187 @@
+{
+ "guide": {
+  "id": "kung-fu-hustle",
+  "vps": [
+   "O8BYvqQw98"
+  ],
+  "title": "Kung Fu Hustle",
+  "sub": "Original · 2024",
+  "source": "Rédigée pour Cyber Pinball d’après le texte de règles rangé dans la table, les extraits du script de la table, relevés par la borne.",
+  "shots": {
+   "1": {
+    "name": "Cible des combats",
+    "el": "Target9",
+    "at": [
+     614,
+     677
+    ]
+   },
+   "2": {
+    "name": "Trou de lock",
+    "el": "lock",
+    "at": [
+     440,
+     266
+    ]
+   },
+   "3": {
+    "name": "Rampe gauche",
+    "el": "LeftRampDone",
+    "at": [
+     327,
+     232
+    ]
+   },
+   "4": {
+    "name": "Orbite gauche",
+    "el": "sw8",
+    "at": [
+     107,
+     266
+    ]
+   },
+   "5": {
+    "name": "Orbite droite",
+    "el": "sw7",
+    "at": [
+     876,
+     333
+    ]
+   },
+   "6": {
+    "name": "Trou Jackal",
+    "el": "JackalHole",
+    "at": [
+     153,
+     572
+    ]
+   },
+   "7": {
+    "name": "Spinner gauche",
+    "el": "Spinner1",
+    "at": [
+     94,
+     782
+    ]
+   },
+   "8": {
+    "name": "Spinner droit",
+    "el": "Spinner2",
+    "at": [
+     800,
+     959
+    ]
+   },
+   "9": {
+    "name": "Bumpers",
+    "el": [
+     "Bumper1",
+     "Bumper2",
+     "Bumper3"
+    ],
+    "at": [
+     667,
+     490
+    ]
+   },
+   "10": {
+    "name": "Cible gauche du duo",
+    "el": "Target13",
+    "at": [
+     112,
+     1102
+    ]
+   },
+   "11": {
+    "name": "Cible droite du duo",
+    "el": "Target1",
+    "at": [
+     810,
+     1245
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {
+     "1": "Combats",
+     "2": "Lock",
+     "3": "Rampe",
+     "4": "Orbite",
+     "5": "Orbite",
+     "6": "Jackal",
+     "7": "Spinner",
+     "8": "Spinner",
+     "9": "Bumpers",
+     "10": "Cible",
+     "11": "Cible"
+    },
+    "intro": "Marque un maximum en *remportant des combats* et en lançant le *multiball*.",
+    "note": "Commence par la cible [1] : elle lance un combat quand aucun n'est en cours."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Quand le lock est allumé, envoie la bille dans le trou [2].",
+     "Bloque 3 billes pour lancer le multiball principal.",
+     "Vise les jackpots allumés : [2], [3], [4], [5] ou [6].",
+     "Quand le super jackpot est allumé, frappe la cible [1]. Les jackpots repartent ensuite."
+    ]
+   },
+   {
+    "title": "Les combats",
+    "tips": [
+     [
+      "Lancer",
+      "Touche [1] pour démarrer un combat."
+     ],
+     [
+      "Spinners et bumpers",
+      "Selon le combat, fais tourner [7] et [8], ou frappe les bumpers [9]."
+     ],
+     [
+      "Rampe et orbites",
+      "D'autres demandent la rampe [3], ou les orbites [4] et [5]."
+     ],
+     [
+      "Cibles",
+      "Certains visent les six cibles isolées du plateau, ou le duo [10] et [11]."
+     ],
+     [
+      "Tirs allumés",
+      "Parfois, suis les lumières : touche chaque tir qui clignote."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Skill shot",
+      "Au lancement, il se prend sur la cible [1] ou sur l'un des couloirs du haut à droite."
+     ],
+     [
+      "Trou Jackal",
+      "Allumé, le trou [6] donne un lot au hasard ou une extra ball."
+     ],
+     [
+      "Multiplicateurs",
+      "La cible [1] peut monter le multiplicateur de plateau, ou ajouter 50 000 au jackpot, quand c'est allumé."
+     ],
+     [
+      "Couloirs",
+      "Passe par les couloirs du haut et les couloirs de retour pour le multiplicateur de bonus, limité à x5."
+     ],
+     [
+      "Sorties",
+      "Un couloir extérieur rapporte 50 000. S'il est allumé, il active aussi une protection de bille."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

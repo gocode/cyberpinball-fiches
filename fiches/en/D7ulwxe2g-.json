@@ -1,0 +1,174 @@
+{
+ "guide": {
+  "id": "monsters-of-rock",
+  "vps": [
+   "D7ulwxe2g-"
+  ],
+  "title": "Monsters of Rock",
+  "sub": "Original · 2021",
+  "source": "Written for Cyber Pinball from the rulebook text stored in the table and script excerpts read from the cabinet.",
+  "shots": {
+   "1": {
+    "name": "Witch’s Nest",
+    "el": "WitchNest",
+    "at": [
+     559,
+     250
+    ]
+   },
+   "2": {
+    "name": "Drop Targets",
+    "el": [
+     "Target004",
+     "Target005",
+     "Target006"
+    ],
+    "at": [
+     663,
+     719
+    ]
+   },
+   "3": {
+    "name": "Captive Ball",
+    "el": "CapTrigger2",
+    "at": [
+     451,
+     531
+    ]
+   },
+   "4": {
+    "name": "Bruja Target",
+    "at": [
+     559,
+     81
+    ]
+   },
+   "5": {
+    "name": "Right Loop",
+    "el": "Trigger005",
+    "at": [
+     899,
+     586
+    ]
+   },
+   "6": {
+    "name": "Left Spinner",
+    "el": "Spinner001",
+    "at": [
+     100,
+     1148
+    ]
+   },
+   "7": {
+    "name": "Bumpers",
+    "el": [
+     "Bumper1",
+     "Bumper2",
+     "Bumper3"
+    ],
+    "at": [
+     159,
+     910
+    ]
+   },
+   "8": {
+    "name": "Skill Shot Target",
+    "el": "Target001",
+    "at": [
+     345,
+     927
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "shots": {
+     "1": "Lock",
+     "2": "Light",
+     "3": "ILLUSSIA",
+     "4": "Hit Hard",
+     "5": "Loop",
+     "6": "Ball Save",
+     "7": "Pyramid",
+     "8": "Skill Shot"
+    },
+    "intro": "Complete the *5 albums* to play *Finisterra*, the final mode. At the start of the game, choose your music with the flippers.",
+    "note": "Start with the drop targets [2]: they prepare the lock and the Mystery ORB."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "*Witch Multiball*: knock down the drop targets [2] to light the lock.",
+     "Lock 3 balls in the Witch’s Nest [1] to start the multiball.",
+     "During this multiball, aim for the lit arrows for jackpots. After 3 arrows, the Super Jackpot lights up.",
+     "*ILLUSSIA*: hit the captive ball [3] to advance toward this multiball."
+    ]
+   },
+   {
+    "title": "Finisterra",
+    "steps": [
+     "Complete the 5 albums.",
+     "You then access *Finisterra*, the wizard mode of the table."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Summon Bruja",
+      "Shoot the white arrows to spell B-R-U-J-A, then enter the Witch’s Nest [1] to start the battle."
+     ],
+     [
+      "Super Pyramid",
+      "Build it up with the bumpers [7], the spinners, the ramps, the targets and the orbits."
+     ],
+     [
+      "Super Pyramid Jackpot",
+      "Power Pyramid rewards increase its value. Shoot the Orb to collect it."
+     ],
+     [
+      "Loop Jackpot",
+      "Using the upper flippers, chain loops [5] to build it and light it."
+     ],
+     [
+      "Mystery ORB",
+      "The drop targets [2] light this reward."
+     ],
+     [
+      "Bruja Target",
+      "Aim for the middle [4]. The harder the shot, the more it pays: 1x, 2x or 3x."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Skill Shot",
+      "On launch, hit the target [8]: you gain one letter of BRUJA and 5 extra seconds of ball save."
+     ],
+     [
+      "Secret Skill Shot",
+      "On launch, completing the right loop [5] all the way to the top awards 6,000,000, raises the multiplier and extends the ball save. A slingshot cancels your chance."
+     ],
+     [
+      "Ball Save",
+      "Spin the left spinner [6]. Once the series is complete, posts protect the outer lanes and the center."
+     ],
+     [
+      "Extra Ball",
+      "Complete the Power Pyramid to light it."
+     ],
+     [
+      "Bumpers",
+      "Every hit is worth at least 125,000. Keep hitting [7] and you light the Super Pops."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

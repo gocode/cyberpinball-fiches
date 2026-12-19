@@ -1,0 +1,171 @@
+{
+ "guide": {
+  "id": "dream-daddy-the-dad-dating-simulator",
+  "vps": [
+   "FaR37qIU"
+  ],
+  "title": "Dream Daddy - The Dad Dating Simulator",
+  "sub": "Original · 2020",
+  "source": "Rédigée pour Cyber Pinball d’après le texte de règles rangé dans la table, les extraits du script de la table, relevés par la borne.",
+  "shots": {
+   "1": {
+    "name": "Scoop des dates",
+    "el": "ModeKicker",
+    "at": [
+     98,
+     1062
+    ]
+   },
+   "2": {
+    "name": "Rampe gauche et sa trappe",
+    "el": "RampKicker",
+    "at": [
+     201,
+     639
+    ]
+   },
+   "3": {
+    "name": "Scoop central (armoire)",
+    "el": "CabinetKicker",
+    "at": [
+     387,
+     438
+    ]
+   },
+   "4": {
+    "name": "Passage secret",
+    "el": "SecretPassageKicker",
+    "at": [
+     619,
+     338
+    ]
+   },
+   "5": {
+    "name": "Cibles de lock",
+    "el": [
+     "LockTarget1",
+     "LockTarget2"
+    ],
+    "at": [
+     243,
+     765
+    ]
+   },
+   "6": {
+    "name": "Cibles JOKE",
+    "el": [
+     "sw1",
+     "sw2",
+     "sw3",
+     "sw4"
+    ],
+    "at": [
+     787,
+     1049
+    ]
+   },
+   "7": {
+    "name": "Couloirs P-O-P",
+    "el": [
+     "swR",
+     "swE",
+     "swD"
+    ],
+    "at": [
+     366,
+     251
+    ]
+   },
+   "8": {
+    "name": "Bumpers",
+    "el": [
+     "Bumper1",
+     "Bumper2",
+     "Bumper3"
+    ],
+    "at": [
+     803,
+     506
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {
+     "1": "Date",
+     "2": "Lock",
+     "3": "Armoire",
+     "4": "Final",
+     "5": "Trappe",
+     "6": "Mystery",
+     "7": "Bonus",
+     "8": "Frenzy"
+    },
+    "intro": "Enchaîne les *dates* pour atteindre les multiballs *Dream Daddy* puis *Wizard*.",
+    "note": "Commence par toucher 3 cibles bleues allumées : elles allument le scoop des dates [1]."
+   },
+   {
+    "title": "Margarita Multiball",
+    "steps": [
+     "Touche les deux cibles de lock [5] pour ouvrir la trappe de la rampe gauche [2].",
+     "Envoie la bille dans la trappe pour la bloquer.",
+     "Il faut 1 coup par cible pour la 1re bille, 2 pour la 2e, 3 pour la 3e. La 3e lance le multiball à 3 billes.",
+     "Vise les cibles vertes allumées pour boire des margaritas et prendre les Jackpots.",
+     "Après 5 Jackpots, le Super Jackpot s’allume pendant 20 secondes."
+    ]
+   },
+   {
+    "title": "Mode final",
+    "steps": [
+     "Termine 3 dates pour lancer *Dream Daddy Multiball*, à 3 billes.",
+     "Pendant ce multiball, touche les cibles vertes allumées au hasard pour les Jackpots.",
+     "Termine les 7 dates pour lancer *Wizard Multiball*, à 6 billes."
+    ]
+   },
+   {
+    "title": "Les dates",
+    "steps": [
+     "Tire dans le scoop [1] : un date est choisi au hasard.",
+     "Réussis 3 fois la rampe gauche [2], puis récupère la clé sous la rampe.",
+     "Va chercher ta bière dans l’armoire du scoop central [3].",
+     "Continue par la rampe droite.",
+     "Termine le date dans le passage secret [4], derrière la cheminée.",
+     "Touche ensuite 3 autres cibles bleues pour rallumer le scoop [1]."
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Skill shot",
+      "Au lancement, vise le couloir P-O-P [7] qui clignote."
+     ],
+     [
+      "Bonus",
+      "Complète les couloirs P-O-P [7] : bonus x2, x4, x6, puis extra ball allumée."
+     ],
+     [
+      "Mystery",
+      "Allume toutes les cibles JOKE [6]."
+     ],
+     [
+      "Couloirs D-A-T-E",
+      "Complète-les 3 fois pour Pickup Kid (30 s), 10 fois pour allumer l’extra ball."
+     ],
+     [
+      "Dad Joke Frenzy",
+      "Après 100 coups de bumpers [8], les points sont doublés pendant 30 secondes."
+     ],
+     [
+      "Cibles bleues",
+      "Allumées, elles gonflent le bonus de fin de bille et la base du Jackpot."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

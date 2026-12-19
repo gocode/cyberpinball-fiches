@@ -1,0 +1,171 @@
+{
+ "guide": {
+  "id": "dream-daddy-the-dad-dating-simulator",
+  "vps": [
+   "FaR37qIU"
+  ],
+  "title": "Dream Daddy - The Dad Dating Simulator",
+  "sub": "Original · 2020",
+  "source": "Written for Cyber Pinball based on the rules text stored in the table, excerpts from the table script, read from the cabinet.",
+  "shots": {
+   "1": {
+    "name": "Dates scoop",
+    "el": "ModeKicker",
+    "at": [
+     98,
+     1062
+    ]
+   },
+   "2": {
+    "name": "Left ramp and its trapdoor",
+    "el": "RampKicker",
+    "at": [
+     201,
+     639
+    ]
+   },
+   "3": {
+    "name": "Central scoop (wardrobe)",
+    "el": "CabinetKicker",
+    "at": [
+     387,
+     438
+    ]
+   },
+   "4": {
+    "name": "Secret passage",
+    "el": "SecretPassageKicker",
+    "at": [
+     619,
+     338
+    ]
+   },
+   "5": {
+    "name": "Lock targets",
+    "el": [
+     "LockTarget1",
+     "LockTarget2"
+    ],
+    "at": [
+     243,
+     765
+    ]
+   },
+   "6": {
+    "name": "JOKE targets",
+    "el": [
+     "sw1",
+     "sw2",
+     "sw3",
+     "sw4"
+    ],
+    "at": [
+     787,
+     1049
+    ]
+   },
+   "7": {
+    "name": "P-O-P lanes",
+    "el": [
+     "swR",
+     "swE",
+     "swD"
+    ],
+    "at": [
+     366,
+     251
+    ]
+   },
+   "8": {
+    "name": "Bumpers",
+    "el": [
+     "Bumper1",
+     "Bumper2",
+     "Bumper3"
+    ],
+    "at": [
+     803,
+     506
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "The goal",
+    "all": true,
+    "shots": {
+     "1": "Date",
+     "2": "Lock",
+     "3": "Wardrobe",
+     "4": "Final",
+     "5": "Trapdoor",
+     "6": "Mystery",
+     "7": "Bonus",
+     "8": "Frenzy"
+    },
+    "intro": "Chain the *dates* to reach the *Dream Daddy* then *Wizard* multiballs.",
+    "note": "Start by hitting the 3 lit blue targets: they light the date scoop [1]."
+   },
+   {
+    "title": "Margarita Multiball",
+    "steps": [
+     "Hit the two lock targets [5] to open the left ramp trapdoor [2].",
+     "Send the ball into the trapdoor to lock it.",
+     "It takes 1 hit per target for the 1st ball, 2 for the 2nd, 3 for the 3rd. The 3rd starts the 3-ball multiball.",
+     "Aim for the lit green targets to drink margaritas and collect Jackpots.",
+     "After 5 Jackpots, the Super Jackpot lights for 20 seconds."
+    ]
+   },
+   {
+    "title": "Final mode",
+    "steps": [
+     "Finish 3 dates to start *Dream Daddy Multiball*, with 3 balls.",
+     "During this multiball, hit the lit green targets at random for Jackpots.",
+     "Finish all 7 dates to start *Wizard Multiball*, with 6 balls."
+    ]
+   },
+   {
+    "title": "The dates",
+    "steps": [
+     "Shoot the scoop [1]: a date is picked at random.",
+     "Make the left ramp [2] 3 times, then grab the key under the ramp.",
+     "Go get your beer in the central scoop wardrobe [3].",
+     "Continue with the right ramp.",
+     "Finish the date in the secret passage [4], behind the fireplace.",
+     "Then hit 3 more blue targets to relight the scoop [1]."
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Skill shot",
+      "At launch, aim for the flashing P-O-P lane [7]."
+     ],
+     [
+      "Bonus",
+      "Complete the P-O-P lanes [7]: bonus x2, x4, x6, then extra ball lit."
+     ],
+     [
+      "Mystery",
+      "Light all JOKE targets [6]."
+     ],
+     [
+      "D-A-T-E lanes",
+      "Complete them 3 times for Pickup Kid (30 s), 10 times to light the extra ball."
+     ],
+     [
+      "Dad Joke Frenzy",
+      "After 100 bumper hits [8], points are doubled for 30 seconds."
+     ],
+     [
+      "Blue targets",
+      "When lit, they boost the end-of-ball bonus and the Jackpot base."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

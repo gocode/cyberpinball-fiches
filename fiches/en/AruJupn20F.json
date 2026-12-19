@@ -1,0 +1,115 @@
+{
+ "guide": {
+  "id": "queen-the-show-must-go-on",
+  "vps": [
+   "AruJupn20F"
+  ],
+  "title": "Queen - The Show Must Go On",
+  "sub": "Original · 2022",
+  "source": "Written for Cyber Pinball from the rules text stored in the table and script excerpts read off the cabinet.",
+  "shots": {
+   "1": {
+    "name": "Left spinner",
+    "el": "Spinner1",
+    "at": [
+     65,
+     864
+    ]
+   },
+   "2": {
+    "name": "Right spinner",
+    "el": "Spinner",
+    "at": [
+     795,
+     834
+    ]
+   },
+   "3": {
+    "name": "Bumpers",
+    "el": [
+     "Bumper1",
+     "Bumper2",
+     "Bumper3"
+    ],
+    "at": [
+     297,
+     421
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "The goal",
+    "all": true,
+    "shots": {
+     "1": "Spinner",
+     "2": "Spinner",
+     "3": "Bumpers"
+    },
+    "intro": "*Finish all songs* to reach wizard mode. Each one requires its own series of shots.",
+    "note": "Start by choosing your song at the beginning of the ball."
+   },
+   {
+    "title": "The songs",
+    "tips": [
+     [
+      "Choice",
+      "At the start of each ball, select the track you want to play."
+     ],
+     [
+      "Progress",
+      "Make the shots the song asks for to complete it."
+     ],
+     [
+      "Next song",
+      "Track finished? Aim for the scoop to choose another one."
+     ],
+     [
+      "Changing track",
+      "Ball in the scoop, press the right MagnaSave to change track."
+     ],
+     [
+      "Wizard mode",
+      "It awaits you once all songs are finished."
+     ]
+    ]
+   },
+   {
+    "title": "Mini-modes",
+    "tips": [
+     [
+      "Access",
+      "Hit the targets first, then go for the Backstage Pass to unlock the mini-modes."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Lit spinners",
+      "On [1] and [2], each counted turn is worth more than the last: 1,000 points multiplied by the cumulative number of turns, up to just over 50."
+     ],
+     [
+      "Unlit spinners",
+      "Each turn then scores 2,000 points."
+     ],
+     [
+      "Lit bumpers",
+      "On [3], each hit is worth 200,000 points, up to the 50th."
+     ],
+     [
+      "Ball saved",
+      "Ball save lasts 15 seconds."
+     ],
+     [
+      "Free game",
+      "Score above 15,000,000 points to win a credit."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

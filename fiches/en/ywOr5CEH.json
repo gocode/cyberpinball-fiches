@@ -1,0 +1,145 @@
+{
+ "guide": {
+  "id": "jack-daniel-s-2",
+  "vps": [
+   "ywOr5CEH"
+  ],
+  "title": "Jack Daniel's 2",
+  "sub": "Original · 2021",
+  "source": "Written for Cyber Pinball based on the rules text stored in the table.",
+  "shots": {
+   "1": {
+    "name": "X-Y-Z Lanes",
+    "el": [
+     "sw16",
+     "sw17",
+     "sw18"
+    ],
+    "at": [
+     355,
+     296
+    ]
+   },
+   "2": {
+    "name": "Left Drop Target Bank",
+    "el": [
+     "sw27",
+     "sw28",
+     "sw29"
+    ],
+    "at": [
+     96,
+     891
+    ]
+   },
+   "3": {
+    "name": "Center Drop Target Bank",
+    "el": [
+     "sw30",
+     "sw31",
+     "sw32"
+    ],
+    "at": [
+     402,
+     818
+    ]
+   },
+   "4": {
+    "name": "Upper Right Drop Target Bank",
+    "el": [
+     "sw33",
+     "sw34",
+     "sw35"
+    ],
+    "at": [
+     665,
+     238
+    ]
+   },
+   "5": {
+    "name": "Spinners",
+    "el": [
+     "sw10",
+     "sw11",
+     "sw12"
+    ],
+    "at": [
+     125,
+     650
+    ]
+   },
+   "6": {
+    "name": "Outer Lanes",
+    "el": [
+     "sw23",
+     "sw26"
+    ],
+    "at": [
+     65,
+     1388
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "shots": {
+     "1": "Multiplier",
+     "2": "Bonus",
+     "3": "Bonus",
+     "4": "Bonus",
+     "5": "Points",
+     "6": "Special"
+    },
+    "intro": "Make *your bonus grow* with the drop targets, then multiply it with X-Y-Z.",
+    "note": "Start with the three drop target banks [2] [3] [4]."
+   },
+   {
+    "title": "Bonus",
+    "steps": [
+     "Hit drop targets [2] [3] [4]: each bank advances the bonus by its row of lamps, numbered 1 to 3.",
+     "Complete X-Y-Z [1] to raise the bonus multiplier, from 1X up to 10X.",
+     "Clear all three banks: the right outlane of the flipper lights up to collect the bonus.",
+     "Clearing all three banks also increases the value of the spinners [5]."
+    ]
+   },
+   {
+    "title": "Double Score and Rewards",
+    "tips": [
+     [
+      "Double Score",
+      "Light all the bonus lamps: drop targets score double. The center targets then offer Extra Ball and Special."
+     ],
+     [
+      "Extra Ball",
+      "Light the same number of bonus lamps in each row, then aim for the center targets."
+     ],
+     [
+      "Special",
+      "At 7X multiplier, it lights up alternately in the outer lanes [6]. It is worth one credit."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Lane Change",
+      "The right flipper rotates the X-Y-Z [1] lamps. Move them to light the lane you need."
+     ],
+     [
+      "High score",
+      "Beat the high score to win 3 credits."
+     ],
+     [
+      "Match",
+      "The end-of-game match draw can award you a credit."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

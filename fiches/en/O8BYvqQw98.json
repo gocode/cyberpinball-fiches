@@ -1,0 +1,187 @@
+{
+ "guide": {
+  "id": "kung-fu-hustle",
+  "vps": [
+   "O8BYvqQw98"
+  ],
+  "title": "Kung Fu Hustle",
+  "sub": "Original · 2024",
+  "source": "Written for Cyber Pinball from the rules text stored in the table, and script excerpts read off the cabinet.",
+  "shots": {
+   "1": {
+    "name": "Battle target",
+    "el": "Target9",
+    "at": [
+     614,
+     677
+    ]
+   },
+   "2": {
+    "name": "Lock hole",
+    "el": "lock",
+    "at": [
+     440,
+     266
+    ]
+   },
+   "3": {
+    "name": "Left ramp",
+    "el": "LeftRampDone",
+    "at": [
+     327,
+     232
+    ]
+   },
+   "4": {
+    "name": "Left orbit",
+    "el": "sw8",
+    "at": [
+     107,
+     266
+    ]
+   },
+   "5": {
+    "name": "Right orbit",
+    "el": "sw7",
+    "at": [
+     876,
+     333
+    ]
+   },
+   "6": {
+    "name": "Jackal hole",
+    "el": "JackalHole",
+    "at": [
+     153,
+     572
+    ]
+   },
+   "7": {
+    "name": "Left spinner",
+    "el": "Spinner1",
+    "at": [
+     94,
+     782
+    ]
+   },
+   "8": {
+    "name": "Right spinner",
+    "el": "Spinner2",
+    "at": [
+     800,
+     959
+    ]
+   },
+   "9": {
+    "name": "Bumpers",
+    "el": [
+     "Bumper1",
+     "Bumper2",
+     "Bumper3"
+    ],
+    "at": [
+     667,
+     490
+    ]
+   },
+   "10": {
+    "name": "Duo left target",
+    "el": "Target13",
+    "at": [
+     112,
+     1102
+    ]
+   },
+   "11": {
+    "name": "Duo right target",
+    "el": "Target1",
+    "at": [
+     810,
+     1245
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "The goal",
+    "all": true,
+    "shots": {
+     "1": "Battles",
+     "2": "Lock",
+     "3": "Ramp",
+     "4": "Orbit",
+     "5": "Orbit",
+     "6": "Jackal",
+     "7": "Spinner",
+     "8": "Spinner",
+     "9": "Bumpers",
+     "10": "Target",
+     "11": "Target"
+    },
+    "intro": "Score as much as you can by *winning battles* and starting the *multiball*.",
+    "note": "Start with target [1]: it starts a battle when none is in progress."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "When lock is lit, send the ball into hole [2].",
+     "Lock 3 balls to start the main multiball.",
+     "Aim for the lit jackpots: [2], [3], [4], [5] or [6].",
+     "When the super jackpot is lit, hit target [1]. The jackpots then reset."
+    ]
+   },
+   {
+    "title": "Battles",
+    "tips": [
+     [
+      "Starting",
+      "Hit [1] to start a battle."
+     ],
+     [
+      "Spinners and bumpers",
+      "Depending on the battle, spin [7] and [8], or hit the bumpers [9]."
+     ],
+     [
+      "Ramp and orbits",
+      "Others call for the ramp [3], or the orbits [4] and [5]."
+     ],
+     [
+      "Targets",
+      "Some call for the six isolated targets on the playfield, or the duo [10] and [11]."
+     ],
+     [
+      "Lit shots",
+      "Sometimes, follow the lights: hit each shot that flashes."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Skill shot",
+      "On launch, it is made on target [1] or on one of the upper-right lanes."
+     ],
+     [
+      "Jackal hole",
+      "When lit, hole [6] awards a random prize or an extra ball."
+     ],
+     [
+      "Multipliers",
+      "When lit, target [1] can raise the playfield multiplier or add 50 000 to the jackpot."
+     ],
+     [
+      "Lanes",
+      "Pass through the upper lanes and return lanes to raise the bonus multiplier, capped at x5."
+     ],
+     [
+      "Outlanes",
+      "An outlane is worth 50 000. When lit, it also activates a ball save."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

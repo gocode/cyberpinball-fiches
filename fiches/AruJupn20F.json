@@ -1,0 +1,115 @@
+{
+ "guide": {
+  "id": "queen-the-show-must-go-on",
+  "vps": [
+   "AruJupn20F"
+  ],
+  "title": "Queen - The Show Must Go On",
+  "sub": "Original · 2022",
+  "source": "Rédigée pour Cyber Pinball d’après le texte de règles rangé dans la table, les extraits du script de la table, relevés par la borne.",
+  "shots": {
+   "1": {
+    "name": "Spinner gauche",
+    "el": "Spinner1",
+    "at": [
+     65,
+     864
+    ]
+   },
+   "2": {
+    "name": "Spinner droit",
+    "el": "Spinner",
+    "at": [
+     795,
+     834
+    ]
+   },
+   "3": {
+    "name": "Bumpers",
+    "el": [
+     "Bumper1",
+     "Bumper2",
+     "Bumper3"
+    ],
+    "at": [
+     297,
+     421
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {
+     "1": "Spinner",
+     "2": "Spinner",
+     "3": "Bumpers"
+    },
+    "intro": "*Termine toutes les chansons* pour atteindre le wizard mode. Chacune demande sa propre série de tirs.",
+    "note": "Commence par choisir ta chanson au début de la bille."
+   },
+   {
+    "title": "Les chansons",
+    "tips": [
+     [
+      "Choix",
+      "À chaque début de bille, sélectionne le morceau que tu veux jouer."
+     ],
+     [
+      "Progression",
+      "Réussis les tirs demandés par la chanson pour la terminer."
+     ],
+     [
+      "Chanson suivante",
+      "Morceau terminé ? Vise le scoop pour en choisir un autre."
+     ],
+     [
+      "Changer de piste",
+      "Bille dans le scoop, appuie sur le MagnaSave droit pour changer de morceau."
+     ],
+     [
+      "Wizard mode",
+      "Il t’attend une fois toutes les chansons terminées."
+     ]
+    ]
+   },
+   {
+    "title": "Mini-modes",
+    "tips": [
+     [
+      "Accès",
+      "Touche d’abord les cibles, puis va chercher le Backstage Pass pour obtenir les mini-modes."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Spinners allumés",
+      "En [1] et [2], chaque tour compté vaut plus que le précédent : 1 000 points multipliés par le nombre de tours cumulés, jusqu’à un peu plus de 50."
+     ],
+     [
+      "Spinners éteints",
+      "Chaque tour rapporte alors 2 000 points."
+     ],
+     [
+      "Bumpers allumés",
+      "En [3], chaque coup vaut 200 000 points, jusqu’au 50e."
+     ],
+     [
+      "Bille sauvée",
+      "La sauvegarde de bille dure 15 secondes."
+     ],
+     [
+      "Partie offerte",
+      "Dépasse 15 000 000 de points pour gagner un crédit."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}
