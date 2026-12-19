@@ -1,0 +1,60 @@
+{
+ "guide": {
+  "id": "corsario",
+  "vps": [
+   "GDwDSieU"
+  ],
+  "title": "Corsario",
+  "sub": "Inder · 1989",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Abats les cibles pour allumer les *bolas extra* et l’*Especial*. Marque aussi des points : un Especial tombe à *4 000 000*.",
+    "note": "Commence par les cibles de couleur."
+   },
+   {
+    "title": "Bolas extra",
+    "tips": [
+     [
+      "Cibles de couleur",
+      "Abats les cibles bleue, jaune, verte et rouge pour faire avancer les récompenses liées à la bille extra."
+     ],
+     [
+      "Où regarder",
+      "Surveille la plateforme en haut à droite, le couloir du bas et la rampe."
+     ],
+     [
+      "Trou",
+      "La série de couleurs permet aussi d’ouvrir un trou."
+     ],
+     [
+      "Girouette",
+      "Avec la récompense de la rampe, vise aussi la veleta : elle est associée à 10 000 points."
+     ]
+    ]
+   },
+   {
+    "title": "Especial",
+    "tips": [
+     [
+      "Cibles A B C D",
+      "Abats les quatre pour obtenir l’Especial."
+     ],
+     [
+      "Où le chercher",
+      "Il se joue sur la plateforme et sur les cibles du bas, en alternance."
+     ],
+     [
+      "Au score",
+      "Atteins 4 000 000 de points pour décrocher un Especial."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "public"
+}

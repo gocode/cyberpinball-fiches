@@ -1,0 +1,64 @@
+{
+ "guide": {
+  "id": "cannon-fodder",
+  "vps": [
+   "2trsXiRL"
+  ],
+  "title": "Cannon Fodder",
+  "sub": "Original · 2018",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Marque un maximum de points et fais *grossir le bonus*. Il t’est compté après chaque bille.",
+    "note": "Commence par les *5 boutons à rouler* : ils ouvrent la suite."
+   },
+   {
+    "title": "Boutons et bonus",
+    "tips": [
+     [
+      "Boutons à rouler",
+      "Chacun vaut 100 points et fait monter la valeur du trou."
+     ],
+     [
+      "Couloirs latéraux",
+      "Complète les 5 boutons pour allumer leurs fonctions."
+     ],
+     [
+      "Double bonus",
+      "Passe dans l’un des deux couloirs latéraux quand il est allumé. Sur la dernière bille, le bonus est doublé d’office."
+     ],
+     [
+      "Triple bonus",
+      "Si le double est déjà allumé, un couloir latéral fait passer le bonus à trois fois sa valeur."
+     ],
+     [
+      "Remise à zéro",
+      "Après chaque bille, les fonctions repartent de zéro. Recommence les boutons."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Bumpers",
+      "Chaque touche rapporte 1 000 points."
+     ],
+     [
+      "Tilt",
+      "Il ne t’élimine pas de la partie."
+     ],
+     [
+      "Loterie",
+      "En fin de partie, un nombre s’affiche au fronton. S’il correspond aux deux derniers chiffres de ton score, tu gagnes une partie gratuite."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "public"
+}

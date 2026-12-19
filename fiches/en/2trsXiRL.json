@@ -1,0 +1,64 @@
+{
+ "guide": {
+  "id": "cannon-fodder",
+  "vps": [
+   "2trsXiRL"
+  ],
+  "title": "Cannon Fodder",
+  "sub": "Original · 2018",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Score as many points as you can and *build the bonus*. It is counted for you after each ball.",
+    "note": "Start with the *5 rollover buttons*: they open the next level."
+   },
+   {
+    "title": "Buttons and Bonus",
+    "tips": [
+     [
+      "Rollover Buttons",
+      "Each one is worth 100 points and raises the value of the hole."
+     ],
+     [
+      "Side Lanes",
+      "Complete the 5 buttons to light their functions."
+     ],
+     [
+      "Double Bonus",
+      "Pass through one of the two side lanes when it is lit. On the last ball, the bonus is automatically doubled."
+     ],
+     [
+      "Triple Bonus",
+      "If the double is already lit, a side lane raises the bonus to three times its value."
+     ],
+     [
+      "Reset",
+      "After each ball, the functions start over from zero. Redo the buttons."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Bumpers",
+      "Each hit is worth 1,000 points."
+     ],
+     [
+      "Tilt",
+      "It does not eliminate you from the game."
+     ],
+     [
+      "Lottery",
+      "At the end of the game, a number appears on the backboard. If it matches the last two digits of your score, you win a free game."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "public"
+}

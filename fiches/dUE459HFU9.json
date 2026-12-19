@@ -1,0 +1,85 @@
+{
+ "guide": {
+  "id": "dragonfist",
+  "vps": [
+   "dUE459HFU9"
+  ],
+  "title": "Dragonfist",
+  "sub": "Stern · 1981",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Fais le plus gros score. Abats les *trois bancs de cibles tombantes* et allume les *9 cibles fixes*.",
+    "note": "Commence par les bancs : chaque cible abattue rapporte et fait monter le bonus."
+   },
+   {
+    "title": "Cibles tombantes",
+    "tips": [
+     [
+      "Chaque cible",
+      "1 000 points et le bonus avance. Le bonus monte jusqu'à 100 000 points."
+     ],
+     [
+      "Banc de gauche",
+      "Abats les trois cibles : 20 000 points."
+     ],
+     [
+      "Banc de droite",
+      "Abats les trois cibles : 15 000 points."
+     ],
+     [
+      "Banc du milieu",
+      "Abats les trois cibles : 10 000 points."
+     ]
+    ]
+   },
+   {
+    "title": "Cibles 1 à 9",
+    "tips": [
+     [
+      "Cibles fixes",
+      "500 points, ou 3 000 quand la cible est allumée. Elles allument les lampes du couloir gauche."
+     ],
+     [
+      "Les 9 lampes",
+      "Allume-les toutes pour allumer la lampe extra ball."
+     ],
+     [
+      "Bouton de passage gauche",
+      "5 000 points, plus 2 000 par lampe allumée dans le couloir gauche."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Spinner",
+      "100 points, puis 200 de plus par multiplicateur allumé, jusqu'à 1 200 points."
+     ],
+     [
+      "Extra ball et special",
+      "Les slingshots et les trois petits bumpers à 10 points font alterner les deux lampes."
+     ],
+     [
+      "Bumpers",
+      "Les deux gros bumpers valent 1 000 points en partie à 3 billes, 100 en partie à 5 billes."
+     ],
+     [
+      "Couloirs de retour",
+      "2 000 points et le bonus avance."
+     ],
+     [
+      "Couloirs de sortie",
+      "5 000 points, à gauche comme à droite."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "public"
+}

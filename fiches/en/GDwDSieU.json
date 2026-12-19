@@ -1,0 +1,60 @@
+{
+ "guide": {
+  "id": "corsario",
+  "vps": [
+   "GDwDSieU"
+  ],
+  "title": "Corsario",
+  "sub": "Inder · 1989",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Hit the targets to light the *bolas extra* and the *Especial*. Also score points: an Especial drops at *4,000,000*.",
+    "note": "Start with the colored targets."
+   },
+   {
+    "title": "Bolas Extra",
+    "tips": [
+     [
+      "Colored Targets",
+      "Hit the blue, yellow, green and red targets to advance the rewards linked to the extra ball."
+     ],
+     [
+      "Where to Look",
+      "Watch the top-right platform, the bottom lane and the ramp."
+     ],
+     [
+      "Hole",
+      "The color series also opens a hole."
+     ],
+     [
+      "Weathervane",
+      "With the ramp reward, also aim for the veleta: it is worth 10,000 points."
+     ]
+    ]
+   },
+   {
+    "title": "Especial",
+    "tips": [
+     [
+      "A B C D Targets",
+      "Hit all four to get the Especial."
+     ],
+     [
+      "Where to Find It",
+      "It alternates between the platform and the bottom targets."
+     ],
+     [
+      "By Score",
+      "Reach 4,000,000 points to earn an Especial."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "public"
+}
