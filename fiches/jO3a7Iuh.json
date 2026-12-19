@@ -1,0 +1,107 @@
+{
+ "guide": {
+  "id": "timon-pumbaa-s-jungle-pinball",
+  "vps": [
+   "jO3a7Iuh"
+  ],
+  "title": "Timon & Pumbaa's Jungle Pinball",
+  "sub": "Original · 2021",
+  "source": "Rédigée pour Cyber Pinball d’après le texte de règles rangé dans la table.",
+  "shots": {
+   "1": {
+    "name": "Kicker haut droit",
+    "el": "sw47",
+    "at": [
+     760,
+     181
+    ]
+   },
+   "2": {
+    "name": "Kicker haut gauche",
+    "el": "sw44",
+    "at": [
+     75,
+     458
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {
+     "1": "Burp Off",
+     "2": "Vers les couloirs"
+    },
+    "intro": "Écris *HAKUNA MATATA* pour le Jackpot. Ramasse aussi les larves pour lancer *Grub Madness*.",
+    "note": "Commence par les cinq couloirs à larves et les bancs de cibles."
+   },
+   {
+    "title": "La roue et le multiball",
+    "intro": "La roue tourne et donne un lot *au hasard*.",
+    "tips": [
+     [
+      "Multiball",
+      "La roue peut donner une bille bloquée ou le multiball."
+     ],
+     [
+      "Double ou Triple Points",
+      "Tes points sont doublés ou triplés pendant 20 secondes."
+     ],
+     [
+      "Extra Ball",
+      "La bille supplémentaire s'allume. Va la chercher dans les couloirs de retour."
+     ],
+     [
+      "Ball Guard",
+      "Une protection entre les flippers, pendant 20 secondes."
+     ],
+     [
+      "Save Ball",
+      "Pendant 20 secondes, une bille perdue t'est rendue et relancée automatiquement."
+     ]
+    ]
+   },
+   {
+    "title": "Les modes",
+    "tips": [
+     [
+      "Grub Madness",
+      "Ramasse 5 larves dans les couloirs du haut. La rampe gauche s'ouvre et le mode démarre."
+     ],
+     [
+      "Super Jackpot",
+      "Pendant Grub Madness, fais 3 tours complets de rampe en 60 secondes."
+     ],
+     [
+      "Burp Off : préparer",
+      "Termine les 3 cibles du troisième banc, puis touche la cible en haut à gauche."
+     ],
+     [
+      "Burp Off : réussir",
+      "Envoie la bille 4 fois dans le kicker [1] en 60 secondes."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Jackpot",
+      "Un banc de cibles allume les lettres de HAKUNA, un autre celles de MATATA. Complète les deux mots."
+     ],
+     [
+      "Multiplicateur",
+      "Les trois couloirs B, U, G font monter le multiplicateur."
+     ],
+     [
+      "Kicker gauche",
+      "Le kicker [2] renvoie la bille vers les couloirs du multiplicateur."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

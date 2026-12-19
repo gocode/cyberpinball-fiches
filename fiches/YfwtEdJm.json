@@ -1,0 +1,236 @@
+{
+ "guide": {
+  "id": "criterium-77",
+  "vps": [
+   "YfwtEdJm"
+  ],
+  "title": "Criterium 77",
+  "sub": "Taito do Brasil · 1977",
+  "source": "Rédigée pour Cyber Pinball d’après le texte de règles rangé dans la table, les extraits du script de la table, relevés par la borne.",
+  "shots": {
+   "1": {
+    "name": "Trou gauche",
+    "el": "LeftHole",
+    "at": [
+     364,
+     648
+    ]
+   },
+   "2": {
+    "name": "Trou central",
+    "el": "CenterHole",
+    "at": [
+     440,
+     648
+    ]
+   },
+   "3": {
+    "name": "Trou droit",
+    "el": "RightHole",
+    "at": [
+     513,
+     648
+    ]
+   },
+   "4": {
+    "name": "Spinner",
+    "el": "Spinner1",
+    "at": [
+     237,
+     839
+    ]
+   },
+   "5": {
+    "name": "Kicker haut droit",
+    "el": "Kicker1",
+    "at": [
+     745,
+     817
+    ]
+   },
+   "6": {
+    "name": "Couloir latéral haut gauche",
+    "el": "sw1",
+    "at": [
+     49,
+     609
+    ]
+   },
+   "7": {
+    "name": "Couloir latéral haut droit",
+    "el": "sw2",
+    "at": [
+     820,
+     608
+    ]
+   },
+   "8": {
+    "name": "Passage du haut gauche",
+    "el": "Trigger1",
+    "at": [
+     325,
+     223
+    ]
+   },
+   "9": {
+    "name": "Passage du haut central",
+    "el": "Trigger2",
+    "at": [
+     436,
+     223
+    ]
+   },
+   "10": {
+    "name": "Passage du haut droit",
+    "el": "Trigger3",
+    "at": [
+     550,
+     223
+    ]
+   },
+   "11": {
+    "name": "Cible colorée haute gauche",
+    "el": "Target6",
+    "at": [
+     108,
+     346
+    ]
+   },
+   "12": {
+    "name": "Cible colorée haute droite",
+    "el": "Target5",
+    "at": [
+     759,
+     341
+    ]
+   },
+   "13": {
+    "name": "Cibles colorées basses",
+    "el": [
+     "Target1",
+     "Target3"
+    ],
+    "at": [
+     87,
+     998
+    ]
+   },
+   "14": {
+    "name": "Cibles blanches",
+    "el": [
+     "Target2",
+     "Target4"
+    ],
+    "at": [
+     138,
+     919
+    ]
+   },
+   "15": {
+    "name": "Couloir de retour gauche",
+    "el": "sw14",
+    "at": [
+     120,
+     1358
+    ]
+   },
+   "16": {
+    "name": "Couloir de retour droit",
+    "el": "sw17",
+    "at": [
+     756,
+     1354
+    ]
+   },
+   "17": {
+    "name": "Bumpers",
+    "el": [
+     "Bumper1",
+     "Bumper2"
+    ],
+    "at": [
+     270,
+     444
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {
+     "1": "Bonus",
+     "2": "Plot",
+     "3": "Bonus",
+     "4": "Roue",
+     "5": "Roue",
+     "6": "Special",
+     "7": "Special",
+     "8": "Gauche",
+     "9": "Centre",
+     "10": "Droite",
+     "11": "Gauche",
+     "12": "Droite",
+     "13": "Centre",
+     "14": "Bonus",
+     "15": "Gauche",
+     "16": "Droite",
+     "17": "Roue"
+    },
+    "intro": "Tu as 5 billes pour marquer un maximum. *Gonfle ton bonus* : il s'ajoute au score à la fin de chaque bille.",
+    "note": "Commence par les passages du haut [8] [9] [10] : ils allument un des trois trous."
+   },
+   {
+    "title": "Les trous",
+    "steps": [
+     "Allume le trou gauche [1] avec [8], [11] ou [15].",
+     "Allume le trou central [2] avec [9] ou [13].",
+     "Allume le trou droit [3] avec [10], [12] ou [16].",
+     "Un seul trou est allumé à la fois. Vise-le : il donne *cinq avances de bonus*.",
+     "Le trou central [2] lève le plot entre les flippers. Les trous [1] et [3] le baissent, comme les cibles blanches [14]."
+    ]
+   },
+   {
+    "title": "La roue vélo",
+    "steps": [
+     "Fais avancer la roue avec le spinner [4], les bumpers [17] et les slingshots du bas.",
+     "Le kicker haut droit [5] la fait avancer de dix crans d'un coup : un tour complet.",
+     "Chaque tour ajoute *10 000 au bonus*.",
+     "Après un tour, les couloirs [6] et [7] s'allument : ils donnent cinq avances de bonus.",
+     "Ils s'éteignent quand la roue repart."
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Cloches",
+      "Chaque tranche de 50 000 de bonus allume une cloche."
+     ],
+     [
+      "Special",
+      "Bonus au maximum et toutes les cloches allumées : les couloirs [6] et [7] allumés offrent une partie gratuite."
+     ],
+     [
+      "Bumpers",
+      "Le bumper gauche s'allume avec le trou gauche, le droit avec le trou droit. Allumé, il vaut 1 000 points."
+     ],
+     [
+      "Cibles blanches",
+      "Les cibles [14] donnent 5 000 points et une avance de bonus."
+     ],
+     [
+      "Parties gratuites",
+      "Une à 650 000 points, une autre à 820 000, une dernière à 990 000. La loterie de fin de partie peut aussi en offrir une."
+     ],
+     [
+      "Tilt",
+      "Secoue avec mesure : un tilt te coûte la bille en cours."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

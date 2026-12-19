@@ -1,0 +1,101 @@
+{
+ "guide": {
+  "id": "the-clash",
+  "vps": [
+   "OurZRf_k"
+  ],
+  "title": "The Clash",
+  "sub": "Original · 2018",
+  "source": "Rédigée pour Cyber Pinball d’après le texte de règles rangé dans la table.",
+  "shots": {
+   "1": {
+    "name": "Banc de 4 cibles",
+    "el": [
+     "sw40",
+     "sw50",
+     "sw60",
+     "sw70"
+    ],
+    "at": [
+     251,
+     117
+    ]
+   },
+   "2": {
+    "name": "Banc de 5 cibles",
+    "el": [
+     "sw51",
+     "sw61",
+     "sw71",
+     "sw62",
+     "sw72"
+    ],
+    "at": [
+     368,
+     849
+    ]
+   },
+   "3": {
+    "name": "Trois couloirs du haut",
+    "el": [
+     "sw53",
+     "sw63",
+     "sw73"
+    ],
+    "at": [
+     640,
+     284
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {
+     "1": "Special",
+     "2": "Bonus",
+     "3": "Multiplicateur"
+    },
+    "intro": "Marque un maximum en faisant *monter ton bonus* et son multiplicateur. Vise aussi le Special et l'Extra Ball.",
+    "note": "Commence par les couloirs [3] et les cibles [2]."
+   },
+   {
+    "title": "Bonus et Special",
+    "tips": [
+     [
+      "Multiplicateur",
+      "Complète les trois couloirs [3] pour multiplier davantage ton bonus."
+     ],
+     [
+      "Bonus",
+      "Une cible allumée du banc [2] fait avancer le bonus de deux crans. Les couloirs latéraux, d'un seul."
+     ],
+     [
+      "Niveau de score",
+      "Abats le banc [1] dans l'ordre pour monter d'un niveau."
+     ],
+     [
+      "Special",
+      "Au niveau 4, il s'allume. Refais le banc [1] dans l'ordre pour le décrocher."
+     ]
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Double Scoring",
+      "Passe sous la boucle centrale : les points comptent double pendant un temps limité."
+     ],
+     [
+      "Extra Ball",
+      "Termine la séquence de bonus « Rock and Roll Lives » pour l'allumer. Va ensuite la chercher par la boucle centrale et le couloir de gauche."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

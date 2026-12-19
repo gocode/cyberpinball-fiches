@@ -1,0 +1,200 @@
+{
+ "guide": {
+  "id": "the-bourne-identity",
+  "vps": [
+   "uGpxpA3cXt"
+  ],
+  "title": "The Bourne Identity",
+  "sub": "Original · 2024",
+  "source": "Rédigée pour Cyber Pinball d’après le texte de règles rangé dans la table, les extraits du script de la table, relevés par la borne.",
+  "shots": {
+   "1": {
+    "name": "Rampe droite",
+    "el": "TriggerMultiballLock",
+    "at": [
+     840,
+     1112
+    ]
+   },
+   "2": {
+    "name": "Scoop des modes",
+    "el": "Kicker_Modes001",
+    "at": [
+     749,
+     798
+    ]
+   },
+   "3": {
+    "name": "Cibles MODES",
+    "el": [
+     "Target_Mode001",
+     "Target_Mode002",
+     "Target_Mode003",
+     "Target_Mode004",
+     "Target_Mode005"
+    ],
+    "at": [
+     320,
+     527
+    ]
+   },
+   "4": {
+    "name": "Porte du Safehouse",
+    "el": "Trigger_SHDoor",
+    "at": [
+     94,
+     1091
+    ]
+   },
+   "5": {
+    "name": "Cibles de droite",
+    "el": [
+     "Target_Bonus1",
+     "Target_Bonus2",
+     "Target_Bonus3",
+     "Target_Bonus4"
+    ],
+    "at": [
+     775,
+     1150
+    ]
+   },
+   "6": {
+    "name": "Cible des couloirs",
+    "el": "Target_LaneEnable001",
+    "at": [
+     161,
+     1118
+    ]
+   },
+   "7": {
+    "name": "Bumpers",
+    "el": [
+     "Bumper001",
+     "Bumper002",
+     "Bumper003"
+    ],
+    "at": [
+     708,
+     475
+    ]
+   },
+   "8": {
+    "name": "Mini rampe",
+    "el": "Trigger_MiniRamp001",
+    "at": [
+     173,
+     355
+    ]
+   },
+   "9": {
+    "name": "Aim kicker",
+    "el": "Kicker_Aim001",
+    "at": [
+     225,
+     286
+    ]
+   },
+   "10": {
+    "name": "Cible du skill shot",
+    "el": "SKILLSHOT1",
+    "at": [
+     618,
+     759
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {
+     "1": "Lock",
+     "2": "Modes",
+     "3": "Allumer",
+     "4": "Safehouse",
+     "5": "Multiplicateur",
+     "6": "Sauvetage",
+     "7": "Combat",
+     "8": "Escalade",
+     "9": "Viser",
+     "10": "Skill"
+    },
+    "intro": "Lance les modes, réussis tes missions et affronte *The Safehouse*, le mode final.",
+    "note": "Commence par les cinq cibles MODES [3], puis va au scoop [2]."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Abats les deux cibles Fisherman.",
+     "Vise le kicker sous la lumière rouge clignotante pour ouvrir le lock.",
+     "Bloque trois billes par la rampe droite [1].",
+     "Retourne dans la rampe [1] : le multiball démarre et libère les billes bloquées.",
+     "Safehouse Multiball : passe deux fois la porte à gauche [4]. Une deuxième bille arrive."
+    ]
+   },
+   {
+    "title": "The Safehouse",
+    "steps": [
+     "Take the Stairs : touche deux fois la mini rampe [8].",
+     "Drive the Loops : fais 50 tours de spinner.",
+     "Fight Agents : frappe 30 fois les bumpers [7].",
+     "Take Target Lane : touche les deux cibles du couloir, puis l'aim kicker [9].",
+     "Find the Safehouse : touche deux fois le Safehouse."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Lancer un mode",
+      "Allume les cinq cibles MODES [3], puis entre dans le scoop [2]."
+     ],
+     [
+      "Swiss Bank",
+      "Sept cibles sont en jeu. Abats-les toutes."
+     ],
+     [
+      "Bumper Fights",
+      "Frappe les bumpers [7] 35 fois."
+     ],
+     [
+      "Getaway",
+      "U-turn gauche, U-turn droit, escaliers. Fais cette série deux fois."
+     ],
+     [
+      "Passport Spinners",
+      "Fais 150 tours de spinner."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Skill shot",
+      "Lance assez fort pour passer par l'orbite haute, puis frappe la cible [10] avec le flipper latéral. Elle vaut 100 000 points."
+     ],
+     [
+      "Orbit Bonus",
+      "Touche l'orbite droite. Si la bille fait le tour complet, la lumière clignote : recommence. Le score double à chaque fois."
+     ],
+     [
+      "Multiplicateur",
+      "Complète les quatre cibles de droite [5]."
+     ],
+     [
+      "Outlanes",
+      "Touche 4 fois la cible [6] pour allumer un sauvetage. Les flippers le changent de côté."
+     ],
+     [
+      "Aimant",
+      "Touche sa cible 4 fois, passe un inlane allumé, puis maintiens le Magnasave droit. Relâche pour couper."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

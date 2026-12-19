@@ -1,0 +1,101 @@
+{
+ "guide": {
+  "id": "the-clash",
+  "vps": [
+   "OurZRf_k"
+  ],
+  "title": "The Clash",
+  "sub": "Original · 2018",
+  "source": "Written for Cyber Pinball based on the rules text stored in the table.",
+  "shots": {
+   "1": {
+    "name": "4-Target Bank",
+    "el": [
+     "sw40",
+     "sw50",
+     "sw60",
+     "sw70"
+    ],
+    "at": [
+     251,
+     117
+    ]
+   },
+   "2": {
+    "name": "5-Target Bank",
+    "el": [
+     "sw51",
+     "sw61",
+     "sw71",
+     "sw62",
+     "sw72"
+    ],
+    "at": [
+     368,
+     849
+    ]
+   },
+   "3": {
+    "name": "Three Top Lanes",
+    "el": [
+     "sw53",
+     "sw63",
+     "sw73"
+    ],
+    "at": [
+     640,
+     284
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "shots": {
+     "1": "Special",
+     "2": "Bonus",
+     "3": "Multiplier"
+    },
+    "intro": "Score as much as you can by *raising your bonus* and its multiplier. Also aim for the Special and the Extra Ball.",
+    "note": "Start with the [3] lanes and the [2] targets."
+   },
+   {
+    "title": "Bonus and Special",
+    "tips": [
+     [
+      "Multiplier",
+      "Complete all three [3] top lanes to raise your bonus multiplier further."
+     ],
+     [
+      "Bonus",
+      "A lit [2] bank target advances the bonus by two steps. Side lanes advance it by one."
+     ],
+     [
+      "Score Level",
+      "Clear the [1] bank in order to go up one level."
+     ],
+     [
+      "Special",
+      "At level 4, it lights up. Clear the [1] bank again in order to collect it."
+     ]
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Double Scoring",
+      "Pass under the center loop: points count double for a limited time."
+     ],
+     [
+      "Extra Ball",
+      "Finish the \"Rock and Roll Lives\" bonus sequence to light it. Then go get it through the center loop and the left lane."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

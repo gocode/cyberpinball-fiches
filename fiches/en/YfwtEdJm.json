@@ -1,0 +1,236 @@
+{
+ "guide": {
+  "id": "criterium-77",
+  "vps": [
+   "YfwtEdJm"
+  ],
+  "title": "Criterium 77",
+  "sub": "Taito do Brasil · 1977",
+  "source": "Written for Cyber Pinball based on the rules text stored in the table, and script excerpts read from the cabinet.",
+  "shots": {
+   "1": {
+    "name": "Left hole",
+    "el": "LeftHole",
+    "at": [
+     364,
+     648
+    ]
+   },
+   "2": {
+    "name": "Center hole",
+    "el": "CenterHole",
+    "at": [
+     440,
+     648
+    ]
+   },
+   "3": {
+    "name": "Right hole",
+    "el": "RightHole",
+    "at": [
+     513,
+     648
+    ]
+   },
+   "4": {
+    "name": "Spinner",
+    "el": "Spinner1",
+    "at": [
+     237,
+     839
+    ]
+   },
+   "5": {
+    "name": "Upper right kicker",
+    "el": "Kicker1",
+    "at": [
+     745,
+     817
+    ]
+   },
+   "6": {
+    "name": "Upper left side lane",
+    "el": "sw1",
+    "at": [
+     49,
+     609
+    ]
+   },
+   "7": {
+    "name": "Upper right side lane",
+    "el": "sw2",
+    "at": [
+     820,
+     608
+    ]
+   },
+   "8": {
+    "name": "Upper left passage",
+    "el": "Trigger1",
+    "at": [
+     325,
+     223
+    ]
+   },
+   "9": {
+    "name": "Upper center passage",
+    "el": "Trigger2",
+    "at": [
+     436,
+     223
+    ]
+   },
+   "10": {
+    "name": "Upper right passage",
+    "el": "Trigger3",
+    "at": [
+     550,
+     223
+    ]
+   },
+   "11": {
+    "name": "Upper left colored target",
+    "el": "Target6",
+    "at": [
+     108,
+     346
+    ]
+   },
+   "12": {
+    "name": "Upper right colored target",
+    "el": "Target5",
+    "at": [
+     759,
+     341
+    ]
+   },
+   "13": {
+    "name": "Lower colored targets",
+    "el": [
+     "Target1",
+     "Target3"
+    ],
+    "at": [
+     87,
+     998
+    ]
+   },
+   "14": {
+    "name": "White targets",
+    "el": [
+     "Target2",
+     "Target4"
+    ],
+    "at": [
+     138,
+     919
+    ]
+   },
+   "15": {
+    "name": "Left return lane",
+    "el": "sw14",
+    "at": [
+     120,
+     1358
+    ]
+   },
+   "16": {
+    "name": "Right return lane",
+    "el": "sw17",
+    "at": [
+     756,
+     1354
+    ]
+   },
+   "17": {
+    "name": "Bumpers",
+    "el": [
+     "Bumper1",
+     "Bumper2"
+    ],
+    "at": [
+     270,
+     444
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "The goal",
+    "all": true,
+    "shots": {
+     "1": "Bonus",
+     "2": "Post",
+     "3": "Bonus",
+     "4": "Wheel",
+     "5": "Wheel",
+     "6": "Special",
+     "7": "Special",
+     "8": "Left",
+     "9": "Center",
+     "10": "Right",
+     "11": "Left",
+     "12": "Right",
+     "13": "Center",
+     "14": "Bonus",
+     "15": "Left",
+     "16": "Right",
+     "17": "Wheel"
+    },
+    "intro": "You have 5 balls to score as much as possible. *Grow your bonus*: it is added to the score at the end of each ball.",
+    "note": "Start with the upper passages [8] [9] [10]: they light one of the three holes."
+   },
+   {
+    "title": "The holes",
+    "steps": [
+     "Light the left hole [1] with [8], [11] or [15].",
+     "Light the center hole [2] with [9] or [13].",
+     "Light the right hole [3] with [10], [12] or [16].",
+     "Only one hole is lit at a time. Aim for it: it gives *five bonus advances*.",
+     "The center hole [2] raises the post between the flippers. Holes [1] and [3] lower it, as do the white targets [14]."
+    ]
+   },
+   {
+    "title": "The bicycle wheel",
+    "steps": [
+     "Advance the wheel with the spinner [4], the bumpers [17] and the lower slingshots.",
+     "The upper right kicker [5] advances it ten notches at once: one full turn.",
+     "Each full turn adds *10,000 to the bonus*.",
+     "After a full turn, the lanes [6] and [7] light up: they give five bonus advances.",
+     "They go out when the wheel starts moving again."
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Bells",
+      "Each 50,000 of bonus lights a bell."
+     ],
+     [
+      "Special",
+      "Bonus at maximum and all bells lit: with the lanes [6] and [7] lit, they award a free game."
+     ],
+     [
+      "Bumpers",
+      "The left bumper lights with the left hole, the right one with the right hole. When lit, it is worth 1,000 points."
+     ],
+     [
+      "White targets",
+      "Targets [14] give 5,000 points and one bonus advance."
+     ],
+     [
+      "Free games",
+      "One at 650,000 points, another at 820,000, a last one at 990,000. The end-of-game lottery can also award one."
+     ],
+     [
+      "Tilt",
+      "Nudge with care: a tilt costs you the current ball."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

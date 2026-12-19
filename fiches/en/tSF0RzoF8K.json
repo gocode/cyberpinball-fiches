@@ -1,0 +1,169 @@
+{
+ "guide": {
+  "id": "willow",
+  "vps": [
+   "tSF0RzoF8K"
+  ],
+  "title": "Willow",
+  "sub": "Original · 2025",
+  "source": "Written for Cyber Pinball from the rules text stored in the table and script excerpts captured by the cabinet.",
+  "shots": {
+   "1": {
+    "name": "Lock",
+    "el": "lock",
+    "at": [
+     617,
+     425
+    ]
+   },
+   "2": {
+    "name": "Spinners",
+    "el": [
+     "Spinner1",
+     "Spinner2",
+     "Spinner3"
+    ],
+    "at": [
+     501,
+     421
+    ]
+   },
+   "3": {
+    "name": "Bumpers",
+    "el": [
+     "Bumper1",
+     "Bumper2",
+     "Bumper3"
+    ],
+    "at": [
+     464,
+     189
+    ]
+   },
+   "4": {
+    "name": "Three-target series",
+    "el": [
+     "Target1",
+     "Target2",
+     "Target3"
+    ],
+    "at": [
+     523,
+     327
+    ]
+   },
+   "5": {
+    "name": "Target pair",
+    "el": [
+     "Target10",
+     "Target11"
+    ],
+    "at": [
+     605,
+     490
+    ]
+   },
+   "6": {
+    "name": "Outer lanes",
+    "el": [
+     "sw1",
+     "sw4"
+    ],
+    "at": [
+     56,
+     1613
+    ]
+   },
+   "7": {
+    "name": "Skill shot lane",
+    "el": "sw9",
+    "at": [
+     240,
+     350
+    ]
+   },
+   "8": {
+    "name": "Extra ball target",
+    "el": "Tgeneral1",
+    "at": [
+     86,
+     714
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "Objective",
+    "all": true,
+    "shots": {
+     "1": "Lock",
+     "2": "Spins",
+     "3": "Bumpers",
+     "4": "Trio",
+     "5": "Duo",
+     "6": "Save",
+     "7": "Skill",
+     "8": "Boost"
+    },
+    "intro": "Score as many points as you can. *Lock three balls* for multiball and start the Battles at the Lock [1].",
+    "note": "Aim for the skill shot [7] first, then watch the Lock [1]."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "When the lock is lit, shoot the ball into the Lock [1].",
+     "Lock three balls this way.",
+     "The third one starts the main multiball."
+    ]
+   },
+   {
+    "title": "The Battles",
+    "tips": [
+     [
+      "Launch",
+      "When a Battle is ready and none is running, shoot into the Lock [1]."
+     ],
+     [
+      "Spinners",
+      "In one of them, spin the spinners [2]: each turn counts and adds 3,000 points."
+     ],
+     [
+      "Bumpers",
+      "In another, work the bumpers [3]: each hit adds 5,000 points."
+     ],
+     [
+      "Lit targets",
+      "Some ask for targets [4] and [5]. Follow the lights: a lit target can be worth 100,000."
+     ],
+     [
+      "Target series",
+      "Others count each target [4] or [5] hit, at 10,000 or 25,000 points."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Skill shot",
+      "When offered, send the ball through the lane [7]."
+     ],
+     [
+      "Outer lanes",
+      "They [6] give 50,000 points. If their lamp is lit, you get 5 seconds of ball save."
+     ],
+     [
+      "Extra ball",
+      "Hitting the target [8], when it is reachable, gives 20,000 points and adds an extra ball in play."
+     ],
+     [
+      "Multipliers",
+      "The bonus and the playfield are capped at x5."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

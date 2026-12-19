@@ -1,0 +1,107 @@
+{
+ "guide": {
+  "id": "timon-pumbaa-s-jungle-pinball",
+  "vps": [
+   "jO3a7Iuh"
+  ],
+  "title": "Timon & Pumbaa's Jungle Pinball",
+  "sub": "Original · 2021",
+  "source": "Written for Cyber Pinball based on the rules text stored in the table.",
+  "shots": {
+   "1": {
+    "name": "Top right kicker",
+    "el": "sw47",
+    "at": [
+     760,
+     181
+    ]
+   },
+   "2": {
+    "name": "Top left kicker",
+    "el": "sw44",
+    "at": [
+     75,
+     458
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "The goal",
+    "all": true,
+    "shots": {
+     "1": "Burp Off",
+     "2": "To the lanes"
+    },
+    "intro": "Spell *HAKUNA MATATA* for the Jackpot. Also collect the grubs to start *Grub Madness*.",
+    "note": "Start with the five grub lanes and the target banks."
+   },
+   {
+    "title": "The wheel and multiball",
+    "intro": "The wheel spins and awards a prize *at random*.",
+    "tips": [
+     [
+      "Multiball",
+      "The wheel can give you a stuck ball or multiball."
+     ],
+     [
+      "Double or Triple Points",
+      "Your points are doubled or tripled for 20 seconds."
+     ],
+     [
+      "Extra Ball",
+      "The extra ball lights up. Go get it in the return lanes."
+     ],
+     [
+      "Ball Guard",
+      "A guard between the flippers, for 20 seconds."
+     ],
+     [
+      "Save Ball",
+      "For 20 seconds, a lost ball is returned to you and automatically relaunched."
+     ]
+    ]
+   },
+   {
+    "title": "The modes",
+    "tips": [
+     [
+      "Grub Madness",
+      "Collect 5 grubs in the top lanes. The left ramp opens and the mode starts."
+     ],
+     [
+      "Super Jackpot",
+      "During Grub Madness, make 3 full laps of the ramp in 60 seconds."
+     ],
+     [
+      "Burp Off: prepare",
+      "Complete the 3 targets of the third bank, then hit the top left target."
+     ],
+     [
+      "Burp Off: succeed",
+      "Send the ball into the [1] kicker 4 times in 60 seconds."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Jackpot",
+      "One target bank lights the letters of HAKUNA, another the letters of MATATA. Complete both words."
+     ],
+     [
+      "Multiplier",
+      "The three lanes B, U, G raise the multiplier."
+     ],
+     [
+      "Left kicker",
+      "The [2] kicker sends the ball back to the multiplier lanes."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

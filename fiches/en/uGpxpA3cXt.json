@@ -1,0 +1,200 @@
+{
+ "guide": {
+  "id": "the-bourne-identity",
+  "vps": [
+   "uGpxpA3cXt"
+  ],
+  "title": "The Bourne Identity",
+  "sub": "Original · 2024",
+  "source": "Written for Cyber Pinball based on the rules text stored in the table and the table script excerpts captured by the cabinet.",
+  "shots": {
+   "1": {
+    "name": "Right ramp",
+    "el": "TriggerMultiballLock",
+    "at": [
+     840,
+     1112
+    ]
+   },
+   "2": {
+    "name": "Modes scoop",
+    "el": "Kicker_Modes001",
+    "at": [
+     749,
+     798
+    ]
+   },
+   "3": {
+    "name": "MODES targets",
+    "el": [
+     "Target_Mode001",
+     "Target_Mode002",
+     "Target_Mode003",
+     "Target_Mode004",
+     "Target_Mode005"
+    ],
+    "at": [
+     320,
+     527
+    ]
+   },
+   "4": {
+    "name": "Safehouse door",
+    "el": "Trigger_SHDoor",
+    "at": [
+     94,
+     1091
+    ]
+   },
+   "5": {
+    "name": "Right targets",
+    "el": [
+     "Target_Bonus1",
+     "Target_Bonus2",
+     "Target_Bonus3",
+     "Target_Bonus4"
+    ],
+    "at": [
+     775,
+     1150
+    ]
+   },
+   "6": {
+    "name": "Lane target",
+    "el": "Target_LaneEnable001",
+    "at": [
+     161,
+     1118
+    ]
+   },
+   "7": {
+    "name": "Bumpers",
+    "el": [
+     "Bumper001",
+     "Bumper002",
+     "Bumper003"
+    ],
+    "at": [
+     708,
+     475
+    ]
+   },
+   "8": {
+    "name": "Mini ramp",
+    "el": "Trigger_MiniRamp001",
+    "at": [
+     173,
+     355
+    ]
+   },
+   "9": {
+    "name": "Aim kicker",
+    "el": "Kicker_Aim001",
+    "at": [
+     225,
+     286
+    ]
+   },
+   "10": {
+    "name": "Skill shot target",
+    "el": "SKILLSHOT1",
+    "at": [
+     618,
+     759
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "The goal",
+    "all": true,
+    "shots": {
+     "1": "Lock",
+     "2": "Modes",
+     "3": "Light",
+     "4": "Safehouse",
+     "5": "Multiplier",
+     "6": "Save",
+     "7": "Fight",
+     "8": "Climb",
+     "9": "Aim",
+     "10": "Skill"
+    },
+    "intro": "Launch the modes, complete your missions and face *The Safehouse*, the final mode.",
+    "note": "Start with the five MODES targets [3], then go to the scoop [2]."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Clear the two Fisherman targets.",
+     "Aim for the kicker under the flashing red light to open the lock.",
+     "Lock three balls through the right ramp [1].",
+     "Return to the ramp [1]: the multiball starts and releases the locked balls.",
+     "Safehouse Multiball: pass the left door [4] twice. A second ball arrives."
+    ]
+   },
+   {
+    "title": "The Safehouse",
+    "steps": [
+     "Take the Stairs: hit the mini ramp [8] twice.",
+     "Drive the Loops: make 50 spinner turns.",
+     "Fight Agents: hit the bumpers [7] 30 times.",
+     "Take Target Lane: hit both lane targets, then the aim kicker [9].",
+     "Find the Safehouse: hit the Safehouse twice."
+    ]
+   },
+   {
+    "title": "Other modes",
+    "tips": [
+     [
+      "Starting a mode",
+      "Light the five MODES targets [3], then enter the scoop [2]."
+     ],
+     [
+      "Swiss Bank",
+      "Seven targets are in play. Clear them all."
+     ],
+     [
+      "Bumper Fights",
+      "Hit the bumpers [7] 35 times."
+     ],
+     [
+      "Getaway",
+      "Left U-turn, right U-turn, stairs. Do this sequence twice."
+     ],
+     [
+      "Passport Spinners",
+      "Make 150 spinner turns."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Skill shot",
+      "Launch hard enough to pass through the upper orbit, then hit the target [10] with the side flipper. It's worth 100,000 points."
+     ],
+     [
+      "Orbit Bonus",
+      "Hit the right orbit. If the ball makes a full loop, the light flashes: start over. The score doubles each time."
+     ],
+     [
+      "Multiplier",
+      "Complete the four right targets [5]."
+     ],
+     [
+      "Outlanes",
+      "Hit the target [6] 4 times to light a save. The flippers switch it to the other side."
+     ],
+     [
+      "Magnet",
+      "Hit its target 4 times, pass a lit inlane, then hold the right Magnasave. Release to cut it off."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}
