@@ -1,0 +1,208 @@
+{
+ "guide": {
+  "id": "serious-sam-pinball",
+  "vps": [
+   "V04lxsG4"
+  ],
+  "title": "Serious Sam Pinball",
+  "sub": "Original · 2017",
+  "source": "Rédigée pour Cyber Pinball d’après le texte de règles rangé dans la table, les extraits du script de la table, relevés par la borne.",
+  "shots": {
+   "1": {
+    "name": "Bille captive",
+    "el": "CapTrigger1",
+    "at": [
+     546,
+     717
+    ]
+   },
+   "2": {
+    "name": "Cibles gauches",
+    "el": [
+     "Target1",
+     "Target2",
+     "Target3"
+    ],
+    "at": [
+     131,
+     1188
+    ]
+   },
+   "3": {
+    "name": "Cibles droites",
+    "el": [
+     "Target10",
+     "Target11"
+    ],
+    "at": [
+     808,
+     1136
+    ]
+   },
+   "4": {
+    "name": "Cibles bleues (5 en tout)",
+    "el": "Target5",
+    "at": [
+     362,
+     818
+    ]
+   },
+   "5": {
+    "name": "Pyramide",
+    "el": "PyramidKicker",
+    "at": [
+     249,
+     310
+    ]
+   },
+   "6": {
+    "name": "Trou de blocage",
+    "el": "lock",
+    "at": [
+     880,
+     992
+    ]
+   },
+   "7": {
+    "name": "Bumpers",
+    "el": [
+     "Bumper1",
+     "Bumper2",
+     "Bumper3"
+    ],
+    "at": [
+     716,
+     316
+    ]
+   },
+   "8": {
+    "name": "Couloirs du haut",
+    "el": [
+     "sw8",
+     "sw9"
+    ],
+    "at": [
+     711,
+     137
+    ]
+   },
+   "9": {
+    "name": "Spinner gauche",
+    "el": "Spinner1",
+    "at": [
+     188,
+     907
+    ]
+   },
+   "10": {
+    "name": "Spinner droit",
+    "el": "Spinner2",
+    "at": [
+     820,
+     704
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {
+     "1": "Choix",
+     "2": "Jungle",
+     "3": "Lock",
+     "4": "Mystery",
+     "5": "Récompense",
+     "6": "Blocage",
+     "7": "Multiplicateur",
+     "8": "Bonus",
+     "9": "Spins",
+     "10": "Spins"
+    },
+    "intro": "Gagne les *12 batailles*, puis bats *Mordekai the Summoner*. 4 batailles puis 8 ouvrent chacune un mode wizard.",
+    "note": "Une bataille est tirée au sort. Change-la avec la bille captive [1], puis lance-la par la rampe centrale."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Touche les cibles droites [3] pour allumer le blocage.",
+     "Bloque une bille au trou [6]. Rallume le blocage avec [3] avant chaque nouvelle bille.",
+     "À la 3e bille bloquée, le multiball démarre.",
+     "Tire dans les deux rampes pour les Jackpots. Frappe ensuite la bille captive [1] pour les rallumer.",
+     "Jackpot à 100 000. Si « Increase Jackpot » est allumé, [1] ajoute 50 000.",
+     "Continue ou lance une bataille pendant le multiball."
+    ]
+   },
+   {
+    "title": "Modes wizard",
+    "steps": [
+     "*The Grand Cathedral* (4 batailles) : rampe centrale, 3 billes. Vise le tir allumé, qui balaie le plateau toutes les 4 secondes. 100 000 points.",
+     "*The City of the Gods* (8 batailles) : même principe, mais le tir change au hasard. 150 000 points.",
+     "*Mordekai* (12 batailles) : multiball à 5 billes, tirs doublés, tous les Jackpots allumés.",
+     "Ramasse tous les Jackpots, puis frappe la bille captive [1] pour le Super Jackpot. Les Jackpots se rallument.",
+     "Le combat finit avec le multiball. Les batailles repartent à zéro : vise un plus gros score."
+    ]
+   },
+   {
+    "title": "Les 12 batailles",
+    "tips": [
+     [
+      "Serpent Yards · Calakmul",
+      "Serpent Yards : 200 tours de spinners [9] [10]. Calakmul : 100 coups de bumpers [7]."
+     ],
+     [
+      "Sierra de Chiapas · Karnak",
+      "Sierra de Chiapas : 10 rampes. Karnak : 10 orbites gauche ou droite."
+     ],
+     [
+      "Copán · The Pit",
+      "7 tirs allumés à réussir, 100 000 chacun. Copán les allume tous, The Pit un par un."
+     ],
+     [
+      "Palenque · Chichén Itzá",
+      "Palenque : 50 cibles, toutes comptent. Chichén Itzá : 20 cibles gauches [2] ou droites [3]."
+     ],
+     [
+      "Bonampak · Monte Albán",
+      "Bonampak : 10 coups sur la bille captive [1]. Monte Albán : 10 tirs en alternant rampes et orbites."
+     ],
+     [
+      "Uxmal · Valley of the Jaguar",
+      "Uxmal : 20 cibles bleues [4]. Valley of the Jaguar : 5 boucles complètes, portes du haut ouvertes."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Skill shot",
+      "Vise le couloir allumé en [8]. Ou lance plus fort et frappe [1] en moins de 6 secondes. 500 000, puis 250 000 de plus à chaque réussite."
+     ],
+     [
+      "Light the Jungle",
+      "Les 3 cibles [2] protègent un couloir de sortie et montent les spinners de 500. Les slingshots changent le côté protégé."
+     ],
+     [
+      "Mystery",
+      "Touche les 5 cibles bleues [4], puis va à la pyramide [5]. Multiball, points, Extra Ball, sauvegarde…"
+     ],
+     [
+      "Playfield X",
+      "Tous les 30 coups de bumpers [7], frappe [1] : jusqu'à 5x. Il baisse d'un cran toutes les 30 secondes."
+     ],
+     [
+      "Bonus X",
+      "Les couloirs du haut [8] et les couloirs intérieurs près des flippers montent le bonus, jusqu'à 5x."
+     ],
+     [
+      "Machine Gun",
+      "6 rampes droites lancent 30 secondes de Jackpot sur cette rampe."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

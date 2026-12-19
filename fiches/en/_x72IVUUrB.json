@@ -1,0 +1,47 @@
+{
+ "guide": {
+  "id": "rage-against-the-machine",
+  "vps": [
+   "_x72IVUUrB"
+  ],
+  "title": "Rage Against the Machine",
+  "sub": "Original · 2025",
+  "source": "Written for Cyber Pinball based on the rules text stored in the table.",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "No complicated rules here: your aim is what counts. Hit the targets, spell SORCERER and, above all, *aim for the left ramp* for multiball.",
+    "note": "Start with the left ramp."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Aim for the left ramp: it's your route to 2-ball multiball.",
+     "During multiball, 3X and 5X multipliers are in play.",
+     "Multiball over? Return to the ramp: you can start it again and again."
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "SORCERER",
+      "Complete the word to earn the Special. As shipped, it gives one credit."
+     ],
+     [
+      "Drop targets",
+      "They come back up after a delay. Its length depends on the machine setting."
+     ],
+     [
+      "A-B-C-D",
+      "Remember to complete this letter series: the machine keeps count of your successes."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

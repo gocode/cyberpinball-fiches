@@ -1,0 +1,64 @@
+{
+ "guide": {
+  "id": "re-animator",
+  "vps": [
+   "-kt4ctu9UI"
+  ],
+  "title": "Re-Animator",
+  "sub": "Original · 2022",
+  "source": "Written for Cyber Pinball based on the rules text stored in the table.",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Complete the card sets. The *Diamonds* open multiball, the *Spades* lead to the *Jackpot*.",
+    "note": "Start with the Diamonds: they score points and light \"Capture\"."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Complete all the Diamonds: you score their value and \"Capture\" lights up.",
+     "Collect the Diamonds bonus on the way, if there is one.",
+     "In multiball, the points on the playfield are multiplied.",
+     "If all the Spades are \"up\" when you finish the Diamonds, *your entire score is doubled*."
+    ]
+   },
+   {
+    "title": "Jackpot",
+    "steps": [
+     "Complete all the Spades to light the ramp.",
+     "Shoot the ramp when it flashes: you earn a Jackpot letter.",
+     "Place the last letter to *collect the Jackpot*."
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Save",
+      "Hit the lower Diamonds, left and right, to raise the \"Save\" target."
+     ],
+     [
+      "Extra Ball",
+      "Complete the Royal Flush when it is lit for the Extra Ball."
+     ],
+     [
+      "Joker Special",
+      "Complete the Royal Flush to light it."
+     ],
+     [
+      "Outlane Special",
+      "Every completed Diamond lights the Special on the Diamond and the right outlane."
+     ],
+     [
+      "Top Special",
+      "At the 10X multiplier, the top rollover lights for a Special."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

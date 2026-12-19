@@ -1,0 +1,64 @@
+{
+ "guide": {
+  "id": "re-animator",
+  "vps": [
+   "-kt4ctu9UI"
+  ],
+  "title": "Re-Animator",
+  "sub": "Original · 2022",
+  "source": "Rédigée pour Cyber Pinball d’après le texte de règles rangé dans la table.",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Complète les séries de cartes. Les *Diamonds* ouvrent le multiball, les *Spades* mènent au *Jackpot*.",
+    "note": "Commence par les Diamonds : ils rapportent des points et allument « Capture »."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Complète tous les Diamonds : tu marques leur valeur et « Capture » s’allume.",
+     "Tu encaisses au passage le bonus Diamonds, s’il y en a un.",
+     "En multiball, les points du plateau sont multipliés.",
+     "Si tous les Spades sont « up » quand tu finis les Diamonds, *tout ton score est doublé*."
+    ]
+   },
+   {
+    "title": "Jackpot",
+    "steps": [
+     "Complète tous les Spades pour allumer la rampe.",
+     "Monte la rampe quand elle clignote : tu gagnes une lettre du Jackpot.",
+     "Place la dernière lettre pour *encaisser le Jackpot*."
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Save",
+      "Touche les Diamonds du bas, à gauche et à droite, pour relever la cible « Save »."
+     ],
+     [
+      "Extra Ball",
+      "Complète la Royal Flush quand elle est allumée pour l’Extra Ball."
+     ],
+     [
+      "Joker Special",
+      "Complète la Royal Flush pour l’allumer."
+     ],
+     [
+      "Outlane Special",
+      "Tous les Diamonds complétés allument le Special sur le Diamond et l’outlane droite."
+     ],
+     [
+      "Top Special",
+      "Au multiplicateur 10X, le rollover du haut s’allume pour un Special."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

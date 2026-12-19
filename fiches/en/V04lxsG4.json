@@ -1,0 +1,208 @@
+{
+ "guide": {
+  "id": "serious-sam-pinball",
+  "vps": [
+   "V04lxsG4"
+  ],
+  "title": "Serious Sam Pinball",
+  "sub": "Original · 2017",
+  "source": "Written for Cyber Pinball from the rules text stored in the table and excerpts of the table script, read from the cabinet.",
+  "shots": {
+   "1": {
+    "name": "Captive ball",
+    "el": "CapTrigger1",
+    "at": [
+     546,
+     717
+    ]
+   },
+   "2": {
+    "name": "Left targets",
+    "el": [
+     "Target1",
+     "Target2",
+     "Target3"
+    ],
+    "at": [
+     131,
+     1188
+    ]
+   },
+   "3": {
+    "name": "Right targets",
+    "el": [
+     "Target10",
+     "Target11"
+    ],
+    "at": [
+     808,
+     1136
+    ]
+   },
+   "4": {
+    "name": "Blue targets (5 in all)",
+    "el": "Target5",
+    "at": [
+     362,
+     818
+    ]
+   },
+   "5": {
+    "name": "Pyramid",
+    "el": "PyramidKicker",
+    "at": [
+     249,
+     310
+    ]
+   },
+   "6": {
+    "name": "Lock hole",
+    "el": "lock",
+    "at": [
+     880,
+     992
+    ]
+   },
+   "7": {
+    "name": "Bumpers",
+    "el": [
+     "Bumper1",
+     "Bumper2",
+     "Bumper3"
+    ],
+    "at": [
+     716,
+     316
+    ]
+   },
+   "8": {
+    "name": "Top lanes",
+    "el": [
+     "sw8",
+     "sw9"
+    ],
+    "at": [
+     711,
+     137
+    ]
+   },
+   "9": {
+    "name": "Left spinner",
+    "el": "Spinner1",
+    "at": [
+     188,
+     907
+    ]
+   },
+   "10": {
+    "name": "Right spinner",
+    "el": "Spinner2",
+    "at": [
+     820,
+     704
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "shots": {
+     "1": "Choice",
+     "2": "Jungle",
+     "3": "Lock",
+     "4": "Mystery",
+     "5": "Reward",
+     "6": "Lock",
+     "7": "Multiplier",
+     "8": "Bonus",
+     "9": "Spins",
+     "10": "Spins"
+    },
+    "intro": "Win all *12 battles*, then beat *Mordekai the Summoner*. Winning battles 4 and 8 each opens a wizard mode.",
+    "note": "A battle is picked at random. Change it with the captive ball [1], then launch it through the center ramp."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Hit the right targets [3] to light the lock.",
+     "Lock a ball in the hole [6]. Relight the lock with [3] before each new ball.",
+     "When the 3rd ball is locked, multiball starts.",
+     "Shoot both ramps for the Jackpots. Then hit the captive ball [1] to relight them.",
+     "Jackpot is worth 100,000. If \"Increase Jackpot\" is lit, [1] adds 50,000.",
+     "Keep going, or start a battle during multiball."
+    ]
+   },
+   {
+    "title": "Wizard Modes",
+    "steps": [
+     "*The Grand Cathedral* (4 battles): center ramp, 3 balls. Aim for the lit shot, which sweeps the playfield every 4 seconds. 100,000 points.",
+     "*The City of the Gods* (8 battles): same principle, but the shot changes at random. 150,000 points.",
+     "*Mordekai* (12 battles): 5-ball multiball, doubled shots, all Jackpots lit.",
+     "Collect all the Jackpots, then hit the captive ball [1] for the Super Jackpot. The Jackpots relight.",
+     "The fight ends with multiball. Battles reset to zero: aim for a higher score."
+    ]
+   },
+   {
+    "title": "The 12 Battles",
+    "tips": [
+     [
+      "Serpent Yards · Calakmul",
+      "Serpent Yards: 200 spinner turns [9] [10]. Calakmul: 100 bumper hits [7]."
+     ],
+     [
+      "Sierra de Chiapas · Karnak",
+      "Sierra de Chiapas: 10 ramps. Karnak: 10 left or right orbits."
+     ],
+     [
+      "Copán · The Pit",
+      "Make 7 lit shots, 100,000 each. Copán lights them all, The Pit one at a time."
+     ],
+     [
+      "Palenque · Chichén Itzá",
+      "Palenque: 50 targets, all count. Chichén Itzá: 20 left [2] or right [3] targets."
+     ],
+     [
+      "Bonampak · Monte Albán",
+      "Bonampak: 10 hits on the captive ball [1]. Monte Albán: 10 shots alternating between ramps and orbits."
+     ],
+     [
+      "Uxmal · Valley of the Jaguar",
+      "Uxmal: 20 blue targets [4]. Valley of the Jaguar: 5 full loops, upper doors open."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Skill shot",
+      "Aim for the lane lit at [8]. Or launch harder and hit [1] within 6 seconds. 500,000, then 250,000 more for each success."
+     ],
+     [
+      "Light the Jungle",
+      "The 3 targets [2] guard an exit lane and raise the spinners by 500. The slingshots switch the guarded side."
+     ],
+     [
+      "Mystery",
+      "Hit the 5 blue targets [4], then go to the pyramid [5]. Multiball, points, Extra Ball, save…"
+     ],
+     [
+      "Playfield X",
+      "Every 30 bumper hits [7], hit [1]: up to 5x. It drops one level every 30 seconds."
+     ],
+     [
+      "Bonus X",
+      "The top lanes [8] and the inlanes near the flippers raise the bonus, up to 5x."
+     ],
+     [
+      "Machine Gun",
+      "6 right ramps start 30 seconds of Jackpot on this ramp."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

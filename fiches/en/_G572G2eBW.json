@@ -1,0 +1,193 @@
+{
+ "guide": {
+  "id": "aloha",
+  "vps": [
+   "_G572G2eBW"
+  ],
+  "title": "Aloha",
+  "sub": "Gottlieb · 1961",
+  "source": "Written for Cyber Pinball based on the rules text stored in the table, script excerpts read from the cabinet, and the workshop's instruction card (copy).",
+  "shots": {
+   "1": {
+    "name": "Red ejector hole",
+    "el": "RedKicker",
+    "at": [
+     322,
+     955
+    ]
+   },
+   "2": {
+    "name": "Yellow ejector hole",
+    "el": "YellowKicker",
+    "at": [
+     613,
+     955
+    ]
+   },
+   "3": {
+    "name": "Center hole, sink",
+    "el": "gobblerR",
+    "at": [
+     469,
+     953
+    ]
+   },
+   "4": {
+    "name": "Upper left lane",
+    "el": "Trigger001",
+    "at": [
+     267,
+     484
+    ]
+   },
+   "5": {
+    "name": "Upper center lane",
+    "el": "Trigger002",
+    "at": [
+     464,
+     430
+    ]
+   },
+   "6": {
+    "name": "Upper right lane",
+    "el": "Trigger003",
+    "at": [
+     664,
+     484
+    ]
+   },
+   "7": {
+    "name": "Red bumper",
+    "el": "Bumper1",
+    "at": [
+     242,
+     723
+    ]
+   },
+   "8": {
+    "name": "Center bumper",
+    "el": "Bumper3",
+    "at": [
+     467,
+     685
+    ]
+   },
+   "9": {
+    "name": "Yellow bumper",
+    "el": "Bumper2",
+    "at": [
+     695,
+     723
+    ]
+   },
+   "10": {
+    "name": "Left side passage",
+    "el": "Trigger004",
+    "at": [
+     59,
+     1075
+    ]
+   },
+   "11": {
+    "name": "Right side passage",
+    "el": "Trigger005",
+    "at": [
+     879,
+     1074
+    ]
+   },
+   "12": {
+    "name": "Center yellow passage",
+    "el": "Rollover001",
+    "at": [
+     469,
+     1262
+    ]
+   },
+   "13": {
+    "name": "Center red passage",
+    "el": "Rollover002",
+    "at": [
+     468,
+     1450
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "The goal",
+    "all": true,
+    "shots": {
+     "1": "Cash in",
+     "2": "Cash in",
+     "3": "Stack",
+     "4": "Light",
+     "5": "Light",
+     "6": "Light",
+     "7": "Red",
+     "8": "Points",
+     "9": "Yellow",
+     "10": "Yellow",
+     "11": "Red",
+     "12": "Yellow",
+     "13": "Red"
+    },
+    "intro": "Build up the *red and yellow bonuses*, then cash them in at the holes. A high score earns free games.",
+    "note": "Start with the upper lanes to light the bumpers."
+   },
+   {
+    "title": "The bonuses",
+    "steps": [
+     "Build up red with [7], [11] and [13].",
+     "Build up yellow with [9], [10] and [12].",
+     "Cash in red at [1] or yellow at [2]: up to 100 points, more if the double is active.",
+     "Aim for [3] to cash in *both bonuses at once*: up to 400 points doubled. The ball is then over."
+    ]
+   },
+   {
+    "title": "Lighting the bumpers",
+    "tips": [
+     [
+      "Left lane",
+      "Goes to [4] when the two small neighboring bumpers are lit: [7] and [13] are then worth 10 points."
+     ],
+     [
+      "Center lane",
+      "Same principle at [5]: it lights [8]."
+     ],
+     [
+      "Right lane",
+      "Same principle at [6]: [9] and [12] are then worth 10 points."
+     ],
+     [
+      "Values",
+      "Each upper lane gives 10 points. A bumper [7], [8] or [9] that is off gives only one."
+     ]
+    ]
+   },
+   {
+    "title": "Free games",
+    "tips": [
+     [
+      "With 5 balls",
+      "One free game at 800, 1000, 1200 and 1300 points."
+     ],
+     [
+      "With 3 balls",
+      "One free game at 500, 700, 800 and 900 points."
+     ],
+     [
+      "Match",
+      "The end-of-game lottery can also award a free game."
+     ],
+     [
+      "Two-player tilt",
+      "A tilt only disqualifies the player who caused it."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

@@ -1,0 +1,120 @@
+{
+ "guide": {
+  "id": "scooby-doo",
+  "vps": [
+   "KulBN23mnk"
+  ],
+  "title": "Scooby-Doo!",
+  "sub": "Original · 2022",
+  "source": "Rédigée pour Cyber Pinball d’après le texte de règles rangé dans la table, les extraits du script de la table, relevés par la borne.",
+  "shots": {
+   "1": {
+    "name": "Rampe gauche",
+    "el": "lramp",
+    "at": [
+     42,
+     436
+    ]
+   },
+   "2": {
+    "name": "Rampe droite",
+    "el": "rramp",
+    "at": [
+     902,
+     423
+    ]
+   },
+   "3": {
+    "name": "Bille captive",
+    "el": "cball",
+    "at": [
+     149,
+     670
+    ]
+   },
+   "4": {
+    "name": "Secret Passage",
+    "el": "Trigger005",
+    "at": [
+     456,
+     472
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {
+     "1": "Extra ball",
+     "2": "Special",
+     "3": "Sleuth",
+     "4": "Multiplicateur"
+    },
+    "intro": "Capture les *8 monstres et fantômes* et ramasse les prix spéciaux. Une fois le tour complet, l’aventure repart.",
+    "note": "Tu as 3 billes. Vise les rampes [1] et [2] et surveille leurs lumières."
+   },
+   {
+    "title": "Multiball",
+    "tips": [
+     [
+      "Les quatre",
+      "Kingston, Ghost Clown, Pirate et Zombie Multiball."
+     ],
+     [
+      "Jackpots",
+      "Quand ils sont ouverts, tire dans les rampes [1] et [2] pour les encaisser."
+     ],
+     [
+      "Billes",
+      "Un multiball peut monter jusqu’à 6 billes au maximum."
+     ]
+    ]
+   },
+   {
+    "title": "Mode final",
+    "tips": [
+     [
+      "Apprentice Mode",
+      "Un mode wizard qui t’offre 1 minute de sauvegarde de bille."
+     ],
+     [
+      "Master Wizard Mode",
+      "La version supérieure : 2 minutes de sauvegarde de bille."
+     ],
+     [
+      "Après",
+      "La partie continue et la chasse recommence."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Extra ball",
+      "Lumière allumée à la rampe gauche [1] ? Tire pour gagner une bille en plus."
+     ],
+     [
+      "Special",
+      "Lumière allumée à la rampe droite [2] ? Tire pour le prendre."
+     ],
+     [
+      "Super Sleuth",
+      "Frappe la bille captive [3] : 75 000 par coup, et un prix de 750 000 tous les 25 coups."
+     ],
+     [
+      "Secret Passage",
+      "Tous les 3 passages [4], le multiplicateur du plateau monte d’un cran (maximum x10)."
+     ],
+     [
+      "Couloirs extérieurs",
+      "Ils paient 250 000. Mais s’ils sont allumés, ils peuvent retirer 10 secondes à la sauvegarde de bille, réglée à 20 au départ."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

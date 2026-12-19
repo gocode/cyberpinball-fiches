@@ -1,0 +1,120 @@
+{
+ "guide": {
+  "id": "scooby-doo",
+  "vps": [
+   "KulBN23mnk"
+  ],
+  "title": "Scooby-Doo!",
+  "sub": "Original · 2022",
+  "source": "Written for Cyber Pinball from the rules text stored in the table, and excerpts from the table script, read from the cabinet.",
+  "shots": {
+   "1": {
+    "name": "Left Ramp",
+    "el": "lramp",
+    "at": [
+     42,
+     436
+    ]
+   },
+   "2": {
+    "name": "Right Ramp",
+    "el": "rramp",
+    "at": [
+     902,
+     423
+    ]
+   },
+   "3": {
+    "name": "Captive Ball",
+    "el": "cball",
+    "at": [
+     149,
+     670
+    ]
+   },
+   "4": {
+    "name": "Secret Passage",
+    "el": "Trigger005",
+    "at": [
+     456,
+     472
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "shots": {
+     "1": "Extra ball",
+     "2": "Special",
+     "3": "Sleuth",
+     "4": "Multiplier"
+    },
+    "intro": "Capture the *8 monsters and ghosts* and collect the special prizes. Once the full round is complete, the adventure starts again.",
+    "note": "You have 3 balls. Aim for ramps [1] and [2] and watch their lights."
+   },
+   {
+    "title": "Multiball",
+    "tips": [
+     [
+      "The four",
+      "Kingston, Ghost Clown, Pirate and Zombie Multiball."
+     ],
+     [
+      "Jackpots",
+      "When they are open, shoot ramps [1] and [2] to collect them."
+     ],
+     [
+      "Balls",
+      "A multiball can build up to 6 balls at most."
+     ]
+    ]
+   },
+   {
+    "title": "Final Mode",
+    "tips": [
+     [
+      "Apprentice Mode",
+      "A wizard mode that gives you 1 minute of ball save."
+     ],
+     [
+      "Master Wizard Mode",
+      "The higher version: 2 minutes of ball save."
+     ],
+     [
+      "After",
+      "The game goes on and the hunt starts again."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Extra ball",
+      "Light lit on left ramp [1]? Shoot to earn an extra ball."
+     ],
+     [
+      "Special",
+      "Light lit on right ramp [2]? Shoot to collect it."
+     ],
+     [
+      "Super Sleuth",
+      "Hit the captive ball [3]: 75,000 per hit, and a 750,000 prize every 25 hits."
+     ],
+     [
+      "Secret Passage",
+      "Every 3 passages [4], the table multiplier goes up one step (maximum x10)."
+     ],
+     [
+      "Outer Lanes",
+      "They pay 250,000. But when lit, they can remove 10 seconds from the ball save, which starts at 20."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

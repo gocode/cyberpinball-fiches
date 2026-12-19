@@ -1,0 +1,47 @@
+{
+ "guide": {
+  "id": "rage-against-the-machine",
+  "vps": [
+   "_x72IVUUrB"
+  ],
+  "title": "Rage Against the Machine",
+  "sub": "Original · 2025",
+  "source": "Rédigée pour Cyber Pinball d’après le texte de règles rangé dans la table.",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Ici, pas de règles compliquées : c'est ton adresse qui compte. Abats les cibles, épelle SORCERER et surtout *vise la rampe gauche* pour le multiball.",
+    "note": "Commence par la rampe gauche."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Vise la rampe gauche : c'est ta voie vers le multiball à 2 billes.",
+     "Pendant le multiball, des multiplicateurs 3X et 5X sont en jeu.",
+     "Multiball terminé ? Retourne à la rampe : tu peux le relancer encore et encore."
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "SORCERER",
+      "Complète le mot pour décrocher le Special. D'origine, il donne un crédit."
+     ],
+     [
+      "Cibles tombantes",
+      "Elles se relèvent après un délai. Sa durée dépend du réglage de la machine."
+     ],
+     [
+      "A-B-C-D",
+      "Pense à compléter cette série de lettres : la machine tient le compte de tes réussites."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

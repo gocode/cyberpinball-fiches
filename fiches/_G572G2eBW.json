@@ -1,0 +1,193 @@
+{
+ "guide": {
+  "id": "aloha",
+  "vps": [
+   "_G572G2eBW"
+  ],
+  "title": "Aloha",
+  "sub": "Gottlieb · 1961",
+  "source": "Rédigée pour Cyber Pinball d’après le texte de règles rangé dans la table, les extraits du script de la table, relevés par la borne, carte d'instructions (copie de l'atelier).",
+  "shots": {
+   "1": {
+    "name": "Trou éjecteur rouge",
+    "el": "RedKicker",
+    "at": [
+     322,
+     955
+    ]
+   },
+   "2": {
+    "name": "Trou éjecteur jaune",
+    "el": "YellowKicker",
+    "at": [
+     613,
+     955
+    ]
+   },
+   "3": {
+    "name": "Trou central avaleur",
+    "el": "gobblerR",
+    "at": [
+     469,
+     953
+    ]
+   },
+   "4": {
+    "name": "Couloir haut gauche",
+    "el": "Trigger001",
+    "at": [
+     267,
+     484
+    ]
+   },
+   "5": {
+    "name": "Couloir haut centre",
+    "el": "Trigger002",
+    "at": [
+     464,
+     430
+    ]
+   },
+   "6": {
+    "name": "Couloir haut droit",
+    "el": "Trigger003",
+    "at": [
+     664,
+     484
+    ]
+   },
+   "7": {
+    "name": "Bumper rouge",
+    "el": "Bumper1",
+    "at": [
+     242,
+     723
+    ]
+   },
+   "8": {
+    "name": "Bumper central",
+    "el": "Bumper3",
+    "at": [
+     467,
+     685
+    ]
+   },
+   "9": {
+    "name": "Bumper jaune",
+    "el": "Bumper2",
+    "at": [
+     695,
+     723
+    ]
+   },
+   "10": {
+    "name": "Passage côté gauche",
+    "el": "Trigger004",
+    "at": [
+     59,
+     1075
+    ]
+   },
+   "11": {
+    "name": "Passage côté droit",
+    "el": "Trigger005",
+    "at": [
+     879,
+     1074
+    ]
+   },
+   "12": {
+    "name": "Passage central jaune",
+    "el": "Rollover001",
+    "at": [
+     469,
+     1262
+    ]
+   },
+   "13": {
+    "name": "Passage central rouge",
+    "el": "Rollover002",
+    "at": [
+     468,
+     1450
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {
+     "1": "Encaisse",
+     "2": "Encaisse",
+     "3": "Cumul",
+     "4": "Allume",
+     "5": "Allume",
+     "6": "Allume",
+     "7": "Rouge",
+     "8": "Points",
+     "9": "Jaune",
+     "10": "Jaune",
+     "11": "Rouge",
+     "12": "Jaune",
+     "13": "Rouge"
+    },
+    "intro": "Fais grimper les *bonus rouge et jaune*, puis encaisse-les dans les trous. Un gros score rapporte des parties gratuites.",
+    "note": "Commence par les couloirs du haut pour allumer les bumpers."
+   },
+   {
+    "title": "Les bonus",
+    "steps": [
+     "Monte le rouge avec [7], [11] et [13].",
+     "Monte le jaune avec [9], [10] et [12].",
+     "Encaisse le rouge en [1] ou le jaune en [2] : jusqu'à 100 points, davantage si le double est actif.",
+     "Vise [3] pour encaisser *les deux bonus à la fois* : jusqu'à 400 points en double. La bille est alors terminée."
+    ]
+   },
+   {
+    "title": "Allumer les bumpers",
+    "tips": [
+     [
+      "Couloir gauche",
+      "Passe en [4] quand les deux petits bumpers voisins sont allumés : [7] et [13] valent alors 10 points."
+     ],
+     [
+      "Couloir centre",
+      "Même principe en [5] : il allume [8]."
+     ],
+     [
+      "Couloir droit",
+      "Même principe en [6] : [9] et [12] valent alors 10 points."
+     ],
+     [
+      "Valeurs",
+      "Chaque couloir du haut donne 10 points. Un bumper [7], [8] ou [9] éteint n'en donne qu'un."
+     ]
+    ]
+   },
+   {
+    "title": "Parties gratuites",
+    "tips": [
+     [
+      "En 5 billes",
+      "Une partie gratuite à 800, 1000, 1200 et 1300 points."
+     ],
+     [
+      "En 3 billes",
+      "Une partie gratuite à 500, 700, 800 et 900 points."
+     ],
+     [
+      "Match",
+      "La loterie de fin de partie peut aussi offrir une partie."
+     ],
+     [
+      "Tilt à deux",
+      "Un tilt ne disqualifie que le joueur qui l'a provoqué."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}
