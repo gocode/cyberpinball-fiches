@@ -1,0 +1,178 @@
+{
+ "guide": {
+  "id": "the-legend-of-zelda-twilight-princess",
+  "vps": [
+   "yq31MmZLy0"
+  ],
+  "title": "The Legend Of Zelda Twilight Princess",
+  "sub": "Original · 2025",
+  "source": "Rédigée pour Cyber Pinball d’après les extraits du script de la table, relevés par la borne.",
+  "shots": {
+   "1": {
+    "name": "Cible Ganondorf",
+    "el": "TargetG1",
+    "at": [
+     526,
+     524
+    ]
+   },
+   "2": {
+    "name": "Cibles Bow, Sword, Shield",
+    "el": [
+     "TargetR1",
+     "TargetR2",
+     "TargetR3"
+    ],
+    "at": [
+     298,
+     1187
+    ]
+   },
+   "3": {
+    "name": "Cibles Shield Up",
+    "el": [
+     "TargetN1",
+     "TargetN2"
+    ],
+    "at": [
+     818,
+     994
+    ]
+   },
+   "4": {
+    "name": "Bille captive",
+    "el": "cbTarget",
+    "at": [
+     167,
+     331
+    ]
+   },
+   "5": {
+    "name": "Deku Scrub",
+    "el": "DropA1",
+    "at": [
+     102,
+     1103
+    ]
+   },
+   "6": {
+    "name": "Deku Baba",
+    "el": "DropA2",
+    "at": [
+     87,
+     1040
+    ]
+   },
+   "7": {
+    "name": "Passage Epona",
+    "el": "TriggerP4",
+    "at": [
+     76,
+     980
+    ]
+   },
+   "8": {
+    "name": "Passage du haut",
+    "el": "TriggerP2",
+    "at": [
+     338,
+     156
+    ]
+   },
+   "9": {
+    "name": "Spinner",
+    "el": "Spinner1",
+    "at": [
+     904,
+     699
+    ]
+   },
+   "10": {
+    "name": "Rangée de 5 cibles",
+    "el": [
+     "TargetA1",
+     "TargetA2",
+     "TargetA3",
+     "TargetA4",
+     "TargetA5"
+    ],
+    "at": [
+     527,
+     611
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {
+     "1": "Ganondorf",
+     "2": "Armes",
+     "3": "Shield",
+     "4": "Flags",
+     "5": "Scrub",
+     "6": "Baba",
+     "7": "Epona",
+     "8": "Jackpot",
+     "9": "Spinner",
+     "10": "Cibles"
+    },
+    "intro": "*Abats Ganondorf* en touchant sa cible [1] pour sauver Zelda. L'écran t'envoie alors chercher la Triforce.",
+    "note": "Pour commencer, vise les armes [2] : 5 000 points par cible. Tu joues avec 3 billes."
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Bow, Sword, Shield",
+      "Abats les trois cibles [2]. Chacune vaut 5 000 et allume son voyant."
+     ],
+     [
+      "Shield Up",
+      "Touche les cibles [3] : 1 000 points et un voyant de plus."
+     ],
+     [
+      "Flags",
+      "Frappe la bille captive [4] trois fois pour les trois drapeaux. Au quatrième coup, un Special s'allume et les cibles [5] et [6] se relèvent."
+     ],
+     [
+      "Epona",
+      "Repasse en [7] : 1 000, 2 000 puis 3 000. Au quatrième passage, l'écran annonce « Prepare Attack »."
+     ],
+     [
+      "Deku Baba",
+      "Quand son jackpot clignote, abats [6] pour 100 000. Sinon, la cible vaut peu."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Extra ball",
+      "Quand elle clignote, abats le Deku Scrub [5]."
+     ],
+     [
+      "Passage du haut",
+      "Franchis [8] de la gauche vers la droite. Les points montent, et le quatrième passage affiche « Get the Jackpot »."
+     ],
+     [
+      "Spinner",
+      "Voyant allumé, [9] passe de 100 à 1 000 points."
+     ],
+     [
+      "Couloir gauche",
+      "Si le sauvetage de bille est allumé, la bille perdue dans le couloir extérieur gauche est relancée."
+     ],
+     [
+      "Ball saver",
+      "Il dure 15 secondes : joue sans retenue."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

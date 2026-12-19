@@ -1,0 +1,178 @@
+{
+ "guide": {
+  "id": "the-legend-of-zelda-twilight-princess",
+  "vps": [
+   "yq31MmZLy0"
+  ],
+  "title": "The Legend Of Zelda Twilight Princess",
+  "sub": "Original · 2025",
+  "source": "Written for Cyber Pinball based on script excerpts from the table, read from the cabinet.",
+  "shots": {
+   "1": {
+    "name": "Ganondorf target",
+    "el": "TargetG1",
+    "at": [
+     526,
+     524
+    ]
+   },
+   "2": {
+    "name": "Bow, Sword, Shield targets",
+    "el": [
+     "TargetR1",
+     "TargetR2",
+     "TargetR3"
+    ],
+    "at": [
+     298,
+     1187
+    ]
+   },
+   "3": {
+    "name": "Shield Up targets",
+    "el": [
+     "TargetN1",
+     "TargetN2"
+    ],
+    "at": [
+     818,
+     994
+    ]
+   },
+   "4": {
+    "name": "Captive ball",
+    "el": "cbTarget",
+    "at": [
+     167,
+     331
+    ]
+   },
+   "5": {
+    "name": "Deku Scrub",
+    "el": "DropA1",
+    "at": [
+     102,
+     1103
+    ]
+   },
+   "6": {
+    "name": "Deku Baba",
+    "el": "DropA2",
+    "at": [
+     87,
+     1040
+    ]
+   },
+   "7": {
+    "name": "Epona lane",
+    "el": "TriggerP4",
+    "at": [
+     76,
+     980
+    ]
+   },
+   "8": {
+    "name": "Upper lane",
+    "el": "TriggerP2",
+    "at": [
+     338,
+     156
+    ]
+   },
+   "9": {
+    "name": "Spinner",
+    "el": "Spinner1",
+    "at": [
+     904,
+     699
+    ]
+   },
+   "10": {
+    "name": "5-target bank",
+    "el": [
+     "TargetA1",
+     "TargetA2",
+     "TargetA3",
+     "TargetA4",
+     "TargetA5"
+    ],
+    "at": [
+     527,
+     611
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "The goal",
+    "all": true,
+    "shots": {
+     "1": "Ganondorf",
+     "2": "Weapons",
+     "3": "Shield",
+     "4": "Flags",
+     "5": "Scrub",
+     "6": "Baba",
+     "7": "Epona",
+     "8": "Jackpot",
+     "9": "Spinner",
+     "10": "Targets"
+    },
+    "intro": "*Defeat Ganondorf* by hitting his target [1] to save Zelda. The screen then sends you after the Triforce.",
+    "note": "To start, aim for the weapons [2]: 5,000 points per target. You play with 3 balls."
+   },
+   {
+    "title": "Other modes",
+    "tips": [
+     [
+      "Bow, Sword, Shield",
+      "Hit all three targets [2]. Each is worth 5,000 and lights its light."
+     ],
+     [
+      "Shield Up",
+      "Hit the targets [3]: 1,000 points and one more light."
+     ],
+     [
+      "Flags",
+      "Hit the captive ball [4] three times for the three flags. On the fourth hit, a Special lights up and the targets [5] and [6] stand back up."
+     ],
+     [
+      "Epona",
+      "Pass through [7] again: 1,000, then 2,000, then 3,000. On the fourth pass, the screen announces \"Prepare Attack\"."
+     ],
+     [
+      "Deku Baba",
+      "When its jackpot flashes, hit [6] for 100,000. Otherwise, the target is worth little."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Extra ball",
+      "When it flashes, hit the Deku Scrub [5]."
+     ],
+     [
+      "Upper lane",
+      "Pass through [8] from left to right. The points go up, and the fourth pass shows \"Get the Jackpot\"."
+     ],
+     [
+      "Spinner",
+      "Light on, [9] goes from 100 to 1,000 points."
+     ],
+     [
+      "Left outlane",
+      "If ball save is lit, a ball lost in the outer left lane is relaunched."
+     ],
+     [
+      "Ball saver",
+      "It lasts 15 seconds: play without holding back."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

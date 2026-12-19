@@ -1,0 +1,162 @@
+{
+ "guide": {
+  "id": "mars-attacks-pinball",
+  "vps": [
+   "DUFqTbanaI"
+  ],
+  "title": "Mars Attacks! Pinball",
+  "sub": "Original · 2022",
+  "source": "Written for Cyber Pinball based on the rules text stored in the table.",
+  "shots": {
+   "1": {
+    "name": "Saucer barrier",
+    "at": [
+     472,
+     564
+    ]
+   },
+   "2": {
+    "name": "Saucer hole",
+    "el": "sw78",
+    "at": [
+     471,
+     285
+    ]
+   },
+   "3": {
+    "name": "Left orbit",
+    "el": "sw74",
+    "at": [
+     50,
+     479
+    ]
+   },
+   "4": {
+    "name": "Left ramp",
+    "at": [
+     156,
+     547
+    ]
+   },
+   "5": {
+    "name": "Center loop",
+    "at": [
+     275,
+     550
+    ]
+   },
+   "6": {
+    "name": "Right ejector",
+    "el": "sw37",
+    "at": [
+     648,
+     635
+    ]
+   },
+   "7": {
+    "name": "Right ramp",
+    "at": [
+     764,
+     597
+    ]
+   },
+   "8": {
+    "name": "Right orbit",
+    "el": "sw72",
+    "at": [
+     861,
+     624
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "shots": {
+     "1": "Open",
+     "2": "Destroy",
+     "3": "Capture",
+     "4": "Big-O-Beam",
+     "5": "Lock",
+     "6": "Modes",
+     "7": "Tractor",
+     "8": "Blaster"
+    },
+    "intro": "The Martians are landing: *shoot down their saucers*, rescue five countries, then go attack Mars.",
+    "note": "Start with the three saucer barrier targets [1] to launch an Attack Wave."
+   },
+   {
+    "title": "Attack Wave",
+    "steps": [
+     "Shoot down the three saucer barrier targets [1]: it lowers.",
+     "Hit the hidden targets behind them to damage the saucer.",
+     "Once it's hit enough, aim for the hole [2] to destroy it.",
+     "Rescue all five countries to unlock the assault on Mars.",
+     "On Mars, reopen the barrier, then put the ball in the hole [2] ten times."
+    ]
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Shoot the loop [5] to light the lock.",
+     "Lock three balls: the multiball starts.",
+     "Collect the jackpots at the orbits [3] [8], the ramps [4] [7] and the loop [5].",
+     "The five jackpots light the Super Jackpot, which starts at the left orbit [3] then moves."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Martian Attack",
+      "Turn off the targets that spell MARTIAN, then start at the ejector [6]. Hit all four Martians in time for a 2-ball multiball."
+     ],
+     [
+      "Total Annihilation",
+      "Completing an orbit or ramp award [3] [4] [7] [8] starts a Hurry Up to collect at the saucer."
+     ],
+     [
+      "4-Ball Multiball",
+      "Finish the four awards: Capture, Big-O-Beam, then the two on the right, Tractor Beam and Atomic Blaster. Score on the ramps and orbits."
+     ],
+     [
+      "Rule the Universe",
+      "Complete the Super Jackpot and the Super Jets. Also start the Martian multiball and the Annihilation multiball."
+     ],
+     [
+      "The Coronation",
+      "You still need to conquer Mars and a 5 combo. Start at the ejector [6], then reach the displayed score during multiball."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Super Skill Shot",
+      "Hold the left flipper down while launching, then make a flashing-arrow shot."
+     ],
+     [
+      "Skill Shot",
+      "Move the light to the upper lane the ball passes through: +5x bonus."
+     ],
+     [
+      "Extra Ball",
+      "Attack Waves light it. Go get it at the ejector [6]."
+     ],
+     [
+      "Combos",
+      "Chain ramps and loops as long as the red arrows are lit."
+     ],
+     [
+      "Super Jets",
+      "Hit the bumpers as many times as the screen asks for big points."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

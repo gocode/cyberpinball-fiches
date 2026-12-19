@@ -1,0 +1,186 @@
+{
+ "guide": {
+  "id": "dick-tracy",
+  "vps": [
+   "fSmKVZRrUD"
+  ],
+  "title": "Dick Tracy",
+  "sub": "Original · 2024",
+  "source": "Written for Cyber Pinball based on the rules text stored in the table.",
+  "shots": {
+   "1": {
+    "name": "Lanes 1-2-3",
+    "el": [
+     "sw42",
+     "sw52",
+     "sw62"
+    ],
+    "at": [
+     362,
+     280
+    ]
+   },
+   "2": {
+    "name": "Top fixed target",
+    "el": "sw72",
+    "at": [
+     157,
+     381
+    ]
+   },
+   "3": {
+    "name": "Five left targets",
+    "el": [
+     "sw73",
+     "sw63",
+     "sw53",
+     "sw43",
+     "sw33"
+    ],
+    "at": [
+     79,
+     928
+    ]
+   },
+   "4": {
+    "name": "Three top targets",
+    "el": [
+     "sw11",
+     "sw21",
+     "sw31"
+    ],
+    "at": [
+     679,
+     218
+    ]
+   },
+   "5": {
+    "name": "Three center targets",
+    "el": [
+     "sw41",
+     "sw51",
+     "sw61"
+    ],
+    "at": [
+     406,
+     804
+    ]
+   },
+   "6": {
+    "name": "Eject hole",
+    "el": "sw2",
+    "at": [
+     774,
+     1000
+    ]
+   },
+   "7": {
+    "name": "Left spinner",
+    "el": "Spinner2",
+    "at": [
+     127,
+     651
+    ]
+   },
+   "8": {
+    "name": "Top spinner",
+    "el": "Spinner1",
+    "at": [
+     817,
+     251
+    ]
+   },
+   "9": {
+    "name": "Right spinner",
+    "el": "Spinner3",
+    "at": [
+     778,
+     773
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "The goal",
+    "all": true,
+    "shots": {
+     "1": "Multipliers",
+     "2": "Bumpers",
+     "3": "Bank",
+     "4": "Bank",
+     "5": "Bank",
+     "6": "Value",
+     "7": "Loop",
+     "8": "Loop",
+     "9": "Spinner"
+    },
+    "intro": "Clear the target banks to spell *TRACY* and raise the value of the eject hole [6].",
+    "note": "Start with the five left targets [3]: they raise the hole and the left spinner."
+   },
+   {
+    "title": "TRACY",
+    "steps": [
+     "Clear each of the three banks once: [3], [4] and [5].",
+     "Other way: clear the top targets [4] three times with the same ball.",
+     "*TRACY* doubles the lit values at the eject hole [6]."
+    ]
+   },
+   {
+    "title": "The banks",
+    "tips": [
+     [
+      "Left, 1st time",
+      "The five targets [3] raise the hole [6] to 5,000 and increase the left spinner's value [7]."
+     ],
+     [
+      "Left, 2nd time",
+      "The inner lower lanes light up."
+     ],
+     [
+      "Left, 3rd time",
+      "The outer lanes light up for the Special."
+     ],
+     [
+      "Top",
+      "Once [4]: hole [6] to 5,000. Twice: the right spinners [8] and [9] light up."
+     ],
+     [
+      "Center",
+      "Once [5]: hole [6] to 5,000."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Extra Ball",
+      "Raise the left spinner lane [7] value to 20,000 to light it."
+     ],
+     [
+      "Raise the value",
+      "Clear the targets [3] or complete a full loop with the spinners [7] and [8]."
+     ],
+     [
+      "Lanes 1-2-3",
+      "Complete [1] to light the multipliers. The right flipper button rotates the lights."
+     ],
+     [
+      "Bumpers",
+      "The fixed target [2] lights them and makes them alternate."
+     ],
+     [
+      "Credits",
+      "Special: 1. Best score beaten: 3. Last two digits equal in the end-of-game draw: 1."
+     ],
+     [
+      "Tilt",
+      "You lose the current ball, but you stay in the game."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

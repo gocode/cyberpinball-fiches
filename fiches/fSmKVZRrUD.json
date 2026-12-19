@@ -1,0 +1,186 @@
+{
+ "guide": {
+  "id": "dick-tracy",
+  "vps": [
+   "fSmKVZRrUD"
+  ],
+  "title": "Dick Tracy",
+  "sub": "Original · 2024",
+  "source": "Rédigée pour Cyber Pinball d’après le texte de règles rangé dans la table.",
+  "shots": {
+   "1": {
+    "name": "Couloirs 1-2-3",
+    "el": [
+     "sw42",
+     "sw52",
+     "sw62"
+    ],
+    "at": [
+     362,
+     280
+    ]
+   },
+   "2": {
+    "name": "Cible fixe du haut",
+    "el": "sw72",
+    "at": [
+     157,
+     381
+    ]
+   },
+   "3": {
+    "name": "Cinq cibles de gauche",
+    "el": [
+     "sw73",
+     "sw63",
+     "sw53",
+     "sw43",
+     "sw33"
+    ],
+    "at": [
+     79,
+     928
+    ]
+   },
+   "4": {
+    "name": "Trois cibles du haut",
+    "el": [
+     "sw11",
+     "sw21",
+     "sw31"
+    ],
+    "at": [
+     679,
+     218
+    ]
+   },
+   "5": {
+    "name": "Trois cibles du centre",
+    "el": [
+     "sw41",
+     "sw51",
+     "sw61"
+    ],
+    "at": [
+     406,
+     804
+    ]
+   },
+   "6": {
+    "name": "Trou d'éjection",
+    "el": "sw2",
+    "at": [
+     774,
+     1000
+    ]
+   },
+   "7": {
+    "name": "Spinner gauche",
+    "el": "Spinner2",
+    "at": [
+     127,
+     651
+    ]
+   },
+   "8": {
+    "name": "Spinner du haut",
+    "el": "Spinner1",
+    "at": [
+     817,
+     251
+    ]
+   },
+   "9": {
+    "name": "Spinner droit",
+    "el": "Spinner3",
+    "at": [
+     778,
+     773
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {
+     "1": "Multiplicateurs",
+     "2": "Bumpers",
+     "3": "Banque",
+     "4": "Banque",
+     "5": "Banque",
+     "6": "Valeur",
+     "7": "Loop",
+     "8": "Loop",
+     "9": "Spinner"
+    },
+    "intro": "Abats les banques de cibles pour écrire *TRACY* et faire grimper la valeur du trou [6].",
+    "note": "Commence par les cinq cibles de gauche [3] : elles font monter le trou et le spinner gauche."
+   },
+   {
+    "title": "TRACY",
+    "steps": [
+     "Termine une fois chacune des trois banques : [3], [4] et [5].",
+     "Autre voie : termine trois fois les cibles du haut [4] avec la même bille.",
+     "*TRACY* double les valeurs allumées au trou d'éjection [6]."
+    ]
+   },
+   {
+    "title": "Les banques",
+    "tips": [
+     [
+      "Gauche, 1re fois",
+      "Les cinq cibles [3] portent le trou [6] à 5 000 et montent la valeur du spinner gauche [7]."
+     ],
+     [
+      "Gauche, 2e fois",
+      "Les couloirs intérieurs du bas s'allument."
+     ],
+     [
+      "Gauche, 3e fois",
+      "Les couloirs extérieurs s'allument pour le Special."
+     ],
+     [
+      "Haut",
+      "Une fois [4] : trou [6] à 5 000. Deux fois : les spinners de droite [8] et [9] s'allument."
+     ],
+     [
+      "Centre",
+      "Une fois [5] : trou [6] à 5 000."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Extra Ball",
+      "Monte la valeur du couloir du spinner gauche [7] à 20 000 pour l'allumer."
+     ],
+     [
+      "Monter la valeur",
+      "Termine les cibles [3] ou boucle un tour complet par les spinners [7] et [8]."
+     ],
+     [
+      "Couloirs 1-2-3",
+      "Complète [1] pour allumer les multiplicateurs. Le bouton du flipper droit fait tourner les lumières."
+     ],
+     [
+      "Bumpers",
+      "La cible fixe [2] les allume et les fait alterner."
+     ],
+     [
+      "Crédits",
+      "Special : 1. Meilleur score battu : 3. Deux derniers chiffres égaux au tirage de fin : 1."
+     ],
+     [
+      "Tilt",
+      "Tu perds la bille en cours, mais tu restes dans la partie."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

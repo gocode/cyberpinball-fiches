@@ -1,0 +1,89 @@
+{
+ "guide": {
+  "id": "mr-mrs-pec-men",
+  "vps": [
+   "jtgUp_TSUu"
+  ],
+  "title": "Mr. & Mrs. Pec-Men",
+  "sub": "LTD do Brasil · 1983",
+  "source": "Rédigée pour Cyber Pinball d’après le texte de règles rangé dans la table.",
+  "shots": {
+   "1": {
+    "name": "Trou du haut à gauche",
+    "el": "sw42",
+    "at": [
+     289,
+     103
+    ]
+   },
+   "2": {
+    "name": "Trou de droite",
+    "el": "sw41",
+    "at": [
+     743,
+     347
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {
+     "1": "Pec-Maze",
+     "2": "Pec-Maze"
+    },
+    "intro": "Gagne des *coups de déplacement*, puis termine autant de *Pec-Maze* que possible, la grille 5 x 5 du plateau.",
+    "note": "Commence par réunir assez de déplacements, puis vise un trou [1] [2]."
+   },
+   {
+    "title": "Pec-Maze",
+    "tips": [
+     [
+      "Entrer",
+      "Avec le minimum de déplacements, un trou [1] [2] t'ouvre le labyrinthe. Sinon, il te rapproche d'une extra ball."
+     ],
+     [
+      "Chrono",
+      "Termine chaque labyrinthe avant la fin du temps. S'il tombe à zéro, plus d'accès avant la bille suivante."
+     ],
+     [
+      "Fantôme",
+      "La lumière rouge est ton ennemi. Hors mode Aggressive, ses attaques te coûtent des vies."
+     ],
+     [
+      "Aggressive",
+      "Les rôles s'inversent : chasse le fantôme. Mais trop de chasses épuisent vite ton temps."
+     ],
+     [
+      "Points",
+      "Ton avancée en cours compte à chaque fin de bille. Les labyrinthes finis repaient en fin de partie."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Skill shot",
+      "Dose très finement le lanceur pour que la bille tombe dans le trou. C'est difficile !"
+     ],
+     [
+      "Récompense",
+      "Tu entres aussitôt dans le Pec-Maze, en mode Aggressive, avec 10 déplacements en plus."
+     ],
+     [
+      "Afficheur",
+      "Sur les 6 chiffres du plateau : à gauche les secondes restantes, au milieu les labyrinthes finis, à droite tes déplacements."
+     ],
+     [
+      "Vies",
+      "Les cinq Pec-Men sous l'afficheur montrent tes vies restantes face au fantôme."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

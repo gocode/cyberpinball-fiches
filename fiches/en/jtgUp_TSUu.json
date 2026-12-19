@@ -1,0 +1,89 @@
+{
+ "guide": {
+  "id": "mr-mrs-pec-men",
+  "vps": [
+   "jtgUp_TSUu"
+  ],
+  "title": "Mr. & Mrs. Pec-Men",
+  "sub": "LTD do Brasil · 1983",
+  "source": "Written for Cyber Pinball based on the rules text stored in the table.",
+  "shots": {
+   "1": {
+    "name": "Top left hole",
+    "el": "sw42",
+    "at": [
+     289,
+     103
+    ]
+   },
+   "2": {
+    "name": "Right hole",
+    "el": "sw41",
+    "at": [
+     743,
+     347
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "The goal",
+    "all": true,
+    "shots": {
+     "1": "Pec-Maze",
+     "2": "Pec-Maze"
+    },
+    "intro": "Earn *movement points*, then complete as many *Pec-Maze* as you can, the 5 x 5 grid of the playfield.",
+    "note": "First gather enough movement points, then aim for a hole [1] [2]."
+   },
+   {
+    "title": "Pec-Maze",
+    "tips": [
+     [
+      "Enter",
+      "With the minimum number of moves, a hole [1] [2] opens the maze for you. Otherwise, it brings you closer to an extra ball."
+     ],
+     [
+      "Timer",
+      "Finish each maze before time runs out. If it hits zero, no more access until the next ball."
+     ],
+     [
+      "Ghost",
+      "The red light is your enemy. Outside Aggressive mode, its attacks cost you lives."
+     ],
+     [
+      "Aggressive",
+      "The roles are reversed: hunt the ghost. But too many hunts quickly drain your time."
+     ],
+     [
+      "Points",
+      "Your current progress counts at the end of each ball. Completed mazes are scored at the end of the game."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Skill shot",
+      "Dose the plunger very finely so the ball drops into the hole. It's difficult!"
+     ],
+     [
+      "Reward",
+      "You enter the Pec-Maze right away, in Aggressive mode, with 10 extra moves."
+     ],
+     [
+      "Display",
+      "On the playfield's 6 digits: on the left the seconds remaining, in the middle the mazes completed, on the right your moves."
+     ],
+     [
+      "Lives",
+      "The five Pec-Men below the display show your remaining lives against the ghost."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

@@ -1,0 +1,196 @@
+{
+ "guide": {
+  "id": "3-jokers",
+  "vps": [
+   "-eBvpIjk0r"
+  ],
+  "title": "3 Jokers",
+  "sub": "Williams · 1970",
+  "source": "Rédigée pour Cyber Pinball d’après le texte de règles rangé dans la table, les extraits du script de la table, relevés par la borne.",
+  "shots": {
+   "1": {
+    "name": "Couloir Ace",
+    "el": "Trigger003",
+    "at": [
+     274,
+     298
+    ]
+   },
+   "2": {
+    "name": "Couloir King",
+    "el": "Trigger004",
+    "at": [
+     375,
+     317
+    ]
+   },
+   "3": {
+    "name": "Couloir Queen",
+    "el": "Trigger005",
+    "at": [
+     474,
+     345
+    ]
+   },
+   "4": {
+    "name": "Couloir Jack",
+    "el": "Trigger006",
+    "at": [
+     571,
+     383
+    ]
+   },
+   "5": {
+    "name": "Couloir Ten",
+    "el": "Trigger007",
+    "at": [
+     675,
+     437
+    ]
+   },
+   "6": {
+    "name": "Couloir Special",
+    "el": "Trigger009",
+    "at": [
+     144,
+     270
+    ]
+   },
+   "7": {
+    "name": "Couloir bas gauche",
+    "el": "Trigger001",
+    "at": [
+     53,
+     1483
+    ]
+   },
+   "8": {
+    "name": "Couloir bas droit",
+    "el": "Trigger002",
+    "at": [
+     805,
+     1482
+    ]
+   },
+   "9": {
+    "name": "Trou central",
+    "el": "Kicker1",
+    "at": [
+     428,
+     919
+    ]
+   },
+   "10": {
+    "name": "Couloir milieu gauche",
+    "el": "Trigger008",
+    "at": [
+     60,
+     1096
+    ]
+   },
+   "11": {
+    "name": "Cibles de la flèche",
+    "el": [
+     "Target003",
+     "Target001",
+     "sw002",
+     "sw001"
+    ],
+    "at": [
+     175,
+     383
+    ]
+   },
+   "12": {
+    "name": "Cible du plot : monter",
+    "el": "Target002",
+    "at": [
+     782,
+     763
+    ]
+   },
+   "13": {
+    "name": "Cibles du plot : baisser",
+    "el": [
+     "Target004",
+     "sw003"
+    ],
+    "at": [
+     771,
+     983
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {
+     "1": "Ace",
+     "2": "King",
+     "3": "Queen",
+     "4": "Jack",
+     "5": "Ten",
+     "6": "Special",
+     "7": "5000",
+     "8": "5000",
+     "9": "5000",
+     "10": "5000",
+     "11": "Flèche",
+     "12": "Plot haut",
+     "13": "Plot bas"
+    },
+    "intro": "Gagne des billes : réunis *les cinq cartes* ou *trois Jokers*. Commence par les couloirs du haut, [1] à [5].",
+    "note": "Au réglage d'origine, chaque Special ajoute une bille."
+   },
+   {
+    "title": "Cartes et Jokers",
+    "tips": [
+     [
+      "Les cinq cartes",
+      "Passe dans les couloirs [1], [2], [3], [4] et [5]. La série complète donne une bille, puis repart à zéro."
+     ],
+     [
+      "Trois Jokers",
+      "Le troisième Joker donne une bille. Le compte des Jokers recommence ensuite."
+     ],
+     [
+      "Special",
+      "Les cibles [11] font avancer la flèche. Quand le Special s'allume, passe en [6] pour gagner une bille. Éteint, ce couloir vaut 10 000 points."
+     ],
+     [
+      "Réserve pleine",
+      "Tu peux monter à 10 billes. Au-delà, une bille gagnée est remplacée par 50 000 points."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Couloirs du bas",
+      "L'Ace [1] allume le couloir [7]. Le Ten [5] allume le couloir [8]. Allumé, chacun vaut 5000 points au lieu de 1000."
+     ],
+     [
+      "Bumpers",
+      "Chaque couloir du haut allume un bumper. Il passe alors de 10 à 100 points."
+     ],
+     [
+      "Gros points",
+      "Le trou [9] et le couloir [10] rapportent 5000 points."
+     ],
+     [
+      "Plot central",
+      "La cible [12] monte le plot entre les flippers. Les cibles [13] le baissent."
+     ],
+     [
+      "Scores et tilt",
+      "Les paliers de score de la carte du tablier donnent aussi une bille. Un tilt te coûte la bille en cours et tes Jokers."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

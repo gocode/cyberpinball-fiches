@@ -1,0 +1,196 @@
+{
+ "guide": {
+  "id": "3-jokers",
+  "vps": [
+   "-eBvpIjk0r"
+  ],
+  "title": "3 Jokers",
+  "sub": "Williams · 1970",
+  "source": "Written for Cyber Pinball based on the rules text stored in the table and script excerpts read from the cabinet.",
+  "shots": {
+   "1": {
+    "name": "Ace lane",
+    "el": "Trigger003",
+    "at": [
+     274,
+     298
+    ]
+   },
+   "2": {
+    "name": "King lane",
+    "el": "Trigger004",
+    "at": [
+     375,
+     317
+    ]
+   },
+   "3": {
+    "name": "Queen lane",
+    "el": "Trigger005",
+    "at": [
+     474,
+     345
+    ]
+   },
+   "4": {
+    "name": "Jack lane",
+    "el": "Trigger006",
+    "at": [
+     571,
+     383
+    ]
+   },
+   "5": {
+    "name": "Ten lane",
+    "el": "Trigger007",
+    "at": [
+     675,
+     437
+    ]
+   },
+   "6": {
+    "name": "Special lane",
+    "el": "Trigger009",
+    "at": [
+     144,
+     270
+    ]
+   },
+   "7": {
+    "name": "Bottom left lane",
+    "el": "Trigger001",
+    "at": [
+     53,
+     1483
+    ]
+   },
+   "8": {
+    "name": "Bottom right lane",
+    "el": "Trigger002",
+    "at": [
+     805,
+     1482
+    ]
+   },
+   "9": {
+    "name": "Center hole",
+    "el": "Kicker1",
+    "at": [
+     428,
+     919
+    ]
+   },
+   "10": {
+    "name": "Middle left lane",
+    "el": "Trigger008",
+    "at": [
+     60,
+     1096
+    ]
+   },
+   "11": {
+    "name": "Arrow targets",
+    "el": [
+     "Target003",
+     "Target001",
+     "sw002",
+     "sw001"
+    ],
+    "at": [
+     175,
+     383
+    ]
+   },
+   "12": {
+    "name": "Post target: raise",
+    "el": "Target002",
+    "at": [
+     782,
+     763
+    ]
+   },
+   "13": {
+    "name": "Post targets: lower",
+    "el": [
+     "Target004",
+     "sw003"
+    ],
+    "at": [
+     771,
+     983
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "The goal",
+    "all": true,
+    "shots": {
+     "1": "Ace",
+     "2": "King",
+     "3": "Queen",
+     "4": "Jack",
+     "5": "Ten",
+     "6": "Special",
+     "7": "5000",
+     "8": "5000",
+     "9": "5000",
+     "10": "5000",
+     "11": "Arrow",
+     "12": "Post up",
+     "13": "Post down"
+    },
+    "intro": "Win balls: collect *all five cards* or *three Jokers*. Start with the upper lanes, [1] to [5].",
+    "note": "In the original setting, each Special adds a ball."
+   },
+   {
+    "title": "Cards and Jokers",
+    "tips": [
+     [
+      "The five cards",
+      "Pass through lanes [1], [2], [3], [4] and [5]. The complete series gives one ball, then resets to zero."
+     ],
+     [
+      "Three Jokers",
+      "The third Joker gives one ball. The Joker count then starts over."
+     ],
+     [
+      "Special",
+      "Targets [11] advance the arrow. When the Special lights up, go through [6] to win a ball. When unlit, this lane is worth 10,000 points."
+     ],
+     [
+      "Full reserve",
+      "You can go up to 10 balls. Beyond that, a ball you would win is replaced by 50,000 points."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Bottom lanes",
+      "The Ace [1] lights lane [7]. The Ten [5] lights lane [8]. When lit, each is worth 5000 points instead of 1000."
+     ],
+     [
+      "Bumpers",
+      "Each upper lane lights a bumper. It then goes from 10 to 100 points."
+     ],
+     [
+      "Big points",
+      "The hole [9] and the lane [10] are worth 5000 points."
+     ],
+     [
+      "Center post",
+      "Target [12] raises the post between the flippers. Targets [13] lower it."
+     ],
+     [
+      "Scores and tilt",
+      "The score thresholds on the playfield card also give a ball. A tilt costs you the current ball and your Jokers."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

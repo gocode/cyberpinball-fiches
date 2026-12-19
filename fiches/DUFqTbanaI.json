@@ -1,0 +1,162 @@
+{
+ "guide": {
+  "id": "mars-attacks-pinball",
+  "vps": [
+   "DUFqTbanaI"
+  ],
+  "title": "Mars Attacks! Pinball",
+  "sub": "Original · 2022",
+  "source": "Rédigée pour Cyber Pinball d’après le texte de règles rangé dans la table.",
+  "shots": {
+   "1": {
+    "name": "Barrière de la soucoupe",
+    "at": [
+     472,
+     564
+    ]
+   },
+   "2": {
+    "name": "Trou de la soucoupe",
+    "el": "sw78",
+    "at": [
+     471,
+     285
+    ]
+   },
+   "3": {
+    "name": "Orbite gauche",
+    "el": "sw74",
+    "at": [
+     50,
+     479
+    ]
+   },
+   "4": {
+    "name": "Rampe gauche",
+    "at": [
+     156,
+     547
+    ]
+   },
+   "5": {
+    "name": "Boucle centrale",
+    "at": [
+     275,
+     550
+    ]
+   },
+   "6": {
+    "name": "Éjecteur droit",
+    "el": "sw37",
+    "at": [
+     648,
+     635
+    ]
+   },
+   "7": {
+    "name": "Rampe droite",
+    "at": [
+     764,
+     597
+    ]
+   },
+   "8": {
+    "name": "Orbite droite",
+    "el": "sw72",
+    "at": [
+     861,
+     624
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {
+     "1": "Ouvrir",
+     "2": "Détruire",
+     "3": "Capture",
+     "4": "Big-O-Beam",
+     "5": "Lock",
+     "6": "Modes",
+     "7": "Tractor",
+     "8": "Blaster"
+    },
+    "intro": "Les Martiens débarquent : *abats leurs soucoupes*, sauve cinq pays, puis pars attaquer Mars.",
+    "note": "Commence par les trois cibles de la barrière [1] pour lancer une Attack Wave."
+   },
+   {
+    "title": "Attack Wave",
+    "steps": [
+     "Abats les trois cibles de la barrière [1] : elle s'abaisse.",
+     "Frappe les cibles cachées derrière pour abîmer la soucoupe.",
+     "Quand elle est assez touchée, vise le trou [2] pour la détruire.",
+     "Sauve les cinq pays pour débloquer l'assaut sur Mars.",
+     "Sur Mars, rouvre la barrière puis mets dix fois la bille dans le trou [2]."
+    ]
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Tire la boucle [5] pour allumer le lock.",
+     "Bloques-y trois billes : le multiball démarre.",
+     "Prends les jackpots aux orbites [3] [8], aux rampes [4] [7] et à la boucle [5].",
+     "Les cinq jackpots allument le Super Jackpot, qui commence à l'orbite gauche [3] puis se déplace."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Martian Attack",
+      "Éteins les cibles qui épellent MARTIAN, puis démarre à l'éjecteur [6]. Touche les quatre Martiens à temps pour un multiball à 2 billes."
+     ],
+     [
+      "Total Annihilation",
+      "Terminer une récompense d'orbite ou de rampe [3] [4] [7] [8] lance un Hurry Up à prendre à la soucoupe."
+     ],
+     [
+      "Multiball 4 billes",
+      "Finis les quatre récompenses : Capture, Big-O-Beam, puis les deux de droite, Tractor Beam et Atomic Blaster. Marque aux rampes et orbites."
+     ],
+     [
+      "Rule the Universe",
+      "Réussis le Super Jackpot et les Super Jets. Lance aussi le multiball des Martiens et celui d'Annihilation."
+     ],
+     [
+      "Le sacre",
+      "Il faut encore conquérir Mars et un combo à 5. Démarre à l'éjecteur [6], puis atteins le score affiché pendant le multiball."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Super Skill Shot",
+      "Garde le batteur gauche enfoncé en lançant, puis réussis un tir à flèche clignotante."
+     ],
+     [
+      "Skill Shot",
+      "Déplace la lumière vers le couloir du haut où passe la bille : bonus +5x."
+     ],
+     [
+      "Extra Ball",
+      "Les Attack Waves l'allument. Va la chercher à l'éjecteur [6]."
+     ],
+     [
+      "Combos",
+      "Enchaîne rampes et boucles tant que les flèches rouges sont allumées."
+     ],
+     [
+      "Super Jets",
+      "Frappe les bumpers autant de fois que l'écran le demande pour de gros points."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}
