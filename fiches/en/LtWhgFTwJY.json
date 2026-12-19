@@ -1,0 +1,84 @@
+{
+ "guide": {
+  "id": "the-grinch-s-how-to-steal-christmas",
+  "vps": [
+   "LtWhgFTwJY"
+  ],
+  "title": "The Grinch's How to Steal Christmas",
+  "sub": "Original · 2025",
+  "source": "Written for Cyber Pinball based on the rules text stored in the table.",
+  "shots": {
+   "1": {
+    "name": "Spruce Bumpers",
+    "el": [
+     "Bumper1",
+     "Bumper2",
+     "Bumper3"
+    ],
+    "at": [
+     481,
+     512
+    ]
+   },
+   "2": {
+    "name": "Upper Lanes",
+    "el": [
+     "sw50",
+     "sw51",
+     "sw52"
+    ],
+    "at": [
+     356,
+     193
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "shots": {
+     "1": "Action",
+     "2": "Ball Return"
+    },
+    "intro": "Climb *Mount Crumpet*, then attack the houses to claim the *JACKPOT*.",
+    "note": "Start with the upper lanes [2]: they light the \"Ball Return\" lanes."
+   },
+   {
+    "title": "The Houses and the JACKPOT",
+    "steps": [
+     "Send the ball to \"Mount Crumpet\": the 5 house targets rise.",
+     "Hit the house targets to advance the star and house lights.",
+     "Keep going until you light the star: the *JACKPOT* is then ready to collect."
+    ]
+   },
+   {
+    "title": "Bonus and Extra Ball",
+    "tips": [
+     [
+      "Bonus Multiplier",
+      "Raise it with the letters M-A-X or by passing under the mountain."
+     ],
+     [
+      "Extra Ball Lights",
+      "Hit the N-O-I-S-E letters to advance them."
+     ],
+     [
+      "Extra Ball",
+      "When the orange Extra Ball target is lit, hit it."
+     ],
+     [
+      "Noise, Noise, Noise",
+      "Aim for it when it is lit to increase your score."
+     ],
+     [
+      "Spruce Bumpers",
+      "The 3 bumpers [1] add animation to the playfield."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

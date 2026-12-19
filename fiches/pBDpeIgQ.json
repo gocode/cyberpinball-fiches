@@ -1,0 +1,134 @@
+{
+ "guide": {
+  "id": "night-of-the-living-dead-68",
+  "vps": [
+   "pBDpeIgQ"
+  ],
+  "title": "Night of the Living Dead '68",
+  "sub": "Original · 2018",
+  "source": "Rédigée pour Cyber Pinball d’après les extraits du script de la table, relevés par la borne.",
+  "shots": {
+   "1": {
+    "name": "Bumper gauche",
+    "el": "Bumper1",
+    "at": [
+     234,
+     531
+    ]
+   },
+   "2": {
+    "name": "Bumper central",
+    "el": "Bumper2",
+    "at": [
+     433,
+     584
+    ]
+   },
+   "3": {
+    "name": "Bumper droit",
+    "el": "Bumper3",
+    "at": [
+     637,
+     534
+    ]
+   },
+   "4": {
+    "name": "Étoile centrale",
+    "el": "StarTrigger1",
+    "at": [
+     433,
+     729
+    ]
+   },
+   "5": {
+    "name": "Cibles de gauche",
+    "el": [
+     "Lefttarget1",
+     "Lefttarget2",
+     "Lefttarget3",
+     "Lefttarget4",
+     "Lefttarget5"
+    ],
+    "at": [
+     203,
+     876
+    ]
+   },
+   "6": {
+    "name": "Cibles de droite",
+    "el": [
+     "Righttarget1",
+     "Righttarget2",
+     "Righttarget3",
+     "Righttarget4",
+     "Righttarget5"
+    ],
+    "at": [
+     662,
+     875
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {
+     "1": "Bumper",
+     "2": "Gros",
+     "3": "Bumper",
+     "4": "Étoile",
+     "5": "Cibles",
+     "6": "Cibles"
+    },
+    "intro": "Marque un maximum de points et *fais doubler ton bonus*. La partie se joue en 3 ou 5 billes, selon le réglage.",
+    "note": "Commence par les rangées de cibles [5] et [6]."
+   },
+   {
+    "title": "Double Bonus",
+    "steps": [
+     "En 5 billes, abats les cinq cibles à gauche [5] *et* les cinq à droite [6].",
+     "En 3 billes, une seule des deux rangées complète suffit.",
+     "Sur ta dernière bille, le Double Bonus est offert d'entrée.",
+     "Au décompte, chaque cran de bonus vaut 1 000 points, ou 2 000 en Double Bonus. Le bonus monte jusqu'à 15 crans."
+    ]
+   },
+   {
+    "title": "Bumpers et étoile",
+    "tips": [
+     [
+      "Bumpers de côté",
+      "[1] et [3] valent 10 points, ou 100 quand ils sont allumés."
+     ],
+     [
+      "Bumper central",
+      "[2] vaut 100 points, ou 1 000 quand il est allumé."
+     ],
+     [
+      "Étoile",
+      "[4] rapporte 100 points et peut faire avancer la lumière allumée sur les cibles."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Replay",
+      "Surveille la carte en bas du plateau : elle concerne les paliers de score à atteindre."
+     ],
+     [
+      "Match",
+      "En fin de partie, un tirage peut t'offrir un crédit si les deux derniers chiffres de ton score tombent juste."
+     ],
+     [
+      "Tilt",
+      "Secoue avec retenue : trois coups rapprochés font tilter la table."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

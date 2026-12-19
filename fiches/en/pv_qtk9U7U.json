@@ -1,0 +1,47 @@
+{
+ "guide": {
+  "id": "terminator-genisys",
+  "vps": [
+   "pv_qtk9U7U"
+  ],
+  "title": "Terminator Genisys",
+  "sub": "Original · 2019",
+  "source": "Written for Cyber Pinball based on the rules text stored in the table.",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Spell *SORCERER* and go for the *multiball* with two balls via the left ramp. The rules are simple: it's all about your aim.",
+    "note": "Start by aiming for the left ramp. That's your priority."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Aim for the left ramp: it leads to the two-ball multiball.",
+     "You can start it again and again: get back to this ramp as soon as possible.",
+     "During multiball, try to raise the multiplier: it can reach 3X, then 5X."
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "SORCERER",
+      "Complete the word to earn a Special. Its reward depends on the post setting."
+     ],
+     [
+      "Drop targets",
+      "They reset after a delay. Hit them in quick succession without hesitating."
+     ],
+     [
+      "A-B-C-D",
+      "Remember to complete this letter series too."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

@@ -1,0 +1,134 @@
+{
+ "guide": {
+  "id": "night-of-the-living-dead-68",
+  "vps": [
+   "pBDpeIgQ"
+  ],
+  "title": "Night of the Living Dead '68",
+  "sub": "Original · 2018",
+  "source": "Written for Cyber Pinball from the table script excerpts, read off the cabinet.",
+  "shots": {
+   "1": {
+    "name": "Left bumper",
+    "el": "Bumper1",
+    "at": [
+     234,
+     531
+    ]
+   },
+   "2": {
+    "name": "Center bumper",
+    "el": "Bumper2",
+    "at": [
+     433,
+     584
+    ]
+   },
+   "3": {
+    "name": "Right bumper",
+    "el": "Bumper3",
+    "at": [
+     637,
+     534
+    ]
+   },
+   "4": {
+    "name": "Center star",
+    "el": "StarTrigger1",
+    "at": [
+     433,
+     729
+    ]
+   },
+   "5": {
+    "name": "Left targets",
+    "el": [
+     "Lefttarget1",
+     "Lefttarget2",
+     "Lefttarget3",
+     "Lefttarget4",
+     "Lefttarget5"
+    ],
+    "at": [
+     203,
+     876
+    ]
+   },
+   "6": {
+    "name": "Right targets",
+    "el": [
+     "Righttarget1",
+     "Righttarget2",
+     "Righttarget3",
+     "Righttarget4",
+     "Righttarget5"
+    ],
+    "at": [
+     662,
+     875
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "The goal",
+    "all": true,
+    "shots": {
+     "1": "Bumper",
+     "2": "Big",
+     "3": "Bumper",
+     "4": "Star",
+     "5": "Targets",
+     "6": "Targets"
+    },
+    "intro": "Score as many points as you can and *make your bonus double*. Play 3 or 5 balls, depending on the setting.",
+    "note": "Start with the target rows [5] and [6]."
+   },
+   {
+    "title": "Double Bonus",
+    "steps": [
+     "In 5-ball play, clear all five left targets [5] *and* all five right targets [6].",
+     "In 3-ball play, completing just one of the two rows is enough.",
+     "On your last ball, Double Bonus is awarded right away.",
+     "At the count, each bonus step is worth 1,000 points, or 2,000 with Double Bonus. The bonus climbs up to 15 steps."
+    ]
+   },
+   {
+    "title": "Bumpers and star",
+    "tips": [
+     [
+      "Side bumpers",
+      "[1] and [3] are worth 10 points, or 100 when lit."
+     ],
+     [
+      "Center bumper",
+      "[2] is worth 100 points, or 1,000 when lit."
+     ],
+     [
+      "Star",
+      "[4] scores 100 points and can advance the lit light across the targets."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Replay",
+      "Watch the card at the bottom of the playfield: it tracks the score thresholds to reach."
+     ],
+     [
+      "Match",
+      "At the end of a game, a draw can award a credit if the last two digits of your score match."
+     ],
+     [
+      "Tilt",
+      "Nudge gently: three hits in quick succession tilt the table."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

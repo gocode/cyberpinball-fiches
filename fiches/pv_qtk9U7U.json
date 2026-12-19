@@ -1,0 +1,47 @@
+{
+ "guide": {
+  "id": "terminator-genisys",
+  "vps": [
+   "pv_qtk9U7U"
+  ],
+  "title": "Terminator Genisys",
+  "sub": "Original · 2019",
+  "source": "Rédigée pour Cyber Pinball d’après le texte de règles rangé dans la table.",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Épelle *SORCERER* et va chercher le *multiball* à deux billes par la rampe gauche. Les règles sont simples : tout se joue à l'adresse.",
+    "note": "Commence par viser la rampe gauche, c'est ta priorité."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Vise la rampe gauche : c'est elle qui mène au multiball à deux billes.",
+     "Tu peux le décrocher encore et encore : reviens à cette rampe dès que possible.",
+     "Pendant le multiball, cherche à faire monter le multiplicateur : il peut atteindre 3X, puis 5X."
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "SORCERER",
+      "Complète le mot pour obtenir un Special. Sa récompense dépend du réglage de la borne."
+     ],
+     [
+      "Cibles tombantes",
+      "Elles se relèvent après un délai. Enchaîne-les sans traîner."
+     ],
+     [
+      "A-B-C-D",
+      "Pense à compléter aussi cette série de lettres."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

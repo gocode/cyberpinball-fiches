@@ -1,0 +1,173 @@
+{
+ "guide": {
+  "id": "the-adventures-of-tintin",
+  "vps": [
+   "wYMjViKbIP"
+  ],
+  "title": "The Adventures of TinTin",
+  "sub": "Original · 2021",
+  "source": "Rédigée pour Cyber Pinball d’après le texte de règles rangé dans la table, les extraits du script de la table, relevés par la borne.",
+  "shots": {
+   "1": {
+    "name": "Cibles tombantes du haut",
+    "el": [
+     "DropTarget4",
+     "DropTarget5",
+     "DropTarget6"
+    ],
+    "at": [
+     216,
+     230
+    ]
+   },
+   "2": {
+    "name": "Cibles tombantes du bas",
+    "el": [
+     "DropTarget1",
+     "DropTarget2",
+     "DropTarget3"
+    ],
+    "at": [
+     391,
+     986
+    ]
+   },
+   "3": {
+    "name": "Trou central",
+    "el": "Kicker1",
+    "at": [
+     596,
+     741
+    ]
+   },
+   "4": {
+    "name": "Trou de gauche",
+    "el": "Kicker2",
+    "at": [
+     106,
+     646
+    ]
+   },
+   "5": {
+    "name": "Trou du haut à gauche",
+    "el": "Kicker3",
+    "at": [
+     320,
+     71
+    ]
+   },
+   "6": {
+    "name": "Cible devant le trou central",
+    "el": "DropTarget7",
+    "at": [
+     595,
+     821
+    ]
+   },
+   "7": {
+    "name": "Cibles fixes du haut",
+    "el": [
+     "HTarget",
+     "Utarget",
+     "Rtarget"
+    ],
+    "at": [
+     405,
+     499
+    ]
+   },
+   "8": {
+    "name": "Cibles fixes du bas",
+    "el": [
+     "R2target",
+     "Ytarget"
+    ],
+    "at": [
+     510,
+     928
+    ]
+   },
+   "9": {
+    "name": "Couloirs du haut",
+    "el": [
+     "Trigger1",
+     "Trigger2",
+     "Trigger3"
+    ],
+    "at": [
+     574,
+     223
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {
+     "1": "Allume",
+     "2": "Allume",
+     "3": "Lock",
+     "4": "Lock",
+     "5": "Jackpot",
+     "6": "Hurry Up",
+     "7": "Hurry Up",
+     "8": "Hurry Up",
+     "9": "Bonus X"
+    },
+    "intro": "Marque un maximum de points. Ton grand objectif : *bloquer deux billes* pour lancer le multiball et viser le jackpot.",
+    "note": "Commence par faire tomber les deux séries de cibles [1] et [2]."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Abats les cibles [1] et [2] pour allumer le lock.",
+     "Bloque une bille dans le trou [3] et une autre dans le trou [4].",
+     "Tire ensuite dans le trou [5] pour lancer le multiball.",
+     "Pendant le multiball, retourne au trou [5] : *jackpot de 250 000 points*.",
+     "Après la perte de deux billes, le jeu normal reprend. Il faut alors compléter les cibles *deux fois* pour rallumer le lock."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Hurry Up",
+      "Touche les cinq cibles fixes [7] et [8]. Tu as alors 15 secondes pour tirer dans un trou ou sur la cible [6]."
+     ],
+     [
+      "Hurry Up et lock",
+      "Si une bille est bloquée dans le trou [4], tu ne peux pas y prendre le Hurry Up."
+     ],
+     [
+      "Monk Protection",
+      "Réussis la rampe 3 fois : les trois sauvegardes restent actives pendant 20 secondes."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Sauvegardes",
+      "Le kickback et la porte de sauvegarde sont actifs au départ. Chacun ne te sauve qu'une fois."
+     ],
+     [
+      "Les rallumer",
+      "Passe dans un couloir de retour. Quand le bouclier violet clignote, touche une cible fixe du bas [8]."
+     ],
+     [
+      "Bonus X",
+      "Complète les trois couloirs [9] pour monter le multiplicateur, jusqu'à 5X. Il repart à zéro à chaque bille."
+     ],
+     [
+      "Extra Ball",
+      "Une bille en plus à 750 000 points, puis à 1 500 000 points."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

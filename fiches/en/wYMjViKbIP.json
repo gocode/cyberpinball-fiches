@@ -1,0 +1,173 @@
+{
+ "guide": {
+  "id": "the-adventures-of-tintin",
+  "vps": [
+   "wYMjViKbIP"
+  ],
+  "title": "The Adventures of TinTin",
+  "sub": "Original · 2021",
+  "source": "Written for Cyber Pinball based on the rules text stored in the table, and on excerpts from the table script, read from the cabinet.",
+  "shots": {
+   "1": {
+    "name": "Drop targets top",
+    "el": [
+     "DropTarget4",
+     "DropTarget5",
+     "DropTarget6"
+    ],
+    "at": [
+     216,
+     230
+    ]
+   },
+   "2": {
+    "name": "Drop targets bottom",
+    "el": [
+     "DropTarget1",
+     "DropTarget2",
+     "DropTarget3"
+    ],
+    "at": [
+     391,
+     986
+    ]
+   },
+   "3": {
+    "name": "Center hole",
+    "el": "Kicker1",
+    "at": [
+     596,
+     741
+    ]
+   },
+   "4": {
+    "name": "Left hole",
+    "el": "Kicker2",
+    "at": [
+     106,
+     646
+    ]
+   },
+   "5": {
+    "name": "Top left hole",
+    "el": "Kicker3",
+    "at": [
+     320,
+     71
+    ]
+   },
+   "6": {
+    "name": "Target in front of center hole",
+    "el": "DropTarget7",
+    "at": [
+     595,
+     821
+    ]
+   },
+   "7": {
+    "name": "Standup targets top",
+    "el": [
+     "HTarget",
+     "Utarget",
+     "Rtarget"
+    ],
+    "at": [
+     405,
+     499
+    ]
+   },
+   "8": {
+    "name": "Standup targets bottom",
+    "el": [
+     "R2target",
+     "Ytarget"
+    ],
+    "at": [
+     510,
+     928
+    ]
+   },
+   "9": {
+    "name": "Top lanes",
+    "el": [
+     "Trigger1",
+     "Trigger2",
+     "Trigger3"
+    ],
+    "at": [
+     574,
+     223
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "The goal",
+    "all": true,
+    "shots": {
+     "1": "Light",
+     "2": "Light",
+     "3": "Lock",
+     "4": "Lock",
+     "5": "Jackpot",
+     "6": "Hurry Up",
+     "7": "Hurry Up",
+     "8": "Hurry Up",
+     "9": "Bonus X"
+    },
+    "intro": "Score as many points as you can. Your main goal: *lock two balls* to start multiball and go for the jackpot.",
+    "note": "Start by knocking down both target banks [1] and [2]."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Clear targets [1] and [2] to light the lock.",
+     "Lock one ball in hole [3] and another in hole [4].",
+     "Then shoot into hole [5] to start multiball.",
+     "During multiball, return to hole [5]: *jackpot of 250,000 points*.",
+     "After losing two balls, normal play resumes. You must then complete the targets *twice* to relight the lock."
+    ]
+   },
+   {
+    "title": "Other modes",
+    "tips": [
+     [
+      "Hurry Up",
+      "Hit all five standup targets [7] and [8]. You then have 15 seconds to shoot into a hole or target [6]."
+     ],
+     [
+      "Hurry Up and lock",
+      "If a ball is locked in hole [4], you cannot take Hurry Up there."
+     ],
+     [
+      "Monk Protection",
+      "Make the ramp 3 times: all three saves stay active for 20 seconds."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Saves",
+      "The kickback and the save gate are active at the start. Each one saves you only once."
+     ],
+     [
+      "Relighting them",
+      "Go through a return lane. When the purple shield flashes, hit a bottom standup target [8]."
+     ],
+     [
+      "Bonus X",
+      "Complete the three lanes [9] to raise the multiplier, up to 5X. It resets to zero on each ball."
+     ],
+     [
+      "Extra Ball",
+      "One extra ball at 750,000 points, then at 1,500,000 points."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}
