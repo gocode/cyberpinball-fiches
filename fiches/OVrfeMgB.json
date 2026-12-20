@@ -1,0 +1,170 @@
+{
+ "guide": {
+  "id": "home-alone",
+  "vps": [
+   "OVrfeMgB"
+  ],
+  "title": "Home Alone",
+  "sub": "Original · 2019",
+  "source": "Rédigée pour Cyber Pinball d’après le texte de règles rangé dans la table, les extraits du script de la table, relevés par la borne.",
+  "shots": {
+   "1": {
+    "name": "Boucle gauche",
+    "el": "LeftLoopTrigger",
+    "at": [
+     61,
+     418
+    ]
+   },
+   "2": {
+    "name": "Entrée pizza",
+    "el": "PizzaEntrance",
+    "at": [
+     311,
+     575
+    ]
+   },
+   "3": {
+    "name": "Boucle droite",
+    "el": "RightLoopTrigger",
+    "at": [
+     865,
+     285
+    ]
+   },
+   "4": {
+    "name": "Cibles de gauche",
+    "el": [
+     "ChristmasTarget1",
+     "ChristmasTarget2",
+     "ChristmasTarget3",
+     "ChristmasTarget4"
+    ],
+    "at": [
+     104,
+     1200
+    ]
+   },
+   "5": {
+    "name": "Cibles de droite",
+    "el": [
+     "ChristmasTarget5",
+     "ChristmasTarget6",
+     "ChristmasTarget7"
+    ],
+    "at": [
+     821,
+     1210
+    ]
+   },
+   "6": {
+    "name": "Spinner",
+    "el": "Spinner",
+    "at": [
+     896,
+     549
+    ]
+   },
+   "7": {
+    "name": "Couloir intérieur gauche",
+    "el": "LeftInlaneTrigger2",
+    "at": [
+     183,
+     1592
+    ]
+   },
+   "8": {
+    "name": "Couloir intérieur droit",
+    "el": "RightInlaneTrigger",
+    "at": [
+     758,
+     1616
+    ]
+   },
+   "9": {
+    "name": "Bumpers",
+    "el": [
+     "Bumper1",
+     "Bumper2",
+     "Bumper3",
+     "Bumper4"
+    ],
+    "at": [
+     180,
+     850
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {
+     "1": "Boucle",
+     "2": "Pizza",
+     "3": "Boucle",
+     "4": "Cibles",
+     "5": "Cibles",
+     "6": "Pièces",
+     "7": "Combo",
+     "8": "Combo",
+     "9": "Points"
+    },
+    "intro": "Marque *le plus de points possible* en profitant des modes, des combos et du bonus de fin de bille.",
+    "note": "Commence par les boucles [1] [3] et les cibles [4] [5]."
+   },
+   {
+    "title": "Les modes",
+    "tips": [
+     [
+      "Défense de la maison",
+      "Pendant ce mode, chaque boucle [1] [3] vaut 50 000 et chaque cible [4] [5] vaut 150 000."
+     ],
+     [
+      "Mode pièges",
+      "Vise les coups allumés parmi [1], [2] et [3]. Chacun rapporte 10 000 fois ton niveau de piège."
+     ],
+     [
+      "Coin Frenzy",
+      "Tire [1] ou [2] quand sa lumière de pièces est allumée : 25 pièces."
+     ],
+     [
+      "Cibles triplées",
+      "Un mode multiplie par 3 la valeur des cibles [4] [5]."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Combos des cibles",
+      "Passe par [7] puis touche une cible [5], ou par [8] puis une cible [4] : 10 000 de plus."
+     ],
+     [
+      "Combos des boucles",
+      "Enchaîne [7] puis la boucle [3], ou [8] puis la boucle [1], pour un bonus de combo."
+     ],
+     [
+      "Pièces",
+      "Le spinner [6] donne 1 000 points et une pièce à chaque tour."
+     ],
+     [
+      "Multiplicateur",
+      "Allume les couloirs du bas pour faire monter le multiplicateur de bonus."
+     ],
+     [
+      "Couloirs et bumpers",
+      "Couloir intérieur : 3 000. Couloir extérieur : 10 000. Bumper [9] : 5 000."
+     ],
+     [
+      "Bille sauvée",
+      "Au lancement, la sauvegarde de bille dure 15 secondes."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

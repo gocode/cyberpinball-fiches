@@ -1,0 +1,162 @@
+{
+ "guide": {
+  "id": "caballeros-del-zodiaco",
+  "vps": [
+   "7R8OrDUn"
+  ],
+  "title": "Caballeros del Zodiaco",
+  "sub": "Original · 2022",
+  "source": "Written for Cyber Pinball from the rules text stored in the table and script excerpts read from the cabinet.",
+  "shots": {
+   "1": {
+    "name": "Lock",
+    "el": "Lock",
+    "at": [
+     440,
+     266
+    ]
+   },
+   "2": {
+    "name": "Left spinner",
+    "el": "Spinner1",
+    "at": [
+     94,
+     782
+    ]
+   },
+   "3": {
+    "name": "Right spinner",
+    "el": "Spinner2",
+    "at": [
+     800,
+     959
+    ]
+   },
+   "4": {
+    "name": "Bumpers",
+    "el": [
+     "Bumper1",
+     "Bumper2",
+     "Bumper3"
+    ],
+    "at": [
+     667,
+     490
+    ]
+   },
+   "5": {
+    "name": "Left target",
+    "el": "Target13",
+    "at": [
+     112,
+     1102
+    ]
+   },
+   "6": {
+    "name": "Right target",
+    "el": "Target1",
+    "at": [
+     810,
+     1245
+    ]
+   },
+   "7": {
+    "name": "Skill shot lane",
+    "el": "sw6",
+    "at": [
+     767,
+     317
+    ]
+   },
+   "8": {
+    "name": "Left outer lane",
+    "el": "sw2",
+    "at": [
+     55,
+     1710
+    ]
+   },
+   "9": {
+    "name": "Right outer lane",
+    "el": "sw5",
+    "at": [
+     812,
+     1709
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "Objective",
+    "all": true,
+    "shots": {
+     "1": "Lock",
+     "2": "Spinner",
+     "3": "Spinner",
+     "4": "Bumpers",
+     "5": "Target",
+     "6": "Target",
+     "7": "Skill",
+     "8": "Save",
+     "9": "Save"
+    },
+    "intro": "Score as many points as you can: win the battles and *lock 3 balls* to start the multiball.",
+    "note": "Start with the skill shot [7], then aim for the lock [1] when its light is on."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "When the lock light is on, send the ball into the lock [1].",
+     "Lock 3 balls this way: the multiball starts.",
+     "When the jackpot flashes at the lock, go back into [1] to collect it."
+    ]
+   },
+   {
+    "title": "Battles",
+    "tips": [
+     [
+      "Spinners",
+      "In one battle, spin [2] and [3]: each spin scores 3,000 extra points."
+     ],
+     [
+      "Meditando",
+      "In another, hit the bumpers [4]: 5,000 extra points per hit."
+     ],
+     [
+      "Battle targets",
+      "In yet another, hit target [5] or [6] when its light flashes: 100,000 points."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "paths": [
+     [
+      "plunger",
+      7
+     ]
+    ],
+    "tips": [
+     [
+      "Skill shot",
+      "At launch, shoot the ball through the skill shot lane [7]."
+     ],
+     [
+      "Outer lanes",
+      "[8] and [9] are worth 50,000 points. If the lane light is on, you gain 5 seconds of ball save."
+     ],
+     [
+      "Ball save",
+      "A ball lost during the ball save is given back to you."
+     ],
+     [
+      "Multipliers",
+      "The bonus and table points multiply up to x5."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

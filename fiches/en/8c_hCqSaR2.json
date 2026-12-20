@@ -1,0 +1,136 @@
+{
+ "guide": {
+  "id": "spooky-wednesday",
+  "vps": [
+   "8c_hCqSaR2"
+  ],
+  "title": "Spooky Wednesday",
+  "sub": "Original · 2024",
+  "source": "Written for Cyber Pinball from excerpts of the table's script, captured from the cabinet.",
+  "shots": {
+   "1": {
+    "name": "Ramp",
+    "el": "Rampentry",
+    "at": [
+     199,
+     828
+    ]
+   },
+   "2": {
+    "name": "Ramp targets",
+    "el": [
+     "LeftRampTarget",
+     "RightRampTarget"
+    ],
+    "at": [
+     225,
+     890
+    ]
+   },
+   "3": {
+    "name": "Center hole",
+    "el": "Golgothkicker1",
+    "at": [
+     607,
+     543
+    ]
+   },
+   "4": {
+    "name": "Left lane",
+    "el": "Trigger14",
+    "at": [
+     90,
+     961
+    ]
+   },
+   "5": {
+    "name": "Right lane",
+    "el": "Trigger2",
+    "at": [
+     889,
+     992
+    ]
+   },
+   "6": {
+    "name": "Kickback targets",
+    "el": [
+     "kickbacktargets1",
+     "kickbacktargets2"
+    ],
+    "at": [
+     360,
+     811
+    ]
+   },
+   "7": {
+    "name": "Bottom lanes",
+    "el": [
+     "LeftOutLaneTrigger",
+     "LeftInLaneTrigger",
+     "RightInLaneTrigger",
+     "RightOutLaneTrigger"
+    ],
+    "at": [
+     118,
+     1515
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "The goal",
+    "all": true,
+    "shots": {
+     "1": "Ramp",
+     "2": "Prepare",
+     "3": "Hyde",
+     "4": "Combo",
+     "5": "Combo",
+     "6": "Kickback",
+     "7": "Save ball"
+    },
+    "intro": "Score as many points as you can in *3 balls*. The ramp pays big during multiball.",
+    "note": "Start with the targets [2], on each side of the ramp entrance [1]."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "With 2 to 4 balls in play, shoot the ramp [1] again and again.",
+     "Each pass scores *250,000 points*."
+    ]
+   },
+   {
+    "title": "Other modes",
+    "tips": [
+     [
+      "Shoot Ramp",
+      "With a single ball, hit the targets [2] on both sides. When the screen shows SHOOT RAMP, aim for the ramp [1]."
+     ],
+     [
+      "Found The Hyde",
+      "The hole [3] can start this sequence when only one ball is in play and the table is ready."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Combo",
+      "Chain the lanes [4] and [5], in either direction. You earn 5,000 points, plus about a tenth of your score."
+     ],
+     [
+      "Save ball",
+      "Outside multiball, light the four bottom lanes [7]: you get 10 seconds of protection."
+     ],
+     [
+      "Kickback",
+      "When lit, it returns the ball that drains on the left. The targets [6] are used to prepare it."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

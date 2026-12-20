@@ -1,0 +1,207 @@
+{
+ "guide": {
+  "id": "marilyn-monroe-tribute",
+  "vps": [
+   "IHCAHdYN7h"
+  ],
+  "title": "Marilyn Monroe Tribute",
+  "sub": "Original · 2022",
+  "source": "Written for Cyber Pinball based on the rules text stored in the table.",
+  "shots": {
+   "1": {
+    "name": "5-target bank",
+    "el": [
+     "sw32",
+     "sw33",
+     "sw34",
+     "sw35",
+     "sw36"
+    ],
+    "at": [
+     107,
+     852
+    ]
+   },
+   "2": {
+    "name": "3-target bank",
+    "el": [
+     "sw28",
+     "sw29",
+     "sw30"
+    ],
+    "at": [
+     509,
+     733
+    ]
+   },
+   "3": {
+    "name": "Right eject hole",
+    "el": "sw27",
+    "at": [
+     885,
+     629
+    ]
+   },
+   "4": {
+    "name": "Spinner",
+    "el": "sw17",
+    "at": [
+     842,
+     328
+    ]
+   },
+   "5": {
+    "name": "Lanes 1-2-3-4",
+    "el": [
+     "sw12",
+     "sw13",
+     "sw14",
+     "sw15"
+    ],
+    "at": [
+     515,
+     240
+    ]
+   },
+   "6": {
+    "name": "Lower left target",
+    "el": "sw39",
+    "at": [
+     66,
+     1122
+    ]
+   },
+   "7": {
+    "name": "Lower right target",
+    "el": "sw40",
+    "at": [
+     811,
+     1108
+    ]
+   },
+   "8": {
+    "name": "Bumpers",
+    "el": [
+     "Bumper1",
+     "Bumper2",
+     "Bumper3"
+    ],
+    "at": [
+     526,
+     505
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "The goal",
+    "all": true,
+    "shots": {
+     "1": "Extra ball",
+     "2": "Super Flash",
+     "3": "Value to collect",
+     "4": "Points",
+     "5": "Multiplier",
+     "6": "Light bumpers",
+     "7": "Return lanes",
+     "8": "1,000 lit"
+    },
+    "intro": "Knock down *both target banks* to climb toward extra ball, specials and Super Flash.",
+    "note": "Start with the 5-target bank [1], and hit it as often as you can."
+   },
+   {
+    "title": "5-target bank",
+    "paths": [
+     [
+      "l",
+      1
+     ],
+     [
+      "l",
+      3
+     ]
+    ],
+    "steps": [
+     "Shoot the lit target on bank [1]: 5,000 points instead of 1,000, plus a bonus advance.",
+     "Knock down all 5: the [3] hole rises to 5,000, then 10,000, then extra ball.",
+     "At 10,000, the spinner [4] and the upper loop passes are worth more.",
+     "Extra ball lit? Hit the bank again: the specials on the outer lanes light up.",
+     "All 5 targets are then worth 5,000 until the end of the ball."
+    ]
+   },
+   {
+    "title": "Super Flash",
+    "paths": [
+     [
+      "r",
+      2
+     ]
+    ],
+    "steps": [
+     "Hit the lit target on bank [2]: 3,000 points instead of 1,000.",
+     "Each completed bank raises the award: Thunder, Lightning, Tempest, then Super Flash.",
+     "Super Flash lit: all 3 targets are worth 3,000.",
+     "Complete it for 50,000 points (or an extra ball, depending on the setting). The series then restarts."
+    ]
+   },
+   {
+    "title": "Other bonuses",
+    "tips": [
+     [
+      "Multiplier",
+      "Lanes [5]: 1-2-3 gives the x2 bonus, 1-2-3-4 the x3. Lanes that are lit without a multiplier earned carry over to the next ball."
+     ],
+     [
+      "Bumpers",
+      "Hit target [6] to light them: 1,000 points per hit on [8]."
+     ],
+     [
+      "Return lanes",
+      "Target [7] lights them: more points and bonuses."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "paths": [
+     [
+      "plunger",
+      5
+     ],
+     [
+      "r",
+      4
+     ],
+     [
+      "l",
+      4
+     ]
+    ],
+    "tips": [
+     [
+      "Launch",
+      "The ball crosses the playfield diagonally, then follows the curve to lanes [5]."
+     ],
+     [
+      "Loops",
+      "Using the upper right flipper, chain loops through the lit spinner [4]. Each loop gets harder."
+     ],
+     [
+      "3-target bank",
+      "From a lower flipper, you risk losing the ball down the outer left lane. Prefer the upper flipper."
+     ],
+     [
+      "Left flipper",
+      "It reaches hole [3], spinner [4] and, on the backhand, all targets on bank [1]."
+     ],
+     [
+      "Nudges",
+      "Once the bumpers are lit, nudge the table skillfully to move the ball from one lane [5] to the other."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

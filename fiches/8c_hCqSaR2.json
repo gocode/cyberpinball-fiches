@@ -1,0 +1,136 @@
+{
+ "guide": {
+  "id": "spooky-wednesday",
+  "vps": [
+   "8c_hCqSaR2"
+  ],
+  "title": "Spooky Wednesday",
+  "sub": "Original · 2024",
+  "source": "Rédigée pour Cyber Pinball d’après les extraits du script de la table, relevés par la borne.",
+  "shots": {
+   "1": {
+    "name": "Rampe",
+    "el": "Rampentry",
+    "at": [
+     199,
+     828
+    ]
+   },
+   "2": {
+    "name": "Cibles de la rampe",
+    "el": [
+     "LeftRampTarget",
+     "RightRampTarget"
+    ],
+    "at": [
+     225,
+     890
+    ]
+   },
+   "3": {
+    "name": "Trou central",
+    "el": "Golgothkicker1",
+    "at": [
+     607,
+     543
+    ]
+   },
+   "4": {
+    "name": "Passage gauche",
+    "el": "Trigger14",
+    "at": [
+     90,
+     961
+    ]
+   },
+   "5": {
+    "name": "Passage droit",
+    "el": "Trigger2",
+    "at": [
+     889,
+     992
+    ]
+   },
+   "6": {
+    "name": "Cibles du kickback",
+    "el": [
+     "kickbacktargets1",
+     "kickbacktargets2"
+    ],
+    "at": [
+     360,
+     811
+    ]
+   },
+   "7": {
+    "name": "Couloirs du bas",
+    "el": [
+     "LeftOutLaneTrigger",
+     "LeftInLaneTrigger",
+     "RightInLaneTrigger",
+     "RightOutLaneTrigger"
+    ],
+    "at": [
+     118,
+     1515
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {
+     "1": "Rampe",
+     "2": "Prépare",
+     "3": "Hyde",
+     "4": "Combo",
+     "5": "Combo",
+     "6": "Kickback",
+     "7": "Sauve-bille"
+    },
+    "intro": "Marque un maximum de points en *3 billes*. La rampe rapporte gros pendant le multiball.",
+    "note": "Commence par les cibles [2], de chaque côté de l'entrée de la rampe [1]."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Avec 2 à 4 billes en jeu, tire la rampe [1] encore et encore.",
+     "Chaque passage rapporte *250 000 points*."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Shoot Ramp",
+      "Avec une seule bille, touche les cibles [2] des deux côtés. Quand l'écran affiche SHOOT RAMP, vise la rampe [1]."
+     ],
+     [
+      "Found The Hyde",
+      "Le trou [3] peut déclencher cette séquence quand une seule bille est en jeu et que la table est prête."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Combo",
+      "Enchaîne les passages [4] et [5], dans un sens ou dans l'autre. Tu gagnes 5 000 points, plus environ un dixième de ton score."
+     ],
+     [
+      "Sauve-bille",
+      "Hors multiball, allume les quatre couloirs du bas [7] : tu obtiens 10 secondes de protection."
+     ],
+     [
+      "Kickback",
+      "Quand il est allumé, il renvoie la bille tombée à gauche. Les cibles [6] servent à le préparer."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}
