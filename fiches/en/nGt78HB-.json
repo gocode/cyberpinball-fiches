@@ -1,0 +1,64 @@
+{
+ "guide": {
+  "id": "alfred-hitchcock-s-psycho",
+  "vps": [
+   "nGt78HB-"
+  ],
+  "title": "Alfred Hitchcock's Psycho",
+  "sub": "Original · 2019",
+  "source": "Written for Cyber Pinball from the rules text stored in the table.",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The goal",
+    "all": true,
+    "intro": "Hit the drop targets to light the big awards: *EXTRA BALL* and *SPECIAL*.",
+    "note": "Start with the guard targets: their first lit award is the EXTRA BALL."
+   },
+   {
+    "title": "Other modes",
+    "tips": [
+     [
+      "FONTE DA JUVENTUDE",
+      "Knock down all the guard targets to advance its lamps. First the EXTRA BALL, then a new race to the SPECIAL."
+     ],
+     [
+      "FONTE award",
+      "When FONTE DA JUVENTUDE gives its lit award, the guard targets stand back up."
+     ],
+     [
+      "PASSAGEM DO ALEM",
+      "Complete the drop targets in one row to light it."
+     ],
+     [
+      "SPECIAL at the exit",
+      "Once PASSAGEM DO ALEM is lit, complete the drop targets again. The ESPECIAL lights at the \"Outside World\" exit."
+     ],
+     [
+      "Time tunnel",
+      "Complete the neighboring drop targets to light it."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Guard arrows",
+      "Loop through PASSAGEM DO ALEM and the upper TUNEL DO TEMP to light them."
+     ],
+     [
+      "Lit targets",
+      "A lit, unprotected target scores 1,000 points and bonus."
+     ],
+     [
+      "Multiplier",
+      "Turn off 1, 2 and 3 to multiply your bonus."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

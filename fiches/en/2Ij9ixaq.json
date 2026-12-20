@@ -1,0 +1,142 @@
+{
+ "guide": {
+  "id": "heineken",
+  "vps": [
+   "2Ij9ixaq"
+  ],
+  "title": "Heineken",
+  "sub": "Original · 2020",
+  "source": "Written for Cyber Pinball from the rules text on the table.",
+  "shots": {
+   "1": {
+    "name": "Spinner",
+    "el": "sw25",
+    "at": [
+     765,
+     697
+    ]
+   },
+   "2": {
+    "name": "Center bumper",
+    "el": "Bumper3",
+    "at": [
+     429,
+     769
+    ]
+   },
+   "3": {
+    "name": "Drop targets",
+    "el": [
+     "sw12",
+     "sw13",
+     "sw14",
+     "sw15"
+    ],
+    "at": [
+     785,
+     945
+    ]
+   },
+   "4": {
+    "name": "Left outlane",
+    "el": "sw34",
+    "at": [
+     51,
+     1418
+    ]
+   },
+   "5": {
+    "name": "Right outlane",
+    "el": "sw33",
+    "at": [
+     807,
+     1418
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "The goal",
+    "all": true,
+    "shots": {
+     "1": "Points",
+     "2": "Points",
+     "3": "Clear",
+     "4": "Special",
+     "5": "Special"
+    },
+    "intro": "Score as much as you can: complete *A-B-C-D-E-F*, clear *all the targets* and build up your bonuses.",
+    "note": "Start with the top hole: it prepares the bonus hole, the center bumper [2] and the spinner [1]."
+   },
+   {
+    "title": "Holes and bonus",
+    "tips": [
+     [
+      "Top hole",
+      "Put the ball in it to light the left or right arrow on the bonus hole. The center bumper [2] and the spinner [1] also go up to 1,000 points."
+     ],
+     [
+      "Bonus hole",
+      "It scores 3,000 points. If an arrow is lit, you also collect the left or right bonus."
+     ],
+     [
+      "Kept bonuses",
+      "Collecting at the bonus hole does not clear them."
+     ],
+     [
+      "Super and Nitro Bonus",
+      "They are paid only when the ball ends up in the drain."
+     ]
+    ]
+   },
+   {
+    "title": "Letters and targets",
+    "tips": [
+     [
+      "A-B-C-D-E-F, 1st time",
+      "Lights the Super Bonus."
+     ],
+     [
+      "A-B-C-D-E-F, 2nd time",
+      "Lights the Nitro Bonus and the Special."
+     ],
+     [
+      "A-B-C-D-E-F, after that",
+      "Each new series gives a Special."
+     ],
+     [
+      "Targets [3], 1st time",
+      "All cleared: 5,000 points."
+     ],
+     [
+      "Targets [3], 2nd time",
+      "Extra ball."
+     ],
+     [
+      "Targets [3], after that",
+      "Each new series gives a Special."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Special at the outlanes",
+      "Raise the left and right bonuses to 15,000 points: the Specials light at [4] and [5]."
+     ],
+     [
+      "Extra ball",
+      "You can earn only one per ball played."
+     ],
+     [
+      "Tilt",
+      "Shake with care: a tilt costs you the current ball."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

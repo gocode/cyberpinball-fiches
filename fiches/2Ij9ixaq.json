@@ -1,0 +1,142 @@
+{
+ "guide": {
+  "id": "heineken",
+  "vps": [
+   "2Ij9ixaq"
+  ],
+  "title": "Heineken",
+  "sub": "Original · 2020",
+  "source": "Rédigée pour Cyber Pinball d’après le texte de règles rangé dans la table.",
+  "shots": {
+   "1": {
+    "name": "Spinner",
+    "el": "sw25",
+    "at": [
+     765,
+     697
+    ]
+   },
+   "2": {
+    "name": "Bumper central",
+    "el": "Bumper3",
+    "at": [
+     429,
+     769
+    ]
+   },
+   "3": {
+    "name": "Cibles à abattre",
+    "el": [
+     "sw12",
+     "sw13",
+     "sw14",
+     "sw15"
+    ],
+    "at": [
+     785,
+     945
+    ]
+   },
+   "4": {
+    "name": "Outlane gauche",
+    "el": "sw34",
+    "at": [
+     51,
+     1418
+    ]
+   },
+   "5": {
+    "name": "Outlane droit",
+    "el": "sw33",
+    "at": [
+     807,
+     1418
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {
+     "1": "Points",
+     "2": "Points",
+     "3": "Abattre",
+     "4": "Special",
+     "5": "Special"
+    },
+    "intro": "Marque un maximum : complète *A-B-C-D-E-F*, abats *toutes les cibles* et fais monter tes bonus.",
+    "note": "Commence par le trou du haut : il prépare le trou bonus, le bumper central [2] et le spinner [1]."
+   },
+   {
+    "title": "Trous et bonus",
+    "tips": [
+     [
+      "Trou du haut",
+      "Mets-y la bille pour allumer les flèches gauche ou droite du trou bonus. Le bumper central [2] et le spinner [1] passent aussi à 1 000 points."
+     ],
+     [
+      "Trou bonus",
+      "Il rapporte 3 000 points. Si une flèche est allumée, tu touches en plus le bonus de gauche ou de droite."
+     ],
+     [
+      "Bonus conservés",
+      "Encaisser au trou bonus ne les efface pas."
+     ],
+     [
+      "Super et Nitro Bonus",
+      "Ils ne sont payés que lorsque la bille finit au drain."
+     ]
+    ]
+   },
+   {
+    "title": "Lettres et cibles",
+    "tips": [
+     [
+      "A-B-C-D-E-F, 1re fois",
+      "Allume le Super Bonus."
+     ],
+     [
+      "A-B-C-D-E-F, 2e fois",
+      "Allume le Nitro Bonus et le Special."
+     ],
+     [
+      "A-B-C-D-E-F, ensuite",
+      "Chaque nouvelle série donne un Special."
+     ],
+     [
+      "Cibles [3], 1re fois",
+      "Toutes abattues : 5 000 points."
+     ],
+     [
+      "Cibles [3], 2e fois",
+      "Extra ball."
+     ],
+     [
+      "Cibles [3], ensuite",
+      "Chaque nouvelle série donne un Special."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Special aux outlanes",
+      "Fais monter les bonus gauche et droit à 15 000 points : les Specials s'allument en [4] et [5]."
+     ],
+     [
+      "Extra ball",
+      "Tu n'en gagnes qu'une au maximum par bille jouée."
+     ],
+     [
+      "Tilt",
+      "Secoue avec mesure : le tilt te coûte la bille en cours."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

@@ -1,0 +1,157 @@
+{
+ "guide": {
+  "id": "whoa-nellie-big-juicy-melons",
+  "vps": [
+   "R8B1EJvx"
+  ],
+  "title": "Whoa Nellie! Big Juicy Melons",
+  "sub": "WhizBang Pinball · 2011",
+  "source": "Written for Cyber Pinball based on the rules text stored in the table, script excerpts read by the cabinet, and the instruction card (workshop copy).",
+  "shots": {
+   "1": {
+    "name": "Top lanes",
+    "el": [
+     "T9",
+     "T10",
+     "T11",
+     "T12"
+    ],
+    "at": [
+     213,
+     324
+    ]
+   },
+   "2": {
+    "name": "Parachute skill shot",
+    "el": "T13",
+    "at": [
+     727,
+     313
+    ]
+   },
+   "3": {
+    "name": "Left melon target",
+    "el": "target2",
+    "at": [
+     268,
+     947
+    ]
+   },
+   "4": {
+    "name": "Right melon target",
+    "el": "target1",
+    "at": [
+     786,
+     927
+    ]
+   },
+   "5": {
+    "name": "Turkey Shot",
+    "el": "Kicker1",
+    "at": [
+     602,
+     697
+    ]
+   },
+   "6": {
+    "name": "Top bumper",
+    "el": "Bumper5",
+    "at": [
+     544,
+     309
+    ]
+   },
+   "7": {
+    "name": "Bottom stars",
+    "el": [
+     "Trigger1",
+     "Trigger2",
+     "Trigger3",
+     "Trigger4"
+    ],
+    "at": [
+     458,
+     1259
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "The goal",
+    "all": true,
+    "shots": {
+     "1": "Light",
+     "2": "Skill shot",
+     "3": "200 lit",
+     "4": "200 lit",
+     "5": "Cash in",
+     "6": "Move the 200",
+     "7": "10 lit"
+    },
+    "intro": "Score *as many points as possible*. Light the bumpers through the top lanes, then cash them in at the Turkey Shot.",
+    "note": "Start with the lanes [1]."
+   },
+   {
+    "title": "Light and cash in",
+    "tips": [
+     [
+      "Top lanes",
+      "Pass through the lanes [1] to light the bumpers and stars of the matching color."
+     ],
+     [
+      "Bumpers and stars",
+      "Once lit, colored bumpers and stars are worth 10 points."
+     ],
+     [
+      "Turkey Shot",
+      "The hole [5] gives 50 points, or 200 if it is lit. It adds 10 points per lit bumper."
+     ],
+     [
+      "The four stars",
+      "Light the four bottom stars [7]: hitting one then scores 100 extra points."
+     ]
+    ]
+   },
+   {
+    "title": "The moving 200",
+    "tips": [
+     [
+      "Melon targets",
+      "At [3] and [4], aim for the center: 50 points, or 200 if it is lit. The side is worth only 5."
+     ],
+     [
+      "200 shot",
+      "It is offered on a melon target or at the Turkey Shot [5]. Check which one is lit before you shoot."
+     ],
+     [
+      "Moving it along",
+      "Each score of 5 or 50 points moves the 200. The return lanes, worth 5 points, do too."
+     ],
+     [
+      "Top bumper",
+      "Hitting it [6] also moves the 200."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Skill shot",
+      "At the start of a ball, aim for the Parachute lane [2]: 200 points when it flashes, 50 otherwise."
+     ],
+     [
+      "Special",
+      "Reach 2000 points, then 3000: each milestone gives a special."
+     ],
+     [
+      "Outer lanes",
+      "A ball that passes through an outer lane scores 50 points."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

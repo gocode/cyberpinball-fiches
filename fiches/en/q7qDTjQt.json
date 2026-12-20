@@ -1,0 +1,181 @@
+{
+ "guide": {
+  "id": "evil-dead-2",
+  "vps": [
+   "q7qDTjQt"
+  ],
+  "title": "Evil Dead 2",
+  "sub": "Original · 2019",
+  "source": "Written for Cyber Pinball based on the rules text stored in the table.",
+  "shots": {
+   "1": {
+    "name": "Right ramp",
+    "at": [
+     872,
+     945
+    ]
+   },
+   "2": {
+    "name": "Left ramp with spinner",
+    "el": "Spinner1",
+    "at": [
+     167,
+     967
+    ]
+   },
+   "3": {
+    "name": "5 bottom targets",
+    "el": [
+     "sw29",
+     "sw28",
+     "sw27",
+     "sw26",
+     "sw25"
+    ],
+    "at": [
+     460,
+     951
+    ]
+   },
+   "4": {
+    "name": "3 left targets",
+    "el": [
+     "sw22",
+     "sw23",
+     "sw24"
+    ],
+    "at": [
+     116,
+     1144
+    ]
+   },
+   "5": {
+    "name": "3 letter targets",
+    "el": [
+     "sw30",
+     "sw15",
+     "sw16"
+    ],
+    "at": [
+     648,
+     762
+    ]
+   },
+   "6": {
+    "name": "5 top targets",
+    "el": [
+     "sw21",
+     "sw20",
+     "sw19",
+     "sw18",
+     "sw17"
+    ],
+    "at": [
+     297,
+     131
+    ]
+   },
+   "7": {
+    "name": "A, R, M targets",
+    "el": [
+     "sw14",
+     "sw13",
+     "sw12"
+    ],
+    "at": [
+     77,
+     290
+    ]
+   },
+   "8": {
+    "name": "Inner lanes",
+    "el": [
+     "sw39",
+     "sw39a"
+    ],
+    "at": [
+     200,
+     1527
+    ]
+   },
+   "9": {
+    "name": "Right outer lane",
+    "el": "sw40a",
+    "at": [
+     982,
+     1537
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "The goal",
+    "all": true,
+    "shots": {
+     "1": "Raise",
+     "2": "Spinner",
+     "3": "Multiplier",
+     "4": "Time",
+     "5": "Letters",
+     "6": "Multiplier",
+     "7": "Letters",
+     "8": "Letters",
+     "9": "Exit"
+    },
+    "intro": "Complete the letters to start the *multiball*, raise the multiplier and build up *Bonus Time*.",
+    "note": "Start with the letters and the 3 left targets [4]."
+   },
+   {
+    "title": "Multiball",
+    "paths": [
+     [
+      "r",
+      1
+     ]
+    ],
+    "steps": [
+     "Complete all the letters: targets [5] and [7], lanes [8].",
+     "Then, enter a door from the upper playfield, reachable via [1] or [2].",
+     "Alternative route: hit the target near [1] that opens the door of lane [9]. Exit that way, then shoot toward the arrow-lit door.",
+     "The 3 stored balls are released. The multiball can also award an Extra Ball."
+    ]
+   },
+   {
+    "title": "Bonus Time",
+    "steps": [
+     "Knock down the 3 targets [4] quickly: the faster you are, the more time you gain, up to 90 seconds.",
+     "This time is played after your last ball. As long as time remains, lost balls are replaced.",
+     "You can still add more while it counts down. A ball entering the stock gives back 3 seconds.",
+     "A multiball started here stops the countdown until all balls are lost."
+    ]
+   },
+   {
+    "title": "Multiplier and tips",
+    "tips": [
+     [
+      "Multiplier",
+      "Knock down the 5 targets of one level ([3] or [6]), then hit the 3 of the other level's series. Maximum x5."
+     ],
+     [
+      "Extra Ball",
+      "Knock down a series of 5 targets in ascending order to activate it on the other level."
+     ],
+     [
+      "Special",
+      "Descending order activates it on the other level: 100,000 points or a credit."
+     ],
+     [
+      "Spinner",
+      "On [2], each turn is worth 300 points, plus 100 per lit letter."
+     ],
+     [
+      "Plunger",
+      "Adjust the plunger: soft for the first door, harder for the second, full power for the main playfield."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

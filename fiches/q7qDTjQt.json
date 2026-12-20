@@ -1,0 +1,181 @@
+{
+ "guide": {
+  "id": "evil-dead-2",
+  "vps": [
+   "q7qDTjQt"
+  ],
+  "title": "Evil Dead 2",
+  "sub": "Original · 2019",
+  "source": "Rédigée pour Cyber Pinball d’après le texte de règles rangé dans la table.",
+  "shots": {
+   "1": {
+    "name": "Rampe droite",
+    "at": [
+     872,
+     945
+    ]
+   },
+   "2": {
+    "name": "Rampe gauche à spinner",
+    "el": "Spinner1",
+    "at": [
+     167,
+     967
+    ]
+   },
+   "3": {
+    "name": "5 cibles du bas",
+    "el": [
+     "sw29",
+     "sw28",
+     "sw27",
+     "sw26",
+     "sw25"
+    ],
+    "at": [
+     460,
+     951
+    ]
+   },
+   "4": {
+    "name": "3 cibles de gauche",
+    "el": [
+     "sw22",
+     "sw23",
+     "sw24"
+    ],
+    "at": [
+     116,
+     1144
+    ]
+   },
+   "5": {
+    "name": "3 cibles à lettres",
+    "el": [
+     "sw30",
+     "sw15",
+     "sw16"
+    ],
+    "at": [
+     648,
+     762
+    ]
+   },
+   "6": {
+    "name": "5 cibles du haut",
+    "el": [
+     "sw21",
+     "sw20",
+     "sw19",
+     "sw18",
+     "sw17"
+    ],
+    "at": [
+     297,
+     131
+    ]
+   },
+   "7": {
+    "name": "Cibles A, R, M",
+    "el": [
+     "sw14",
+     "sw13",
+     "sw12"
+    ],
+    "at": [
+     77,
+     290
+    ]
+   },
+   "8": {
+    "name": "Couloirs intérieurs",
+    "el": [
+     "sw39",
+     "sw39a"
+    ],
+    "at": [
+     200,
+     1527
+    ]
+   },
+   "9": {
+    "name": "Couloir extérieur droit",
+    "el": "sw40a",
+    "at": [
+     982,
+     1537
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {
+     "1": "Monter",
+     "2": "Spinner",
+     "3": "Multiplicateur",
+     "4": "Temps",
+     "5": "Lettres",
+     "6": "Multiplicateur",
+     "7": "Lettres",
+     "8": "Lettres",
+     "9": "Sortie"
+    },
+    "intro": "Complète les lettres pour lancer le *multiball*, fais monter le multiplicateur et engrange du *Bonus Time*.",
+    "note": "Commence par les lettres et les 3 cibles de gauche [4]."
+   },
+   {
+    "title": "Multiball",
+    "paths": [
+     [
+      "r",
+      1
+     ]
+    ],
+    "steps": [
+     "Complète toutes les lettres : cibles [5] et [7], couloirs [8].",
+     "Ensuite, entre dans une porte depuis le plateau du haut, accessible par [1] ou [2].",
+     "Autre voie : touche la cible près de [1] qui ouvre la porte du couloir [9]. Sors par là, puis relance vers la porte à flèche allumée.",
+     "Les 3 billes stockées sont libérées. Le multiball peut aussi offrir une Extra Ball."
+    ]
+   },
+   {
+    "title": "Bonus Time",
+    "steps": [
+     "Abats vite les 3 cibles [4] : plus tu es rapide, plus tu gagnes de temps, jusqu'à 90 secondes.",
+     "Ce temps se joue après ta dernière bille. Tant qu'il reste du temps, les billes perdues sont remplacées.",
+     "Tu peux encore en ajouter pendant qu'il défile. Une bille entrée dans le stock rend 3 secondes.",
+     "Un multiball lancé ici arrête le décompte jusqu'à la perte de toutes les billes."
+    ]
+   },
+   {
+    "title": "Multiplicateur et astuces",
+    "tips": [
+     [
+      "Multiplicateur",
+      "Abats les 5 cibles d'un niveau ([3] ou [6]), puis touche le 3 de la série de l'autre niveau. Maximum x5."
+     ],
+     [
+      "Extra Ball",
+      "Abats une série de 5 cibles dans l'ordre croissant pour l'activer sur l'autre niveau."
+     ],
+     [
+      "Special",
+      "L'ordre décroissant l'active sur l'autre niveau : 100 000 points ou un crédit."
+     ],
+     [
+      "Spinner",
+      "Sur [2], chaque tour vaut 300 points, plus 100 par lettre allumée."
+     ],
+     [
+      "Lancement",
+      "Dose le lanceur : faible pour la première porte, plus fort pour la deuxième, à fond pour le plateau principal."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

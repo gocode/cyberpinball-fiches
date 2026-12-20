@@ -1,0 +1,157 @@
+{
+ "guide": {
+  "id": "jp-s-captain-fantastic",
+  "vps": [
+   "SMWmZjvV"
+  ],
+  "title": "JP's Captain Fantastic",
+  "sub": "Bally · 1976",
+  "source": "Rédigée pour Cyber Pinball d’après le texte de règles rangé dans la table, les extraits du script de la table, relevés par la borne.",
+  "shots": {
+   "1": {
+    "name": "Couloir haut gauche",
+    "el": "sw4",
+    "at": [
+     327,
+     400
+    ]
+   },
+   "2": {
+    "name": "Couloir haut central",
+    "el": "sw5",
+    "at": [
+     431,
+     398
+    ]
+   },
+   "3": {
+    "name": "Couloir haut droit",
+    "el": "sw6",
+    "at": [
+     534,
+     400
+    ]
+   },
+   "4": {
+    "name": "Cinq cibles de gauche",
+    "el": [
+     "Target1",
+     "Target2",
+     "Target3",
+     "Target4",
+     "Target5"
+    ],
+    "at": [
+     133,
+     958
+    ]
+   },
+   "5": {
+    "name": "Bumpers",
+    "el": [
+     "Bumper1",
+     "Bumper2",
+     "Bumper3"
+    ],
+    "at": [
+     431,
+     690
+    ]
+   },
+   "6": {
+    "name": "Couloir droit intérieur",
+    "el": "sw2",
+    "at": [
+     740,
+     1344
+    ]
+   },
+   "7": {
+    "name": "Couloir droit extérieur",
+    "el": "sw3",
+    "at": [
+     806,
+     1345
+    ]
+   },
+   "8": {
+    "name": "Couloir bas gauche",
+    "el": "sw1",
+    "at": [
+     56,
+     1342
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {
+     "1": "Bonus",
+     "2": "Porte",
+     "3": "Bonus",
+     "4": "Points",
+     "5": "Points",
+     "6": "Bonus",
+     "7": "Bonus",
+     "8": "Special"
+    },
+    "intro": "Marque un maximum de points et *fais monter le bonus* : il est compté à la fin de chaque bille.",
+    "note": "Commence par les trois couloirs du haut : [1], [2] et [3]."
+   },
+   {
+    "title": "Bonus et porte",
+    "tips": [
+     [
+      "Bonus",
+      "Chaque cran vaut 1 000 points en fin de bille, jusqu'à 15 crans."
+     ],
+     [
+      "Double Bonus",
+      "Passe dans [1] et [3] quand leur lumière le propose. Avec le Double Bonus, chaque cran compte deux fois."
+     ],
+     [
+      "Porte de droite",
+      "Passe dans [2] allumé : tu ouvres la porte et tu allumes [7]."
+     ],
+     [
+      "Couloir [7] allumé",
+      "Il donne 300 points et 3 crans de bonus, puis la porte se referme."
+     ],
+     [
+      "Couloirs [1] et [3]",
+      "Allumés, ils donnent 300 points et 3 crans de bonus."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Cibles [4]",
+      "Chaque cible vaut 500 points."
+     ],
+     [
+      "Bumpers [5]",
+      "Un bumper allumé vaut 100 points au lieu de 10. Les slingshots changent les bumpers allumés."
+     ],
+     [
+      "Couloirs latéraux du haut",
+      "Ils valent 100 points. Allumés, ils ajoutent aussi un cran de bonus."
+     ],
+     [
+      "Extra Ball",
+      "Le couloir [6] donne 300 points et 3 crans de bonus. Quand l'Extra Ball y est allumée, il te l'offre."
+     ],
+     [
+      "Special",
+      "Passe dans [8] quand le Special y est allumé."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

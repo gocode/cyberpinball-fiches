@@ -1,0 +1,157 @@
+{
+ "guide": {
+  "id": "jp-s-captain-fantastic",
+  "vps": [
+   "SMWmZjvV"
+  ],
+  "title": "JP's Captain Fantastic",
+  "sub": "Bally · 1976",
+  "source": "Written for Cyber Pinball based on the rules text stored in the table, and script excerpts read from the cabinet.",
+  "shots": {
+   "1": {
+    "name": "Upper left lane",
+    "el": "sw4",
+    "at": [
+     327,
+     400
+    ]
+   },
+   "2": {
+    "name": "Upper center lane",
+    "el": "sw5",
+    "at": [
+     431,
+     398
+    ]
+   },
+   "3": {
+    "name": "Upper right lane",
+    "el": "sw6",
+    "at": [
+     534,
+     400
+    ]
+   },
+   "4": {
+    "name": "Five left targets",
+    "el": [
+     "Target1",
+     "Target2",
+     "Target3",
+     "Target4",
+     "Target5"
+    ],
+    "at": [
+     133,
+     958
+    ]
+   },
+   "5": {
+    "name": "Bumpers",
+    "el": [
+     "Bumper1",
+     "Bumper2",
+     "Bumper3"
+    ],
+    "at": [
+     431,
+     690
+    ]
+   },
+   "6": {
+    "name": "Inner right lane",
+    "el": "sw2",
+    "at": [
+     740,
+     1344
+    ]
+   },
+   "7": {
+    "name": "Outer right lane",
+    "el": "sw3",
+    "at": [
+     806,
+     1345
+    ]
+   },
+   "8": {
+    "name": "Lower left lane",
+    "el": "sw1",
+    "at": [
+     56,
+     1342
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "shots": {
+     "1": "Bonus",
+     "2": "Gate",
+     "3": "Bonus",
+     "4": "Points",
+     "5": "Points",
+     "6": "Bonus",
+     "7": "Bonus",
+     "8": "Special"
+    },
+    "intro": "Score as many points as you can and *raise the bonus*: it is counted at the end of each ball.",
+    "note": "Start with the three upper lanes: [1], [2] and [3]."
+   },
+   {
+    "title": "Bonus and Gate",
+    "tips": [
+     [
+      "Bonus",
+      "Each level is worth 1,000 points at the end of the ball, up to 15 levels."
+     ],
+     [
+      "Double Bonus",
+      "Go through [1] and [3] when their light offers it. With Double Bonus, each level counts twice."
+     ],
+     [
+      "Right gate",
+      "Go through [2] when it is lit: you open the gate and light [7]."
+     ],
+     [
+      "Lit lane [7]",
+      "It gives 300 points and 3 bonus levels, then the gate closes again."
+     ],
+     [
+      "Lanes [1] and [3]",
+      "When lit, they give 300 points and 3 bonus levels."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Targets [4]",
+      "Each target is worth 500 points."
+     ],
+     [
+      "Bumpers [5]",
+      "A lit bumper is worth 100 points instead of 10. Slingshots change which bumpers are lit."
+     ],
+     [
+      "Upper side lanes",
+      "They are worth 100 points. When lit, they also add one bonus level."
+     ],
+     [
+      "Extra Ball",
+      "Lane [6] gives 300 points and 3 bonus levels. When the Extra Ball is lit there, it awards you one."
+     ],
+     [
+      "Special",
+      "Go through [8] when the Special is lit there."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

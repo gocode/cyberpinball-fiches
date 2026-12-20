@@ -1,0 +1,64 @@
+{
+ "guide": {
+  "id": "alfred-hitchcock-s-psycho",
+  "vps": [
+   "nGt78HB-"
+  ],
+  "title": "Alfred Hitchcock's Psycho",
+  "sub": "Original · 2019",
+  "source": "Rédigée pour Cyber Pinball d’après le texte de règles rangé dans la table.",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Abats les cibles tombantes pour allumer les grands prix : *EXTRA BALL* et *SPECIAL*.",
+    "note": "Commence par les cibles des gardiens : leur premier prix allumé est l'EXTRA BALL."
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "FONTE DA JUVENTUDE",
+      "Fais tomber toutes les cibles des gardiens pour faire avancer ses lampes. D'abord l'EXTRA BALL, puis une nouvelle course vers le SPECIAL."
+     ],
+     [
+      "Prix de la FONTE",
+      "Quand la FONTE DA JUVENTUDE donne son prix allumé, les cibles des gardiens se relèvent."
+     ],
+     [
+      "PASSAGEM DO ALEM",
+      "Complète les cibles tombantes d'une rangée pour l'allumer."
+     ],
+     [
+      "SPECIAL à la sortie",
+      "Une fois PASSAGEM DO ALEM allumé, complète encore les cibles tombantes. L'ESPECIAL s'allume à la sortie « Outside World »."
+     ],
+     [
+      "Time tunnel",
+      "Complète les cibles tombantes voisines pour l'allumer."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Flèches des gardiens",
+      "Boucle par PASSAGEM DO ALEM et par le TUNEL DO TEMP du haut pour les allumer."
+     ],
+     [
+      "Cibles allumées",
+      "Une cible allumée et non protégée rapporte 1 000 points et du bonus."
+     ],
+     [
+      "Multiplicateur",
+      "Éteins le 1, le 2 et le 3 pour multiplier ton bonus."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}
