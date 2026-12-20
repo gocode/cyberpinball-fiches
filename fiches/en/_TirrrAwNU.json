@@ -1,0 +1,65 @@
+{
+ "guide": {
+  "id": "evel-knievel",
+  "vps": [
+   "_TirrrAwNU"
+  ],
+  "title": "Evel Knievel",
+  "sub": "Bally · 1977",
+  "source": "Written for Cyber Pinball from the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "shots": {},
+    "intro": "Score points and win *free games*: complete the letters and knock down the targets.",
+    "note": "Start with the C, L and E targets on the right: they light the center bumper."
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "C-L-E",
+      "Hit all three targets on the right side. The center bumper lights up and is worth 1,000 points."
+     ],
+     [
+      "C-Y-C-L-E",
+      "Complete the word to light the Special at the outer exit lanes."
+     ],
+     [
+      "Spinners",
+      "Knock down all the targets: the spinners light up in turn for 1,000 points."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "S-U-P-E-R",
+      "Complete the word: you win a free game."
+     ],
+     [
+      "Lane Special",
+      "When an outer lane is lit, shooting through it earns a free game."
+     ],
+     [
+      "Target Special",
+      "When the Target Special is lit, knock them all down for a free game."
+     ],
+     [
+      "Extra ball",
+      "You can only earn one per ball in play."
+     ],
+     [
+      "Tilt",
+      "Don't nudge too hard: a tilt costs you the current ball."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "public"
+}

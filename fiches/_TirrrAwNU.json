@@ -1,0 +1,65 @@
+{
+ "guide": {
+  "id": "evel-knievel",
+  "vps": [
+   "_TirrrAwNU"
+  ],
+  "title": "Evel Knievel",
+  "sub": "Bally · 1977",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {},
+    "intro": "Marque des points et décroche des *parties gratuites* : complète les lettres et fais tomber les cibles.",
+    "note": "Commence par les cibles C, L et E à droite : elles allument le bumper central."
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "C-L-E",
+      "Touche les trois cibles du côté droit. Le bumper central s’allume et vaut 1 000 points."
+     ],
+     [
+      "C-Y-C-L-E",
+      "Complète le mot pour allumer le Special aux couloirs de sortie extérieurs."
+     ],
+     [
+      "Spinners",
+      "Fais tomber toutes les cibles : les spinners s’allument à tour de rôle pour 1 000 points."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "S-U-P-E-R",
+      "Complète le mot : tu gagnes une partie gratuite."
+     ],
+     [
+      "Special des couloirs",
+      "Quand un couloir extérieur est allumé, y passer rapporte une partie gratuite."
+     ],
+     [
+      "Special des cibles",
+      "Quand le Special des cibles est allumé, fais-les toutes tomber pour une partie gratuite."
+     ],
+     [
+      "Extra ball",
+      "Tu ne peux en gagner qu’une par bille en jeu."
+     ],
+     [
+      "Tilt",
+      "Ne secoue pas trop : un tilt te coûte la bille en cours."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "public"
+}

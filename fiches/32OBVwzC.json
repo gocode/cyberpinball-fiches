@@ -1,0 +1,60 @@
+{
+ "guide": {
+  "id": "v-1",
+  "vps": [
+   "32OBVwzC"
+  ],
+  "title": "V.1",
+  "sub": "IDSA · 1986",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Réussis la *combinaison des 5 cibles*, encore et encore. Chaque réussite vise une récompense plus forte, jusqu’au Special.",
+    "note": "Commence par les 5 cibles, et surveille le couloir central du haut."
+   },
+   {
+    "title": "Les 5 cibles",
+    "tips": [
+     [
+      "1re combinaison",
+      "Elle met le Double Bonus en jeu au couloir supérieur gauche."
+     ],
+     [
+      "2e combinaison",
+      "Elle met le Triple Bonus en jeu au couloir supérieur gauche."
+     ],
+     [
+      "3e combinaison",
+      "Elle met l’Extra Ball en jeu au couloir supérieur droit."
+     ],
+     [
+      "4e combinaison",
+      "Elle met le Special en jeu au couloir inférieur gauche."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Couloir central du haut",
+      "Passe-y pour allumer d’un coup toute la combinaison des cibles. Quand il est allumé, il vaut 50 000 points."
+     ],
+     [
+      "Billes captives",
+      "Frappe-les pour allumer les bumpers gauche et droit, ainsi que les couloirs à 10 000 points qui leur correspondent."
+     ],
+     [
+      "Bonus",
+      "Il monte de façon aléatoire : ne compte pas sur un tir précis pour le faire grimper."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "public"
+}

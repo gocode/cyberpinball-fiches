@@ -1,0 +1,56 @@
+{
+ "guide": {
+  "id": "odin-deluxe",
+  "vps": [
+   "nOG72009"
+  ],
+  "title": "Odin Deluxe",
+  "sub": "Sonic · 1985",
+  "source": "Written for Cyber Pinball from an instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "You have 3 balls. *Hit the drop targets* to light lanes A to E, then grow your bonus.",
+    "note": "Start with the drop targets."
+   },
+   {
+    "title": "Lanes and Bonus",
+    "tips": [
+     [
+      "Lanes A to E",
+      "Drop targets light them. A lit lane pays more and advances the bonus."
+     ],
+     [
+      "Double and triple bonus",
+      "Aim for the upper-left lane to light these multipliers."
+     ],
+     [
+      "Target values",
+      "That same upper-left lane also lets you collect the values of lit targets."
+     ],
+     [
+      "End of ball",
+      "The accumulated bonus is counted at the end of each ball."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Middle right lane",
+      "It pays 10,000 to 50,000 points."
+     ],
+     [
+      "Extra ball",
+      "When it is lit, go get it through this middle right lane."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "public"
+}

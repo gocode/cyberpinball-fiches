@@ -1,0 +1,56 @@
+{
+ "guide": {
+  "id": "odin-deluxe",
+  "vps": [
+   "nOG72009"
+  ],
+  "title": "Odin Deluxe",
+  "sub": "Sonic · 1985",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Tu as 3 billes. *Abats les cibles tombantes* pour allumer les couloirs A à E, puis fais grossir ton bonus.",
+    "note": "Commence par les cibles tombantes."
+   },
+   {
+    "title": "Couloirs et bonus",
+    "tips": [
+     [
+      "Couloirs A à E",
+      "Les cibles tombantes les allument. Un couloir allumé paie davantage et fait avancer le bonus."
+     ],
+     [
+      "Double et triple bonus",
+      "Vise le couloir en haut à gauche pour allumer ces multiplicateurs."
+     ],
+     [
+      "Valeurs des cibles",
+      "Ce même couloir en haut à gauche te fait aussi encaisser les valeurs de cibles allumées."
+     ],
+     [
+      "Fin de bille",
+      "Le bonus accumulé t’est compté à la fin de chaque bille."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Couloir du milieu à droite",
+      "Il rapporte de 10 000 à 50 000 points."
+     ],
+     [
+      "Extra ball",
+      "Quand elle est allumée, va la chercher dans ce couloir du milieu à droite."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "public"
+}
