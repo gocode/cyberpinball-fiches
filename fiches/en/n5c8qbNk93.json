@@ -1,0 +1,61 @@
+{
+ "guide": {
+  "id": "predator",
+  "vps": [
+   "n5c8qbNk93"
+  ],
+  "title": "Predator",
+  "sub": "Original · 2023",
+  "source": "Written for Cyber Pinball from the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The goal",
+    "all": true,
+    "shots": {},
+    "intro": "Score as many points as you can and aim for the *Special*: it is worth an extra ball or 50,000 points.",
+    "note": "Start by lighting two stars: the Special arrow lights up."
+   },
+   {
+    "title": "Get the Special",
+    "tips": [
+     [
+      "200,000",
+      "Light two stars to activate the Special arrow. Then complete the \"200,000\" series while it is lit."
+     ],
+     [
+      "Fight for Life",
+      "When the Special is lit, complete \"Fight for Life\" to collect it."
+     ],
+     [
+      "Left lane",
+      "If the Special is lit there, shoot the ball into the left lane."
+     ]
+    ]
+   },
+   {
+    "title": "Extra ball and tips",
+    "tips": [
+     [
+      "Extra ball",
+      "Watch the left lane. When lit for the extra ball, it gives an extra ball or 25,000 points."
+     ],
+     [
+      "Limit",
+      "This reward is limited to once per ball played."
+     ],
+     [
+      "Tilt",
+      "Nudge with care: a tilt costs you the current ball."
+     ],
+     [
+      "Players",
+      "The table plays 1 to 4 players."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "public"
+}

@@ -1,0 +1,60 @@
+{
+ "guide": {
+  "id": "mundial-90",
+  "vps": [
+   "0uOrXXIB"
+  ],
+  "title": "Mundial 90",
+  "sub": "Inder · 1990",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Réunis les numéros *1 à 5* pour ouvrir les *extra balls* et les *specials*. Chaque combinaison de numéros désigne l’endroit à viser.",
+    "note": "Commence par le 1 et le 2 : ils mènent à une extra ball sur la bille captive."
+   },
+   {
+    "title": "Extra balls",
+    "tips": [
+     [
+      "Avec 1 et 2",
+      "Va chercher l’extra ball sur la bille captive."
+     ],
+     [
+      "Avec 1 et 3",
+      "L’extra ball t’attend sur le plateau supérieur."
+     ],
+     [
+      "Avec 3 et 4",
+      "Passe par le couloir en bas à droite pour l’extra ball."
+     ],
+     [
+      "De 1 à 5",
+      "Vise la cible placée derrière la rangée de cibles pour l’extra ball."
+     ]
+    ]
+   },
+   {
+    "title": "Specials",
+    "tips": [
+     [
+      "Avec 3 et 5",
+      "Le special se prend sur le plateau supérieur."
+     ],
+     [
+      "De 1 à 5",
+      "Le special se joue sur la cible centrale et sur la cible en bas à droite."
+     ],
+     [
+      "Au score",
+      "Atteins 4.000.000 points pour décrocher un special."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "public"
+}

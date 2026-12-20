@@ -1,0 +1,44 @@
+{
+ "guide": {
+  "id": "black-sheep-squadron",
+  "vps": [
+   "OxHnb-rI"
+  ],
+  "title": "Black Sheep Squadron",
+  "sub": "Astro Games · 1979",
+  "source": "Written for Cyber Pinball from the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "shots": {},
+    "intro": "Light up the *SQUADRON* lights: that's the table's big prize, *100,000 points*.",
+    "note": "Start by aiming for the SQUADRON lights, then use the top hole."
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Top hole",
+      "Send the ball into it: you score 5,000 points and also collect the award lit at that moment."
+     ],
+     [
+      "Special",
+      "When the Special is lit, send the ball through its lane: 10,000 points."
+     ],
+     [
+      "Extra ball",
+      "You can win at most one per ball in play."
+     ],
+     [
+      "Tilt",
+      "Nudge with care: a tilt costs you the current ball and the accumulated bonus."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "public"
+}

@@ -1,0 +1,60 @@
+{
+ "guide": {
+  "id": "mundial-90",
+  "vps": [
+   "0uOrXXIB"
+  ],
+  "title": "Mundial 90",
+  "sub": "Inder · 1990",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Gather the numbers *1 to 5* to open the *extra balls* and *specials*. Each combination of numbers points to the shot to aim for.",
+    "note": "Start with 1 and 2: they lead to an extra ball on the captive ball."
+   },
+   {
+    "title": "Extra Balls",
+    "tips": [
+     [
+      "With 1 and 2",
+      "Go for the extra ball on the captive ball."
+     ],
+     [
+      "With 1 and 3",
+      "The extra ball awaits you on the upper playfield."
+     ],
+     [
+      "With 3 and 4",
+      "Go through the bottom-right lane for the extra ball."
+     ],
+     [
+      "From 1 to 5",
+      "Aim for the target placed behind the row of targets for the extra ball."
+     ]
+    ]
+   },
+   {
+    "title": "Specials",
+    "tips": [
+     [
+      "With 3 and 5",
+      "The special is taken on the upper playfield."
+     ],
+     [
+      "From 1 to 5",
+      "The special is played on the center target and the bottom-right target."
+     ],
+     [
+      "By Score",
+      "Reach 4,000,000 points to earn a special."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "public"
+}

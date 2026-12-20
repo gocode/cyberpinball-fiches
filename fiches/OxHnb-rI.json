@@ -1,0 +1,44 @@
+{
+ "guide": {
+  "id": "black-sheep-squadron",
+  "vps": [
+   "OxHnb-rI"
+  ],
+  "title": "Black Sheep Squadron",
+  "sub": "Astro Games · 1979",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {},
+    "intro": "Allume les lumières *SQUADRON* : c’est le gros lot de la table, *100 000 points*.",
+    "note": "Commence par viser les lumières SQUADRON, puis profite du trou du haut."
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Trou du haut",
+      "Envoie la bille dedans : tu marques 5 000 points et tu touches en plus l’avantage allumé à ce moment-là."
+     ],
+     [
+      "Special",
+      "Quand le Special est allumé, fais passer la bille par son couloir : 10 000 points."
+     ],
+     [
+      "Extra ball",
+      "Tu ne peux en gagner qu’une au maximum par bille en jeu."
+     ],
+     [
+      "Tilt",
+      "Secoue avec mesure : un tilt te coûte la bille en cours et le bonus accumulé."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "public"
+}

@@ -1,0 +1,85 @@
+{
+ "guide": {
+  "id": "charlie-s-angels",
+  "vps": [
+   "yxmGmEGyFk"
+  ],
+  "title": "Charlie's Angels",
+  "sub": "Gottlieb · 1979",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "You have 3 balls. *Raise the bonus multiplier* and the bonus value to score big.",
+    "note": "Start with the letters C-H-I-C and the red targets: both advance the multiplier."
+   },
+   {
+    "title": "Letters and Targets",
+    "tips": [
+     [
+      "C-H-I-C",
+      "Complete all four letters: the multiplier advances, the Special lights up alternately, and the C lanes reset to zero."
+     ],
+     [
+      "H and I",
+      "Either one resets the white targets to zero and raises their value."
+     ],
+     [
+      "White targets",
+      "Complete the set to raise the value of the red targets."
+     ],
+     [
+      "Red targets",
+      "Each one lights the matching rollover button. The full set advances the multiplier and resets to zero."
+     ]
+    ]
+   },
+   {
+    "title": "Multiplier",
+    "tips": [
+     [
+      "At 2X",
+      "The Bullseye target lights up to advance the multiplier."
+     ],
+     [
+      "At 3X",
+      "Hit the indicated red target to advance the multiplier."
+     ],
+     [
+      "At 4X",
+      "Hit the indicated white target to advance the multiplier."
+     ],
+     [
+      "At 5X",
+      "Complete the red targets to score the indicated bonus."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Extra Ball",
+      "With a bonus of at least 11 000, the H letter lights the Extra Ball on the white targets."
+     ],
+     [
+      "Score Bonus",
+      "With a bonus of at least 11 000, the Bullseye target lights up to collect the bonus."
+     ],
+     [
+      "Tilt",
+      "A tilt does not eliminate you from the game."
+     ],
+     [
+      "Lottery",
+      "At the end of the game, if the last two digits of your score match the number shown on the backbox, you win a free game."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "public"
+}

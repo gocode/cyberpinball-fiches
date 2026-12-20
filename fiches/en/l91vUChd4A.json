@@ -1,0 +1,56 @@
+{
+ "guide": {
+  "id": "bow-and-arrow-ss",
+  "vps": [
+   "l91vUChd4A"
+  ],
+  "title": "Bow and Arrow (SS)",
+  "sub": "Bally · 1974",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The goal",
+    "all": true,
+    "intro": "Score as many points as you can and *raise your bonus to 10,000*. That threshold opens the extra ball and the special.",
+    "note": "Start by aiming for the letters *A, B, C and D*."
+   },
+   {
+    "title": "A-B-C-D",
+    "tips": [
+     [
+      "Double bonus",
+      "Complete the four letters A, B, C and D: the bonus counted when the ball drains is then doubled."
+     ],
+     [
+      "Bumpers",
+      "Hit a lettered target to light the bumper that matches it. Once lit, it scores 100 points."
+     ]
+    ]
+   },
+   {
+    "title": "At 10,000 bonus",
+    "tips": [
+     [
+      "Extra ball",
+      "The center target lights in alternation. Hit it while it is lit to win a ball. Only one extra ball per ball played."
+     ],
+     [
+      "Special",
+      "The exit lanes light in alternation. Send the ball through the lit one to score the special."
+     ],
+     [
+      "Special value",
+      "Depending on the machine setting, it awards either a free game or an extra ball."
+     ],
+     [
+      "Tilt",
+      "Nudge with care: a tilt costs you the ball in play."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "public"
+}

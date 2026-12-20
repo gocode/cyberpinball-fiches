@@ -1,0 +1,61 @@
+{
+ "guide": {
+  "id": "predator",
+  "vps": [
+   "n5c8qbNk93"
+  ],
+  "title": "Predator",
+  "sub": "Original · 2023",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {},
+    "intro": "Marque le plus de points possible et vise le *Special* : il vaut une bille en plus ou 50 000 points.",
+    "note": "Commence par allumer deux étoiles : la flèche du Special s’allume."
+   },
+   {
+    "title": "Décrocher le Special",
+    "tips": [
+     [
+      "200,000",
+      "Allume deux étoiles pour activer la flèche Special. Termine ensuite la série « 200,000 » pendant qu’elle brille."
+     ],
+     [
+      "Fight for Life",
+      "Quand le Special est allumé, complète « Fight for Life » pour le toucher."
+     ],
+     [
+      "Couloir gauche",
+      "Si le Special y est allumé, fais passer la bille dans le couloir de gauche."
+     ]
+    ]
+   },
+   {
+    "title": "Extra ball et astuces",
+    "tips": [
+     [
+      "Extra ball",
+      "Surveille le couloir de gauche. Allumé pour l’extra ball, il donne une bille en plus ou 25 000 points."
+     ],
+     [
+      "Limite",
+      "Cette récompense est limitée à une fois par bille jouée."
+     ],
+     [
+      "Tilt",
+      "Secoue avec mesure : un tilt te coûte la bille en cours."
+     ],
+     [
+      "Joueurs",
+      "La table se joue de 1 à 4."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "public"
+}

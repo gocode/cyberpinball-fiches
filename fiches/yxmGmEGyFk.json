@@ -1,0 +1,85 @@
+{
+ "guide": {
+  "id": "charlie-s-angels",
+  "vps": [
+   "yxmGmEGyFk"
+  ],
+  "title": "Charlie's Angels",
+  "sub": "Gottlieb · 1979",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Tu as 3 billes. *Fais monter le multiplicateur de bonus* et la valeur du bonus pour décrocher gros.",
+    "note": "Commence par les lettres C-H-I-C et par les cibles rouges : les deux font avancer le multiplicateur."
+   },
+   {
+    "title": "Lettres et cibles",
+    "tips": [
+     [
+      "C-H-I-C",
+      "Complète les quatre lettres : le multiplicateur avance, le Special s’allume en alternance et les passages C repartent à zéro."
+     ],
+     [
+      "H et I",
+      "L’une ou l’autre relève les cibles blanches à zéro et augmente leur valeur."
+     ],
+     [
+      "Cibles blanches",
+      "Complète la série pour augmenter la valeur des cibles rouges."
+     ],
+     [
+      "Cibles rouges",
+      "Chacune allume le bouton de passage qui lui correspond. La série complète avance le multiplicateur et repart à zéro."
+     ]
+    ]
+   },
+   {
+    "title": "Multiplicateur",
+    "tips": [
+     [
+      "À 2X",
+      "La cible Bullseye s’allume pour avancer le multiplicateur."
+     ],
+     [
+      "À 3X",
+      "Vise la cible rouge indiquée pour avancer le multiplicateur."
+     ],
+     [
+      "À 4X",
+      "Vise la cible blanche indiquée pour avancer le multiplicateur."
+     ],
+     [
+      "À 5X",
+      "Complète les cibles rouges pour marquer le bonus indiqué."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Extra Ball",
+      "Avec un bonus d’au moins 11 000, la lettre H allume l’Extra Ball sur les cibles blanches."
+     ],
+     [
+      "Score Bonus",
+      "Avec un bonus d’au moins 11 000, la cible Bullseye s’allume pour encaisser le bonus."
+     ],
+     [
+      "Tilt",
+      "Un tilt ne t’élimine pas de la partie."
+     ],
+     [
+      "Loterie",
+      "En fin de partie, si les deux derniers chiffres de ton score tombent sur le numéro affiché au fronton, tu gagnes une partie gratuite."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "public"
+}

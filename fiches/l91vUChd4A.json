@@ -1,0 +1,56 @@
+{
+ "guide": {
+  "id": "bow-and-arrow-ss",
+  "vps": [
+   "l91vUChd4A"
+  ],
+  "title": "Bow and Arrow (SS)",
+  "sub": "Bally · 1974",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Marque un maximum de points et *fais monter ton bonus jusqu’à 10,000*. C’est ce palier qui ouvre l’extra ball et le special.",
+    "note": "Commence par viser les lettres *A, B, C et D*."
+   },
+   {
+    "title": "A-B-C-D",
+    "tips": [
+     [
+      "Bonus doublé",
+      "Complète les quatre lettres A, B, C et D : le bonus compté quand la bille se perd vaut alors le double."
+     ],
+     [
+      "Bumpers",
+      "Touche une cible à lettre pour allumer le bumper qui lui correspond. Allumé, il rapporte 100 points."
+     ]
+    ]
+   },
+   {
+    "title": "À 10,000 de bonus",
+    "tips": [
+     [
+      "Extra ball",
+      "La cible centrale s’allume en alternance. Touche-la quand elle est allumée pour gagner une bille. Une seule extra ball par bille jouée."
+     ],
+     [
+      "Special",
+      "Les couloirs de sortie s’allument en alternance. Fais passer la bille dans celui qui est allumé pour marquer le special."
+     ],
+     [
+      "Valeur du special",
+      "Selon le réglage de la machine, il donne une partie gratuite ou une extra ball."
+     ],
+     [
+      "Tilt",
+      "Secoue avec mesure : un tilt te coûte la bille en cours."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "public"
+}
