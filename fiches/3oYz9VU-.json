@@ -1,0 +1,235 @@
+{
+ "guide": {
+  "id": "jet-set-radio-pinball",
+  "vps": [
+   "3oYz9VU-"
+  ],
+  "title": "Jet Set Radio Pinball",
+  "sub": "Original · 2020",
+  "source": "Rédigée pour Cyber Pinball d’après le texte de règles rangé dans la table, les extraits du script de la table, relevés par la borne.",
+  "shots": {
+   "1": {
+    "name": "Boucle droite",
+    "el": "RightLoopTrigger",
+    "at": [
+     865,
+     285
+    ]
+   },
+   "2": {
+    "name": "Boucle gauche",
+    "el": "LeftLoopTrigger",
+    "at": [
+     61,
+     418
+    ]
+   },
+   "3": {
+    "name": "Trou central",
+    "el": "CatchHole",
+    "at": [
+     316,
+     983
+    ]
+   },
+   "4": {
+    "name": "Trou Venusaur",
+    "el": "VenusaurHole",
+    "at": [
+     695,
+     275
+    ]
+   },
+   "5": {
+    "name": "Rampe droite",
+    "el": "RightRampDone",
+    "at": [
+     563,
+     348
+    ]
+   },
+   "6": {
+    "name": "Rampe centrale",
+    "el": "CenterRampDone",
+    "at": [
+     149,
+     193
+    ]
+   },
+   "7": {
+    "name": "Trou des œufs",
+    "el": "EggHole",
+    "at": [
+     403,
+     268
+    ]
+   },
+   "8": {
+    "name": "Cibles œufs",
+    "el": [
+     "EggTarget1",
+     "EggTarget2",
+     "EggTarget3",
+     "EggTarget4"
+    ],
+    "at": [
+     222,
+     292
+    ]
+   },
+   "9": {
+    "name": "Spinner",
+    "el": "Spinner",
+    "at": [
+     896,
+     549
+    ]
+   },
+   "10": {
+    "name": "Pokemon Center",
+    "el": "PokemonCenter",
+    "at": [
+     279,
+     37
+    ]
+   },
+   "11": {
+    "name": "Cibles Pikachu gauches",
+    "el": [
+     "PikaTarget1",
+     "PikaTarget2",
+     "PikaTarget3"
+    ],
+    "at": [
+     100,
+     1214
+    ]
+   },
+   "12": {
+    "name": "Cibles Pikachu droites",
+    "el": [
+     "PikaTarget4",
+     "PikaTarget5",
+     "PikaTarget6"
+    ],
+    "at": [
+     821,
+     1209
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {
+     "1": "Niveau",
+     "2": "Pokémon",
+     "3": "Capture",
+     "4": "Lock",
+     "5": "Jackpot",
+     "6": "Frenzy",
+     "7": "Éclosion",
+     "8": "Œufs",
+     "9": "Pièces",
+     "10": "Bille",
+     "11": "Pikachu",
+     "12": "Pikachu"
+    },
+    "intro": "Marque le plus possible : *fais éclore des œufs et capture des Pokémon*, c'est ce qui rapporte le plus.",
+    "note": "Commence par la boucle droite [1] pour monter ton niveau, puis vise le trou central [3]."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Bloque 3 billes pour lancer le Venusaur multiball, au trou [4].",
+     "Pendant un multiball, monte les rampes pour prendre les Jackpots.",
+     "Le Jackpot part de 250 000 et grimpe de 100 000 à chaque prise.",
+     "Pendant le Venusaur multiball, vise le Super Jackpot : Jackpot multiplié par ton niveau.",
+     "La machine à sous peut aussi lancer ce multiball."
+    ]
+   },
+   {
+    "title": "Capture et œufs",
+    "tips": [
+     [
+      "Catch'em",
+      "Avec au moins 2 lumières de niveau, le trou [3] lance le mode. Touche les lumières de capture en 2 minutes. Perdre la bille l'arrête."
+     ],
+     [
+      "Points de capture",
+      "10 000 × niveau par lumière, puis 250 000 × niveau à la capture."
+     ],
+     [
+      "Egg Mode",
+      "Cibles [8] à 20 000, les 4 donnent 200 000. Finis au trou pour l'éclosion : 3 000 000."
+     ],
+     [
+      "Machine à sous",
+      "Sinon, le trou [3] la lance : prix ou modes spéciaux. La boucle [2] change le Pokémon actif."
+     ],
+     [
+      "Extra Ball",
+      "Elle s'allume après 5 Pokémon capturés, ou par la machine à sous."
+     ]
+    ]
+   },
+   {
+    "title": "Modes chrono",
+    "tips": [
+     [
+      "Charizard",
+      "Après 3 œufs éclos ou par la machine à sous. 2 minutes, 500 000 à chaque passage dans l'entrée."
+     ],
+     [
+      "Pikachu",
+      "2 minutes : les cibles [11] et [12] clignotent et valent le triple."
+     ],
+     [
+      "Coin Frenzy",
+      "3 tirs dans la rampe [6] ou machine à sous. 2 minutes : vise les lumières « collect », 50 pièces chacune."
+     ],
+     [
+      "Loop Bonus",
+      "Par la machine à sous seulement. 2 minutes, un Jackpot par boucle."
+     ],
+     [
+      "Ramp Bonus",
+      "Par la machine à sous seulement. 2 minutes, un Jackpot par rampe réussie."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Pièces",
+      "Spinner [9] et couloirs en donnent. Avec 250, va au Pokemon Center [10] améliorer ta bille."
+     ],
+     [
+      "Combos gauche",
+      "Couloir intérieur gauche puis [1] : 20 000, ou [12] : 10 000. Couloir extérieur gauche puis [5] : 20 000."
+     ],
+     [
+      "Combos droite",
+      "Couloir intérieur droit puis [11] : 10 000, ou la boucle [2] pour un combo."
+     ],
+     [
+      "Multiplicateur",
+      "Allume tous les couloirs du bas pour monter le multiplicateur de bonus, sans limite."
+     ],
+     [
+      "Bonus",
+      "Pokémon capturé : 50 000. Œuf éclos : 100 000. 100 coups de bumpers : 100 000."
+     ],
+     [
+      "Dernière bille",
+      "Chaque pièce restante ajoute 1 000 au score final."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

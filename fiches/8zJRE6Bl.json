@@ -1,0 +1,81 @@
+{
+ "guide": {
+  "id": "mortal-kombat",
+  "vps": [
+   "8zJRE6Bl"
+  ],
+  "title": "Mortal Kombat",
+  "sub": "Original · 2016",
+  "source": "Rédigée pour Cyber Pinball d’après les extraits du script de la table, relevés par la borne.",
+  "shots": {
+   "1": {
+    "name": "Bumper gauche",
+    "el": "Bumper1b",
+    "at": [
+     441,
+     382
+    ]
+   },
+   "2": {
+    "name": "Bumper droit",
+    "el": "Bumper2b",
+    "at": [
+     746,
+     391
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {
+     "1": "Décompte",
+     "2": "Décompte"
+    },
+    "intro": "Marque un maximum de points en *3 billes*. Vise les séries de cibles et les *jackpots du multiball*.",
+    "note": "Commence par compléter les cibles."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "En multiball, suis le message *SHOOT JACKPOTS* : va chercher les jackpots.",
+     "Un jackpot vaut *250 000* points.",
+     "Garde au moins deux billes en jeu : le multiball s'arrête quand il n'en reste qu'une."
+    ]
+   },
+   {
+    "title": "Cibles et bumpers",
+    "tips": [
+     [
+      "Targets Complete",
+      "Complète les cibles. L'afficheur annonce une prime de 10 000, 50 000, 150 000 ou 250 000."
+     ],
+     [
+      "Bumpers",
+      "Frappe les bumpers [1] et [2]. L'afficheur décompte les coups qui restent à donner."
+     ],
+     [
+      "Spinner",
+      "Chaque tour rapporte 1 000 points."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Ball save",
+      "Une bille perdue pendant la protection te revient. Elle est réglée sur 10 secondes."
+     ],
+     [
+      "Tilt",
+      "Secoue avec mesure : en tilt, tu perds le bonus de fin de bille."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

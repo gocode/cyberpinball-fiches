@@ -1,0 +1,148 @@
+{
+ "guide": {
+  "id": "gwendoline-s-mission-2-travelling-still",
+  "vps": [
+   "DATfpjib"
+  ],
+  "title": "Gwendoline's Mission 2 - Travelling Stil",
+  "sub": "Original · 2026",
+  "source": "Written for Cyber Pinball based on the rules text stored in the table.",
+  "shots": {
+   "1": {
+    "name": "X-Y-Z Lanes",
+    "el": [
+     "sw16",
+     "sw17",
+     "sw18"
+    ],
+    "at": [
+     357,
+     295
+    ]
+   },
+   "2": {
+    "name": "Left drop targets",
+    "el": [
+     "sw27",
+     "sw28",
+     "sw29"
+    ],
+    "at": [
+     96,
+     890
+    ]
+   },
+   "3": {
+    "name": "Center drop targets",
+    "el": [
+     "sw30",
+     "sw31",
+     "sw32"
+    ],
+    "at": [
+     402,
+     817
+    ]
+   },
+   "4": {
+    "name": "Upper right drop targets",
+    "el": [
+     "sw33",
+     "sw34",
+     "sw35"
+    ],
+    "at": [
+     666,
+     236
+    ]
+   },
+   "5": {
+    "name": "Spinners",
+    "el": [
+     "sw10",
+     "sw11",
+     "sw12"
+    ],
+    "at": [
+     125,
+     650
+    ]
+   },
+   "6": {
+    "name": "Outer lanes",
+    "el": [
+     "sw23",
+     "sw26"
+    ],
+    "at": [
+     65,
+     1388
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "The goal",
+    "all": true,
+    "shots": {
+     "1": "Multiplier",
+     "2": "Bonus",
+     "3": "Bonus",
+     "4": "Bonus",
+     "5": "Points",
+     "6": "Special"
+    },
+    "intro": "Knock down the *three drop target banks* to light your bonus lamps, and raise the multiplier with X-Y-Z.",
+    "note": "Start with the lanes [1], then go after the targets."
+   },
+   {
+    "title": "Targets and bonus",
+    "tips": [
+     [
+      "Bonus rows",
+      "Banks [2], [3] and [4] each advance their own numbered bonus row."
+     ],
+     [
+      "Extra Ball",
+      "Light the same number of lamps in each row: the center targets can then award an Extra Ball."
+     ],
+     [
+      "Double Score",
+      "Light all bonus lamps: targets score double, and the center ones can award Extra Ball and Special."
+     ],
+     [
+      "Three banks",
+      "Clear all three: the right-hand plunger exit lights to collect the bonus, and the spinners [5] are worth more."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "X-Y-Z",
+      "Complete the lanes [1] to raise Bonus X, from 1X up to 10X."
+     ],
+     [
+      "Lane Change",
+      "The right flipper button moves the lit X-Y-Z letters."
+     ],
+     [
+      "Special at 7X",
+      "At 7X multiplier, the outer lanes [6] light alternately for a possible Special."
+     ],
+     [
+      "Ramps",
+      "A ramp scores five times the value of the far-left target."
+     ],
+     [
+      "Credits",
+      "Special: 1 credit. Beat the high score: 3 credits. Lottery won: 1 credit."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

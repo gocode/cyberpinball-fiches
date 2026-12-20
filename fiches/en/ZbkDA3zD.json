@@ -1,0 +1,64 @@
+{
+ "guide": {
+  "id": "speed-racer",
+  "vps": [
+   "ZbkDA3zD"
+  ],
+  "title": "Speed Racer",
+  "sub": "Original · 2018",
+  "source": "Written for Cyber Pinball from the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Score as many points as you can by completing the *A-B-C rollovers* and the *drop targets*. They light up the Double Bonus, the Extra Ball and the Special.",
+    "note": "Start with the A-B-C rollovers: they light up the Double Bonus."
+   },
+   {
+    "title": "Extra Ball and Special",
+    "tips": [
+     [
+      "Double Bonus",
+      "Complete A-B-C to light it. It also lights on the last ball."
+     ],
+     [
+      "Extra Ball",
+      "Knock down one of the two drop target banks. The feature lights alternately."
+     ],
+     [
+      "Special",
+      "Complete A-B-C and one of the drop target banks. It lights alternately and awards an extra ball."
+     ],
+     [
+      "Limit",
+      "You earn at most one extra ball per ball played."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Red bumpers",
+      "Each hit is worth 1,000 points."
+     ],
+     [
+      "Blue bumpers",
+      "They are worth 100 points, or 1,000 when lit."
+     ],
+     [
+      "End of ball",
+      "The bonus is counted, then the features reset. Finish your series with the same ball."
+     ],
+     [
+      "Tilt",
+      "A tilt does not eliminate you from the game."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "public"
+}

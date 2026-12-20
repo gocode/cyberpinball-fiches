@@ -1,0 +1,64 @@
+{
+ "guide": {
+  "id": "speed-racer",
+  "vps": [
+   "ZbkDA3zD"
+  ],
+  "title": "Speed Racer",
+  "sub": "Original · 2018",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Marque un maximum de points en complétant les *rollovers A-B-C* et les *cibles tombantes*. Ils allument le double bonus, l’extra ball et le special.",
+    "note": "Commence par les rollovers A-B-C : ils allument le double bonus."
+   },
+   {
+    "title": "Extra ball et Special",
+    "tips": [
+     [
+      "Double Bonus",
+      "Complète A-B-C pour l’allumer. Il s’allume aussi à la dernière bille."
+     ],
+     [
+      "Extra Ball",
+      "Fais tomber l’une des deux séries de cibles. La fonction s’allume en alternance."
+     ],
+     [
+      "Special",
+      "Réussis A-B-C et l’une des séries de cibles. Il s’allume en alternance et donne une extra ball."
+     ],
+     [
+      "Limite",
+      "Tu gagnes au plus une extra ball par bille jouée."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Bumpers rouges",
+      "Chaque coup vaut 1 000 points."
+     ],
+     [
+      "Bumpers bleus",
+      "Ils valent 100 points, ou 1 000 quand ils sont allumés."
+     ],
+     [
+      "Fin de bille",
+      "Le bonus est compté, puis les fonctions repartent à zéro. Termine tes séries avec la même bille."
+     ],
+     [
+      "Tilt",
+      "Un tilt ne t’élimine pas de la partie."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "public"
+}

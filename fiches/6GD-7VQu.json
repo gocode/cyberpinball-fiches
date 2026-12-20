@@ -1,0 +1,88 @@
+{
+ "guide": {
+  "id": "daft-punk",
+  "vps": [
+   "6GD-7VQu"
+  ],
+  "title": "Daft Punk",
+  "sub": "Original · 2020",
+  "source": "Rédigée pour Cyber Pinball d’après le texte de règles rangé dans la table.",
+  "shots": {
+   "1": {
+    "name": "Cibles tombantes (4)",
+    "el": [
+     "sw40",
+     "sw50",
+     "sw60",
+     "sw70"
+    ],
+    "at": [
+     251,
+     117
+    ]
+   },
+   "2": {
+    "name": "Cibles tombantes (5)",
+    "el": [
+     "sw51",
+     "sw61",
+     "sw71",
+     "sw62",
+     "sw72"
+    ],
+    "at": [
+     368,
+     850
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {
+     "1": "Niveau, Special",
+     "2": "Bonus"
+    },
+    "intro": "Marque des points, fais monter *le niveau de score* et le bonus, puis va chercher l'Extra Ball et le Special.",
+    "note": "Commence par les 4 cibles [1], à abattre dans l'ordre."
+   },
+   {
+    "title": "Modes et prix",
+    "tips": [
+     [
+      "Double Score",
+      "Passe par la boucle centrale : les points comptent double pendant un moment."
+     ],
+     [
+      "Special",
+      "Termine les 4 cibles [1] dans l'ordre pour monter de niveau. Au niveau 4, le Special s'allume : refais la série dans l'ordre pour le prendre."
+     ],
+     [
+      "Extra Ball",
+      "Termine la séquence de bonus « Rock and Roll Lives » pour l'allumer. Va ensuite la chercher à la boucle centrale et au passage latéral gauche."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Double avance",
+      "Une cible allumée parmi les 5 [2] fait avancer le bonus de deux crans."
+     ],
+     [
+      "Couloirs latéraux",
+      "Chacun fait avancer le bonus d'un cran."
+     ],
+     [
+      "Multiplicateur",
+      "Complète les trois passages du haut pour augmenter le multiplicateur de bonus."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

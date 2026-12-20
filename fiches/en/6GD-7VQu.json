@@ -1,0 +1,88 @@
+{
+ "guide": {
+  "id": "daft-punk",
+  "vps": [
+   "6GD-7VQu"
+  ],
+  "title": "Daft Punk",
+  "sub": "Original · 2020",
+  "source": "Written for Cyber Pinball based on the rules text stored in the table.",
+  "shots": {
+   "1": {
+    "name": "Drop Targets (4)",
+    "el": [
+     "sw40",
+     "sw50",
+     "sw60",
+     "sw70"
+    ],
+    "at": [
+     251,
+     117
+    ]
+   },
+   "2": {
+    "name": "Drop Targets (5)",
+    "el": [
+     "sw51",
+     "sw61",
+     "sw71",
+     "sw62",
+     "sw72"
+    ],
+    "at": [
+     368,
+     850
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "shots": {
+     "1": "Level, Special",
+     "2": "Bonus"
+    },
+    "intro": "Score points, raise *the score level* and the bonus, then go for the Extra Ball and the Special.",
+    "note": "Start with the 4 targets [1]. Knock them down in order."
+   },
+   {
+    "title": "Modes and Awards",
+    "tips": [
+     [
+      "Double Score",
+      "Go through the center loop. Points count double for a while."
+     ],
+     [
+      "Special",
+      "Complete the 4 targets [1] in order to level up. At level 4, the Special lights up. Run the sequence again in order to collect it."
+     ],
+     [
+      "Extra Ball",
+      "Complete the \"Rock and Roll Lives\" bonus sequence to light it. Then collect it at the center loop and the left side lane."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Double Advance",
+      "A lit target among the 5 [2] advances the bonus by two notches."
+     ],
+     [
+      "Side Lanes",
+      "Each one advances the bonus by one notch."
+     ],
+     [
+      "Multiplier",
+      "Complete the three top lanes to raise the bonus multiplier."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

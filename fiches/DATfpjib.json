@@ -1,0 +1,148 @@
+{
+ "guide": {
+  "id": "gwendoline-s-mission-2-travelling-still",
+  "vps": [
+   "DATfpjib"
+  ],
+  "title": "Gwendoline's Mission 2 - Travelling Stil",
+  "sub": "Original · 2026",
+  "source": "Rédigée pour Cyber Pinball d’après le texte de règles rangé dans la table.",
+  "shots": {
+   "1": {
+    "name": "Couloirs X-Y-Z",
+    "el": [
+     "sw16",
+     "sw17",
+     "sw18"
+    ],
+    "at": [
+     357,
+     295
+    ]
+   },
+   "2": {
+    "name": "Cibles tombantes gauche",
+    "el": [
+     "sw27",
+     "sw28",
+     "sw29"
+    ],
+    "at": [
+     96,
+     890
+    ]
+   },
+   "3": {
+    "name": "Cibles tombantes centre",
+    "el": [
+     "sw30",
+     "sw31",
+     "sw32"
+    ],
+    "at": [
+     402,
+     817
+    ]
+   },
+   "4": {
+    "name": "Cibles tombantes haut droit",
+    "el": [
+     "sw33",
+     "sw34",
+     "sw35"
+    ],
+    "at": [
+     666,
+     236
+    ]
+   },
+   "5": {
+    "name": "Spinners",
+    "el": [
+     "sw10",
+     "sw11",
+     "sw12"
+    ],
+    "at": [
+     125,
+     650
+    ]
+   },
+   "6": {
+    "name": "Couloirs extérieurs",
+    "el": [
+     "sw23",
+     "sw26"
+    ],
+    "at": [
+     65,
+     1388
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {
+     "1": "Multiplicateur",
+     "2": "Bonus",
+     "3": "Bonus",
+     "4": "Bonus",
+     "5": "Points",
+     "6": "Special"
+    },
+    "intro": "Fais tomber les *trois banques de cibles* pour remplir tes lampes de bonus, et monte le multiplicateur avec X-Y-Z.",
+    "note": "Commence par les couloirs [1], puis attaque les cibles."
+   },
+   {
+    "title": "Cibles et bonus",
+    "tips": [
+     [
+      "Rangées de bonus",
+      "Les banques [2], [3] et [4] font chacune avancer leur propre rangée numérotée de bonus."
+     ],
+     [
+      "Extra Ball",
+      "Allume autant de lampes dans chaque rangée : les cibles du milieu peuvent alors donner une Extra Ball."
+     ],
+     [
+      "Double Score",
+      "Allume toutes les lampes de bonus : les cibles comptent double, et celles du milieu peuvent donner Extra Ball et Special."
+     ],
+     [
+      "Trois banques",
+      "Termine-les toutes : la sortie du lanceur à droite s'allume pour encaisser le bonus, et les spinners [5] valent plus."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "X-Y-Z",
+      "Complète les couloirs [1] pour monter le Bonus X, de 1X jusqu'à 10X."
+     ],
+     [
+      "Lane Change",
+      "Le bouton du flipper droit déplace les lettres X-Y-Z allumées."
+     ],
+     [
+      "Special à 7X",
+      "Au multiplicateur 7X, les couloirs extérieurs [6] s'allument en alternance pour un Special possible."
+     ],
+     [
+      "Rampes",
+      "Une rampe rapporte cinq fois la valeur de la cible du fond à gauche."
+     ],
+     [
+      "Crédits",
+      "Special : 1 crédit. Meilleur score battu : 3 crédits. Loterie gagnée : 1 crédit."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}
