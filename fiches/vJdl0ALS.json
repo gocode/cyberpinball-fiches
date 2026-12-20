@@ -1,0 +1,153 @@
+{
+ "guide": {
+  "id": "mago-de-oz",
+  "vps": [
+   "vJdl0ALS"
+  ],
+  "title": "Mago de Oz",
+  "sub": "Original · 2021",
+  "source": "Rédigée pour Cyber Pinball d’après le texte de règles rangé dans la table, les extraits du script de la table, relevés par la borne.",
+  "shots": {
+   "1": {
+    "name": "Witch's Nest",
+    "el": "WitchNest",
+    "at": [
+     559,
+     250
+    ]
+   },
+   "2": {
+    "name": "Cibles tombantes",
+    "el": [
+     "Target004",
+     "Target005",
+     "Target006"
+    ],
+    "at": [
+     663,
+     719
+    ]
+   },
+   "3": {
+    "name": "Cible de Bruja",
+    "el": "bruja_target",
+    "at": [
+     559,
+     81
+    ]
+   },
+   "4": {
+    "name": "Spinner gauche",
+    "el": "Spinner001",
+    "at": [
+     100,
+     1148
+    ]
+   },
+   "5": {
+    "name": "Bumpers",
+    "el": [
+     "Bumper1",
+     "Bumper2",
+     "Bumper3"
+    ],
+    "at": [
+     176,
+     910
+    ]
+   },
+   "6": {
+    "name": "Cible du skill shot",
+    "el": "Target001",
+    "at": [
+     345,
+     927
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {
+     "1": "Lock",
+     "2": "Allumage",
+     "3": "Force",
+     "4": "Sauvegarde",
+     "5": "Pyramid",
+     "6": "Skill"
+    },
+    "intro": "Choisis ta musique aux flippers, puis termine *les 5 albums* pour atteindre Finisterra.",
+    "note": "Commence par les cibles [2] : elles préparent le lock du Witch Multiball."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Witch Multiball : abats les cibles [2] pour allumer le lock.",
+     "Bloque 3 billes dans le Witch's Nest [1] pour lancer le multiball.",
+     "Pendant le multiball, vise les flèches allumées pour les jackpots. Au bout de 3, le Super Jackpot s'allume.",
+     "Illussia Multiball : frappe la bille captive pour le faire avancer."
+    ]
+   },
+   {
+    "title": "Mode final",
+    "steps": [
+     "Termine les 5 albums.",
+     "Tu débloques alors *Finisterra*, le wizard mode."
+    ]
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "Summon Bruja",
+      "Épelle B-R-U-J-A sur les flèches blanches, puis tire dans [1] pour lancer le combat."
+     ],
+     [
+      "Super Pyramid",
+      "Bumpers [5], spinners, rampes, cibles et orbites la font monter en puissance."
+     ],
+     [
+      "Pyramid Jackpot",
+      "Les Power Pyramid gonflent sa valeur. Tire dans l'Orb pour l'encaisser."
+     ],
+     [
+      "Mystery Orb",
+      "Les cibles tombantes [2] l'allument."
+     ],
+     [
+      "Loop Jackpot",
+      "Enchaîne les boucles avec les flippers du haut pour le monter et l'allumer."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Skill shot",
+      "Touche [6] au lancement : tu gagnes une lettre de BRUJA et un ball save plus long."
+     ],
+     [
+      "Ball save",
+      "Le spinner gauche [4] le fait avancer. Complet, il lève les plots des couloirs extérieurs et du centre."
+     ],
+     [
+      "Cible de Bruja",
+      "Au centre [3]. Plus tu frappes fort, plus ça paie : jusqu'à 3X."
+     ],
+     [
+      "Extra Ball",
+      "Complète la Power Pyramid pour l'allumer, puis va la chercher sur [6]."
+     ],
+     [
+      "Super Pops",
+      "À force de toucher les bumpers [5], ils s'allument et rapportent davantage."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

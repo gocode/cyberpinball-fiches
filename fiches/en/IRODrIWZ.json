@@ -1,0 +1,195 @@
+{
+ "guide": {
+  "id": "far-cry-3-blood-dragon",
+  "vps": [
+   "IRODrIWZ"
+  ],
+  "title": "Far Cry 3 - Blood Dragon",
+  "sub": "Original · 2018",
+  "source": "Written for Cyber Pinball based on the rules text stored in the table.",
+  "shots": {
+   "1": {
+    "name": "Yellow lane",
+    "el": "sw03",
+    "at": [
+     341,
+     304
+    ]
+   },
+   "2": {
+    "name": "Blue lane",
+    "el": "sw13",
+    "at": [
+     419,
+     310
+    ]
+   },
+   "3": {
+    "name": "White lane",
+    "el": "sw23",
+    "at": [
+     494,
+     313
+    ]
+   },
+   "4": {
+    "name": "Green lane",
+    "el": "sw33",
+    "at": [
+     569,
+     314
+    ]
+   },
+   "5": {
+    "name": "Drop targets left top",
+    "el": [
+     "sw01",
+     "sw11",
+     "sw21",
+     "sw31"
+    ],
+    "at": [
+     219,
+     498
+    ]
+   },
+   "6": {
+    "name": "Drop targets left center",
+    "el": [
+     "sw00",
+     "sw10",
+     "sw20",
+     "sw30"
+    ],
+    "at": [
+     147,
+     1052
+    ]
+   },
+   "7": {
+    "name": "Drop targets right",
+    "el": [
+     "sw02",
+     "sw12",
+     "sw22",
+     "sw32"
+    ],
+    "at": [
+     727,
+     801
+    ]
+   },
+   "8": {
+    "name": "Hole",
+    "el": "sw35",
+    "at": [
+     84,
+     1263
+    ]
+   },
+   "9": {
+    "name": "Spinner",
+    "el": "sw25",
+    "at": [
+     110,
+     713
+    ]
+   },
+   "10": {
+    "name": "Lane 2 left",
+    "el": "sw15b",
+    "at": [
+     52,
+     1122
+    ]
+   },
+   "11": {
+    "name": "Lane 2 right",
+    "el": "sw15",
+    "at": [
+     764,
+     561
+    ]
+   },
+   "12": {
+    "name": "Bull's Eye",
+    "el": "sw04",
+    "at": [
+     946,
+     1001
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "The goal",
+    "all": true,
+    "shots": {
+     "1": "Yellow",
+     "2": "Blue",
+     "3": "White",
+     "4": "Green",
+     "5": "Targets",
+     "6": "Targets",
+     "7": "Targets",
+     "8": "Special",
+     "9": "Spinner",
+     "10": "Two",
+     "11": "Two",
+     "12": "Extra"
+    },
+    "intro": "Light the lane colors, then *knock down the targets of the same color* to raise the bonus and the multiplier.",
+    "note": "Start with the four top lanes: [1], [2], [3] and [4]."
+   },
+   {
+    "title": "The colors",
+    "steps": [
+     "Pass through lanes [1] [2] [3] [4]: each one lights the targets of its color. The bottom lanes, near the flippers, use the same colors.",
+     "Knock down the lit targets in the three rows [5], [6] and [7].",
+     "Drop the three lit targets of one same color to raise the multiplier.",
+     "The four colors completed at the lanes light the Special at the hole [8]."
+    ]
+   },
+   {
+    "title": "Sequence 1-2-3",
+    "tips": [
+     [
+      "Extra Ball",
+      "Pass lanes 1, 2 and 3 to light the Bull's Eye [12], then hit it. Lane 2 exists in two places: [10] and [11]."
+     ],
+     [
+      "Fickle target",
+      "Depending on the table setting, the bumpers and small switches turn the Extra Ball and the Special on and off in turn."
+     ],
+     [
+      "Special",
+      "Finish 1-2-3 after the four colors to light the hole [8]."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Targets",
+      "A lit target is worth 5000 at 3 balls, 3000 at 5 balls. Unlit, it is worth only 500."
+     ],
+     [
+      "Memory",
+      "The table remembers from one turn to the next the lit targets you have already knocked down."
+     ],
+     [
+      "Spinner",
+      "When lit, the spinner [9] can award up to 50000 and 5000 of bonus."
+     ],
+     [
+      "Hole",
+      "The hole [8] adds 3000 of bonus. When lit, it also gives the Special and the bonus score."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

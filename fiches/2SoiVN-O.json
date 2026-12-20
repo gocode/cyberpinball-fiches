@@ -1,0 +1,46 @@
+{
+ "guide": {
+  "id": "need-for-speed",
+  "vps": [
+   "2SoiVN-O"
+  ],
+  "title": "Need for Speed",
+  "sub": "Original · 2018",
+  "source": "Rédigée pour Cyber Pinball d’après les extraits du script de la table, relevés par la borne.",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Marque le plus de points possible en *3 billes*. Vise les cibles et décroche les *Jackpots* en multiball.",
+    "note": "Commence par compléter les cibles."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Quand l'écran affiche MULTIBALL, vise les *Jackpots*.",
+     "Garde tes billes en jeu aussi longtemps que possible pour enchaîner les tirs."
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Cibles",
+      "Complète-les pour un bonus. Selon le cas, il vaut 10 000, 50 000, 150 000 ou 250 000 points."
+     ],
+     [
+      "Jackpot",
+      "L'écran peut annoncer un Jackpot à 250 000 points."
+     ],
+     [
+      "Ball saver",
+      "Une bille sauvée s'annonce par BALL SAVED. La protection est réglée sur 15 secondes."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

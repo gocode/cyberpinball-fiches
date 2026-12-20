@@ -1,0 +1,195 @@
+{
+ "guide": {
+  "id": "far-cry-3-blood-dragon",
+  "vps": [
+   "IRODrIWZ"
+  ],
+  "title": "Far Cry 3 - Blood Dragon",
+  "sub": "Original · 2018",
+  "source": "Rédigée pour Cyber Pinball d’après le texte de règles rangé dans la table.",
+  "shots": {
+   "1": {
+    "name": "Couloir jaune",
+    "el": "sw03",
+    "at": [
+     341,
+     304
+    ]
+   },
+   "2": {
+    "name": "Couloir bleu",
+    "el": "sw13",
+    "at": [
+     419,
+     310
+    ]
+   },
+   "3": {
+    "name": "Couloir blanc",
+    "el": "sw23",
+    "at": [
+     494,
+     313
+    ]
+   },
+   "4": {
+    "name": "Couloir vert",
+    "el": "sw33",
+    "at": [
+     569,
+     314
+    ]
+   },
+   "5": {
+    "name": "Cibles tombantes gauche haut",
+    "el": [
+     "sw01",
+     "sw11",
+     "sw21",
+     "sw31"
+    ],
+    "at": [
+     219,
+     498
+    ]
+   },
+   "6": {
+    "name": "Cibles tombantes gauche centre",
+    "el": [
+     "sw00",
+     "sw10",
+     "sw20",
+     "sw30"
+    ],
+    "at": [
+     147,
+     1052
+    ]
+   },
+   "7": {
+    "name": "Cibles tombantes droite",
+    "el": [
+     "sw02",
+     "sw12",
+     "sw22",
+     "sw32"
+    ],
+    "at": [
+     727,
+     801
+    ]
+   },
+   "8": {
+    "name": "Trou",
+    "el": "sw35",
+    "at": [
+     84,
+     1263
+    ]
+   },
+   "9": {
+    "name": "Spinner",
+    "el": "sw25",
+    "at": [
+     110,
+     713
+    ]
+   },
+   "10": {
+    "name": "Couloir 2 gauche",
+    "el": "sw15b",
+    "at": [
+     52,
+     1122
+    ]
+   },
+   "11": {
+    "name": "Couloir 2 droit",
+    "el": "sw15",
+    "at": [
+     764,
+     561
+    ]
+   },
+   "12": {
+    "name": "Bull's Eye",
+    "el": "sw04",
+    "at": [
+     946,
+     1001
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {
+     "1": "Jaune",
+     "2": "Bleu",
+     "3": "Blanc",
+     "4": "Vert",
+     "5": "Cibles",
+     "6": "Cibles",
+     "7": "Cibles",
+     "8": "Special",
+     "9": "Spinner",
+     "10": "Deux",
+     "11": "Deux",
+     "12": "Extra"
+    },
+    "intro": "Allume les couleurs aux couloirs, puis *abats les cibles de même couleur* pour faire grimper le bonus et le multiplicateur.",
+    "note": "Commence par les quatre couloirs du haut : [1], [2], [3] et [4]."
+   },
+   {
+    "title": "Les couleurs",
+    "steps": [
+     "Passe les couloirs [1] [2] [3] [4] : chacun allume les cibles de sa couleur. Les couloirs du bas, près des flippers, portent les mêmes couleurs.",
+     "Abats les cibles allumées dans les trois rangées [5], [6] et [7].",
+     "Fais tomber les trois cibles allumées d'une même couleur pour augmenter le multiplicateur.",
+     "Les quatre couleurs complétées aux couloirs allument le Special au trou [8]."
+    ]
+   },
+   {
+    "title": "Séquence 1-2-3",
+    "tips": [
+     [
+      "Extra Ball",
+      "Passe les couloirs 1, 2 et 3 pour allumer le Bull's Eye [12], puis touche-le. Le couloir 2 existe en deux endroits : [10] et [11]."
+     ],
+     [
+      "Cible capricieuse",
+      "Selon le réglage de la table, les bumpers et les petits contacts allument et éteignent tour à tour l'Extra Ball et le Special."
+     ],
+     [
+      "Special",
+      "Termine 1-2-3 après les quatre couleurs pour allumer le trou [8]."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Cibles",
+      "Une cible allumée vaut 5000 à 3 billes, 3000 à 5 billes. Éteinte, elle ne vaut que 500."
+     ],
+     [
+      "Mémoire",
+      "La table retient d'un tour à l'autre les cibles allumées que tu as déjà abattues."
+     ],
+     [
+      "Spinner",
+      "Allumé, le spinner [9] peut rapporter jusqu'à 50000 et 5000 de bonus."
+     ],
+     [
+      "Trou",
+      "Le trou [8] ajoute 3000 de bonus. Allumé, il donne aussi le Special et le score du bonus."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

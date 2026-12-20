@@ -1,0 +1,220 @@
+{
+ "guide": {
+  "id": "rocky-legends",
+  "vps": [
+   "nyTVgUxs2M"
+  ],
+  "title": "Rocky Legends",
+  "sub": "Original · 2026",
+  "source": "Written for Cyber Pinball from the rules text stored in the table and script excerpts captured from the machine.",
+  "shots": {
+   "1": {
+    "name": "Hurricane",
+    "el": "hurrican",
+    "at": [
+     79,
+     560
+    ]
+   },
+   "2": {
+    "name": "Left ramp",
+    "el": "lramp",
+    "at": [
+     42,
+     436
+    ]
+   },
+   "3": {
+    "name": "Top ramp",
+    "el": "tramp",
+    "at": [
+     262,
+     66
+    ]
+   },
+   "4": {
+    "name": "Right ramp",
+    "el": "rramp",
+    "at": [
+     902,
+     423
+    ]
+   },
+   "5": {
+    "name": "Combo loop",
+    "el": "upperloop1",
+    "at": [
+     322,
+     640
+    ]
+   },
+   "6": {
+    "name": "Upper left loop",
+    "el": "upperloop2",
+    "at": [
+     181,
+     126
+    ]
+   },
+   "7": {
+    "name": "Upper center loop",
+    "el": "upperloop3",
+    "at": [
+     480,
+     82
+    ]
+   },
+   "8": {
+    "name": "Right loop",
+    "el": "upperloop4",
+    "at": [
+     762,
+     676
+    ]
+   },
+   "9": {
+    "name": "Five top targets",
+    "el": [
+     "ztgt",
+     "etgt",
+     "utgt",
+     "stgt",
+     "xtgt"
+    ],
+    "at": [
+     574,
+     22
+    ]
+   },
+   "10": {
+    "name": "Left targets",
+    "el": [
+     "leftkb",
+     "rightkb",
+     "rightkb001"
+    ],
+    "at": [
+     105,
+     1278
+    ]
+   },
+   "11": {
+    "name": "Middle targets",
+    "el": [
+     "liup1",
+     "liup2",
+     "liup3",
+     "liup4",
+     "liup5"
+    ],
+    "at": [
+     504,
+     690
+    ]
+   },
+   "12": {
+    "name": "Right targets",
+    "el": [
+     "lmyst",
+     "rmyst",
+     "lmyst001",
+     "lmyst002"
+    ],
+    "at": [
+     783,
+     1242
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "The goal",
+    "all": true,
+    "shots": {
+     "1": "Hurricane",
+     "2": "Grades",
+     "3": "Jackpot",
+     "4": "Ramp",
+     "5": "Combo",
+     "6": "Orbit",
+     "7": "Near",
+     "8": "Loop",
+     "9": "Championship",
+     "10": "Philadelphia",
+     "11": "Philadelphia",
+     "12": "Philadelphia"
+    },
+    "intro": "Score as many points as you can. First aim for *the Philadelphia targets* to start multiball.",
+    "note": "At the start of a game, wait 10 seconds without launching to watch the rules video. Launching the ball stops it."
+   },
+   {
+    "title": "Philadelphia Multiball",
+    "paths": [
+     [
+      "r",
+      10
+     ],
+     [
+      "l",
+      11
+     ],
+     [
+      "l",
+      12
+     ]
+    ],
+    "steps": [
+     "Hit the three left targets [10].",
+     "Hit the five middle targets [11].",
+     "Hit the four right targets [12].",
+     "All twelve lit targets open the way to Philadelphia Multiball.",
+     "It ends when only one ball remains."
+    ]
+   },
+   {
+    "title": "Jackpots",
+    "tips": [
+     [
+      "Loved Ones Jackpot",
+      "Light the five lamps of the series, notably via [1], [2], [4] and [8]. Then collect 5,000,000 at [7]."
+     ],
+     [
+      "Championship Multiball",
+      "The targets [9] advance the Championship. During its multiball, the top ramp [3] awards the Super Jackpot."
+     ],
+     [
+      "Dragon Multiball",
+      "During this multiball, the loop [6] counts as an extra ball."
+     ],
+     [
+      "Grades",
+      "The ramp [2] advances Grades. Once they are started, each pass draws a new random multiplier."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Combos",
+      "After a ramp, Hurricane or the right loop, chain into the loop [5]. Combos count toward the bonus."
+     ],
+     [
+      "Modes",
+      "The ramps [3] and [4], the orbit [6] and the targets [9] are used to start modes."
+     ],
+     [
+      "Bonus",
+      "[1], [4] and [8] help raise the bonus multiplier, up to x10."
+     ],
+     [
+      "Outer lanes",
+      "Caution: a lit outer lane can take away 10 seconds from ball save."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

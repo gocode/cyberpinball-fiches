@@ -1,0 +1,84 @@
+{
+ "guide": {
+  "id": "iron-maiden",
+  "vps": [
+   "zwA_0J_vMT"
+  ],
+  "title": "Iron Maiden",
+  "sub": "Original · 2026",
+  "source": "Rédigée pour Cyber Pinball d’après le texte de règles rangé dans la table, les extraits du script de la table, relevés par la borne, carte d'instructions (copie de l'atelier).",
+  "shots": {
+   "1": {
+    "name": "Sarcophage",
+    "el": "trgSarcGate",
+    "at": [
+     367,
+     126
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {
+     "1": "Mummy"
+    },
+    "intro": "Marque un maximum en *3 billes* et remplis ton bonus : *Soul Shards*, *Eddies*, lettres Mummy, Deathblows, boucles et Power Features.",
+    "note": "Vise d’abord le sarcophage [1], la porte d’entrée du mode Mummy."
+   },
+   {
+    "title": "Mummy Multiball",
+    "steps": [
+     "Pendant le mode Mummy, attends que le lock soit prêt.",
+     "Envoie alors la bille dans le sarcophage [1] pour avancer vers le *Mummy Multiball*.",
+     "Après un premier Mummy Multiball, ce tir rapporte *150 000* et fait compter double les contacts du mode Mummy."
+    ]
+   },
+   {
+    "title": "Le bonus",
+    "tips": [
+     [
+      "Soul Shards et Eddies",
+      "250 000 chacun au décompte de fin de bille : les plus rentables."
+     ],
+     [
+      "Power Features",
+      "75 000 par élément collecté."
+     ],
+     [
+      "Loops et Deathblows",
+      "50 000 par boucle, 45 000 par Deathblow."
+     ],
+     [
+      "Lettres Mummy",
+      "25 000 par lettre. Chaque contact compté ajoute aussi 3 500."
+     ],
+     [
+      "Multiplicateur",
+      "Il multiplie ton bonus et peut monter jusqu’à x50. Ne fais pas tilt, sinon le bonus est perdu."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Tomb Treasure",
+      "Quand il est prêt, tire dans le sarcophage [1] pour l’encaisser."
+     ],
+     [
+      "Multiplicateur de jeu",
+      "Les points du plateau peuvent être multipliés jusqu’à x3."
+     ],
+     [
+      "Extra ball",
+      "Après une extra ball, tu retrouves le skill shot et la sauvegarde de bille."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

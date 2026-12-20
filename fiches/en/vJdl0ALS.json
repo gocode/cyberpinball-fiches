@@ -1,0 +1,153 @@
+{
+ "guide": {
+  "id": "mago-de-oz",
+  "vps": [
+   "vJdl0ALS"
+  ],
+  "title": "Mago de Oz",
+  "sub": "Original · 2021",
+  "source": "Written for Cyber Pinball based on the rules text stored in the table, and excerpts from the table script, read from the cabinet.",
+  "shots": {
+   "1": {
+    "name": "Witch's Nest",
+    "el": "WitchNest",
+    "at": [
+     559,
+     250
+    ]
+   },
+   "2": {
+    "name": "Drop Targets",
+    "el": [
+     "Target004",
+     "Target005",
+     "Target006"
+    ],
+    "at": [
+     663,
+     719
+    ]
+   },
+   "3": {
+    "name": "Bruja Target",
+    "el": "bruja_target",
+    "at": [
+     559,
+     81
+    ]
+   },
+   "4": {
+    "name": "Left Spinner",
+    "el": "Spinner001",
+    "at": [
+     100,
+     1148
+    ]
+   },
+   "5": {
+    "name": "Bumpers",
+    "el": [
+     "Bumper1",
+     "Bumper2",
+     "Bumper3"
+    ],
+    "at": [
+     176,
+     910
+    ]
+   },
+   "6": {
+    "name": "Skill Shot Target",
+    "el": "Target001",
+    "at": [
+     345,
+     927
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "shots": {
+     "1": "Lock",
+     "2": "Lit",
+     "3": "Power",
+     "4": "Save",
+     "5": "Pyramid",
+     "6": "Skill"
+    },
+    "intro": "Choose your music with the flippers, then finish *all 5 albums* to reach Finisterra.",
+    "note": "Start with the targets [2]: they prepare the Witch Multiball lock."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Witch Multiball: hit the targets [2] to light the lock.",
+     "Lock 3 balls in the Witch's Nest [1] to start the multiball.",
+     "During multiball, aim for the lit arrows for jackpots. After 3, the Super Jackpot lights up.",
+     "Illussia Multiball: hit the captive ball to advance it."
+    ]
+   },
+   {
+    "title": "Final Mode",
+    "steps": [
+     "Finish all 5 albums.",
+     "You then unlock *Finisterra*, the wizard mode."
+    ]
+   },
+   {
+    "title": "Other Modes",
+    "tips": [
+     [
+      "Summon Bruja",
+      "Spell B-R-U-J-A on the white arrows, then shoot [1] to start the battle."
+     ],
+     [
+      "Super Pyramid",
+      "Bumpers [5], spinners, ramps, targets and orbits build its power."
+     ],
+     [
+      "Pyramid Jackpot",
+      "Power Pyramids increase its value. Shoot the Orb to collect it."
+     ],
+     [
+      "Mystery Orb",
+      "The drop targets [2] light it."
+     ],
+     [
+      "Loop Jackpot",
+      "Chain the loops with the upper flippers to build it up and light it."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Skill Shot",
+      "Hit [6] on launch: you earn a letter of BRUJA and a longer ball save."
+     ],
+     [
+      "Ball Save",
+      "The left spinner [4] advances it. Once complete, it raises the posts in the outer lanes and the center."
+     ],
+     [
+      "Bruja Target",
+      "In the center [3]. The harder you hit, the more it pays: up to 3X."
+     ],
+     [
+      "Extra Ball",
+      "Complete the Power Pyramid to light it, then go get it on [6]."
+     ],
+     [
+      "Super Pops",
+      "The more you hit the bumpers [5], the more they light up and pay out."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

@@ -1,0 +1,84 @@
+{
+ "guide": {
+  "id": "iron-maiden",
+  "vps": [
+   "zwA_0J_vMT"
+  ],
+  "title": "Iron Maiden",
+  "sub": "Original · 2026",
+  "source": "Written for Cyber Pinball from the rules text stored in the table, script excerpts read from the machine, instruction card (workshop copy).",
+  "shots": {
+   "1": {
+    "name": "Sarcophagus",
+    "el": "trgSarcGate",
+    "at": [
+     367,
+     126
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "shots": {
+     "1": "Mummy"
+    },
+    "intro": "Score as much as you can in *3 balls* and fill your bonus: *Soul Shards*, *Eddies*, Mummy letters, Deathblows, loops and Power Features.",
+    "note": "Aim for the sarcophagus [1] first, the entry door to Mummy mode."
+   },
+   {
+    "title": "Mummy Multiball",
+    "steps": [
+     "During Mummy mode, wait until the lock is ready.",
+     "Then shoot the ball into the sarcophagus [1] to advance toward *Mummy Multiball*.",
+     "After a first Mummy Multiball, this shot is worth *150,000* and makes Mummy mode contacts count double."
+    ]
+   },
+   {
+    "title": "The Bonus",
+    "tips": [
+     [
+      "Soul Shards and Eddies",
+      "250,000 each at end-of-ball bonus count: the most profitable."
+     ],
+     [
+      "Power Features",
+      "75,000 per item collected."
+     ],
+     [
+      "Loops and Deathblows",
+      "50,000 per loop, 45,000 per Deathblow."
+     ],
+     [
+      "Mummy Letters",
+      "25,000 per letter. Each counted contact also adds 3,500."
+     ],
+     [
+      "Multiplier",
+      "It multiplies your bonus and can go up to x50. Don't tilt, or the bonus is lost."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Tomb Treasure",
+      "When it's ready, shoot the sarcophagus [1] to collect it."
+     ],
+     [
+      "Playfield Multiplier",
+      "Playfield points can be multiplied up to x3."
+     ],
+     [
+      "Extra Ball",
+      "After an extra ball, you get the skill shot and ball save back."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}
