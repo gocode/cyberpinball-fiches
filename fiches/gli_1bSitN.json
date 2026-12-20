@@ -1,0 +1,100 @@
+{
+ "guide": {
+  "id": "nosferatu-1922",
+  "vps": [
+   "gli_1bSitN"
+  ],
+  "title": "Nosferatu 1922",
+  "sub": "Original · 2023",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Allume les lettres, lance les modes et *abats Nosferatu*. Commence par les cibles plates P-L-A-G-U-E : chacune ouvre un bonus.",
+    "note": "Commence par les cibles plates PLAGUE."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Épelle *BLOOD IS LIFE* avec les plots rouges actifs, les deux petits cercueils et les cibles du dessous.",
+     "Tire ensuite dans la cuvette du haut pour lancer le *B.I.L. Multiball*."
+    ]
+   },
+   {
+    "title": "Plague et Nosferatu",
+    "tips": [
+     [
+      "Plague : activer",
+      "Allume toutes les lettres PLAGUE, puis touche encore une cible Plague."
+     ],
+     [
+      "Plague : lancer",
+      "Tire dans la cuvette droite au milieu du plateau."
+     ],
+     [
+      "Plague : finir",
+      "Vise l’orbite en fer à cheval et la cible Plague cuivrée, 3 fois, pour lever la cible Nosferatu. Abats-la pour le bonus."
+     ],
+     [
+      "Nosferatu : lever",
+      "Épelle NOSFERATU, puis tire dans la cuvette gauche au milieu du plateau."
+     ],
+     [
+      "Nosferatu : vaincre",
+      "Touche le vampire 7 fois pour toucher le bonus."
+     ]
+    ]
+   },
+   {
+    "title": "Bonus des cibles PLAGUE",
+    "tips": [
+     [
+      "Dead Flowers 4 Ellen",
+      "La cible A l’allume. Passe dans le couloir de retour gauche pour encaisser."
+     ],
+     [
+      "Land of Spectres",
+      "La cible G l’allume. Passe dans le couloir de retour droit pour encaisser."
+     ],
+     [
+      "Werewolf et Carriageman",
+      "La cible U lève le loup-garou, la cible L le cocher. Abats la cible levée pour son bonus."
+     ],
+     [
+      "5 Dead Sailors",
+      "La cible E l’allume. Tire sous le navire Empusa pour lever les marins, puis abats-les tous."
+     ],
+     [
+      "Rats",
+      "Touche 4 fois la cible P pour épeler RATS. Abats ensuite tous les rats sortis du plateau."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Multiplicateurs Sun",
+      "Roule sur les boutons Sun pour monter le multiplicateur et le bonus Sun Phase."
+     ],
+     [
+      "Sun Phase",
+      "Passe dans le spinner pour encaisser quand tu veux, mais tu perds ton multiplicateur."
+     ],
+     [
+      "Blood Cell",
+      "Une cuvette du milieu encaisse le bonus et relève les portes de protection. Tu perds alors tes lettres NOSFERATU et BLOOD IS LIFE."
+     ],
+     [
+      "Personnages",
+      "Épelle leurs noms avec les bumpers et les lamelles Ehko, puis tire dans la cuvette du haut."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "public"
+}

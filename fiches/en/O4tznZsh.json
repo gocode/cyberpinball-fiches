@@ -1,0 +1,64 @@
+{
+ "guide": {
+  "id": "bubba-the-redneck-werewolf",
+  "vps": [
+   "O4tznZsh"
+  ],
+  "title": "Bubba the Redneck Werewolf",
+  "sub": "Original · 2017",
+  "source": "Written for Cyber Pinball from the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Score as much as you can on *3 balls*. Raise your bonus multiplier, then use *multiball* to make every hit pay.",
+    "note": "Start with the three top lanes: they raise the bonus multiplier."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Before starting it, raise the *bonus multiplier*: it increases the multiball rewards.",
+     "The *red ramp* releases the multiball when the game offers it.",
+     "During multiball, hit as much as you can: each hit adds *1,500 points × the multiplier*, on top of its normal score."
+    ]
+   },
+   {
+    "title": "Bonus and Rewards",
+    "tips": [
+     [
+      "Bonus Multiplier",
+      "Complete targets 1 to 7, or the three top lanes, to advance it."
+     ],
+     [
+      "PINBALL",
+      "The top-lane series, or the red ramp when it isn't releasing the multiball, advances this word."
+     ],
+     [
+      "Special",
+      "Complete PINBALL to light it, then shoot through the lit gate to earn it."
+     ],
+     [
+      "Extra Ball",
+      "Knock down both flashing drop target banks to light it. Then complete the flashing bank to earn it."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Heat Bumper",
+      "Each chained hit scores 300 points more than the previous one. The value resets to zero as soon as the ball comes to a stop."
+     ],
+     [
+      "Seeing Your Bonus",
+      "It shows during multiball. Otherwise, press the right flipper button when the ball reaches the plunger."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "public"
+}

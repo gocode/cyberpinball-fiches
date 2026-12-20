@@ -1,0 +1,56 @@
+{
+ "guide": {
+  "id": "buccaneer",
+  "vps": [
+   "YYWjYEbf"
+  ],
+  "title": "Buccaneer",
+  "sub": "Gottlieb · 1976",
+  "source": "Written for Cyber Pinball from an instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Complete the *sequence of numbers from 1 to 11* to light the *Special* at the center passages.",
+    "note": "Start with the numbers you are missing. The cards do not mention any multiball."
+   },
+   {
+    "title": "The 1 to 11 Sequence",
+    "tips": [
+     [
+      "Special",
+      "Once the sequence is complete, the center passages light up one after another. Shoot the lit one to win a free game."
+     ],
+     [
+      "Spinner",
+      "It scores 100 points. When it is lit, it also validates the number shown."
+     ],
+     [
+      "Pairs (3 balls)",
+      "Hitting 2 or 3 validates both. Same for 6 and 7, and for 8 and 9."
+     ]
+    ]
+   },
+   {
+    "title": "Points and Tips",
+    "tips": [
+     [
+      "Blue bumpers",
+      "In 3-ball play: 100 points, or 1000 when lit. In 5-ball play: 10 points, or 100 when lit."
+     ],
+     [
+      "Yellow bumpers",
+      "1000 points in 3-ball play, 100 points in 5-ball play."
+     ],
+     [
+      "Lottery",
+      "After the game, a number appears on the backbox. If it matches the last two digits of your score, you win a free game."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "public"
+}

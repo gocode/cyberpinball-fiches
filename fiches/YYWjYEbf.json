@@ -1,0 +1,56 @@
+{
+ "guide": {
+  "id": "buccaneer",
+  "vps": [
+   "YYWjYEbf"
+  ],
+  "title": "Buccaneer",
+  "sub": "Gottlieb · 1976",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Complète la *suite des numéros de 1 à 11* pour allumer le *Special* aux passages du centre.",
+    "note": "Commence par les numéros qui te manquent. Il n’y a pas de multiball annoncé sur les cartes."
+   },
+   {
+    "title": "La suite 1 à 11",
+    "tips": [
+     [
+      "Special",
+      "Une fois la suite complète, les passages du centre s’allument à tour de rôle. Passe sur celui qui est allumé pour gagner une partie gratuite."
+     ],
+     [
+      "Spinner",
+      "Il rapporte 100 points. Quand il est allumé, il valide aussi le numéro indiqué."
+     ],
+     [
+      "Paires (3 billes)",
+      "Toucher le 2 ou le 3 valide les deux. Même chose pour le 6 et le 7, et pour le 8 et le 9."
+     ]
+    ]
+   },
+   {
+    "title": "Points et astuces",
+    "tips": [
+     [
+      "Bumpers bleus",
+      "En 3 billes : 100 points, ou 1000 s’ils sont allumés. En 5 billes : 10 points, ou 100 s’ils sont allumés."
+     ],
+     [
+      "Bumpers jaunes",
+      "1000 points en 3 billes, 100 points en 5 billes."
+     ],
+     [
+      "Loterie",
+      "Après la partie, un numéro s’affiche au fronton. S’il correspond aux deux derniers chiffres de ton score, tu gagnes une partie gratuite."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "public"
+}

@@ -1,0 +1,100 @@
+{
+ "guide": {
+  "id": "nosferatu-1922",
+  "vps": [
+   "gli_1bSitN"
+  ],
+  "title": "Nosferatu 1922",
+  "sub": "Original · 2023",
+  "source": "Written for Cyber Pinball from the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "intro": "Light the letters, start the modes and *take down Nosferatu*. Start with the flat P-L-A-G-U-E targets: each one opens a bonus.",
+    "note": "Start with the flat PLAGUE targets."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Spell *BLOOD IS LIFE* using the active red posts, the two small coffins and the bottom targets.",
+     "Then shoot the top saucer to start the *B.I.L. Multiball*."
+    ]
+   },
+   {
+    "title": "Plague and Nosferatu",
+    "tips": [
+     [
+      "Plague: activate",
+      "Light all the PLAGUE letters, then hit a Plague target once more."
+     ],
+     [
+      "Plague: start",
+      "Shoot the right saucer in the middle of the playfield."
+     ],
+     [
+      "Plague: finish",
+      "Aim for the horseshoe orbit and the copper Plague target, 3 times, to raise the Nosferatu target. Take it down for the bonus."
+     ],
+     [
+      "Nosferatu: raise",
+      "Spell NOSFERATU, then shoot the left saucer in the middle of the playfield."
+     ],
+     [
+      "Nosferatu: defeat",
+      "Hit the vampire 7 times to score the bonus."
+     ]
+    ]
+   },
+   {
+    "title": "PLAGUE Target Bonuses",
+    "tips": [
+     [
+      "Dead Flowers 4 Ellen",
+      "The A target lights it. Go through the left return lane to collect."
+     ],
+     [
+      "Land of Spectres",
+      "The G target lights it. Go through the right return lane to collect."
+     ],
+     [
+      "Werewolf and Carriageman",
+      "The U target raises the werewolf, the L target the coachman. Take down the raised target for its bonus."
+     ],
+     [
+      "5 Dead Sailors",
+      "The E target lights it. Shoot under the Empusa ship to raise the sailors, then take them all down."
+     ],
+     [
+      "Rats",
+      "Hit the P target 4 times to spell RATS. Then take down all the rats that popped out of the playfield."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Sun Multipliers",
+      "Roll over the Sun buttons to raise the multiplier and the Sun Phase bonus."
+     ],
+     [
+      "Sun Phase",
+      "Go through the spinner to collect whenever you like, but you lose your multiplier."
+     ],
+     [
+      "Blood Cell",
+      "A middle saucer collects the bonus and raises the guard gates. You then lose your NOSFERATU and BLOOD IS LIFE letters."
+     ],
+     [
+      "Characters",
+      "Spell their names with the bumpers and the Ehko flaps, then shoot the top saucer."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "public"
+}

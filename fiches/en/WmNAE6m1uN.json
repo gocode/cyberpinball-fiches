@@ -1,0 +1,60 @@
+{
+ "guide": {
+  "id": "infected-mushroom-pinball",
+  "vps": [
+   "WmNAE6m1uN"
+  ],
+  "title": "Infected Mushroom Pinball",
+  "sub": "Rayworks · 2025",
+  "source": "Written for Cyber Pinball based on the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Goal",
+    "all": true,
+    "intro": "Start *modes* with the center mushroom and set up *multiball* with the four top targets.",
+    "note": "At launch, aim straight for the moving ramps for the skill shot."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Clear the *four targets* at the top of the playfield.",
+     "Ball lock then activates on the *left ramp*.",
+     "Lock balls in that ramp: multiball starts after *2 to 4 balls* are locked."
+    ]
+   },
+   {
+    "title": "Game Modes",
+    "tips": [
+     [
+      "Start a mode",
+      "Send your ball into the center mushroom. Mode select opens if no mode is running."
+     ],
+     [
+      "Progress",
+      "Complete the mode objectives to advance."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Skill shot",
+      "Right after launching the ball from the plunger, shoot quickly into the moving ramps, toward the one that lights up."
+     ],
+     [
+      "Combo",
+      "A skill shot combo sends your ball back to the plunger."
+     ],
+     [
+      "Extra ball",
+      "After that return, go for the skill shot that can give you an *extra ball*."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "public"
+}

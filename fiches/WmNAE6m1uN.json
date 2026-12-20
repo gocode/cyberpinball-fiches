@@ -1,0 +1,60 @@
+{
+ "guide": {
+  "id": "infected-mushroom-pinball",
+  "vps": [
+   "WmNAE6m1uN"
+  ],
+  "title": "Infected Mushroom Pinball",
+  "sub": "Rayworks · 2025",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Lance des *modes* grâce au champignon central et prépare le *multiball* avec les quatre cibles du haut.",
+    "note": "Au lancement, vise tout de suite les rampes mobiles pour le skill shot."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Abats la série de *quatre cibles* en haut du plateau.",
+     "Le blocage de billes s’active alors sur la *rampe gauche*.",
+     "Bloque des billes dans cette rampe : le multiball démarre après *2 à 4 billes* bloquées."
+    ]
+   },
+   {
+    "title": "Modes de jeu",
+    "tips": [
+     [
+      "Démarrer un mode",
+      "Fais avaler ta bille par le champignon du milieu. La sélection de mode s’ouvre si aucun mode n’est en cours."
+     ],
+     [
+      "Progresser",
+      "Remplis les objectifs du mode pour avancer."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Skill shot",
+      "Juste après avoir lancé la bille au lance-bille, tire vite dans les rampes mobiles, vers celle qui s’illumine."
+     ],
+     [
+      "Combo",
+      "Un combo skill shot renvoie ta bille au lance-bille."
+     ],
+     [
+      "Extra ball",
+      "Après ce retour, tente le skill shot qui peut te donner une *extra ball*."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "public"
+}

@@ -1,0 +1,56 @@
+{
+ "guide": {
+  "id": "batter-up",
+  "vps": [
+   "gBqmn_cw"
+  ],
+  "title": "Batter Up",
+  "sub": "Gottlieb · 1970",
+  "source": "Written for Cyber Pinball from the instruction card (workshop copy).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "The goal",
+    "all": true,
+    "intro": "Play baseball: *place runners on the bases*, then build up runs and points.",
+    "note": "Start by aiming for the baseball targets and the upper lanes when they are lit."
+   },
+   {
+    "title": "The bases",
+    "tips": [
+     [
+      "Baseball targets",
+      "Hit a lit target to put a man on its matching base."
+     ],
+     [
+      "Upper lanes",
+      "Go through a lit lane and it also puts a man on its base."
+     ],
+     [
+      "Ground buttons",
+      "Roll over a lit button to score 100 points."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Extending the game",
+      "Reach the score or runs milestones shown on the table: they let you keep playing."
+     ],
+     [
+      "Number of balls",
+      "The card says each game gives at least 8 balls."
+     ],
+     [
+      "Tilt",
+      "Nudge with care: a tilt costs you the ball in play and one more."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "public"
+}

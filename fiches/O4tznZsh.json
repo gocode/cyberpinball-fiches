@@ -1,0 +1,64 @@
+{
+ "guide": {
+  "id": "bubba-the-redneck-werewolf",
+  "vps": [
+   "O4tznZsh"
+  ],
+  "title": "Bubba the Redneck Werewolf",
+  "sub": "Original · 2017",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Marque un maximum en *3 billes*. Fais monter ton multiplicateur de bonus, puis profite du *multiball* pour faire payer chaque contact.",
+    "note": "Commence par les trois couloirs du haut : ils montent le multiplicateur de bonus."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Avant de le lancer, monte le *multiplicateur de bonus* : il grossit les gains du multiball.",
+     "La *rampe rouge* sert à libérer le multiball quand le jeu le propose.",
+     "Pendant le multiball, touche tout ce que tu peux : chaque contact ajoute *1 500 points × le multiplicateur*, en plus de son score normal."
+    ]
+   },
+   {
+    "title": "Bonus et récompenses",
+    "tips": [
+     [
+      "Multiplicateur de bonus",
+      "Termine la série de cibles 1 à 7, ou les trois couloirs du haut, pour le faire avancer."
+     ],
+     [
+      "PINBALL",
+      "La série des couloirs du haut, ou la rampe rouge quand elle ne libère pas le multiball, fait avancer ce mot."
+     ],
+     [
+      "Special",
+      "Complète PINBALL pour l'allumer, puis passe dans le portillon allumé pour le gagner."
+     ],
+     [
+      "Extra Ball",
+      "Abats les deux bancs de cibles tombantes clignotants pour l'allumer. Complète ensuite le banc qui clignote pour la gagner."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Heat Bumper",
+      "Chaque coup enchaîné rapporte 300 points de plus que le précédent. La valeur repart de zéro d'avance quand la bille s'immobilise."
+     ],
+     [
+      "Voir ton bonus",
+      "Il s'affiche pendant le multiball. Sinon, appuie sur le bouton du flipper droit quand la bille arrive au lanceur."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "public"
+}

@@ -1,0 +1,56 @@
+{
+ "guide": {
+  "id": "batter-up",
+  "vps": [
+   "gBqmn_cw"
+  ],
+  "title": "Batter Up",
+  "sub": "Gottlieb · 1970",
+  "source": "Rédigée pour Cyber Pinball d’après carte d'instructions (copie de l'atelier).",
+  "shots": {},
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "intro": "Joue au baseball : *place des coureurs sur les bases*, puis accumule les runs et les points.",
+    "note": "Commence par viser les cibles baseball et les passages du haut quand ils sont allumés."
+   },
+   {
+    "title": "Les bases",
+    "tips": [
+     [
+      "Cibles baseball",
+      "Touche une cible allumée pour installer un homme sur la base qui lui correspond."
+     ],
+     [
+      "Passages du haut",
+      "Franchis un passage allumé : il place lui aussi un homme sur sa base."
+     ],
+     [
+      "Boutons au sol",
+      "Roule sur un bouton allumé pour marquer 100 points."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Prolonger la partie",
+      "Atteins les paliers de score ou de runs affichés sur la table : ils te permettent de continuer à jouer."
+     ],
+     [
+      "Nombre de billes",
+      "La carte annonce au moins 8 billes par partie."
+     ],
+     [
+      "Tilt",
+      "Secoue avec mesure : un tilt te coûte la bille en jeu et une autre en plus."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "public"
+}
