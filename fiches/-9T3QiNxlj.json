@@ -1,0 +1,182 @@
+{
+ "guide": {
+  "id": "bud-spencer-terence-hill",
+  "vps": [
+   "-9T3QiNxlj"
+  ],
+  "title": "Bud Spencer & Terence Hill",
+  "sub": "Original · 2024",
+  "source": "Rédigée pour Cyber Pinball d’après les extraits du script de la table, relevés par la borne.",
+  "shots": {
+   "1": {
+    "name": "Bumpers",
+    "el": [
+     "Bumper1",
+     "Bumper2",
+     "Bumper3"
+    ],
+    "at": [
+     667,
+     398
+    ]
+   },
+   "2": {
+    "name": "Orbite",
+    "el": [
+     "Trigger011",
+     "Trigger013"
+    ],
+    "at": [
+     56,
+     391
+    ]
+   },
+   "3": {
+    "name": "Rampe droite",
+    "el": "Trigger012",
+    "at": [
+     678,
+     833
+    ]
+   },
+   "4": {
+    "name": "Rampes du haut",
+    "el": [
+     "Trigger014",
+     "Trigger015"
+    ],
+    "at": [
+     400,
+     386
+    ]
+   },
+   "5": {
+    "name": "Les sept cibles",
+    "el": [
+     "Target010",
+     "Target011",
+     "Target012",
+     "Target013",
+     "Target014",
+     "Target015",
+     "Target016"
+    ],
+    "at": [
+     71,
+     1075
+    ]
+   },
+   "6": {
+    "name": "Couloirs du haut",
+    "el": [
+     "Trigger001",
+     "Trigger002",
+     "Trigger003"
+    ],
+    "at": [
+     662,
+     177
+    ]
+   },
+   "7": {
+    "name": "Couloirs du bas",
+    "el": [
+     "Trigger008",
+     "Trigger007",
+     "Trigger006",
+     "Trigger005"
+    ],
+    "at": [
+     815,
+     1596
+    ]
+   },
+   "8": {
+    "name": "Couloir du skill shot",
+    "el": "Trigger007",
+    "at": [
+     129,
+     1542
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {
+     "1": "Modes",
+     "2": "Modes",
+     "3": "Combo",
+     "4": "Combo",
+     "5": "Lumières",
+     "6": "Bonus",
+     "7": "Multiplicateur",
+     "8": "Skill shot"
+    },
+    "intro": "Marque un maximum de points en *réussissant les modes*. Chacun te demande des tirs précis.",
+    "note": "Tu as 3 billes. Commence par le skill shot [8], puis suis les lumières."
+   },
+   {
+    "title": "Les modes",
+    "tips": [
+     [
+      "Mode bumpers",
+      "Fais frapper la bille dans les bumpers [1]."
+     ],
+     [
+      "Mode rampes",
+      "Enchaîne les passages dans les rampes [3] et [4]."
+     ],
+     [
+      "Mode orbite",
+      "Fais le tour complet par l'orbite [2]."
+     ],
+     [
+      "Mode cibles",
+      "Touche les cibles [5] autant que tu peux."
+     ],
+     [
+      "Modes à flèches",
+      "Vise les tirs désignés par les flèches allumées."
+     ],
+     [
+      "Jackpots",
+      "Certains modes allument des jackpots : tire là où ils brillent."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Skill shot",
+      "Au lancement, passe dans le couloir [8] avant de toucher un bumper : 200 000 points."
+     ],
+     [
+      "Combo",
+      "Passe deux fois de suite dans la même rampe [3] ou [4]."
+     ],
+     [
+      "Multiplicateur de bonus",
+      "Allume les couloirs du haut [6]. Il monte jusqu'à x6."
+     ],
+     [
+      "Multiplicateur de jeu",
+      "Allume les couloirs du bas [7]. Il monte jusqu'à x6."
+     ],
+     [
+      "Sauvetage de bille",
+      "La bille perdue trop tôt est relancée. La protection est réglée sur 20 secondes."
+     ],
+     [
+      "Multiball",
+      "La table peut mettre jusqu'à 7 billes en jeu."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

@@ -1,0 +1,182 @@
+{
+ "guide": {
+  "id": "bud-spencer-terence-hill",
+  "vps": [
+   "-9T3QiNxlj"
+  ],
+  "title": "Bud Spencer & Terence Hill",
+  "sub": "Original · 2024",
+  "source": "Written for Cyber Pinball from excerpts of the table script, read off the cabinet.",
+  "shots": {
+   "1": {
+    "name": "Bumpers",
+    "el": [
+     "Bumper1",
+     "Bumper2",
+     "Bumper3"
+    ],
+    "at": [
+     667,
+     398
+    ]
+   },
+   "2": {
+    "name": "Orbit",
+    "el": [
+     "Trigger011",
+     "Trigger013"
+    ],
+    "at": [
+     56,
+     391
+    ]
+   },
+   "3": {
+    "name": "Right ramp",
+    "el": "Trigger012",
+    "at": [
+     678,
+     833
+    ]
+   },
+   "4": {
+    "name": "Upper ramps",
+    "el": [
+     "Trigger014",
+     "Trigger015"
+    ],
+    "at": [
+     400,
+     386
+    ]
+   },
+   "5": {
+    "name": "The seven targets",
+    "el": [
+     "Target010",
+     "Target011",
+     "Target012",
+     "Target013",
+     "Target014",
+     "Target015",
+     "Target016"
+    ],
+    "at": [
+     71,
+     1075
+    ]
+   },
+   "6": {
+    "name": "Upper lanes",
+    "el": [
+     "Trigger001",
+     "Trigger002",
+     "Trigger003"
+    ],
+    "at": [
+     662,
+     177
+    ]
+   },
+   "7": {
+    "name": "Lower lanes",
+    "el": [
+     "Trigger008",
+     "Trigger007",
+     "Trigger006",
+     "Trigger005"
+    ],
+    "at": [
+     815,
+     1596
+    ]
+   },
+   "8": {
+    "name": "Skill shot lane",
+    "el": "Trigger007",
+    "at": [
+     129,
+     1542
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "Objective",
+    "all": true,
+    "shots": {
+     "1": "Modes",
+     "2": "Modes",
+     "3": "Combo",
+     "4": "Combo",
+     "5": "Lights",
+     "6": "Bonus",
+     "7": "Multiplier",
+     "8": "Skill shot"
+    },
+    "intro": "Score as many points as you can by *completing modes*. Each one asks for precise shots.",
+    "note": "You have 3 balls. Start with the skill shot [8], then follow the lights."
+   },
+   {
+    "title": "Modes",
+    "tips": [
+     [
+      "Bumpers mode",
+      "Make the ball hit the bumpers [1]."
+     ],
+     [
+      "Ramps mode",
+      "Chain passes through the ramps [3] and [4]."
+     ],
+     [
+      "Orbit mode",
+      "Go all the way around the orbit [2]."
+     ],
+     [
+      "Targets mode",
+      "Hit the targets [5] as often as you can."
+     ],
+     [
+      "Arrow modes",
+      "Aim for the shots indicated by the lit arrows."
+     ],
+     [
+      "Jackpots",
+      "Some modes light jackpots: shoot where they glow."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Skill shot",
+      "At launch, pass through the lane [8] before hitting a bumper: 200,000 points."
+     ],
+     [
+      "Combo",
+      "Pass through the same ramp [3] or [4] twice in a row."
+     ],
+     [
+      "Bonus multiplier",
+      "Light the upper lanes [6]. It goes up to x6."
+     ],
+     [
+      "Game multiplier",
+      "Light the lower lanes [7]. It goes up to x6."
+     ],
+     [
+      "Ball save",
+      "A ball lost too early is relaunched. The protection is set to 20 seconds."
+     ],
+     [
+      "Multiball",
+      "The table can have up to 7 balls in play."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

@@ -1,0 +1,202 @@
+{
+ "guide": {
+  "id": "black-knight",
+  "vps": [
+   "GsTo4kGh"
+  ],
+  "title": "Black Knight",
+  "sub": "Williams · 1980",
+  "source": "Rédigée pour Cyber Pinball d’après le texte de règles rangé dans la table, carte d'instructions (copie de l'atelier).",
+  "shots": {
+   "1": {
+    "name": "Cibles bleues du haut",
+    "el": [
+     "sw33",
+     "sw34",
+     "sw35"
+    ],
+    "at": [
+     276,
+     250
+    ]
+   },
+   "2": {
+    "name": "Cibles orange du haut",
+    "el": [
+     "sw37",
+     "sw38",
+     "sw39"
+    ],
+    "at": [
+     674,
+     202
+    ]
+   },
+   "3": {
+    "name": "Cibles bleues du bas",
+    "el": [
+     "sw25",
+     "sw26",
+     "sw27"
+    ],
+    "at": [
+     115,
+     944
+    ]
+   },
+   "4": {
+    "name": "Cibles orange du bas",
+    "el": [
+     "sw31",
+     "sw30",
+     "sw29"
+    ],
+    "at": [
+     428,
+     804
+    ]
+   },
+   "5": {
+    "name": "Lock du haut",
+    "el": [
+     "LockOut",
+     "LockMech"
+    ],
+    "at": [
+     188,
+     262
+    ]
+   },
+   "6": {
+    "name": "Trou du bas",
+    "el": "sw24",
+    "at": [
+     512,
+     735
+    ]
+   },
+   "7": {
+    "name": "Spinner",
+    "el": "sw13",
+    "at": [
+     156,
+     706
+    ]
+   },
+   "8": {
+    "name": "Couloir de retour gauche",
+    "el": "sw16",
+    "at": [
+     113,
+     1363
+    ]
+   },
+   "9": {
+    "name": "Couloir de retour droit",
+    "el": "sw15",
+    "at": [
+     746,
+     1363
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {
+     "1": "Cibles",
+     "2": "Cibles",
+     "3": "Cibles",
+     "4": "Cibles",
+     "5": "Lock",
+     "6": "Multiball",
+     "7": "Tours",
+     "8": "Mystery",
+     "9": "Spinner"
+    },
+    "intro": "*Verrouille des billes en haut* pour le multiball. Abats les cibles pour armer la Magna-Save et viser l’extra ball.",
+    "note": "Commence par les cibles et le lock [5]."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Verrouille des billes en haut, derrière les cibles [1], dans le lock [5].",
+     "Lance le multiball avec 3 billes en haut, ou avec 1 ou 2 en haut puis une dans le trou [6].",
+     "Profites-en : tous les points sont *doublés à 2 billes, triplés à 3*.",
+     "Aucun chrono pour verrouiller. Mais par défaut, les lumières LOCK se remettent à zéro à chaque nouvelle bille.",
+     "Regarde surtout l’étage qui a le plus de billes."
+    ]
+   },
+   {
+    "title": "Cibles et Magna-Save",
+    "tips": [
+     [
+      "Chrono",
+      "Une rangée entamée [1] [2] [3] [4] se relève vite : finis-la sans traîner."
+     ],
+     [
+      "Magna-Save",
+      "Une rangée complète arme un aimant du bas, à droite d’abord, puis à gauche."
+     ],
+     [
+      "Sauver la bille",
+      "Appuie sur le bouton Magna-Save du bon côté : l’aimant attrape la bille vers le couloir de retour. Ensuite, réarme-le avec une rangée."
+     ],
+     [
+      "Extra ball du haut",
+      "Finis 3 fois chacune les 2 rangées d’un même étage, puis passe la boucle de la rampe gauche, en haut."
+     ],
+     [
+      "Seconde extra ball",
+      "Finis les 4 rangées 3 fois chacune, puis passe la boucle du bas."
+     ]
+    ]
+   },
+   {
+    "title": "Gros points",
+    "tips": [
+     [
+      "Mystery Score",
+      "Le couloir [8] allume un instant la rampe centrale. Monte-la vite : de 20 000 à 99 000 points."
+     ],
+     [
+      "Rattrapage",
+      "Rampe ratée mais bille en haut ? Laisse-la redescendre par la rampe centrale avant que la lumière s’éteigne."
+     ],
+     [
+      "Spinner",
+      "Le couloir [9] allume un instant le spinner [7] : 5 000 points par tour, jusqu’à 100 000 sur un beau tir."
+     ],
+     [
+      "Multiplicateurs",
+      "La boucle du bas monte le bonus : 2X, 3X, 4X puis 5X."
+     ],
+     [
+      "En multiball",
+      "Vise le Mystery Score et le spinner allumés : c’est là que ça paie le plus."
+     ]
+    ]
+   },
+   {
+    "title": "Bonus Ball",
+    "tips": [
+     [
+      "Qui l’obtient",
+      "À 2 joueurs ou plus, le meilleur score joue 30 secondes de plus. Réglage modifiable."
+     ],
+     [
+      "Billes à volonté",
+      "Pendant ce temps, chaque bille perdue est remplacée."
+     ],
+     [
+      "Special",
+      "Complète les 4 rangées de cibles avant la fin, puis passe la boucle allumée."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

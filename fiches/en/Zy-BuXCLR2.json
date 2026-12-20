@@ -1,0 +1,161 @@
+{
+ "guide": {
+  "id": "they-live",
+  "vps": [
+   "Zy-BuXCLR2"
+  ],
+  "title": "They Live",
+  "sub": "Original · 2023",
+  "source": "Written for Cyber Pinball from the rules text stored in the table and script excerpts from the table, read off the cabinet.",
+  "shots": {
+   "1": {
+    "name": "Portal",
+    "el": "Kicker1",
+    "at": [
+     809,
+     923
+    ]
+   },
+   "2": {
+    "name": "Glasses",
+    "el": "TriggerUV",
+    "at": [
+     755,
+     763
+    ]
+   },
+   "3": {
+    "name": "SLEEP targets",
+    "el": [
+     "Target005",
+     "Target006",
+     "Target007",
+     "Target008"
+    ],
+    "at": [
+     200,
+     453
+    ]
+   },
+   "4": {
+    "name": "OBEY targets",
+    "el": [
+     "Target001",
+     "Target002",
+     "Target003",
+     "Target004"
+    ],
+    "at": [
+     127,
+     965
+    ]
+   },
+   "5": {
+    "name": "SUBMIT lanes",
+    "el": [
+     "Trigger006",
+     "Trigger007",
+     "Trigger008"
+    ],
+    "at": [
+     413,
+     317
+    ]
+   },
+   "6": {
+    "name": "Alien loop",
+    "el": "TriggerAlienLoop1",
+    "at": [
+     159,
+     221
+    ]
+   },
+   "7": {
+    "name": "Skill shot",
+    "el": [
+     "Trigger011",
+     "Trigger012"
+    ],
+    "at": [
+     675,
+     555
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "Objective",
+    "all": true,
+    "shots": {
+     "1": "Enter",
+     "2": "See",
+     "3": "Light",
+     "4": "Obey",
+     "5": "Multiply",
+     "6": "Loop",
+     "7": "Aim"
+    },
+    "intro": "Earn the letters *W-A-K-E* to climb onto the roof, launch *WAKE UP!* and destroy the antenna.",
+    "note": "Start with the letters S-L-E-E-P [3]: once all are lit, they open the portal [1]."
+   },
+   {
+    "title": "WAKE UP!",
+    "steps": [
+     "Light W, A, K and E to reach TO THE ROOF.",
+     "There, complete S-L-E-E-P: hitting the S starts the mode and puts a 250,000 bonus in play.",
+     "Or start the mode with the Magna-Save buttons, without that bonus.",
+     "Then enter the portal [1] to destroy the antenna."
+    ],
+    "final": "Antenna destroyed: *triple score* and extra ball. The 250,000 bonus is added if you went through S-L-E-E-P."
+   },
+   {
+    "title": "Other modes",
+    "tips": [
+     [
+      "I SEE THEM",
+      "Complete both O-B-E-Y sets [4]. Kill the alien: doubled score, bonus and a W-A-K-E letter."
+     ],
+     [
+      "PUT THE GLASSES ON",
+      "You lose points! Enter the portal [1] or go through the glasses [2]."
+     ],
+     [
+      "HIT THEM HARD",
+      "Enter the portal [1] while it is off: bumpers and slingshots are worth 1,000."
+     ],
+     [
+      "ALIEN HUNT",
+      "Go through the glasses [2] on the red arrow: bumpers and slingshots are worth 2,000."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "tips": [
+     [
+      "Skill shot",
+      "Hit it [7] when the small alien head flashes: 10,000 points."
+     ],
+     [
+      "S-U-B-M-I-T",
+      "These letters raise the bonus multiplier up to 4X, as well as the alien loop [6]. The 4X lights the extra ball."
+     ],
+     [
+      "O-B-E-Y letters",
+      "The skill shot, completing S-L-E-E-P, or passing under the alien in normal play lights one at random."
+     ],
+     [
+      "Extra ball",
+      "Reaching 1,000,000 points also earns one."
+     ],
+     [
+      "End of game",
+      "The W-A-K-E letters give a final bonus. A tilt on the last ball cancels it."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

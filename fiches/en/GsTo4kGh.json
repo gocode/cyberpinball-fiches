@@ -1,0 +1,202 @@
+{
+ "guide": {
+  "id": "black-knight",
+  "vps": [
+   "GsTo4kGh"
+  ],
+  "title": "Black Knight",
+  "sub": "Williams · 1980",
+  "source": "Written for Cyber Pinball from the rules text stored in the table, instruction card (workshop copy).",
+  "shots": {
+   "1": {
+    "name": "Top blue targets",
+    "el": [
+     "sw33",
+     "sw34",
+     "sw35"
+    ],
+    "at": [
+     276,
+     250
+    ]
+   },
+   "2": {
+    "name": "Top orange targets",
+    "el": [
+     "sw37",
+     "sw38",
+     "sw39"
+    ],
+    "at": [
+     674,
+     202
+    ]
+   },
+   "3": {
+    "name": "Bottom blue targets",
+    "el": [
+     "sw25",
+     "sw26",
+     "sw27"
+    ],
+    "at": [
+     115,
+     944
+    ]
+   },
+   "4": {
+    "name": "Bottom orange targets",
+    "el": [
+     "sw31",
+     "sw30",
+     "sw29"
+    ],
+    "at": [
+     428,
+     804
+    ]
+   },
+   "5": {
+    "name": "Top lock",
+    "el": [
+     "LockOut",
+     "LockMech"
+    ],
+    "at": [
+     188,
+     262
+    ]
+   },
+   "6": {
+    "name": "Bottom hole",
+    "el": "sw24",
+    "at": [
+     512,
+     735
+    ]
+   },
+   "7": {
+    "name": "Spinner",
+    "el": "sw13",
+    "at": [
+     156,
+     706
+    ]
+   },
+   "8": {
+    "name": "Left return lane",
+    "el": "sw16",
+    "at": [
+     113,
+     1363
+    ]
+   },
+   "9": {
+    "name": "Right return lane",
+    "el": "sw15",
+    "at": [
+     746,
+     1363
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "The Goal",
+    "all": true,
+    "shots": {
+     "1": "Targets",
+     "2": "Targets",
+     "3": "Targets",
+     "4": "Targets",
+     "5": "Lock",
+     "6": "Multiball",
+     "7": "Spins",
+     "8": "Mystery",
+     "9": "Spinner"
+    },
+    "intro": "*Lock balls at the top* for multiball. Clear the targets to arm the Magna-Save and go for the extra ball.",
+    "note": "Start with the targets and the lock [5]."
+   },
+   {
+    "title": "Multiball",
+    "steps": [
+     "Lock balls at the top, behind the targets [1], in the lock [5].",
+     "Start multiball with 3 balls at the top, or with 1 or 2 at the top then one in the hole [6].",
+     "Make the most of it: all points are *doubled at 2 balls, tripled at 3*.",
+     "No timer for locking. But by default, the LOCK lights reset with each new ball.",
+     "Focus mainly on the level with the most balls."
+    ]
+   },
+   {
+    "title": "Targets and Magna-Save",
+    "tips": [
+     [
+      "Timer",
+      "A started row [1] [2] [3] [4] resets quickly: finish it without delay."
+     ],
+     [
+      "Magna-Save",
+      "A complete row arms a bottom magnet, right side first, then left."
+     ],
+     [
+      "Saving the ball",
+      "Press the Magna-Save button on the right side: the magnet catches the ball toward the return lane. Then re-arm it with a row."
+     ],
+     [
+      "Top extra ball",
+      "Complete the 2 rows of the same level 3 times each, then pass the left ramp loop, at the top."
+     ],
+     [
+      "Second extra ball",
+      "Complete all 4 rows 3 times each, then pass the bottom loop."
+     ]
+    ]
+   },
+   {
+    "title": "Big Points",
+    "tips": [
+     [
+      "Mystery Score",
+      "The lane [8] briefly lights the center ramp. Climb it quickly: from 20,000 to 99,000 points."
+     ],
+     [
+      "Recovery",
+      "Missed the ramp but the ball is at the top? Let it roll back down the center ramp before the light goes out."
+     ],
+     [
+      "Spinner",
+      "The lane [9] briefly lights the spinner [7]: 5,000 points per spin, up to 100,000 on a great shot."
+     ],
+     [
+      "Multipliers",
+      "The bottom loop raises the bonus: 2X, 3X, 4X, then 5X."
+     ],
+     [
+      "In multiball",
+      "Aim for the lit Mystery Score and spinner: that's where it pays the most."
+     ]
+    ]
+   },
+   {
+    "title": "Bonus Ball",
+    "tips": [
+     [
+      "Who gets it",
+      "With 2 or more players, the highest score plays 30 seconds longer. Adjustable setting."
+     ],
+     [
+      "Unlimited balls",
+      "During this time, every lost ball is replaced."
+     ],
+     [
+      "Special",
+      "Complete the 4 target rows before time runs out, then pass the lit loop."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

@@ -1,0 +1,102 @@
+{
+ "guide": {
+  "id": "disney-descendants",
+  "vps": [
+   "YxrEG5bx"
+  ],
+  "title": "Disney Descendants",
+  "sub": "Original · 2020",
+  "source": "Rédigée pour Cyber Pinball d’après le texte de règles rangé dans la table.",
+  "shots": {
+   "1": {
+    "name": "Trou Satisfaction",
+    "el": "sw32",
+    "at": [
+     93,
+     364
+    ]
+   },
+   "2": {
+    "name": "Couloir extérieur gauche",
+    "el": "sw15",
+    "at": [
+     60,
+     1394
+    ]
+   },
+   "3": {
+    "name": "Couloir extérieur droit",
+    "el": "sw14",
+    "at": [
+     798,
+     1396
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {
+     "1": "Bonus",
+     "2": "Special",
+     "3": "Special"
+    },
+    "intro": "Fais le plus gros score : complète *E-V-I-E* et les cibles *1 à 5*, puis encaisse ton bonus au trou [1].",
+    "note": "Commence par E-V-I-E pour monter le multiplicateur de bonus."
+   },
+   {
+    "title": "Les séries",
+    "tips": [
+     [
+      "E-V-I-E",
+      "Complète le mot : bonus 2X, puis 3X. La 3e fois donne 5X et allume le Rock Special."
+     ],
+     [
+      "Cibles 1 à 5",
+      "Fais la série : bonus de 20 000, puis 40 000. La 3e fois donne 60 000 et allume le Special 1-5."
+     ],
+     [
+      "4e série",
+      "Special allumé, complète la série une 4e fois : extra ball ou 50 000 points."
+     ],
+     [
+      "Hoops",
+      "Passe la bille dans le hoop gauche ou droit : tu marques la valeur allumée et tu la fais monter. Son Special vaut extra ball ou 50 000."
+     ],
+     [
+      "Cibles tombantes",
+      "Abats-les toutes. Tu marques la valeur allumée quand la dernière tombe. Son Special vaut extra ball ou 50 000."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Encaisser",
+      "Le trou [1] te paie ton bonus."
+     ],
+     [
+      "Flèche allumée",
+      "Vise le trou [1] : extra ball ou 25 000 points en plus."
+     ],
+     [
+      "Couloirs extérieurs",
+      "Monte un des deux hoops à 10 000. Le Special s'allume en [2] et [3] et vaut 50 000 points."
+     ],
+     [
+      "Extra ball",
+      "Tu n'en gagnes qu'une au maximum par bille en jeu."
+     ],
+     [
+      "Tilt",
+      "Ne secoue pas trop : le tilt te coûte la bille en cours."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

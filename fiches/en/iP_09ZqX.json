@@ -1,0 +1,163 @@
+{
+ "guide": {
+  "id": "whoa-nellie-big-juicy-melons",
+  "vps": [
+   "iP_09ZqX"
+  ],
+  "title": "Whoa Nellie! Big Juicy Melons",
+  "sub": "Stern · 2015",
+  "source": "Written for Cyber Pinball based on the rules text stored in the table, script excerpts read from the cabinet, and the instruction card (workshop copy).",
+  "shots": {
+   "1": {
+    "name": "Top lanes",
+    "el": [
+     "T9",
+     "T10",
+     "T11",
+     "T12"
+    ],
+    "at": [
+     210,
+     323
+    ]
+   },
+   "2": {
+    "name": "Skill Shot parachute",
+    "el": "T13",
+    "at": [
+     727,
+     313
+    ]
+   },
+   "3": {
+    "name": "Left melon target",
+    "el": "target2",
+    "at": [
+     268,
+     947
+    ]
+   },
+   "4": {
+    "name": "Right melon target",
+    "el": "target1",
+    "at": [
+     786,
+     927
+    ]
+   },
+   "5": {
+    "name": "Turkey Shot",
+    "el": "Kicker1",
+    "at": [
+     602,
+     697
+    ]
+   },
+   "6": {
+    "name": "Bottom stars",
+    "el": [
+     "Trigger1",
+     "Trigger2",
+     "Trigger3",
+     "Trigger4"
+    ],
+    "at": [
+     458,
+     1258
+    ]
+   },
+   "7": {
+    "name": "Top isolated bumper",
+    "el": "Bumper5",
+    "at": [
+     544,
+     309
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "The goal",
+    "all": true,
+    "shots": {
+     "1": "Light",
+     "2": "Skill shot",
+     "3": "Melon",
+     "4": "Melon",
+     "5": "Cash in",
+     "6": "Bonus",
+     "7": "Rotation"
+    },
+    "intro": "Score as many points as you can. *Light the bumpers* through the top lanes, then cash them in at the Turkey Shot.",
+    "note": "Start by aiming for the skill shot lane [2] at launch."
+   },
+   {
+    "title": "Bumpers and Turkey Shot",
+    "tips": [
+     [
+      "Light",
+      "The lanes [1] light the bumpers and stars of the same color."
+     ],
+     [
+      "Lit points",
+      "A lit bumper or star scores 10 points."
+     ],
+     [
+      "Turkey Shot",
+      "The hole [5] gives 50 points, or *200 if it is lit*."
+     ],
+     [
+      "Cash in",
+      "The Turkey Shot [5] also pays you the value of the lit bumpers. Light them before you go there."
+     ],
+     [
+      "Bottom stars",
+      "Light all four stars [6]: a pass then scores 100 more points."
+     ]
+    ]
+   },
+   {
+    "title": "Hunting the 200s",
+    "tips": [
+     [
+      "Melon targets",
+      "On [3] and [4]: 5 points on the side, 50 in the center, *200 in the center when the target is lit*."
+     ],
+     [
+      "Chain",
+      "Take the 200 on [4] to light [3]. The one on [3] lights [5], and the one on [5] relights [4]."
+     ],
+     [
+      "Moving the 200",
+      "A score of 5 or 50 points rotates the lit shot to 200. The return lanes and bumper [7] help with this."
+     ]
+    ]
+   },
+   {
+    "title": "Tips",
+    "paths": [
+     [
+      "plunger",
+      2
+     ]
+    ],
+    "tips": [
+     [
+      "Skill Shot",
+      "At the start of the ball, send it into lane [2]: 200 points while it flashes, 50 otherwise."
+     ],
+     [
+      "Special",
+      "Reach 2000 points, then 3000: each milestone awards a Special."
+     ],
+     [
+      "Tilt",
+      "Nudge carefully: on tilt, the flippers and bumpers are disabled."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

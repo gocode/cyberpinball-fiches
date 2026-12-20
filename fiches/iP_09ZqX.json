@@ -1,0 +1,163 @@
+{
+ "guide": {
+  "id": "whoa-nellie-big-juicy-melons",
+  "vps": [
+   "iP_09ZqX"
+  ],
+  "title": "Whoa Nellie! Big Juicy Melons",
+  "sub": "Stern · 2015",
+  "source": "Rédigée pour Cyber Pinball d’après le texte de règles rangé dans la table, les extraits du script de la table, relevés par la borne, carte d'instructions (copie de l'atelier).",
+  "shots": {
+   "1": {
+    "name": "Couloirs du haut",
+    "el": [
+     "T9",
+     "T10",
+     "T11",
+     "T12"
+    ],
+    "at": [
+     210,
+     323
+    ]
+   },
+   "2": {
+    "name": "Skill Shot parachute",
+    "el": "T13",
+    "at": [
+     727,
+     313
+    ]
+   },
+   "3": {
+    "name": "Cible melon gauche",
+    "el": "target2",
+    "at": [
+     268,
+     947
+    ]
+   },
+   "4": {
+    "name": "Cible melon droite",
+    "el": "target1",
+    "at": [
+     786,
+     927
+    ]
+   },
+   "5": {
+    "name": "Turkey Shot",
+    "el": "Kicker1",
+    "at": [
+     602,
+     697
+    ]
+   },
+   "6": {
+    "name": "Étoiles du bas",
+    "el": [
+     "Trigger1",
+     "Trigger2",
+     "Trigger3",
+     "Trigger4"
+    ],
+    "at": [
+     458,
+     1258
+    ]
+   },
+   "7": {
+    "name": "Bumper isolé du haut",
+    "el": "Bumper5",
+    "at": [
+     544,
+     309
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {
+     "1": "Allumer",
+     "2": "Skill shot",
+     "3": "Melon",
+     "4": "Melon",
+     "5": "Encaisser",
+     "6": "Bonus",
+     "7": "Rotation"
+    },
+    "intro": "Marque le plus de points possible. *Allume les bumpers* par les couloirs du haut, puis encaisse-les au Turkey Shot.",
+    "note": "Commence par viser le couloir du skill shot [2] au lancement."
+   },
+   {
+    "title": "Bumpers et Turkey Shot",
+    "tips": [
+     [
+      "Allumer",
+      "Les couloirs [1] allument les bumpers et les étoiles de la même couleur."
+     ],
+     [
+      "Points allumés",
+      "Un bumper ou une étoile allumé rapporte 10 points."
+     ],
+     [
+      "Turkey Shot",
+      "Le trou [5] donne 50 points, ou *200 s'il est allumé*."
+     ],
+     [
+      "Encaisser",
+      "Le Turkey Shot [5] te paie aussi la valeur des bumpers allumés. Allume-les avant d'y aller."
+     ],
+     [
+      "Étoiles du bas",
+      "Allume les quatre étoiles [6] : un passage rapporte alors 100 points de plus."
+     ]
+    ]
+   },
+   {
+    "title": "La chasse aux 200",
+    "tips": [
+     [
+      "Cibles melon",
+      "En [3] et [4] : 5 points sur le côté, 50 au centre, *200 au centre quand la cible est allumée*."
+     ],
+     [
+      "Enchaîner",
+      "Prends le 200 en [4] pour allumer [3]. Celui de [3] allume [5], et celui de [5] rallume [4]."
+     ],
+     [
+      "Déplacer le 200",
+      "Un score de 5 ou 50 points fait tourner le tir allumé à 200. Les couloirs de retour et le bumper [7] y servent."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "paths": [
+     [
+      "plunger",
+      2
+     ]
+    ],
+    "tips": [
+     [
+      "Skill Shot",
+      "Au début de la bille, envoie-la dans le couloir [2] : 200 points tant qu'il clignote, 50 sinon."
+     ],
+     [
+      "Special",
+      "Atteins 2000 points, puis 3000 : chaque palier donne un Special."
+     ],
+     [
+      "Tilt",
+      "Secoue avec mesure : au tilt, les flippers et les bumpers sont coupés."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}

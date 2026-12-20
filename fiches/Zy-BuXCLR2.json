@@ -1,0 +1,161 @@
+{
+ "guide": {
+  "id": "they-live",
+  "vps": [
+   "Zy-BuXCLR2"
+  ],
+  "title": "They Live",
+  "sub": "Original · 2023",
+  "source": "Rédigée pour Cyber Pinball d’après le texte de règles rangé dans la table, les extraits du script de la table, relevés par la borne.",
+  "shots": {
+   "1": {
+    "name": "Portail",
+    "el": "Kicker1",
+    "at": [
+     809,
+     923
+    ]
+   },
+   "2": {
+    "name": "Lunettes",
+    "el": "TriggerUV",
+    "at": [
+     755,
+     763
+    ]
+   },
+   "3": {
+    "name": "Cibles SLEEP",
+    "el": [
+     "Target005",
+     "Target006",
+     "Target007",
+     "Target008"
+    ],
+    "at": [
+     200,
+     453
+    ]
+   },
+   "4": {
+    "name": "Cibles OBEY",
+    "el": [
+     "Target001",
+     "Target002",
+     "Target003",
+     "Target004"
+    ],
+    "at": [
+     127,
+     965
+    ]
+   },
+   "5": {
+    "name": "Couloirs SUBMIT",
+    "el": [
+     "Trigger006",
+     "Trigger007",
+     "Trigger008"
+    ],
+    "at": [
+     413,
+     317
+    ]
+   },
+   "6": {
+    "name": "Boucle alien",
+    "el": "TriggerAlienLoop1",
+    "at": [
+     159,
+     221
+    ]
+   },
+   "7": {
+    "name": "Skill shot",
+    "el": [
+     "Trigger011",
+     "Trigger012"
+    ],
+    "at": [
+     675,
+     555
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "Le but",
+    "all": true,
+    "shots": {
+     "1": "Entrer",
+     "2": "Voir",
+     "3": "Allumer",
+     "4": "Obéir",
+     "5": "Multiplier",
+     "6": "Boucler",
+     "7": "Viser"
+    },
+    "intro": "Gagne les lettres *W-A-K-E* pour monter sur le toit, lance *WAKE UP!* et détruis l’antenne.",
+    "note": "Commence par les lettres S-L-E-E-P [3] : toutes allumées, elles ouvrent le portail [1]."
+   },
+   {
+    "title": "WAKE UP!",
+    "steps": [
+     "Allume W, A, K et E pour atteindre TO THE ROOF.",
+     "Là, complète S-L-E-E-P : toucher le S lance le mode et met un bonus de 250 000 en jeu.",
+     "Ou lance le mode avec les boutons Magna-Save, sans ce bonus.",
+     "Entre ensuite dans le portail [1] pour détruire l’antenne."
+    ],
+    "final": "Antenne détruite : *score triplé* et extra ball. Le bonus de 250 000 s’ajoute si tu es passé par S-L-E-E-P."
+   },
+   {
+    "title": "Autres modes",
+    "tips": [
+     [
+      "I SEE THEM",
+      "Complète les deux séries O-B-E-Y [4]. Tue l’alien : score doublé, bonus et une lettre W-A-K-E."
+     ],
+     [
+      "PUT THE GLASSES ON",
+      "Tu perds des points ! Entre dans le portail [1] ou passe par les lunettes [2]."
+     ],
+     [
+      "HIT THEM HARD",
+      "Entre dans le portail [1] quand il est éteint : bumpers et slingshots valent 1 000."
+     ],
+     [
+      "ALIEN HUNT",
+      "Passe par les lunettes [2] sur la flèche rouge : bumpers et slingshots valent 2 000."
+     ]
+    ]
+   },
+   {
+    "title": "Astuces",
+    "tips": [
+     [
+      "Skill shot",
+      "Touche-le [7] quand la petite tête d’alien clignote : 10 000 points."
+     ],
+     [
+      "S-U-B-M-I-T",
+      "Ces lettres montent le bonus jusqu’à 4X, ainsi que la boucle alien [6]. Le 4X allume l’extra ball."
+     ],
+     [
+      "Lettres O-B-E-Y",
+      "Le skill shot, S-L-E-E-P complété ou un passage sous l’alien en jeu normal en allument une au hasard."
+     ],
+     [
+      "Extra ball",
+      "Atteindre 1 000 000 de points en rapporte aussi une."
+     ],
+     [
+      "Fin de partie",
+      "Les lettres W-A-K-E donnent un bonus final. Un tilt sur la dernière bille l’annule."
+     ]
+    ]
+   }
+  ]
+ },
+ "reviewed": false,
+ "confiance": "table"
+}
